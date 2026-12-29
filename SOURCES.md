@@ -39,7 +39,9 @@ edition is recorded there.
 | *Ḥujjat al-Qirāʾāt* | Ibn Zanjalah | the seven, with reasons | whole book |
 | *al-Kashf ʿan Wujūh al-Qirāʾāt al-Sabʿ* | Makkī ibn Abī Ṭālib | the seven, with reasons | whole book |
 
-Modern works are also used to find places. They are not cited: what they point to is confirmed in a classical book, and that is cited.
+Modern works are also used to find places. What they point to is confirmed in a classical book, and that is cited.
+Modern works, *al-Budūr* among them, are not cited for a reading or a link. One may be cited only for what it says about its own
+sources.
 
 ## Books to find
 

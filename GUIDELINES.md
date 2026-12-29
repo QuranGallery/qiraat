@@ -42,8 +42,10 @@ What the books say about themselves and each other so far (editions in SOURCES.m
 | *Taḥbīr al-Taysīr* (Ibn al-Jazarī) | *al-Taysīr* | its introduction, p. 93 |
 | *Itḥāf* (al-Bannāʾ) | *al-Nashr*, *al-Ṭayyibah* and others | its introduction, p. 5 |
 | *al-Budūr al-Zāhirah* (al-Qāḍī) | *al-Shāṭibiyyah*, *al-Durrah*, *al-Taysīr*, *al-Taḥbīr* | its introduction, 1/5 |
+| *al-Ḥujjah* (al-Fārisī) | *al-Sabʿah*, which it explains | its introduction, 1/3 |
+| *al-Kashf* (Makkī) | his own *al-Tabṣirah*, which it explains | its introduction, 1/3 |
 
-So none of these six can be the second witness for a book it was built on. They are still useful for finding and explaining a passage.
+So none of these eight can be the second witness for a book it was built on. They are still useful for finding and explaining a passage.
 A book that is not in this table has not been examined yet, and until it is, nothing can be `verified` by it. *Al-Taysīr*, *al-Sabʿah*,
 *al-Mabsūṭ* and *al-Irshād* come first.
 
@@ -207,7 +209,9 @@ to look. It is a witness only if section 2 allows it, and being complete does no
 places, the difference is looked into.
 
 Modern works help to find a place. What they point to is confirmed in a classical book, and that book is cited. Their wording is never
-published. An explanation found only in a modern work is left out, or credited to its author.
+published, and an explanation found only in a modern work is left out.
+Modern works, *al-Budūr* among them, are not cited for a reading or a link. One may be cited only for what it says about its own
+sources.
 
 1. **Read.** Find the passage and record the evidence.
 2. **Conclude.** Write the entry from the evidence only.
