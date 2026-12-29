@@ -24,8 +24,10 @@ The repository stands alone. It does not depend on any app or on another reposit
 ## Rules for every entry
 
 1. **Cited.** It names the book, edition, volume and page, with a short quotation in Arabic. Only a page that has been read may be cited.
-2. **Two books.** A word difference is `verified` only when two independent books agree. A commentary and the poem it explains are
-   not independent. A printed muṣḥaf of that riwāyah is an extra check, not one of the two.
+   If a digital copy does not name its printed edition, the edition must be identified first. Until then the entry is `unverified`.
+2. **Two books.** A word difference is `verified` only when two independent books agree. Independent means different authors, neither
+   one retelling the other: a poem, the prose book it puts into verse and their commentaries count as one source. So
+   *al-Shāṭibiyyah* and *al-Taysīr* are one, and so are the books of Ibn al-Jazarī. A printed muṣḥaf of that riwāyah is an extra check, not one of the two.
 3. **Disagreement is recorded.** Where the books differ, each view is given with its source. None is dropped or chosen silently.
 4. **Nothing from memory.** Software and AI may find and extract passages. They never supply a reading, a name or a date without a page.
 5. **Doubt is shown.** An entry that has not passed these rules is marked `unverified`. A gap stays a visible gap.
@@ -35,7 +37,10 @@ The repository stands alone. It does not depend on any app or on another reposit
 ## The first books
 
 - **The seven:** *al-Sabʿah* (Ibn Mujāhid), *al-Taysīr* (al-Dānī), *al-Shāṭibiyyah* (al-Shāṭibī) and its commentaries.
-- **The ten:** *al-Nashr*, *Ṭayyibat al-Nashr*, *al-Durrah* and *Taḥbīr al-Taysīr* (Ibn al-Jazarī).
+- **The ten:** *al-Nashr*, *Ṭayyibat al-Nashr* and *Taḥbīr al-Taysīr* (Ibn al-Jazarī), and *al-Durrah* (Ibn al-Jazarī) for the three
+  beyond the seven.
+- **The ten, from other authors:** *al-Mabsūṭ* (Ibn Mihrān), *Irshād al-Mubtadī* (al-Qalānisī) and *al-Kanz* (al-Wāsiṭī). They are
+  the second source for the three beyond the seven.
 - **The fourteen:** *Itḥāf Fuḍalāʾ al-Bashar* (al-Bannāʾ).
 - **The lives of the reciters:** *Ghāyat al-Nihāyah* (Ibn al-Jazarī).
 

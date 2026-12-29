@@ -4,7 +4,7 @@ The ten readings of the Quran (القراءات العشر) and their transmissi
 will be cited to the books of the scholars of qirāʾāt.
 
 > **Status: just started.** There is no data here yet. Nothing in this repository should be used for recitation, teaching or
-> printing until a release says it has been verified.
+> printing until a qualified scholar of qirāʾāt has reviewed it and the release says so.
 
 ## Why
 
