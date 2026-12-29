@@ -39,9 +39,10 @@ The repository stands alone. It does not depend on any app or on another reposit
 - **The seven:** *al-Sabʿah* (Ibn Mujāhid), *al-Taysīr* (al-Dānī), *al-Shāṭibiyyah* (al-Shāṭibī) and its commentaries.
 - **The ten:** *al-Nashr*, *Ṭayyibat al-Nashr* and *Taḥbīr al-Taysīr* (Ibn al-Jazarī), and *al-Durrah* (Ibn al-Jazarī) for the three
   beyond the seven.
-- **The ten, from other authors:** *al-Mabsūṭ* (Ibn Mihrān), *Irshād al-Mubtadī* (al-Qalānisī) and *al-Kanz* (al-Wāsiṭī). They are
-  the second source for the three beyond the seven.
+- **The ten, from other authors:** *al-Mabsūṭ* (Ibn Mihrān) and *Irshād al-Mubtadī* (al-Qalānisī). They are the second source for
+  the three beyond the seven, subject to the first open question in [GUIDELINES.md](GUIDELINES.md). *Al-Kanz* (al-Wāsiṭī) is an aid only: it was compiled from *al-Irshād* and *al-Taysīr* (*al-Nashr* 1/94),
+  so it does not count as a separate source beside either.
 - **The fourteen:** *Itḥāf Fuḍalāʾ al-Bashar* (al-Bannāʾ).
 - **The lives of the reciters:** *Ghāyat al-Nihāyah* (Ibn al-Jazarī).
 
-The list will grow. Each book is recorded with its edition before it is cited.
+The list will grow. Each book is recorded with its edition in [SOURCES.md](SOURCES.md) before it is cited.
