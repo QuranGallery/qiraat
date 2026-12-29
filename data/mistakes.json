@@ -120,6 +120,16 @@
    "correction": "عيسى بن عمر الهمدانى",
    "state": "suspected",
    "evidence": "The same author in Ghāyat al-Nihāyah (Dār al-Ṣaḥābah) 2/878: عيسى بن عمر أبو عمر الهمداني الكوفي. Al-Taysīr (ed. al-Shaghdalī) p. 104 also prints الهمداني. Another edition of al-Nashr has not been compared yet."
+  },
+  {
+   "id": "m0013",
+   "kind": "copyist",
+   "book": "mabsut-hakimi-1401",
+   "page": "60",
+   "as_it_stands": "وعبد الرحمن بن أبي ليلى",
+   "correction": "ومحمد بن عبد الرحمن بن أبي ليلى",
+   "state": "suspected",
+   "evidence": "The page makes Ḥamzah recite to ʿAbd al-Raḥmān ibn Abī Laylá. The editor's footnote 4 says that this is unlikely, because ʿAbd al-Raḥmān died in 83 and Ḥamzah was born in 80, and that words may have been lost: Ḥamzah transmitted from his son Muḥammad. The same book, p. 68, has محمد بن عبد الرحمن بن أبي ليلى. No manuscript has been compared, so no link is entered from these words."
   }
  ]
 }

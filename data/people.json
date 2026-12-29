@@ -635,6 +635,21 @@
    "id": "abd-al-rahman-ibn-abi-layla",
    "ar": "عبد الرحمن بن أبي ليلى",
    "en": "ʿAbd al-Raḥmān ibn Abī Laylá"
+  },
+  {
+   "id": "ibn-mihran",
+   "ar": "أبو بكر أحمد بن الحسين بن مهران الأصبهاني",
+   "en": "Ibn Mihrān"
+  },
+  {
+   "id": "maslamah-ibn-muharib",
+   "ar": "مسلمة بن محارب بن دثار السدوسي",
+   "en": "Maslamah ibn Muḥārib"
+  },
+  {
+   "id": "muharib-ibn-dithar",
+   "ar": "محارب بن دثار السدوسي",
+   "en": "Muḥārib ibn Dithār"
   }
  ]
 }

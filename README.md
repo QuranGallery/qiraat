@@ -5,8 +5,9 @@ to the texts read today, such as Ḥafṣ, Warsh and Qālūn. It is open data, a
 qirāʾāt.
 
 > **Status: just started.** The first data is the chain from the Prophet ﷺ to the ten imams and their twenty transmitters. Every link has
-> its page, but none is `verified` yet: each still needs a second, independent book. No reading of any word is entered yet. Nothing in this
-> repository should be used for recitation, teaching or printing until a qualified scholar of qirāʾāt has reviewed it and the release says so.
+> its page. A link is `verified` when two independent books state it in the same way; the rest are `unverified` or `disputed`. No reading of
+> any word is entered yet. Nothing in this repository should be used for recitation, teaching or printing until a qualified scholar of
+> qirāʾāt has reviewed it and the release says so.
 
 ## Why
 

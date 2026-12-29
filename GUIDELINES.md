@@ -42,8 +42,9 @@ What the books say about themselves and each other so far (editions in SOURCES.m
 | Book | Built on | Where it is said |
 |---|---|---|
 | *al-Sabʿah* (Ibn Mujāhid, d. 324) | none of our books: he died before the authors of all the others | *al-Nashr*, ed. al-Ḍabbāʿ, 1/81 |
+| *al-Mabsūṭ* (Ibn Mihrān, d. 381) | none of our books: he gives the chains from his own teachers. Ibn Mujāhid is in one of them, for Ḥamzah through al-Dūrī, with a second chain beside it | ed. Ḥākimī, pp. 9-84; p. 67 |
 | *al-Taysīr* (al-Dānī) | *al-Sabʿah*, for the chains: he gives them through Abū Muslim from Ibn Mujāhid | ed. al-Shaghdalī, pp. 109-110 |
-| *al-Nashr* (Ibn al-Jazarī) | *al-Taysīr*, *al-Sabʿah* and many others, which he lists | ed. al-Ḍabbāʿ, 1/58 and 1/81 |
+| *al-Nashr* (Ibn al-Jazarī) | *al-Taysīr*, *al-Sabʿah* and many others, which he lists; he also quotes *al-Mabsūṭ* | ed. al-Ḍabbāʿ, 1/58, 1/81 and 1/332 |
 | *Ghāyat al-Nihāyah* (Ibn al-Jazarī) | *al-Nashr*, *al-Taysīr* and others, marked by letters in each entry | ed. Sharaf and al-Sayyid, the key at the foot of each page |
 | *al-Kanz* (al-Wāsiṭī) | *al-Irshād* and *al-Taysīr*, with additions | *al-Nashr*, ed. al-Ḍabbāʿ, 1/94 |
 | *al-Shāṭibiyyah* (al-Shāṭibī) | *al-Taysīr*, abridged | its introduction, verse 68 |
@@ -57,8 +58,16 @@ What the books say about themselves and each other so far (editions in SOURCES.m
 So none of these can be the second witness for a book it was built on. They are still useful for finding and explaining a passage.
 In particular, *al-Sabʿah*, *al-Taysīr* and *al-Nashr* agreeing on a link does not make it `verified`. *Al-Taysīr* also has chains that do
 not pass through Ibn Mujāhid, but the stricter answer is taken for the whole book.
-A book that is not in this table has not been examined yet, and until it is, nothing can be `verified` by it. *Al-Mabsūṭ*
-and *al-Irshād* come first.
+*Al-Mabsūṭ* can be the second witness for *al-Sabʿah* or *al-Taysīr*, but not for *al-Nashr*. Two of its
+reports are not used as evidence: the chain through Ibn Mujāhid (p. 67), and one that begins "it was transmitted to us" and does not say by
+whom, which *al-Sabʿah* also has (*al-Mabsūṭ* p. 73, *al-Sabʿah* pp. 72-73).
+
+**`verified` means two independent books, not two separate accounts.** Two authors who do not depend on each other can both pass on what
+one earlier person said of his own teachers, as *al-Sabʿah* and *al-Mabsūṭ* do with Qunbul, al-Bazzī and Sulaym. That shows the books
+carry his words faithfully. It does not add a second person who says so. Where we have seen this, the evidence has a note.
+
+A book that is not in this table has not been examined yet, and until it is, nothing can be `verified` by it. *Al-Irshād*
+comes first.
 
 ## 3. Names and identifiers
 
@@ -166,7 +175,7 @@ The chain is a graph: points joined by links.
 |---|---|
 | `unknown` | A link is needed here, and no page read so far gives it |
 | `disputed` | Pages that have been read, in identified editions, say both that the link exists and that it does not, or one denies the way it was taken |
-| `verified` | Two independent books state it, on pages that have been read, in editions confirmed from the title page |
+| `verified` | Two independent books state it, with the same type of link, the most exact one given, on pages that have been read, in editions confirmed from the title page |
 | `unverified` | Anything else |
 
   A book that says only "took from" does not differ from one that says "recited to". It says less.

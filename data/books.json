@@ -38,7 +38,8 @@
    "examined": true,
    "built_on": [
     "sabah-dayf-1972",
-    "taysir-shaghdali-1436"
+    "taysir-shaghdali-1436",
+    "mabsut-hakimi-1401"
    ],
    "volumes": 2
   },
@@ -56,6 +57,18 @@
     "taysir-shaghdali-1436"
    ],
    "volumes": 3
+  },
+  {
+   "id": "mabsut-hakimi-1401",
+   "title": "al-Mabsūṭ",
+   "author": "ibn-mihran",
+   "editor": "Subayʿ Ḥamzah Ḥākimī",
+   "publisher": "Majmaʿ al-Lughah al-ʿArabiyyah, Damascus",
+   "edition": "no year on the title page; the preface is dated 1401/1980",
+   "confirmed": "title page",
+   "examined": true,
+   "built_on": [],
+   "volumes": 1
   }
  ]
 }

@@ -18,9 +18,15 @@
      "quote": "قرأت على عاصم بن أبى النجود",
      "says": "recited to",
      "note": "The speaker is Ḥafṣ ibn Sulaymān, named in the line before."
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "56",
+     "quote": "وقرأ حفص على عاصم",
+     "says": "recited to"
     }
    ],
-   "status": "unverified"
+   "status": "verified"
   },
   {
    "from": "shubah",
@@ -31,6 +37,12 @@
      "book": "nashr-dabba",
      "page": "1/155",
      "quote": "وقرأ حفص وأبو بكر على إمام الكوفة وقارئها أبى بكر عاصم بن أبى النجود",
+     "says": "recited to"
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "44",
+     "quote": "وقال أبو يوسف الأعشى: قرأت القرآن من أوله إلى آخره على أبي بكر بن عياش. وقال أبو بكر: قرأت على عاصم بن أبي النجود",
      "says": "recited to"
     }
    ],
@@ -58,6 +70,12 @@
      "page": "101",
      "quote": "ورجال عاصم: أبو عبد الرحمن عبد الله بن حبيب السلمي، وأبو مريم زر بن حبيش",
      "says": "took from"
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "44",
+     "quote": "وقال عاصم: قرأت على أبي عبد الرحمن السلمي",
+     "says": "recited to"
     }
    ],
    "status": "unverified"
@@ -85,9 +103,15 @@
      "page": "101",
      "quote": "ورجال عاصم: أبو عبد الرحمن عبد الله بن حبيب السلمي، وأبو مريم زر بن حبيش",
      "says": "took from"
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "44",
+     "quote": "قال عاصم وكنت أرجع من عند أبي عبد الرحمن فأعرض على زر بن حبيش، وكان زر قد قرأ على عبد الله بن مسعود",
+     "says": "recited to"
     }
    ],
-   "status": "unverified"
+   "status": "verified"
   },
   {
    "from": "asim",
@@ -158,9 +182,15 @@
      "page": "74",
      "quote": "وقرأ يحيى أيضا على زر بن حبيش ، وزر قرأ على على وعثمان وعبد الله",
      "says": "recited to"
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "44",
+     "quote": "قال عاصم وكنت أرجع من عند أبي عبد الرحمن فأعرض على زر بن حبيش، وكان زر قد قرأ على عبد الله بن مسعود",
+     "says": "recited to"
     }
    ],
-   "status": "unverified"
+   "status": "verified"
   },
   {
    "from": "al-shaybani",
@@ -198,6 +228,12 @@
      "page": "101",
      "quote": "وأخذ أبو عبد الرحمن عن عثمان بن عفان، وعلي بن أبي طالب، وأبي بن كعب، وزيد بن ثابت، وعبد الله ابن مسعود عن النبي ﷺ",
      "says": "took from"
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "56",
+     "quote": "وقرأ أبو عبد الرحمن على عثمان بن عفان رضي الله عنه وعلي ابن أبي طالب عليه السلام وزيد بن ثابت",
+     "says": "recited to"
     }
    ],
    "status": "unverified"
@@ -224,9 +260,15 @@
      "page": "101",
      "quote": "وأخذ أبو عبد الرحمن عن عثمان بن عفان، وعلي بن أبي طالب، وأبي بن كعب، وزيد بن ثابت، وعبد الله ابن مسعود عن النبي ﷺ",
      "says": "took from"
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "56",
+     "quote": "وقرأ أبو عبد الرحمن على عثمان بن عفان رضي الله عنه وعلي ابن أبي طالب عليه السلام وزيد بن ثابت",
+     "says": "recited to"
     }
    ],
-   "status": "unverified"
+   "status": "verified"
   },
   {
    "from": "zirr-ibn-hubaysh",
@@ -250,9 +292,16 @@
      "page": "74",
      "quote": "وقرأ يحيى أيضا على زر بن حبيش ، وزر قرأ على على وعثمان وعبد الله",
      "says": "recited to"
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "62",
+     "quote": "وقرأ يحيى أيضا على زر بن حبيش وقرأ زر على عثمان وعلي بن أبي طالب وعبد الله بن مسعود",
+     "says": "recited to",
+     "note": "Al-Sabʿah, pp. 73-74, has nearly the same words. Both books have them through a line of Sulaym ibn ʿĪsá's pupils, and neither page says whose words they are."
     }
    ],
-   "status": "unverified"
+   "status": "verified"
   },
   {
    "from": "zirr-ibn-hubaysh",
@@ -270,9 +319,16 @@
      "page": "74",
      "quote": "وقرأ يحيى أيضا على زر بن حبيش ، وزر قرأ على على وعثمان وعبد الله",
      "says": "recited to"
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "62",
+     "quote": "وقرأ يحيى أيضا على زر بن حبيش وقرأ زر على عثمان وعلي بن أبي طالب وعبد الله بن مسعود",
+     "says": "recited to",
+     "note": "Al-Sabʿah, pp. 73-74, has nearly the same words. Both books have them through a line of Sulaym ibn ʿĪsá's pupils, and neither page says whose words they are."
     }
    ],
-   "status": "unverified"
+   "status": "verified"
   },
   {
    "from": "al-sulami",
@@ -322,6 +378,12 @@
      "page": "101",
      "quote": "وأخذ أبو عبد الرحمن عن عثمان بن عفان، وعلي بن أبي طالب، وأبي بن كعب، وزيد بن ثابت، وعبد الله ابن مسعود عن النبي ﷺ",
      "says": "took from"
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "56",
+     "quote": "وقرأ أبو عبد الرحمن على عثمان بن عفان رضي الله عنه وعلي ابن أبي طالب عليه السلام وزيد بن ثابت",
+     "says": "recited to"
     }
    ],
    "status": "unverified"
@@ -368,6 +430,12 @@
      "page": "101",
      "quote": "وأخذ أبو عبد الرحمن عن عثمان بن عفان، وعلي بن أبي طالب، وأبي بن كعب، وزيد بن ثابت، وعبد الله ابن مسعود عن النبي ﷺ",
      "says": "took from"
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "78",
+     "quote": "وقرأ أبو عبد الرحمن على عثمان وعلي وغيرهما، وهما قرأا على النبي صلى الله عليه وسلم",
+     "says": "recited to"
     }
    ],
    "status": "unverified"
@@ -388,6 +456,12 @@
      "page": "101",
      "quote": "وأخذ أبو عبد الرحمن عن عثمان بن عفان، وعلي بن أبي طالب، وأبي بن كعب، وزيد بن ثابت، وعبد الله ابن مسعود عن النبي ﷺ",
      "says": "took from"
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "35",
+     "quote": "وقرأ علي على النبي صلى الله عليه وسلم",
+     "says": "recited to"
     }
    ],
    "status": "unverified"
@@ -415,9 +489,15 @@
      "quote": "وكان عبد الله بن عياش قد قرأ على أبى ابن كعب رضى الله تعالى عنه ، وقرأ أبى على النبى صلى الله عليه وسلم",
      "says": "recited to",
      "note": "On p. 55 Ubayy says that the Prophet presented the Quran to him. Abū ʿUbayd explains there that this was so that Ubayy would learn the reading of the Prophet, not the other way round."
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "29",
+     "quote": "وقرأ أبي على النبي صلى الله عليه وسلم",
+     "says": "recited to"
     }
    ],
-   "status": "unverified"
+   "status": "verified"
   },
   {
    "from": "zayd-ibn-thabit",
@@ -462,9 +542,15 @@
      "page": "107",
      "quote": "وقال: قرأت على قالون، وقال: قرأت على نافع",
      "says": "recited to"
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "18",
+     "quote": "وقرأ قالون على نافع",
+     "says": "recited to"
     }
    ],
-   "status": "unverified"
+   "status": "verified"
   },
   {
    "from": "warsh",
@@ -489,9 +575,15 @@
      "page": "108",
      "quote": "وقال: قرأت على ورش، وقال: قرأت على نافع",
      "says": "recited to"
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "12",
+     "quote": "وقال ورش: قرأت على نافع بن عبد الرحمن المدني",
+     "says": "recited to"
     }
    ],
-   "status": "unverified"
+   "status": "verified"
   },
   {
    "from": "nafi",
@@ -509,6 +601,12 @@
      "page": "95-96",
      "quote": "ورجال نافع الذين سماهم خمسة: أبو جعفر يزيد بن القعقاع القارئ، وأبو داود عبد الرحمن بن هرمز الأعرج، وشيبة بن نصاح القاضي، وأبو عبد الله مسلم بن جندب الهذلي القاص، وأبو روح يزيد بن رومان",
      "says": "took from"
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "15",
+     "quote": "وقرأ نافع على أبي جعفر القارىء وعبد الرحمن بن هرمز الأعرج، وشيبة بن نصاح وغيرهم من التابعين",
+     "says": "recited to"
     }
    ],
    "status": "unverified"
@@ -535,9 +633,15 @@
      "page": "95-96",
      "quote": "ورجال نافع الذين سماهم خمسة: أبو جعفر يزيد بن القعقاع القارئ، وأبو داود عبد الرحمن بن هرمز الأعرج، وشيبة بن نصاح القاضي، وأبو عبد الله مسلم بن جندب الهذلي القاص، وأبو روح يزيد بن رومان",
      "says": "took from"
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "15",
+     "quote": "وقرأ نافع على أبي جعفر القارىء وعبد الرحمن بن هرمز الأعرج، وشيبة بن نصاح وغيرهم من التابعين",
+     "says": "recited to"
     }
    ],
-   "status": "unverified"
+   "status": "verified"
   },
   {
    "from": "nafi",
@@ -555,6 +659,13 @@
      "page": "95-96",
      "quote": "ورجال نافع الذين سماهم خمسة: أبو جعفر يزيد بن القعقاع القارئ، وأبو داود عبد الرحمن بن هرمز الأعرج، وشيبة بن نصاح القاضي، وأبو عبد الله مسلم بن جندب الهذلي القاص، وأبو روح يزيد بن رومان",
      "says": "took from"
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "19",
+     "quote": "وأن نافعا كان يقول إنه أدرك غير واحد من القراء بمدينة الرسول صلى الله عليه وآله وسلم، منهم عبد الرحمن بن هرمز الأعرج، ويزيد بن القعقاع أبو جعفر القارىء، وشيبة بن نصاح بن سرجيس ابن يعقوب، ويزيد بن رومان، ومسلم بن جندب. فكل ما اجتمع عليه اثنان أخذته",
+     "says": "took from",
+     "note": "Nāfiʿ says that he met them and took what two of them agreed on."
     }
    ],
    "status": "unverified"
@@ -609,6 +720,12 @@
      "page": "95-96",
      "quote": "ورجال نافع الذين سماهم خمسة: أبو جعفر يزيد بن القعقاع القارئ، وأبو داود عبد الرحمن بن هرمز الأعرج، وشيبة بن نصاح القاضي، وأبو عبد الله مسلم بن جندب الهذلي القاص، وأبو روح يزيد بن رومان",
      "says": "took from"
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "15",
+     "quote": "وقرأ نافع على أبي جعفر القارىء وعبد الرحمن بن هرمز الأعرج، وشيبة بن نصاح وغيرهم من التابعين",
+     "says": "recited to"
     }
    ],
    "status": "unverified"
@@ -629,6 +746,13 @@
      "page": "95-96",
      "quote": "ورجال نافع الذين سماهم خمسة: أبو جعفر يزيد بن القعقاع القارئ، وأبو داود عبد الرحمن بن هرمز الأعرج، وشيبة بن نصاح القاضي، وأبو عبد الله مسلم بن جندب الهذلي القاص، وأبو روح يزيد بن رومان",
      "says": "took from"
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "19",
+     "quote": "وأن نافعا كان يقول إنه أدرك غير واحد من القراء بمدينة الرسول صلى الله عليه وآله وسلم، منهم عبد الرحمن بن هرمز الأعرج، ويزيد بن القعقاع أبو جعفر القارىء، وشيبة بن نصاح بن سرجيس ابن يعقوب، ويزيد بن رومان، ومسلم بن جندب. فكل ما اجتمع عليه اثنان أخذته",
+     "says": "took from",
+     "note": "Nāfiʿ says that he met them and took what two of them agreed on."
     }
    ],
    "status": "unverified"
@@ -669,9 +793,15 @@
      "page": "54",
      "quote": "وكان عبد الرحمن قد قرأ على أبى هريرة وابن عباس ، رضى الله تعالى عنهما",
      "says": "recited to"
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "16-17",
+     "quote": "وأن الأعرج قال: قرأت على أبي هريرة، وقال أبو هريرة: قرأت على أبي بن كعب",
+     "says": "recited to"
     }
    ],
-   "status": "unverified"
+   "status": "verified"
   },
   {
    "from": "al-araj",
@@ -822,9 +952,15 @@
      "quote": "وأخذ هؤلاء القراءة عن أبي هريرة وابن عباس، وعبد الله ابن عياش بن أبي ربيعة عن أبي بن كعب عن النبي ﷺ",
      "says": "took from",
      "note": "The page says this of the five teachers of Nāfiʿ together, so it is not used as evidence for which of them took from which Companion."
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "25",
+     "quote": "وأخبرهما عبد الله ابن كثير أنه قرأ على مجاهد بن جبر أبي الحجاج مولى عبد الله بن السايب المخزومي، وأخبره مجاهد أنه قرأ على ابن عباس، وأخبره ابن عباس أنه قرأ على أبي بن كعب",
+     "says": "recited to"
     }
    ],
-   "status": "unverified"
+   "status": "verified"
   },
   {
    "from": "abu-hurayrah",
@@ -849,9 +985,15 @@
      "quote": "وأخذ هؤلاء القراءة عن أبي هريرة وابن عباس، وعبد الله ابن عياش بن أبي ربيعة عن أبي بن كعب عن النبي ﷺ",
      "says": "took from",
      "note": "The page says this of the five teachers of Nāfiʿ together, so it is not used as evidence for which of them took from which Companion."
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "16-17",
+     "quote": "وأن الأعرج قال: قرأت على أبي هريرة، وقال أبو هريرة: قرأت على أبي بن كعب",
+     "says": "recited to"
     }
    ],
-   "status": "unverified"
+   "status": "verified"
   },
   {
    "from": "ibn-ayyash",
@@ -950,9 +1092,16 @@
      "page": "109-110",
      "quote": "قال: قرأت على قنبل، وقال: قرأت على أبي الحسن أحمد بن محمد بن عون القواس، وقال: قرأت على أبي الإخريط وهب بن واضح، وقال: قرأت على إسماعيل بن عبد الله القسط، وقال: قرأت على شبل ابن عباد ومعروف بن مشكان، وقالا: قرأنا على ابن كثير",
      "says": "recited to"
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "22",
+     "quote": "قال: قرأت على أبي الحسين النبال، وأخبرني أنه قرأ على أبي الإخريط وهب بن واضح",
+     "says": "recited to",
+     "note": "The speaker is Qunbul. Al-Nabbāl is al-Qawwās; the editor's footnote says that his kunya should be Abū al-Ḥasan. Al-Sabʿah, p. 92, has the same account, which also comes from Qunbul."
     }
    ],
-   "status": "unverified"
+   "status": "verified"
   },
   {
    "from": "al-qawwas",
@@ -976,9 +1125,16 @@
      "page": "109-110",
      "quote": "قال: قرأت على قنبل، وقال: قرأت على أبي الحسن أحمد بن محمد بن عون القواس، وقال: قرأت على أبي الإخريط وهب بن واضح، وقال: قرأت على إسماعيل بن عبد الله القسط، وقال: قرأت على شبل ابن عباد ومعروف بن مشكان، وقالا: قرأنا على ابن كثير",
      "says": "recited to"
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "22",
+     "quote": "قال: قرأت على أبي الحسين النبال، وأخبرني أنه قرأ على أبي الإخريط وهب بن واضح",
+     "says": "recited to",
+     "note": "The speaker is Qunbul. Al-Nabbāl is al-Qawwās; the editor's footnote says that his kunya should be Abū al-Ḥasan. Al-Sabʿah, p. 92, has the same account, which also comes from Qunbul."
     }
    ],
-   "status": "unverified"
+   "status": "verified"
   },
   {
    "from": "al-bazzi",
@@ -996,9 +1152,16 @@
      "page": "93",
      "quote": "وقرأت على أبى الإخريط وهب بن واضح",
      "says": "recited to"
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "26",
+     "quote": "وأخبرهم أبو الحسن أنه قرأ على أبي الاخريط وهب بن واضح",
+     "says": "recited to",
+     "note": "Abū al-Ḥasan is al-Bazzī. Al-Sabʿah, pp. 92-93, has the same account, which also comes from al-Bazzī."
     }
    ],
-   "status": "unverified"
+   "status": "verified"
   },
   {
    "from": "al-bazzi",
@@ -1023,9 +1186,16 @@
      "page": "110-111",
      "quote": "حدثنا ابن أبي بزة، قال: قرأت على عكرمة بن سليمان بن عامر، وقال: قرأت على إسماعيل بن عبد الله القسط، وقال: قرأت على ابن كثير نفسه. كذا قال البزي",
      "says": "recited to"
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "25",
+     "quote": "وأخبرهم ابن أبي بزة أنه قرأ على عكرمة ابن سليمان بن كثير بن عامر المكي",
+     "says": "recited to",
+     "note": "Al-Sabʿah, pp. 92-93, has the same account, which also comes from al-Bazzī."
     }
    ],
-   "status": "unverified"
+   "status": "verified"
   },
   {
    "from": "al-bazzi",
@@ -1043,9 +1213,16 @@
      "page": "93",
      "quote": "وقرأت على عبد الله بن زياد بن عبد الله بن يسار",
      "says": "recited to"
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "25",
+     "quote": "وقال أبو الحسن: قرأت على عبد الله بن زياد بن عبد الله بن يسار مولى عبيد بن عمير، وأخبرني أنه قرأ على اسماعيل بن عبد الله",
+     "says": "recited to",
+     "note": "Abū al-Ḥasan is al-Bazzī. Al-Sabʿah, pp. 92-93, has the same account, which also comes from al-Bazzī."
     }
    ],
-   "status": "unverified"
+   "status": "verified"
   },
   {
    "from": "abu-al-ikhrit",
@@ -1069,9 +1246,16 @@
      "page": "109-110",
      "quote": "قال: قرأت على قنبل، وقال: قرأت على أبي الحسن أحمد بن محمد بن عون القواس، وقال: قرأت على أبي الإخريط وهب بن واضح، وقال: قرأت على إسماعيل بن عبد الله القسط، وقال: قرأت على شبل ابن عباد ومعروف بن مشكان، وقالا: قرأنا على ابن كثير",
      "says": "recited to"
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "22",
+     "quote": "وأخبره أبو الإخريط أنه قرأ على اسماعيل بن عبد الله القسط",
+     "says": "recited to",
+     "note": "Al-Sabʿah, p. 92, has the same account, which also comes from Qunbul."
     }
    ],
-   "status": "unverified"
+   "status": "verified"
   },
   {
    "from": "ikrimah-ibn-sulayman",
@@ -1096,9 +1280,16 @@
      "page": "110-111",
      "quote": "حدثنا ابن أبي بزة، قال: قرأت على عكرمة بن سليمان بن عامر، وقال: قرأت على إسماعيل بن عبد الله القسط، وقال: قرأت على ابن كثير نفسه. كذا قال البزي",
      "says": "recited to"
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "25",
+     "quote": "وأخبره عكرمة أنه قرأ على شبل بن عباد مولى عبد الله بن عامر الأموي وهو الكريزي وعلى اسماعيل بن عبد الله بن قسطنطين مولى بني ميسرة",
+     "says": "recited to",
+     "note": "Al-Sabʿah, pp. 92-93, has the same account, which also comes from al-Bazzī."
     }
    ],
-   "status": "unverified"
+   "status": "verified"
   },
   {
    "from": "abd-allah-ibn-ziyad",
@@ -1110,6 +1301,13 @@
      "page": "1/120",
      "quote": "وقرأ الثلاثة على أبى إسحاق إسماعيل بن عبد الله بن قسطنطين المكى المعروف بالقسط",
      "says": "recited to"
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "25",
+     "quote": "وقال أبو الحسن: قرأت على عبد الله بن زياد بن عبد الله بن يسار مولى عبيد بن عمير، وأخبرني أنه قرأ على اسماعيل بن عبد الله",
+     "says": "recited to",
+     "note": "Abū al-Ḥasan is al-Bazzī. Al-Sabʿah, pp. 92-93, has the same account, which also comes from al-Bazzī."
     }
    ],
    "status": "unverified"
@@ -1136,9 +1334,16 @@
      "page": "109-110",
      "quote": "قال: قرأت على قنبل، وقال: قرأت على أبي الحسن أحمد بن محمد بن عون القواس، وقال: قرأت على أبي الإخريط وهب بن واضح، وقال: قرأت على إسماعيل بن عبد الله القسط، وقال: قرأت على شبل ابن عباد ومعروف بن مشكان، وقالا: قرأنا على ابن كثير",
      "says": "recited to"
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "22",
+     "quote": "وأخبره اسماعيل بن عبد الله أنه قرأ على شبل بن عباد ومعروف بن مشكان",
+     "says": "recited to",
+     "note": "Al-Sabʿah, p. 92, has the same account, which also comes from Qunbul."
     }
    ],
-   "status": "unverified"
+   "status": "verified"
   },
   {
    "from": "al-qust",
@@ -1162,9 +1367,16 @@
      "page": "109-110",
      "quote": "قال: قرأت على قنبل، وقال: قرأت على أبي الحسن أحمد بن محمد بن عون القواس، وقال: قرأت على أبي الإخريط وهب بن واضح، وقال: قرأت على إسماعيل بن عبد الله القسط، وقال: قرأت على شبل ابن عباد ومعروف بن مشكان، وقالا: قرأنا على ابن كثير",
      "says": "recited to"
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "22",
+     "quote": "وأخبره اسماعيل بن عبد الله أنه قرأ على شبل بن عباد ومعروف بن مشكان",
+     "says": "recited to",
+     "note": "Al-Sabʿah, p. 92, has the same account, which also comes from Qunbul."
     }
    ],
-   "status": "unverified"
+   "status": "verified"
   },
   {
    "from": "al-qust",
@@ -1189,9 +1401,16 @@
      "quote": "حدثنا ابن أبي بزة، قال: قرأت على عكرمة بن سليمان بن عامر، وقال: قرأت على إسماعيل بن عبد الله القسط، وقال: قرأت على ابن كثير نفسه. كذا قال البزي",
      "says": "recited to",
      "note": "The page adds: \"so said al-Bazzī\". In the chain of Qunbul on pp. 109-110 al-Qusṭ reaches Ibn Kathīr through Shibl and Maʿrūf."
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "25",
+     "quote": "وأخبره اسماعيل أنه قرأ على عبد الله بن كثير",
+     "says": "recited to",
+     "note": "Al-Sabʿah, pp. 92-93, has the same account, which also comes from al-Bazzī."
     }
    ],
-   "status": "unverified"
+   "status": "verified"
   },
   {
    "from": "maruf-ibn-mushkan",
@@ -1215,9 +1434,16 @@
      "page": "109-110",
      "quote": "قال: قرأت على قنبل، وقال: قرأت على أبي الحسن أحمد بن محمد بن عون القواس، وقال: قرأت على أبي الإخريط وهب بن واضح، وقال: قرأت على إسماعيل بن عبد الله القسط، وقال: قرأت على شبل ابن عباد ومعروف بن مشكان، وقالا: قرأنا على ابن كثير",
      "says": "recited to"
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "22-23",
+     "quote": "وأخبراه أنهما قرأا على على عبد الله بن كثير",
+     "says": "recited to",
+     "note": "The word على is printed twice, at the end of p. 22 and the start of p. 23. Al-Sabʿah, p. 92, has the same account, which also comes from Qunbul."
     }
    ],
-   "status": "unverified"
+   "status": "verified"
   },
   {
    "from": "shibl-ibn-abbad",
@@ -1241,9 +1467,16 @@
      "page": "109-110",
      "quote": "قال: قرأت على قنبل، وقال: قرأت على أبي الحسن أحمد بن محمد بن عون القواس، وقال: قرأت على أبي الإخريط وهب بن واضح، وقال: قرأت على إسماعيل بن عبد الله القسط، وقال: قرأت على شبل ابن عباد ومعروف بن مشكان، وقالا: قرأنا على ابن كثير",
      "says": "recited to"
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "22-23",
+     "quote": "وأخبراه أنهما قرأا على على عبد الله بن كثير",
+     "says": "recited to",
+     "note": "The word على is printed twice, at the end of p. 22 and the start of p. 23. Al-Sabʿah, p. 92, has the same account, which also comes from Qunbul."
     }
    ],
-   "status": "unverified"
+   "status": "verified"
   },
   {
    "from": "ibn-kathir",
@@ -1287,9 +1520,15 @@
      "page": "97",
      "quote": "ورجال ابن كثير ثلاثة: عبد الله بن السائب المخزومي صاحب النبي ﷺ، ومجاهد بن جبر أبو الحجاج مولى قيس بن السائب، ودرباس مولى ابن عباس",
      "says": "took from"
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "25",
+     "quote": "وأخبرهما عبد الله ابن كثير أنه قرأ على مجاهد بن جبر أبي الحجاج مولى عبد الله بن السايب المخزومي، وأخبره مجاهد أنه قرأ على ابن عباس، وأخبره ابن عباس أنه قرأ على أبي بن كعب",
+     "says": "recited to"
     }
    ],
-   "status": "unverified"
+   "status": "verified"
   },
   {
    "from": "ibn-kathir",
@@ -1313,9 +1552,15 @@
      "page": "97",
      "quote": "ورجال ابن كثير ثلاثة: عبد الله بن السائب المخزومي صاحب النبي ﷺ، ومجاهد بن جبر أبو الحجاج مولى قيس بن السائب، ودرباس مولى ابن عباس",
      "says": "took from"
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "27",
+     "quote": "وقرأ عبد الله بن كثير على مجاهد بن جبر ودرباس مولى ابن عباس، ومجاهد ودرباس قرأا على ابن عباس",
+     "says": "recited to"
     }
    ],
-   "status": "unverified"
+   "status": "verified"
   },
   {
    "from": "ibn-al-saib",
@@ -1373,9 +1618,15 @@
      "page": "97",
      "quote": "وأخذ عبد الله بن السائب عن أبي نفسه، وأخذ مجاهد ودرباس عن ابن عباس عن أبي بن كعب، وزيد ابن ثابت عن النبي ﷺ",
      "says": "took from"
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "25",
+     "quote": "وأخبرهما عبد الله ابن كثير أنه قرأ على مجاهد بن جبر أبي الحجاج مولى عبد الله بن السايب المخزومي، وأخبره مجاهد أنه قرأ على ابن عباس، وأخبره ابن عباس أنه قرأ على أبي بن كعب",
+     "says": "recited to"
     }
    ],
-   "status": "unverified"
+   "status": "verified"
   },
   {
    "from": "mujahid-ibn-jabr",
@@ -1413,9 +1664,15 @@
      "page": "97",
      "quote": "وأخذ عبد الله بن السائب عن أبي نفسه، وأخذ مجاهد ودرباس عن ابن عباس عن أبي بن كعب، وزيد ابن ثابت عن النبي ﷺ",
      "says": "took from"
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "27",
+     "quote": "وقرأ عبد الله بن كثير على مجاهد بن جبر ودرباس مولى ابن عباس، ومجاهد ودرباس قرأا على ابن عباس",
+     "says": "recited to"
     }
    ],
-   "status": "unverified"
+   "status": "verified"
   },
   {
    "from": "al-susi",
@@ -1426,6 +1683,12 @@
      "book": "nashr-dabba",
      "page": "1/133",
      "quote": "وقرأ السوسى والدورى على أبى محمد يحيى بن المبارك بن المغيرة اليزيدى",
+     "says": "recited to"
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "33",
+     "quote": "وقرأ أبو شعيب على اليزيدي",
      "says": "recited to"
     }
    ],
@@ -1441,6 +1704,12 @@
      "page": "1/133",
      "quote": "وقرأ السوسى والدورى على أبى محمد يحيى بن المبارك بن المغيرة اليزيدى",
      "says": "recited to"
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "30",
+     "quote": "وقرأ أبو عمر على اليزيدي وقرأ اليزيدي على أبي عمرو",
+     "says": "recited to"
     }
    ],
    "status": "unverified"
@@ -1454,6 +1723,12 @@
      "book": "nashr-dabba",
      "page": "1/133",
      "quote": "وقرأ اليزيدى على إمام البصرة ومقرئها أبى عمرو زبان بن العلاء",
+     "says": "recited to"
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "30",
+     "quote": "وقرأ أبو عمر على اليزيدي وقرأ اليزيدي على أبي عمرو",
      "says": "recited to"
     }
    ],
@@ -1561,9 +1836,15 @@
      "page": "97-98",
      "quote": "فمن أهل مكة: مجاهد، وسعيد بن جبير، وعكرمة بن خالد، وعطاء ابن أبي رباح، وعبد الله بن كثير، ومحمد بن عبد الرحمن ابن محيصن، وحميد بن قيس الأعرج",
      "says": "took from"
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "29",
+     "quote": "وقال أبو عمرو: قرأت على مجاهد وسعيد بن جبير وهما قرأا على عبد الله بن عباس",
+     "says": "recited to"
     }
    ],
-   "status": "unverified"
+   "status": "verified"
   },
   {
    "from": "abu-amr",
@@ -1649,6 +1930,13 @@
      "page": "97-98",
      "quote": "فمن أهل مكة: مجاهد، وسعيد بن جبير، وعكرمة بن خالد، وعطاء ابن أبي رباح، وعبد الله بن كثير، ومحمد بن عبد الرحمن ابن محيصن، وحميد بن قيس الأعرج",
      "says": "took from"
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "37",
+     "quote": "منهم: مجاهد وسعيد بن جبير وعطاء وغيرهم من التابعين فقرأت عليهم القرآن",
+     "says": "recited to",
+     "note": "The words of Abū ʿAmr, as Shujāʿ reports them. ʿAṭāʾ is named without his father."
     }
    ],
    "status": "unverified"
@@ -1759,6 +2047,12 @@
      "page": "99",
      "quote": "ومن أهل المدينة: يزيد بن القعقاع، ويزيد بن رومان، وشيبة بن نصاح. ومن أهل البصرة: الحسن بن أبي الحسن، ويحيى بن يعمر، وغيرهما",
      "says": "took from"
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "34-35",
+     "quote": "وأن أبا عمرو بن العلاء قرأ على يحيى بن يعمر، وأن يحيى بن يعمر قرأ على أبي الأسود الدؤلي وأن أبا الأسود قرأ على علي بن أبي طالب",
+     "says": "recited to"
     }
    ],
    "status": "unverified"
@@ -1815,6 +2109,12 @@
      "page": "1/133",
      "quote": "وقرأ أبو العالية على عمر بن الخطاب وأبى بن كعب وزيد بن ثابت وابن عباس",
      "says": "recited to"
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "79",
+     "quote": "قال أبو العالية: قرأت القرآن على عمر بن الخطاب أربع مرات",
+     "says": "recited to"
     }
    ],
    "status": "unverified"
@@ -1829,6 +2129,14 @@
      "page": "1/133",
      "quote": "وقرأ أبو العالية على عمر بن الخطاب وأبى بن كعب وزيد بن ثابت وابن عباس",
      "says": "recited to"
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "79",
+     "quote": "وأخذ أبو العالية عن زيد بن ثابت وأبي ابن كعب وابن عباس",
+     "says": "took from",
+     "reported": true,
+     "note": "The sentence opens with وروى أنه أخذ, \"and he related that he took\"."
     }
    ],
    "status": "unverified"
@@ -1843,6 +2151,14 @@
      "page": "1/133",
      "quote": "وقرأ أبو العالية على عمر بن الخطاب وأبى بن كعب وزيد بن ثابت وابن عباس",
      "says": "recited to"
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "79",
+     "quote": "وأخذ أبو العالية عن زيد بن ثابت وأبي ابن كعب وابن عباس",
+     "says": "took from",
+     "reported": true,
+     "note": "The sentence opens with وروى أنه أخذ, \"and he related that he took\"."
     }
    ],
    "status": "unverified"
@@ -1857,6 +2173,14 @@
      "page": "1/133",
      "quote": "وقرأ أبو العالية على عمر بن الخطاب وأبى بن كعب وزيد بن ثابت وابن عباس",
      "says": "recited to"
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "79",
+     "quote": "وأخذ أبو العالية عن زيد بن ثابت وأبي ابن كعب وابن عباس",
+     "says": "took from",
+     "reported": true,
+     "note": "The sentence opens with وروى أنه أخذ, \"and he related that he took\"."
     }
    ],
    "status": "unverified"
@@ -2002,6 +2326,12 @@
      "page": "1/133",
      "quote": "وقرأ نصر بن عاصم ويحيى بن يعمر على أبى الأسود",
      "says": "recited to"
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "34-35",
+     "quote": "وأن أبا عمرو بن العلاء قرأ على يحيى بن يعمر، وأن يحيى بن يعمر قرأ على أبي الأسود الدؤلي وأن أبا الأسود قرأ على علي بن أبي طالب",
+     "says": "recited to"
     }
    ],
    "status": "unverified"
@@ -2022,9 +2352,16 @@
      "page": "74",
      "quote": "وقرأ حمران على أبى الأسود الدؤلى ، وقرأ أبو الأسود على على وعثمان",
      "says": "recited to"
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "62",
+     "quote": "وقرأ حمران على أبي الأسود الدؤلي، وقرأ أبو الأسود على علي بن أبي طالب وعثمان بن عفان",
+     "says": "recited to",
+     "note": "Al-Sabʿah, pp. 73-74, has nearly the same words. Both books have them through a line of Sulaym ibn ʿĪsá's pupils, and neither page says whose words they are."
     }
    ],
-   "status": "unverified"
+   "status": "verified"
   },
   {
    "from": "abu-al-aswad",
@@ -2042,9 +2379,15 @@
      "page": "74",
      "quote": "وقرأ حمران على أبى الأسود الدؤلى ، وقرأ أبو الأسود على على وعثمان",
      "says": "recited to"
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "34-35",
+     "quote": "وأن أبا عمرو بن العلاء قرأ على يحيى بن يعمر، وأن يحيى بن يعمر قرأ على أبي الأسود الدؤلي وأن أبا الأسود قرأ على علي بن أبي طالب",
+     "says": "recited to"
     }
    ],
-   "status": "unverified"
+   "status": "verified"
   },
   {
    "from": "abu-musa-al-ashari",
@@ -2096,6 +2439,12 @@
      "page": "87",
      "quote": "حدثنا عبد الله بن أحمد ابن ذكوان ، قال : حدثنا أيوب بن تميم عن يحيى بن الحارث الذمارى",
      "says": "heard from"
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "39",
+     "quote": "وقال عبد الله بن ذكوان قرأت على أيوب بن تميم التميمي",
+     "says": "recited to"
     }
    ],
    "status": "unverified"
@@ -2164,6 +2513,12 @@
      "page": "87",
      "quote": "قال هشام : وحدثنا سويد بن عبد العزيز وأيوب بن تميم القارئ عن يحيى ابن الحارث الذمارى أنه حدثهما",
      "says": "heard from"
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "39",
+     "quote": "قال لي أيوب: قرأت على يحيى بن الحارث الذماري، قال أيوب: قال لي يحيى بن الحارث قرأت على عبد الله بن عامر اليحصبي",
+     "says": "recited to"
     }
    ],
    "status": "unverified"
@@ -2232,9 +2587,15 @@
      "page": "86",
      "quote": "قال : قرأت على عبد الله ابن عامر اليحصبى ، وقرأ عبد الله على المغيرة بن أبى شهاب المخزومى ، وقرأ المغيرة على عثمان بن عفان رضى الله تعالى عنه",
      "says": "recited to"
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "39",
+     "quote": "قال لي أيوب: قرأت على يحيى بن الحارث الذماري، قال أيوب: قال لي يحيى بن الحارث قرأت على عبد الله بن عامر اليحصبي",
+     "says": "recited to"
     }
    ],
-   "status": "unverified"
+   "status": "verified"
   },
   {
    "from": "ibn-amir",
@@ -2258,9 +2619,16 @@
      "page": "99-100",
      "quote": "ورجال ابن عامر: أبو الدرداء، عويمر بن عامر صاحب النبي ﷺ، والمغيرة بن أبي شهاب المخزومي",
      "says": "took from"
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "39",
+     "quote": "وسماه لنا هشام بن عمار السلمي فقال: هو المغيرة بن أبي شهاب المخزومي، قرأ عليه عبد الله بن عامر وقرأ المغيرة على عثمان بن عفان",
+     "says": "recited to",
+     "note": "Ibn Dhakwān did not name the man; Hishām did, as al-Akhfash reports."
     }
    ],
-   "status": "unverified"
+   "status": "verified"
   },
   {
    "from": "ibn-amir",
@@ -2304,9 +2672,16 @@
      "page": "100",
      "quote": "وأخذ أبو الدرداء عن النبي ﷺ، وأخذ المغيرة عن عثمان بن عفان ﵁ عن النبي ﷺ",
      "says": "took from"
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "39",
+     "quote": "وسماه لنا هشام بن عمار السلمي فقال: هو المغيرة بن أبي شهاب المخزومي، قرأ عليه عبد الله بن عامر وقرأ المغيرة على عثمان بن عفان",
+     "says": "recited to",
+     "note": "Ibn Dhakwān did not name the man; Hishām did, as al-Akhfash reports."
     }
    ],
-   "status": "unverified"
+   "status": "verified"
   },
   {
    "from": "abu-al-darda",
@@ -2347,6 +2722,14 @@
      "quote": "وقد روينا عن الوليد بن مسلم عن يحيى ابن الحارث الذماري أن ابن عامر قرأ على عثمان نفسه، وليس بصحيح",
      "says": "recited to",
      "denies": true
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "40",
+     "quote": "الوليد بن مسلم حدثنا عن يحيى بن الحارث عن عبد الله بن عامر أنه قرأ على عثمان بن عفان. وسمعت أيضا بالشام أنه أدرك عثمان بن عفان قالوا إن سنه يحتمل ذلك، والله أعلم",
+     "says": "recited to",
+     "reported": true,
+     "note": "Ibn Mihrān has the report from Hishām, as al-Sabʿah p. 86 does. The second sentence is his own: his age allows it, he was told, and God knows best."
     }
    ],
    "status": "disputed"
@@ -2367,6 +2750,12 @@
      "page": "98",
      "quote": "عن خلاد عن سليم ، عن حمزة",
      "says": "took from"
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "66",
+     "quote": "وقرأ خلاد على سليم وقرأ سليم على حمزة",
+     "says": "recited to"
     }
    ],
    "status": "unverified"
@@ -2387,6 +2776,12 @@
      "page": "97",
      "quote": "حدثنى خلف بن هشام ، عن سليم ، عن حمزة",
      "says": "took from"
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "65",
+     "quote": "وقال خلف: قرأت على سليم بن عيسى القرآن مرارا كثيرة",
+     "says": "recited to"
     }
    ],
    "status": "unverified"
@@ -2407,9 +2802,15 @@
      "page": "73",
      "quote": "وقرأ سليم على حمزة الزيات",
      "says": "recited to"
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "66",
+     "quote": "وقرأ خلاد على سليم وقرأ سليم على حمزة",
+     "says": "recited to"
     }
    ],
-   "status": "unverified"
+   "status": "verified"
   },
   {
    "from": "hamzah",
@@ -2471,6 +2872,28 @@
      "quote": "قرأ حمزة على الأعمش وابن أبى ليلى",
      "says": "recited to",
      "note": "The words of Sulaym ibn ʿĪsá, as Khalaf passes them on."
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "62",
+     "quote": "وقرأ حمزة أيضا على الأعمش وقرأ الأعمش على يحيى بن وثاب",
+     "says": "recited to",
+     "note": "Al-Sabʿah, pp. 73-74, has nearly the same words. Both books have them through a line of Sulaym ibn ʿĪsá's pupils, and neither page says whose words they are."
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "68",
+     "quote": "قال: وسمع قراءة الأعمش ولم يقرأ عليه",
+     "says": "recited to",
+     "denies": true,
+     "note": "The words of Sulaym ibn ʿĪsá, as Ibn Saʿdān reports them."
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "68",
+     "quote": "أنه قرأ على الأعمش كما قدمنا ذكره في سائر الروايات",
+     "says": "recited to",
+     "note": "Ibn Mihrān's own judgement on the report of Ibn Saʿdān before it: what is correct, and God knows best, is this."
     }
    ],
    "status": "disputed"
@@ -2497,9 +2920,15 @@
      "page": "102-103",
      "quote": "ورجال حمزة جماعة منهم: أبو محمد سليمان بن مهران الأعمش ومحمد بن عبد الرحمن بن أبي ليلى القاضي، وحمران ابن أعين، وأبو إسحاق السبيعي ومنصور ابن المعتمر، ومغيرة ابن مقسم، وجعفر بن محمد الصادق، وغيرهم",
      "says": "took from"
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "60",
+     "quote": "وكان حمزة قد قرأ على أجلة أهل زمانه: جعفر بن محمد الصادق عليه السلام وعبد الرحمن بن أبي ليلى وحمران بن أعين",
+     "says": "recited to"
     }
    ],
-   "status": "unverified"
+   "status": "verified"
   },
   {
    "from": "hamzah",
@@ -2550,9 +2979,16 @@
      "quote": "قرأ حمزة على الأعمش وابن أبى ليلى",
      "says": "recited to",
      "note": "The words of Sulaym ibn ʿĪsá, as Khalaf passes them on."
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "65",
+     "quote": "وقرأ حمزة على الأعمش وابن أبي ليلى",
+     "says": "recited to",
+     "note": "The words of Sulaym ibn ʿĪsá, as Khalaf passes them on. Al-Sabʿah, p. 74, has the same account, which also comes from Idrīs, from Khalaf, from Sulaym."
     }
    ],
-   "status": "unverified"
+   "status": "verified"
   },
   {
    "from": "hamzah",
@@ -2590,9 +3026,15 @@
      "page": "74",
      "quote": "وقرأ حمزة أيضا على جعفر بن محمد بن على بن الحسين بن على بن أبى طالب",
      "says": "recited to"
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "60",
+     "quote": "وكان حمزة قد قرأ على أجلة أهل زمانه: جعفر بن محمد الصادق عليه السلام وعبد الرحمن بن أبي ليلى وحمران بن أعين",
+     "says": "recited to"
     }
    ],
-   "status": "unverified"
+   "status": "verified"
   },
   {
    "from": "al-amash",
@@ -2616,9 +3058,16 @@
      "page": "74",
      "quote": "وقرأ حمزة أيضا على سليمان بن مهران الأعمش ، وقرأ سليمان على يحيى بن وثاب",
      "says": "recited to"
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "62",
+     "quote": "وقرأ حمزة أيضا على الأعمش وقرأ الأعمش على يحيى بن وثاب",
+     "says": "recited to",
+     "note": "Al-Sabʿah, pp. 73-74, has nearly the same words. Both books have them through a line of Sulaym ibn ʿĪsá's pupils, and neither page says whose words they are."
     }
    ],
-   "status": "unverified"
+   "status": "verified"
   },
   {
    "from": "talhah-ibn-musarrif",
@@ -2650,6 +3099,13 @@
      "page": "103-104",
      "quote": "وأخذ يحيى عن جماعة من أصحاب ابن مسعود: علقمة، والأسود، وعبيد بن نضلة الخزاعي، وزر بن حبيش، وأبي عبد الرحمن السلمي، وغيرهم عن ابن مسعود عن النبي ﷺ",
      "says": "took from"
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "63",
+     "quote": "وقرأ يحيى القرآن على علقمة آية في كل يوم، وقرأ علقمة على عبد الله",
+     "says": "recited to",
+     "note": "The words of Sulaym ibn ʿĪsá. ʿAbd Allāh is Ibn Masʿūd. The editor's footnote 2 quotes al-Dhahabī, who thinks it was ʿUbayd ibn Nuḍaylah to whom Yaḥyá recited a verse a day."
     }
    ],
    "status": "unverified"
@@ -2696,9 +3152,16 @@
      "page": "74",
      "quote": "وقرأ يحيى أيضا على زر بن حبيش ، وزر قرأ على على وعثمان وعبد الله",
      "says": "recited to"
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "62",
+     "quote": "وقرأ يحيى أيضا على زر بن حبيش وقرأ زر على عثمان وعلي بن أبي طالب وعبد الله بن مسعود",
+     "says": "recited to",
+     "note": "Al-Sabʿah, pp. 73-74, has nearly the same words. Both books have them through a line of Sulaym ibn ʿĪsá's pupils, and neither page says whose words they are."
     }
    ],
-   "status": "unverified"
+   "status": "verified"
   },
   {
    "from": "yahya-ibn-waththab",
@@ -2758,9 +3221,16 @@
      "page": "74",
      "quote": "وقرأ حمران على أبى الأسود الدؤلى ، وقرأ أبو الأسود على على وعثمان",
      "says": "recited to"
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "62",
+     "quote": "وقرأ حمران على أبي الأسود الدؤلي، وقرأ أبو الأسود على علي بن أبي طالب وعثمان بن عفان",
+     "says": "recited to",
+     "note": "Al-Sabʿah, pp. 73-74, has nearly the same words. Both books have them through a line of Sulaym ibn ʿĪsá's pupils, and neither page says whose words they are."
     }
    ],
-   "status": "unverified"
+   "status": "verified"
   },
   {
    "from": "humran-ibn-ayan",
@@ -2962,9 +3432,16 @@
      "page": "103-104",
      "quote": "وأخذ يحيى عن جماعة من أصحاب ابن مسعود: علقمة، والأسود، وعبيد بن نضلة الخزاعي، وزر بن حبيش، وأبي عبد الرحمن السلمي، وغيرهم عن ابن مسعود عن النبي ﷺ",
      "says": "took from"
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "63",
+     "quote": "وقرأ يحيى القرآن على علقمة آية في كل يوم، وقرأ علقمة على عبد الله",
+     "says": "recited to",
+     "note": "The words of Sulaym ibn ʿĪsá. ʿAbd Allāh is Ibn Masʿūd. The editor's footnote 2 quotes al-Dhahabī, who thinks it was ʿUbayd ibn Nuḍaylah to whom Yaḥyá recited a verse a day."
     }
    ],
-   "status": "unverified"
+   "status": "verified"
   },
   {
    "from": "al-aswad",
@@ -3108,9 +3585,15 @@
      "page": "72",
      "quote": "وقرأ على ابن أبى ليلى ، وقرأ ابن أبى ليلى على المنهال بن عمرو ، وقرأ المنهال على سعيد بن جبير ، وقرأ سعيد على ابن عباس رضى الله تعالى عنهما وقرأ ابن عباس على أبى بن كعب رضى الله تعالى عنه ، وقرأ أبى بن كعب على النبى صلى الله عليه وسلم",
      "says": "recited to"
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "29",
+     "quote": "وقال أبو عمرو: قرأت على مجاهد وسعيد بن جبير وهما قرأا على عبد الله بن عباس",
+     "says": "recited to"
     }
    ],
-   "status": "unverified"
+   "status": "verified"
   },
   {
    "from": "abu-al-harith",
@@ -3128,6 +3611,12 @@
      "page": "98",
      "quote": "عن أبى الحارث الليث بن خالد ، عن الكسائى",
      "says": "took from"
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "72",
+     "quote": "وقرأ أبو الحارث على الكسائي علي بن حمزة وقرأ الكسائي على حمزة وغيره",
+     "says": "recited to"
     }
    ],
    "status": "unverified"
@@ -3148,9 +3637,15 @@
      "page": "98",
      "quote": "وقرأ أبو عمر على الكسائى",
      "says": "recited to"
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "74",
+     "quote": "وقرأ أبو عمر على الكسائي",
+     "says": "recited to"
     }
    ],
-   "status": "unverified"
+   "status": "verified"
   },
   {
    "from": "al-kisai",
@@ -3174,9 +3669,15 @@
      "page": "104-105",
      "quote": "ورجال الكسائي: حمزة بن حبيب الزيات، وعيسى بن عمر الهمداني، ومحمد بن أبي ليلى، وغيرهم من مشيخة الكوفيين",
      "says": "took from"
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "72",
+     "quote": "وقرأ أبو الحارث على الكسائي علي بن حمزة وقرأ الكسائي على حمزة وغيره",
+     "says": "recited to"
     }
    ],
-   "status": "unverified"
+   "status": "verified"
   },
   {
    "from": "al-kisai",
@@ -3312,6 +3813,12 @@
      "page": "1/172",
      "quote": "وقرأ إسماعيل بن جعفر على شيبة ابن نصاح ونافع",
      "says": "recited to"
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "16",
+     "quote": "وقال اسماعيل: قرأت القرآن على شيبة",
+     "says": "recited to"
     }
    ],
    "status": "unverified"
@@ -3333,6 +3840,12 @@
      "quote": "وأخذ القراءة عنه سليمان بن مسلم بن جماز ، وإسماعيل بن جعفر بن أبى كثير وأخوه يعقوب بن جعفر ، وإسحق بن محمد بن عبد الله المسيبى ، وإسماعيل وأبو بكر ابنا أبى أويس، وعيسى بن مينا قالون ، ومحمد بن عمر الواقدى ، وعبد الملك بن قريب الأصمعى، وعثمان بن سعيد الملقب بورش",
      "says": "took from",
      "note": "\"From him\" is from Nāfiʿ, whose chapter this is. The editor added the heading \"the pupils of Nāfiʿ\" above it."
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "16",
+     "quote": "وقرأ اسماعيل على نافع",
+     "says": "recited to"
     }
    ],
    "status": "unverified"
@@ -3389,6 +3902,12 @@
      "page": "1/178",
      "quote": "وقرأ الدورى والهاشمى على أبى اسحاق اسماعيل بن جعفر ابن أبى كثير المدنى",
      "says": "recited to"
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "16",
+     "quote": "وقال أبو عمر: قرأت على اسماعيل بن جعفر",
+     "says": "recited to"
     }
    ],
    "status": "unverified"
@@ -3403,6 +3922,13 @@
      "page": "1/178",
      "quote": "وقرأ ابن جماز وابن وردان على إمام قراء المدينة أبى جعفر يزيد بن القعقاع المخزومى المدنى",
      "says": "recited to"
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "11",
+     "quote": "سألت سليمان بن مسلم بن جماز فقلت له أقرأت على أبي جعفر وشيبة ونافع؟ قال: نعم",
+     "says": "recited to",
+     "note": "The question is that of Qutaybah ibn Mihrān."
     }
    ],
    "status": "unverified"
@@ -3416,6 +3942,12 @@
      "book": "nashr-dabba",
      "page": "1/178",
      "quote": "وقرأ ابن جماز وابن وردان على إمام قراء المدينة أبى جعفر يزيد بن القعقاع المخزومى المدنى",
+     "says": "recited to"
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "9",
+     "quote": "وأن عيسى قرأ على أبي جعفر القاري",
      "says": "recited to"
     }
    ],
@@ -3459,6 +3991,12 @@
      "quote": "قرأ أبو جعفر على عبد الله بن عياش",
      "says": "recited to",
      "note": "The words of Aḥmad ibn Ṣāliḥ, as Rawḥ ibn al-Faraj passes them on."
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "9",
+     "quote": "وأخذ أبو جعفر القراءة عن عبد الله بن عباس ابن عبد المطلب وأبي هريرة وعبد الله بن عياش بن أبي ربيعة وغيرهم",
+     "says": "took from"
     }
    ],
    "status": "unverified"
@@ -3479,6 +4017,12 @@
      "page": "56",
      "quote": "أخذ القراءة عن ابن عباس وعن أبى هريرة رضى الله تعالى عنهما ، وعن مولاه عبد الله ابن عياش بن أبى ربيعة المخزومى",
      "says": "took from"
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "9",
+     "quote": "وأخذ أبو جعفر القراءة عن عبد الله بن عباس ابن عبد المطلب وأبي هريرة وعبد الله بن عياش بن أبي ربيعة وغيرهم",
+     "says": "took from"
     }
    ],
    "status": "unverified"
@@ -3498,6 +4042,12 @@
      "book": "sabah-dayf-1972",
      "page": "56",
      "quote": "أخذ القراءة عن ابن عباس وعن أبى هريرة رضى الله تعالى عنهما ، وعن مولاه عبد الله ابن عياش بن أبى ربيعة المخزومى",
+     "says": "took from"
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "9",
+     "quote": "وأخذ أبو جعفر القراءة عن عبد الله بن عباس ابن عبد المطلب وأبي هريرة وعبد الله بن عياش بن أبي ربيعة وغيرهم",
      "says": "took from"
     }
    ],
@@ -3542,6 +4092,12 @@
      "page": "1/185",
      "quote": "وقرأ روح ورويس على إمام البصرة أبى محمد يعقوب بن إسحاق بن زيد بن عبد الله ابن أبى إسحاق الحضرمى مولاهم البصرى",
      "says": "recited to"
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "80",
+     "quote": "وقرأ روح على يعقوب",
+     "says": "recited to"
     }
    ],
    "status": "unverified"
@@ -3556,6 +4112,13 @@
      "page": "1/185",
      "quote": "وقرأ روح ورويس على إمام البصرة أبى محمد يعقوب بن إسحاق بن زيد بن عبد الله ابن أبى إسحاق الحضرمى مولاهم البصرى",
      "says": "recited to"
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "81",
+     "quote": "أقرأني يعقوب بن أبي إسحاق الحضرمي بها",
+     "says": "recited to",
+     "note": "The speaker is Ruways."
     }
    ],
    "status": "unverified"
@@ -3570,6 +4133,13 @@
      "page": "1/185",
      "quote": "وقرأ يعقوب على أبى المنذر سلام بن سليمان المزنى مولاهم الطويل وعلى شهاب بن شريفة وعلى أبى يحيى مهدى بن ميمون المعولى وعلى أبى الأشهب جعفر بن حيان العطاردى",
      "says": "recited to"
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "77-78",
+     "quote": "قرأ على سلام بن سليمان أبي المنذر الخراساني",
+     "says": "recited to",
+     "note": "Said of Yaʿqūb, whose name opens the passage on p. 77."
     }
    ],
    "status": "unverified"
@@ -3583,6 +4153,12 @@
      "book": "nashr-dabba",
      "page": "1/185",
      "quote": "وقرأ يعقوب على أبى المنذر سلام بن سليمان المزنى مولاهم الطويل وعلى شهاب بن شريفة وعلى أبى يحيى مهدى بن ميمون المعولى وعلى أبى الأشهب جعفر بن حيان العطاردى",
+     "says": "recited to"
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "78",
+     "quote": "حدثني يعقوب قال: قرأت القرآن على شهاب بن شرنفة المجاشعي",
      "says": "recited to"
     }
    ],
@@ -3598,6 +4174,13 @@
      "page": "1/185",
      "quote": "وقرأ يعقوب على أبى المنذر سلام بن سليمان المزنى مولاهم الطويل وعلى شهاب بن شريفة وعلى أبى يحيى مهدى بن ميمون المعولى وعلى أبى الأشهب جعفر بن حيان العطاردى",
      "says": "recited to"
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "79",
+     "quote": "وروى أنه أخذ أيضا عن مهدي بن ميمون",
+     "says": "took from",
+     "reported": true
     }
    ],
    "status": "unverified"
@@ -3641,6 +4224,12 @@
      "page": "1/185-186",
      "quote": "وقرأ سلام على عاصم الكوفى وعلى أبى عمرو",
      "says": "recited to"
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "78",
+     "quote": "وقرأ سلام على عاصم",
+     "says": "recited to"
     }
    ],
    "status": "unverified"
@@ -3654,6 +4243,12 @@
      "book": "nashr-dabba",
      "page": "1/185-186",
      "quote": "وقرأ سلام على عاصم الكوفى وعلى أبى عمرو",
+     "says": "recited to"
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "78",
+     "quote": "وقرأ سلام أيضا على أبي عمرو",
      "says": "recited to"
     }
    ],
@@ -3840,6 +4435,14 @@
      "quote": "وقرأ مهدى على شعيب ابن الحجاب وقرأ على أبى العالية الرياحى",
      "says": "recited to",
      "note": "The name is printed الحجاب. See mistake m0009."
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "79",
+     "quote": "وأخذ مهدي عن شعيب بن الحبحاب",
+     "says": "took from",
+     "reported": true,
+     "note": "The sentence opens with وروى أنه أخذ, \"and he related that he took\"."
     }
    ],
    "status": "unverified"
@@ -3855,6 +4458,14 @@
      "quote": "وقرأ مهدى على شعيب ابن الحجاب وقرأ على أبى العالية الرياحى",
      "says": "recited to",
      "note": "The name is printed الحجاب. See mistake m0009."
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "79",
+     "quote": "وأخذ شعيب عن أبي العالية",
+     "says": "took from",
+     "reported": true,
+     "note": "The sentence opens with وروى أنه أخذ, \"and he related that he took\"."
     }
    ],
    "status": "unverified"
@@ -3897,6 +4508,12 @@
      "page": "1/190",
      "quote": "وقرأ الحداد والوراق على الإمام أبى محمد خلف بن هشام بن ثعلب البزار",
      "says": "recited to"
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "65",
+     "quote": "وقرأ إدريس على خلف بن هشام البزار المقرىء",
+     "says": "recited to"
     }
    ],
    "status": "unverified"
@@ -3911,6 +4528,13 @@
      "page": "1/190",
      "quote": "وقرأ الحداد والوراق على الإمام أبى محمد خلف بن هشام بن ثعلب البزار",
      "says": "recited to"
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "83-84",
+     "quote": "فأول من قرأت عليه إسحاق بن ابراهيم أبو يعقوب المروزي أخو أبي العباس وراق خلف، وكان قد قرأ على خلف بن هشام",
+     "says": "recited to",
+     "note": "The speaker is Muḥammad ibn ʿAbd Allāh ibn Murrah, Ibn Mihrān's teacher, named just before on p. 83."
     }
    ],
    "status": "unverified"
@@ -4030,7 +4654,7 @@
   {
    "from": "ibn-jammaz",
    "to": "nafi",
-   "type": "took from",
+   "type": "recited to",
    "evidence": [
     {
      "book": "sabah-dayf-1972",
@@ -4038,6 +4662,13 @@
      "quote": "وأخذ القراءة عنه سليمان بن مسلم بن جماز ، وإسماعيل بن جعفر بن أبى كثير وأخوه يعقوب بن جعفر ، وإسحق بن محمد بن عبد الله المسيبى ، وإسماعيل وأبو بكر ابنا أبى أويس، وعيسى بن مينا قالون ، ومحمد بن عمر الواقدى ، وعبد الملك بن قريب الأصمعى، وعثمان بن سعيد الملقب بورش",
      "says": "took from",
      "note": "\"From him\" is from Nāfiʿ, whose chapter this is. The editor added the heading \"the pupils of Nāfiʿ\" above it."
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "11",
+     "quote": "سألت سليمان بن مسلم بن جماز فقلت له أقرأت على أبي جعفر وشيبة ونافع؟ قال: نعم",
+     "says": "recited to",
+     "note": "The question is that of Qutaybah ibn Mihrān."
     }
    ],
    "status": "unverified"
@@ -4073,9 +4704,15 @@
      "page": "97-98",
      "quote": "فمن أهل مكة: مجاهد، وسعيد بن جبير، وعكرمة بن خالد، وعطاء ابن أبي رباح، وعبد الله بن كثير، ومحمد بن عبد الرحمن ابن محيصن، وحميد بن قيس الأعرج",
      "says": "took from"
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "29",
+     "quote": "وقال أبو عمرو: قرأت على مجاهد وسعيد بن جبير وهما قرأا على عبد الله بن عباس",
+     "says": "recited to"
     }
    ],
-   "status": "unverified"
+   "status": "verified"
   },
   {
    "from": "abu-al-ikhrit",
@@ -4088,6 +4725,13 @@
      "quote": "فقرأ عليهما ، وأخبراه بهذا الإسناد",
      "says": "recited to",
      "note": "The page is speaking of Wahb, who is Abū al-Ikhrīṭ. The two men are Maʿrūf ibn Mushkān and Shibl ibn ʿAbbād, named in the line before."
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "23",
+     "quote": "ثم لقيت شبل بن عباد ومعروف ابن مشكان وأخبراني بهذا الإسناد ولم يختلفا علي في جميع القرآن",
+     "says": "took from",
+     "note": "The speaker is Abū al-Ikhrīṭ. He goes on to the one word on which they differed. Al-Sabʿah, p. 92, has the same account, which also comes from Qunbul."
     }
    ],
    "status": "unverified"
@@ -4103,6 +4747,13 @@
      "quote": "فقرأ عليهما ، وأخبراه بهذا الإسناد",
      "says": "recited to",
      "note": "The page is speaking of Wahb, who is Abū al-Ikhrīṭ. The two men are Maʿrūf ibn Mushkān and Shibl ibn ʿAbbād, named in the line before."
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "23",
+     "quote": "ثم لقيت شبل بن عباد ومعروف ابن مشكان وأخبراني بهذا الإسناد ولم يختلفا علي في جميع القرآن",
+     "says": "took from",
+     "note": "The speaker is Abū al-Ikhrīṭ. He goes on to the one word on which they differed. Al-Sabʿah, p. 92, has the same account, which also comes from Qunbul."
     }
    ],
    "status": "unverified"
@@ -4118,9 +4769,16 @@
      "quote": "وأخبرنى أنه قرأ على شبل بن عباد وعلى إسماعيل بن عبد الله ابن قسطنطين مولى بنى ميسرة ، وأخبراه أنهما قرآ على ابن كثير",
      "says": "recited to",
      "note": "The page is speaking of ʿIkrimah ibn Sulaymān, named at the end of p. 92."
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "25",
+     "quote": "وأخبره عكرمة أنه قرأ على شبل بن عباد مولى عبد الله بن عامر الأموي وهو الكريزي وعلى اسماعيل بن عبد الله بن قسطنطين مولى بني ميسرة",
+     "says": "recited to",
+     "note": "Al-Sabʿah, pp. 92-93, has the same account, which also comes from al-Bazzī."
     }
    ],
-   "status": "unverified"
+   "status": "verified"
   },
   {
    "from": "shibl-ibn-abbad",
@@ -4146,9 +4804,15 @@
      "page": "97",
      "quote": "وأخبره أبو عمر أنه قرأ على سليم ابن عيسى ، وأخبره سليم أنه قرأ على حمزة",
      "says": "recited to"
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "67-68",
+     "quote": "وقرأ أبو عمر على سليم بن عيسى",
+     "says": "recited to"
     }
    ],
-   "status": "unverified"
+   "status": "verified"
   },
   {
    "from": "hamzah",
@@ -4284,6 +4948,12 @@
      "book": "ghayah-sharaf-1429",
      "page": "3/1395",
      "quote": "أخذ القراءة عرضا عن (ج) أبي بكر شعبة وهو أجل أصحابه",
+     "says": "recited to"
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "44",
+     "quote": "وقال أبو يوسف الأعشى: قرأت القرآن من أوله إلى آخره على أبي بكر بن عياش. وقال أبو بكر: قرأت على عاصم بن أبي النجود",
      "says": "recited to"
     }
    ],
@@ -4456,6 +5126,64 @@
      "page": "1/464",
      "quote": "روى القراءة عن (س ج ك) المفضل عن عاصم وعن (ع) أبي عمرو بن العلاء",
      "says": "took from"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "qalun",
+   "to": "ibn-wardan",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "9",
+     "quote": "وحدثني عيسى ابن مينا أنه قرأ على عيسى بن وردان",
+     "says": "recited to"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "ibn-jammaz",
+   "to": "shaybah-ibn-nisah",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "11",
+     "quote": "سألت سليمان بن مسلم بن جماز فقلت له أقرأت على أبي جعفر وشيبة ونافع؟ قال: نعم",
+     "says": "recited to",
+     "note": "The question is that of Qutaybah ibn Mihrān."
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "yaqub",
+   "to": "maslamah-ibn-muharib",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "78-79",
+     "quote": "قال: وقرأت القرآن على مسلمة ابن محارب الدثاري",
+     "says": "recited to",
+     "note": "The speaker is Yaʿqūb."
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "maslamah-ibn-muharib",
+   "to": "muharib-ibn-dithar",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "ghayah-sharaf-1429",
+     "page": "3/1278",
+     "quote": "مسلمة بن محارب بن دثار السدوسي الكوفي، عرض على (غا ك) أبيه",
+     "says": "recited to"
     }
    ],
    "status": "unverified"
