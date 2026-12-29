@@ -25,6 +25,8 @@ What a book says and what we conclude from it are never mixed. If a conclusion t
 - **Edition details are read from the title page**, not taken from a catalogue or from software. [SOURCES.md](SOURCES.md) lists each
   edition and how it was confirmed. Until its title page has been read, no entry that needs that edition can be `verified`.
   Only `title page` in that list counts; `stated in the copy` and `catalogue` do not.
+- **A title page proves the scan, not our copy.** When we read from a digital copy, some of its pages are compared with the scan before the
+  edition counts as confirmed. If the page numbers do not match, the copy belongs to another printing.
 - **A poem is cited by its verse and its words.** Verse numbers differ between printings, so a number alone is not a citation.
 - **The author's words and the editor's are separate.** An introduction or footnote by a modern editor is cited as the editor's.
 - **Each source records whether it has been examined, and which books it was built on.** "Examined, and built on none of our books" is a
