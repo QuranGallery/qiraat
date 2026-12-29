@@ -24,9 +24,12 @@ What a book says and what we conclude from it are never mixed. If a conclusion t
   confirmed). A page without its edition cannot be checked.
 - **Edition details are read from the title page**, not taken from a catalogue or from software. [SOURCES.md](SOURCES.md) lists each
   edition and how it was confirmed. Until its title page has been read, no entry that needs that edition can be `verified`.
-  Only `title page` in that list counts; `stated in the copy` and `catalogue` do not.
-- **A title page proves the scan, not our copy.** When we read from a digital copy, some of its pages are compared with the scan before the
-  edition counts as confirmed. If the page numbers do not match, the copy belongs to another printing.
+  Only `title page` in that list counts; `title page only`, `stated in the copy` and `catalogue` do not.
+- **Cite the scan, search the copy.** Page numbers and quotations are taken from a scan of the printed page. A digital copy is for finding
+  the passage. It may follow another printing, and it makes its own mistakes: at *al-Nashr* 1/87 our copy gives 529 for a year that is
+  printed as 569.
+- **A title page proves the scan, not our copy.** To learn whether a copy follows the same printing, at least eight pages are compared,
+  spread over the whole book, the introduction included. Two pages of *al-Sabʿah* matched while its introduction did not.
 - **A poem is cited by its verse and its words.** Verse numbers differ between printings, so a number alone is not a citation.
 - **The author's words and the editor's are separate.** An introduction or footnote by a modern editor is cited as the editor's.
 - **Each source records whether it has been examined, and which books it was built on.** "Examined, and built on none of our books" is a
@@ -38,6 +41,10 @@ What the books say about themselves and each other so far (editions in SOURCES.m
 
 | Book | Built on | Where it is said |
 |---|---|---|
+| *al-Sabʿah* (Ibn Mujāhid, d. 324) | none of our books: he died before the authors of all the others | *al-Nashr*, ed. al-Ḍabbāʿ, 1/81 |
+| *al-Taysīr* (al-Dānī) | *al-Sabʿah*, for the chains: he gives them through Abū Muslim from Ibn Mujāhid | ed. al-Shaghdalī, pp. 109-110 |
+| *al-Nashr* (Ibn al-Jazarī) | *al-Taysīr*, *al-Sabʿah* and many others, which he lists | ed. al-Ḍabbāʿ, 1/58 and 1/81 |
+| *Ghāyat al-Nihāyah* (Ibn al-Jazarī) | *al-Nashr*, *al-Taysīr* and others, marked by letters in each entry | ed. Sharaf and al-Sayyid, the key at the foot of each page |
 | *al-Kanz* (al-Wāsiṭī) | *al-Irshād* and *al-Taysīr*, with additions | *al-Nashr*, ed. al-Ḍabbāʿ, 1/94 |
 | *al-Shāṭibiyyah* (al-Shāṭibī) | *al-Taysīr*, abridged | its introduction, verse 68 |
 | *al-Durrah* (Ibn al-Jazarī) | *Taḥbīr al-Taysīr* | its introduction, verse 4 |
@@ -47,9 +54,11 @@ What the books say about themselves and each other so far (editions in SOURCES.m
 | *al-Ḥujjah* (al-Fārisī) | the book of Ibn Mujāhid on the readings (*al-Sabʿah*), which it explains | its introduction, 1/6 |
 | *al-Kashf* (Makkī) | his own *al-Tabṣirah*, which it explains | its introduction, 1/3-6 |
 
-So none of these eight can be the second witness for a book it was built on. They are still useful for finding and explaining a passage.
-A book that is not in this table has not been examined yet, and until it is, nothing can be `verified` by it. *Al-Taysīr*, *al-Sabʿah*,
-*al-Mabsūṭ* and *al-Irshād* come first.
+So none of these can be the second witness for a book it was built on. They are still useful for finding and explaining a passage.
+In particular, *al-Sabʿah*, *al-Taysīr* and *al-Nashr* agreeing on a link does not make it `verified`. *Al-Taysīr* also has chains that do
+not pass through Ibn Mujāhid, but the stricter answer is taken for the whole book.
+A book that is not in this table has not been examined yet, and until it is, nothing can be `verified` by it. *Al-Mabsūṭ*
+and *al-Irshād* come first.
 
 ## 3. Names and identifiers
 
@@ -136,6 +145,8 @@ The chain is a graph: points joined by links.
 
 - **A link is recorded as the book words it.** If the book does not say how the reading was taken, we do not guess. A new kind of link is
   added to this table before it is used.
+- **What a book states and what it passes on are kept apart.** "It is said that he recited to him" (*qīla*) is recorded as a report. It
+  does not count as a book that states the link.
 - **Every link has its own evidence.** For example, *al-Nashr* 1/155 says that Ḥafṣ recited to ʿĀṣim, ʿĀṣim to Abū ʿAbd al-Raḥmān
   al-Sulamī, Zirr and al-Shaybānī, those three to Ibn Masʿūd, and Ibn Masʿūd to the Prophet ﷺ. That is several links, not one. The same
   page gives al-Sulamī and Zirr other teachers too, and all of them are recorded.
@@ -227,6 +238,8 @@ sources.
 2. **Conclude.** Write the entry from the evidence only.
 3. **Check again from the start.** A second reader works from the pages without seeing the first result. Differences are settled
    from the page, not by a vote.
+   Every quotation is also compared with the enlarged page a second time, letter by letter, by someone other than the one who copied it:
+   all of them, never a sample. Until then it does not enter the data. A letter that cannot be read is marked as unclear, not guessed.
 4. **Run the checks.**
 5. **Send to a scholar.**
 
@@ -235,21 +248,22 @@ It may show where to look. Datasets often copy each other, so many of them agree
 
 ## 12. Automatic checks
 
-The checks are written before the first data is added. They run on every change, and a failure stops the change. They confirm that:
+The checks are written before the first data is added. We run them before every commit, and nothing that fails is committed.
+The chain of transmission is checked now. The checks marked *later* are written before the first entry that needs them. They confirm that:
 
 - every file matches the published format, and an unknown field is an error;
-- every identifier exists and is unique, and none has disappeared since the last release;
-- every citation has a source, edition, page and quotation, and the quotation is found on that page of our copy, after the
-  digital mistakes recorded for that page are corrected;
-- every place in the Quran matches its word, or the words on either side of it;
-- every word difference accounts for all twenty transmitters;
+- every identifier exists and is unique, and (*later*) none has disappeared since the last release;
+- every citation has a source, edition, page and quotation. Where we have a digital copy, the quotation is also searched for on that
+  page of it. The copies are not published, so this part is run by us, and every difference is settled from the scan;
+- *later:* every place in the Quran matches its word, or the words on either side of it;
+- *later:* every word difference accounts for all twenty transmitters;
 - every link joins two points that exist, has its own evidence, and no one is his own teacher through any
   chain of `recited to`, `heard from` and `took from` links, unless a book says that two people took from each other. `disputed` links are
   left out of this last test;
 - no evidence still carries a `confirmed` mistake that section 8 says must be corrected;
-- each status is the one that sections 2 and 6 give;
+- each status is the one that sections 2 and 7 give, and for word differences (*later*) section 6;
 - the four readings beyond the ten do not appear among the ten;
-- the outputs are exactly what the data generates.
+- *later:* the outputs are exactly what the data generates.
 
 A check is never loosened to let an entry through. Passing the checks shows that the data is consistent. It does not show that it is
 correct: only the books and the scholars can show that.
@@ -258,7 +272,7 @@ correct: only the books and the scholars can show that.
 
 - Plain JSON in UTF-8, one file per surah for word differences, so that it can be read in fifty years without our software.
 - Arabic is stored exactly as read. It is simplified only for comparing or searching, never in the stored text.
-- The format has a version number. A change that breaks it comes with a script that converts the old data.
+- [FORMAT.md](FORMAT.md) describes the files. The format has a version number. A change that breaks it comes with a script that converts the old data.
 
 ## 14. Changes and corrections
 

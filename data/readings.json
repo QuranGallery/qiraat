@@ -1,0 +1,125 @@
+{
+ "format": 1,
+ "readings": [
+  {
+   "id": "asim",
+   "person": "asim"
+  },
+  {
+   "id": "asim.shubah",
+   "person": "shubah"
+  },
+  {
+   "id": "asim.hafs",
+   "person": "hafs-ibn-sulayman"
+  },
+  {
+   "id": "nafi",
+   "person": "nafi"
+  },
+  {
+   "id": "nafi.qalun",
+   "person": "qalun"
+  },
+  {
+   "id": "nafi.warsh",
+   "person": "warsh"
+  },
+  {
+   "id": "ibn-kathir",
+   "person": "ibn-kathir"
+  },
+  {
+   "id": "ibn-kathir.bazzi",
+   "person": "al-bazzi"
+  },
+  {
+   "id": "ibn-kathir.qunbul",
+   "person": "qunbul"
+  },
+  {
+   "id": "abu-amr",
+   "person": "abu-amr"
+  },
+  {
+   "id": "abu-amr.duri",
+   "person": "al-duri"
+  },
+  {
+   "id": "abu-amr.susi",
+   "person": "al-susi"
+  },
+  {
+   "id": "ibn-amir",
+   "person": "ibn-amir"
+  },
+  {
+   "id": "ibn-amir.hisham",
+   "person": "hisham"
+  },
+  {
+   "id": "ibn-amir.ibn-dhakwan",
+   "person": "ibn-dhakwan"
+  },
+  {
+   "id": "hamzah",
+   "person": "hamzah"
+  },
+  {
+   "id": "hamzah.khalaf",
+   "person": "khalaf"
+  },
+  {
+   "id": "hamzah.khallad",
+   "person": "khallad"
+  },
+  {
+   "id": "kisai",
+   "person": "al-kisai"
+  },
+  {
+   "id": "kisai.abu-al-harith",
+   "person": "abu-al-harith"
+  },
+  {
+   "id": "kisai.duri",
+   "person": "al-duri"
+  },
+  {
+   "id": "abu-jafar",
+   "person": "abu-jafar"
+  },
+  {
+   "id": "abu-jafar.ibn-wardan",
+   "person": "ibn-wardan"
+  },
+  {
+   "id": "abu-jafar.ibn-jammaz",
+   "person": "ibn-jammaz"
+  },
+  {
+   "id": "yaqub",
+   "person": "yaqub"
+  },
+  {
+   "id": "yaqub.ruways",
+   "person": "ruways"
+  },
+  {
+   "id": "yaqub.rawh",
+   "person": "rawh"
+  },
+  {
+   "id": "khalaf",
+   "person": "khalaf"
+  },
+  {
+   "id": "khalaf.ishaq",
+   "person": "ishaq-al-warraq"
+  },
+  {
+   "id": "khalaf.idris",
+   "person": "idris"
+  }
+ ]
+}

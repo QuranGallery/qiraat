@@ -1,0 +1,125 @@
+{
+ "format": 1,
+ "mistakes": [
+  {
+   "id": "m0001",
+   "kind": "digital",
+   "book": "nashr-dabba",
+   "page": "1/87",
+   "as_it_stands": "تسع وعشرين وخمسمائة",
+   "correction": "تسع وستين وخمسمائة",
+   "state": "confirmed",
+   "evidence": "The printed page has تسع وستين. The title page of Ghāyat al-Ikhtiṣār (ed. Ashraf Ṭalʿat) also gives 569 for the death of Abū al-ʿAlāʾ al-ʿAṭṭār."
+  },
+  {
+   "id": "m0002",
+   "kind": "digital",
+   "book": "nashr-dabba",
+   "page": "1/130",
+   "as_it_stands": "أبي جعفر فرح بن جبريل",
+   "correction": "أبى جعفر أحمد بن فرح بن جبريل",
+   "state": "confirmed",
+   "evidence": "The printed page has أحمد بن فرح. The copy leaves out the first name."
+  },
+  {
+   "id": "m0003",
+   "kind": "print",
+   "book": "nashr-dabba",
+   "page": "1/155",
+   "as_it_stands": "أبى عمرو حفص بن سليمان",
+   "correction": "أبى عمر حفص بن سليمان",
+   "state": "suspected",
+   "evidence": "al-Sabʿah (1972), p. 96: أبى عمر البزاز وهو حفص بن سليمان. Another edition of al-Nashr has not been compared yet."
+  },
+  {
+   "id": "m0004",
+   "kind": "digital",
+   "book": "nashr-dabba",
+   "page": "1/120",
+   "as_it_stands": "وقرأ مجاهد على عبد الله بن السائب",
+   "correction": "وقرأ مجاهد على عبد الله بن عباس وعبد الله بن السائب",
+   "state": "confirmed",
+   "evidence": "The printed page has both names. The copy loses Ibn ʿAbbās as a teacher of Mujāhid."
+  },
+  {
+   "id": "m0005",
+   "kind": "digital",
+   "book": "nashr-dabba",
+   "page": "1/144",
+   "as_it_stands": "وقرأ أيوب وعراك وسويد على",
+   "correction": "وقرأ أيوب وعراك وسويد وصدقة على",
+   "state": "confirmed",
+   "evidence": "The printed page has وصدقة. The copy loses the link from Ṣadaqah ibn Khālid to al-Dhimārī."
+  },
+  {
+   "id": "m0006",
+   "kind": "print",
+   "book": "nashr-dabba",
+   "page": "1/144",
+   "as_it_stands": "أبى عمر ويحيى ابن الحارث الذمارى",
+   "correction": "أبى عمرو يحيى ابن الحارث الذمارى",
+   "state": "suspected",
+   "evidence": "As printed it reads as two men, but the next words, وقرأ الذمارى, speak of one. The same author in Ghāyat al-Nihāyah (Dār al-Ṣaḥābah) 3/1367: يحيى بن الحارث … أبو عمرو ويقال: أبو عمر. Another edition of al-Nashr has not been compared yet."
+  },
+  {
+   "id": "m0007",
+   "kind": "digital",
+   "book": "nashr-dabba",
+   "page": "1/133",
+   "as_it_stands": "زيان بن العلاء",
+   "correction": "زبان بن العلاء",
+   "state": "confirmed",
+   "evidence": "The printed page has زبان, with one dot under the second letter."
+  },
+  {
+   "id": "m0008",
+   "kind": "digital",
+   "book": "nashr-dabba",
+   "page": "1/133",
+   "as_it_stands": "موسى بن جمهور وابن زريق",
+   "correction": "موسى بن جمهور بن زريق",
+   "state": "confirmed",
+   "evidence": "The printed page has one man. The copy makes two of him."
+  },
+  {
+   "id": "m0009",
+   "kind": "print",
+   "book": "nashr-dabba",
+   "page": "1/186",
+   "as_it_stands": "شعيب ابن الحجاب",
+   "correction": "شعيب ابن الحبحاب",
+   "state": "suspected",
+   "evidence": "The same author in Ghāyat al-Nihāyah (Dār al-Ṣaḥābah) 1/495, on the same link: شعيب بن الحبحاب الأزدي … عرض على أبي العالية الرياحي، روى القراءة عنه مهدي بن ميمون. Another edition of al-Nashr has not been compared yet."
+  },
+  {
+   "id": "m0010",
+   "kind": "print",
+   "book": "nashr-dabba",
+   "page": "1/185",
+   "as_it_stands": "شهاب بن شريفة",
+   "correction": "شهاب بن شرنفة",
+   "state": "suspected",
+   "evidence": "The same author in Ghāyat al-Nihāyah (Dār al-Ṣaḥābah) 1/496-497 spells it out: بضم الشين وسكون الراء وفتح النون وضمها, and adds that some misread it as شريفة. Another edition of al-Nashr has not been compared yet."
+  },
+  {
+   "id": "m0011",
+   "kind": "print",
+   "book": "nashr-dabba",
+   "page": "1/165",
+   "as_it_stands": "الحارث بن عبد الله الهمذانى",
+   "correction": "الحارث بن عبد الله الهمدانى",
+   "state": "suspected",
+   "evidence": "The same author in Ghāyat al-Nihāyah (Dār al-Ṣaḥābah) 1/311: الحارث بن عبد الله الهمداني الكوفي الأعور. Another edition of al-Nashr has not been compared yet."
+  },
+  {
+   "id": "m0012",
+   "kind": "print",
+   "book": "nashr-dabba",
+   "page": "1/172",
+   "as_it_stands": "عيسى بن عمر الهمذانى",
+   "correction": "عيسى بن عمر الهمدانى",
+   "state": "suspected",
+   "evidence": "The same author in Ghāyat al-Nihāyah (Dār al-Ṣaḥābah) 2/878: عيسى بن عمر أبو عمر الهمداني الكوفي. Al-Taysīr (ed. al-Shaghdalī) p. 104 also prints الهمداني. Another edition of al-Nashr has not been compared yet."
+  }
+ ]
+}

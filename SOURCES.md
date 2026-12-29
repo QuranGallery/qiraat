@@ -2,27 +2,31 @@
 
 The books this project cites, and the edition each page number belongs to.
 
-**How each edition was confirmed:** `title page` means the title page of a scan was read, and pages of our copy were compared with that scan
-where the two are separate. `stated in the copy` means the digital text we
+**How each edition was confirmed:** `title page` means the title page of a scan was read, and page numbers and quotations are taken from that scan.
+`pages compared` says how many pages of our digital copy, spread over the book, were compared with it. `title page only` means the title
+page was read but our copy has not been compared yet, so it does not count. `stated in the copy` means the digital text we
 read carries the edition's details at its start. `catalogue` means only a library catalogue gives them. By [GUIDELINES.md](GUIDELINES.md),
 section 2, no entry that needs an edition can be `verified` until its title page has been read.
 
 | Book | Author (d. AH) | Editor | Publisher | Edition | Confirmed by |
 |---|---|---|---|---|---|
-| *al-Sabʿah* | Ibn Mujāhid (324) | Shawqī Ḍayf | Dār al-Maʿārif, Egypt | 1972, no edition number given | title page; pp. 104 and 500 compared |
-| *al-Mabsūṭ* | Ibn Mihrān (381) | Subayʿ Ḥamzah Ḥākimī | Majmaʿ al-Lughah al-ʿArabiyyah, Damascus | 1981 | stated in the copy |
-| *al-Taysīr* (main) | al-Dānī (444) | Khalaf al-Shaghdalī | Dār al-Andalus, Ḥāʾil | 1st, 1436/2015 | title page; pp. 129 and 400 compared |
-| *al-Taysīr* (second copy) | al-Dānī (444) | Otto Pretzl | Dār al-Kitāb al-ʿArabī, Beirut | 2nd, 1404/1984 | catalogue |
-| *Irshād al-Mubtadī* | al-Qalānisī (521) | ʿUthmān Maḥmūd Ghazzāl | Dār al-Kutub al-ʿIlmiyyah, Beirut | 1st, 1428/2007 | title page |
+| *al-Sabʿah* | Ibn Mujāhid (324) | Shawqī Ḍayf | Dār al-Maʿārif, Egypt | 1972, no edition number given | title page; cited from the scan only, see below |
+| *al-Mabsūṭ* | Ibn Mihrān (381) | Subayʿ Ḥamzah Ḥākimī | Majmaʿ al-Lughah al-ʿArabiyyah, Damascus | 1981 by the copy; the preface is dated 1401/1980 | title page; 9 pages compared |
+| *al-Taysīr* (main) | al-Dānī (444) | Khalaf al-Shaghdalī | Dār al-Andalus, Ḥāʾil | 1st, 1436/2015 | title page; 11 pages compared |
+| *al-Taysīr* (second copy) | al-Dānī (444) | Otto Pretzl | Dār al-Kitāb al-ʿArabī, Beirut | 2nd, 1404/1984 | catalogue; 8 pages compared with a scan that does not name the publisher |
+| *Irshād al-Mubtadī* | al-Qalānisī (521) | ʿUthmān Maḥmūd Ghazzāl | Dār al-Kutub al-ʿIlmiyyah, Beirut | 1st, 1428/2007 | title page; 8 pages compared |
 | *al-Shāṭibiyyah* | al-Shāṭibī (590) | Muḥammad Tamīm al-Zuʿbī | Dār al-Hudā and Dār al-Ghawthānī | 4th, 1426/2005 | catalogue |
 | *al-Kanz* | al-Wāsiṭī (741) | Khālid al-Mashhadānī | Maktabat al-Thaqāfah al-Dīniyyah, Cairo | 1st, 1425/2004 | catalogue |
-| *al-Nashr* | Ibn al-Jazarī (833) | ʿAlī Muḥammad al-Ḍabbāʿ | Dār al-Kutub al-ʿIlmiyyah, Beirut (photo-reprint; the copy names al-Maṭbaʿah al-Tijāriyyah al-Kubrā as the original) | no year given | title page of vol. 2; 1/58, 1/87 and 2/200 compared |
-| *Ṭayyibat al-Nashr* | Ibn al-Jazarī (833) | Muḥammad Tamīm al-Zuʿbī | Maktabat Dār al-Hudā, Jeddah | 1st, 1414/1994 | title page; pp. 40 and 70 compared |
-| *Taḥbīr al-Taysīr* | Ibn al-Jazarī (833) | Aḥmad Mufliḥ al-Quḍāh | Dār al-Furqān, Amman | 1st, 1421/2000 | title page; pp. 186 and 520 compared |
-| *al-Durrah* | Ibn al-Jazarī (833) | Muḥammad Tamīm al-Zuʿbī | Dār al-Hudā | 2nd, 1421/2000 | catalogue |
-| *Ghāyat al-Nihāyah* | Ibn al-Jazarī (833) | Jamāl al-Dīn Sharaf, Majdī al-Sayyid | Dār al-Ṣaḥābah, Ṭanṭā | 1st, 1429/2009 | title page |
-| *Itḥāf Fuḍalāʾ al-Bashar* | al-Bannāʾ (1117) | notes by Anas Mahrah | Dār al-Kutub al-ʿIlmiyyah, Beirut | 3rd, 1427/2006 | catalogue |
-| *al-Budūr al-Zāhirah* | al-Qāḍī (1403) | none | Dār al-Kitāb al-ʿArabī, Beirut | 1st, 1401/1981 | catalogue |
+| *al-Nashr* | Ibn al-Jazarī (833) | ʿAlī Muḥammad al-Ḍabbāʿ | Dār al-Kutub al-ʿIlmiyyah, Beirut (photo-reprint; the copy names al-Maṭbaʿah al-Tijāriyyah al-Kubrā as the original) | no year given | title page of vol. 2 (the scan of vol. 1 begins at p. 1 without one); 20 pages compared |
+| *Ṭayyibat al-Nashr* | Ibn al-Jazarī (833) | Muḥammad Tamīm al-Zuʿbī | Maktabat Dār al-Hudā, Jeddah | 1st, 1414/1994 | title page; 11 pages compared, one differs |
+| *Taḥbīr al-Taysīr* | Ibn al-Jazarī (833) | Aḥmad Mufliḥ al-Quḍāh | Dār al-Furqān, Amman | 1st, 1421/2000 | title page; 9 pages compared |
+| *al-Durrah* | Ibn al-Jazarī (833) | Muḥammad Tamīm al-Zuʿbī | Maktabat Dār al-Hudā, Medina | 2nd, 1414/1993 (a catalogue gives 1421/2000 for our copy) | title page; 8 pages compared |
+| *Ghāyat al-Nihāyah* | Ibn al-Jazarī (833) | Jamāl al-Dīn Sharaf, Majdī al-Sayyid | Dār al-Ṣaḥābah, Ṭanṭā | 1st, 1429/2009 | title page; 8 pages compared |
+| *Itḥāf Fuḍalāʾ al-Bashar* | al-Bannāʾ (1117) | notes by Anas Mahrah | Dār al-Kutub al-ʿIlmiyyah, Beirut | 1st, 1419/1998 (a catalogue gives the 3rd, 1427/2006, for our copy; the pages are the same) | title page; 9 pages compared |
+| *al-Budūr al-Zāhirah* | al-Qāḍī (1403) | none | Dār al-Kitāb al-ʿArabī, Beirut | none given on the first pages (a catalogue gives the 1st, 1401/1981) | title page; 8 pages compared |
+
+*Al-Sabʿah*: our digital copy comes from another printing. Of 14 pages compared with the 1972 scan, 8 begin and end in the same place
+and 6 do not (pp. 55, 69, 70, 85, 94 and 150), most of them in the introduction, where the chains are.
 
 *Al-Nashr* 1/94 gives 740 for the death of al-Wāsiṭī; the catalogue of the printed *al-Kanz* gives 741. Death dates here are from
 catalogues and title pages and are to be checked when the chain is built.
@@ -34,12 +38,12 @@ Scans whose title page has been read. A book here has not been examined yet (GUI
 | Book | Author (d. AH) | Editor | Publisher | Edition |
 |---|---|---|---|---|
 | *al-Ghāyah* | Ibn Mihrān (381) | Muḥammad Ghiyāth al-Janbāz | Dār al-Shawwāf | 2nd, 1411/1990 |
-| *al-Tadhkirah* | Ṭāhir ibn Ghalbūn (399) | Ayman Rushdī Suwayd | series *Uṣūl al-Nashr*, 1 | none seen on the first pages |
-| *al-Hādī* | Ibn Sufyān (415) | Khālid Ḥasan Abū al-Jūd | Dār ʿIbād al-Raḥmān, Cairo | 1st, 1432/2011 |
+| *al-Tadhkirah* | Ṭāhir ibn Ghalbūn (399) | Ayman Rushdī Suwayd | series *Uṣūl al-Nashr*, 1 | none given on the first or last pages |
+| *al-Hādī* | Ibn Sufyān (415 in *al-Nashr* 1/66; 413 on the title page) | Khālid Ḥasan Abū al-Jūd | Dār ʿIbād al-Raḥmān, Cairo | 1st, 1432/2011 |
 | *al-Tabṣirah* | Makkī ibn Abī Ṭālib (437) | Muḥammad Ghawth al-Nadwī | al-Dār al-Salafiyyah, Bombay | 2nd, 1402/1982 |
 | *al-Rawḍah* | Abū ʿAlī al-Mālikī (438) | Nabīl Āl Ismāʿīl | thesis, Imām Muḥammad ibn Saʿūd University | 1415; to the end of the general rules |
 | *Jāmiʿ al-Bayān* | al-Dānī (444) | Ṭalḥah ibn Muḥammad Tawfīq | thesis, Umm al-Qurā University | 1415; word differences to the end of al-Anʿām only |
-| *al-Muqniʿ*, with *al-Naqṭ* | al-Dānī (444) | Muḥammad al-Ṣādiq Qamḥāwī | Maktabat al-Kulliyyāt al-Azhariyyah, Cairo | none seen on the first pages |
+| *al-Muqniʿ*, with *al-Naqṭ* | al-Dānī (444) | Muḥammad al-Ṣādiq Qamḥāwī | Maktabat al-Kulliyyāt al-Azhariyyah, Cairo | no edition given; deposit number of 1978 |
 | *al-Bayān fī ʿAdd Āy al-Qurʾān* | al-Dānī (444) | Ghānim Qaddūrī al-Ḥamad | Markaz al-Makhṭūṭāt wal-Turāth, Kuwait | 1st, 1414/1994 |
 | *al-Wajīz* | al-Ahwāzī (446) | Durayd Ḥasan Aḥmad | Dār al-Gharb al-Islāmī, Beirut | 1st, 2002 |
 | *al-Jāmiʿ* | Ibn Fāris al-Khayyāṭ (452) | ʿAbd al-Raḥmān al-ʿUbaysī | thesis, Umm al-Qurā University | 1433-1434 |
@@ -48,7 +52,7 @@ Scans whose title page has been read. A book here has not been examined yet (GUI
 | *al-Kāfī* | Ibn Shurayḥ (476) | Sālim al-Zahrānī | thesis, Umm al-Qurā University | 1419 |
 | *al-Talkhīṣ* | Abū Maʿshar al-Ṭabarī (478) | Muḥammad Ḥasan ʿAqīl Mūsā | thesis, Umm al-Qurā University | 1412 |
 | *al-Qaṣīdah al-Ḥuṣriyyah* | al-Ḥuṣrī (488) | Tawfīq al-ʿAbqarī | Maktabat Awlād al-Shaykh | 1st, 1423/2002 |
-| *al-Mustanīr* | Ibn Siwār (496) | ʿAmmār Amīn al-Dadū | Dār al-Buḥūth, Dubai | none seen on the first pages |
+| *al-Mustanīr* | Ibn Siwār (496) | ʿAmmār Amīn al-Dadū | Dār al-Buḥūth, Dubai | 1st, 1426/2005 |
 | *Talkhīṣ al-ʿIbārāt* | Ibn Ballīmah (514) | Subayʿ Ḥamzah Ḥākimī | Dār al-Qiblah, Jeddah, and Muʾassasat ʿUlūm al-Qurʾān | 1st, 1409/1988 |
 | *al-Tajrīd* | Ibn al-Faḥḥām (516) | Ḍārī al-Dūrī | Dār ʿAmmār, Amman | 1st, 1422/2002 |
 | *Mufradat Yaʿqūb* | Ibn al-Faḥḥām (516) | Īhāb Fikrī, Khālid Abū al-Jūd | Aḍwāʾ al-Salaf, Riyadh | 1st, 1428/2007 |
@@ -63,7 +67,7 @@ Scans whose title page has been read. A book here has not been examined yet (GUI
 | *Maʿrifat al-Qurrāʾ al-Kibār* | al-Dhahabī (748) | Bashshār Maʿrūf, Shuʿayb al-Arnāʾūṭ, Ṣāliḥ ʿAbbās | Muʾassasat al-Risālah, Beirut | 2nd, 1408/1988 |
 | *al-Shāṭibiyyah* | al-Shāṭibī (590) | Muḥammad Tamīm al-Zuʿbī | Dār al-Ghawthānī | 5th, 1431/2010 |
 | *al-Nashr* | Ibn al-Jazarī (833) | al-Sālim al-Shinqīṭī | King Fahd Complex, Madinah | 1435 |
-| *Itḥāf Fuḍalāʾ al-Bashar* | al-Bannāʾ (1117) | Shaʿbān Muḥammad Ismāʿīl | ʿĀlam al-Kutub, Beirut | 1st, 1407/1987 |
+| *Itḥāf Fuḍalāʾ al-Bashar* | al-Bannāʾ (1117) | Shaʿbān Muḥammad Ismāʿīl | ʿĀlam al-Kutub, Beirut, and Maktabat al-Kulliyyāt al-Azhariyyah, Cairo | 1st, 1407/1987 |
 | *al-Maṣāḥif* | Ibn Abī Dāwūd (316) | Muḥibb al-Dīn Wāʿiẓ | Dār al-Bashāʾir al-Islāmiyyah, Beirut | 2nd, 1423/2002 |
 
 *Al-Rawḍah* of al-Muʿaddil is in hand as a manuscript, not as a printed edition.
@@ -142,7 +146,7 @@ and 26 are still to be found. Some may survive only in manuscript, or not at all
 | الكفاية في القراءات العشر | al-Wāsiṭī | 1/94 | to be found |
 | الشفعة في القراءات السبعة | Shuʿlah | 1/94 | to be found |
 | جمع الأصول في مشهور المنقول | al-Dīwānī | 1/95 | to be found |
-| روضة القرير في الخلف بين الإرشاد والتيسير | al-Dīwānī | 1/95 | part, with a commentary |
+| روضة القرير في الخلف بين الإرشاد والتيسير | al-Dīwānī | 1/95 | small part, with a commentary |
 | عقد اللآلي في القراءات السبع العوالي | Abū Ḥayyān | 1/95 | to be found |
 | القصيدة الحصرية | al-Ḥuṣrī | 1/96 | in hand |
 | الشرعة في القراءات السبعة | al-Bārizī | 1/96 | to be found |

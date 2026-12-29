@@ -1,0 +1,640 @@
+{
+ "format": 1,
+ "people": [
+  {
+   "id": "prophet-muhammad",
+   "ar": "رسول الله محمد ﷺ",
+   "en": "The Prophet Muḥammad ﷺ"
+  },
+  {
+   "id": "uthman-ibn-affan",
+   "ar": "عثمان بن عفان",
+   "en": "ʿUthmān ibn ʿAffān"
+  },
+  {
+   "id": "ali-ibn-abi-talib",
+   "ar": "علي بن أبي طالب",
+   "en": "ʿAlī ibn Abī Ṭālib"
+  },
+  {
+   "id": "ibn-masud",
+   "ar": "عبد الله بن مسعود",
+   "en": "ʿAbd Allāh ibn Masʿūd"
+  },
+  {
+   "id": "ubayy-ibn-kab",
+   "ar": "أبي بن كعب",
+   "en": "Ubayy ibn Kaʿb"
+  },
+  {
+   "id": "zayd-ibn-thabit",
+   "ar": "زيد بن ثابت",
+   "en": "Zayd ibn Thābit"
+  },
+  {
+   "id": "al-sulami",
+   "ar": "أبو عبد الرحمن عبد الله بن حبيب السلمي",
+   "en": "Abū ʿAbd al-Raḥmān ʿAbd Allāh ibn Ḥabīb al-Sulamī"
+  },
+  {
+   "id": "zirr-ibn-hubaysh",
+   "ar": "أبو مريم زر بن حبيش",
+   "en": "Abū Maryam Zirr ibn Ḥubaysh"
+  },
+  {
+   "id": "al-shaybani",
+   "ar": "أبو عمرو سعد بن إلياس الشيباني",
+   "en": "Abū ʿAmr Saʿd ibn Iyās al-Shaybānī"
+  },
+  {
+   "id": "asim",
+   "ar": "عاصم بن أبي النجود",
+   "en": "ʿĀṣim ibn Abī al-Najūd"
+  },
+  {
+   "id": "shubah",
+   "ar": "أبو بكر شعبة بن عياش",
+   "en": "Abū Bakr Shuʿbah ibn ʿAyyāsh"
+  },
+  {
+   "id": "hafs-ibn-sulayman",
+   "ar": "حفص بن سليمان",
+   "en": "Ḥafṣ ibn Sulaymān"
+  },
+  {
+   "id": "ibn-mujahid",
+   "ar": "ابن مجاهد",
+   "en": "Ibn Mujāhid"
+  },
+  {
+   "id": "al-dani",
+   "ar": "أبو عمرو الداني",
+   "en": "Abū ʿAmr al-Dānī"
+  },
+  {
+   "id": "ibn-al-jazari",
+   "ar": "ابن الجزري",
+   "en": "Ibn al-Jazarī"
+  },
+  {
+   "id": "umar-ibn-al-khattab",
+   "ar": "عمر بن الخطاب",
+   "en": "ʿUmar ibn al-Khaṭṭāb"
+  },
+  {
+   "id": "abu-al-darda",
+   "ar": "أبو الدرداء عويمر بن زيد",
+   "en": "Abū al-Dardāʾ ʿUwaymir ibn Zayd"
+  },
+  {
+   "id": "abu-musa-al-ashari",
+   "ar": "أبو موسى الأشعري",
+   "en": "Abū Mūsá al-Ashʿarī"
+  },
+  {
+   "id": "ibn-abbas",
+   "ar": "عبد الله بن عباس",
+   "en": "ʿAbd Allāh ibn ʿAbbās"
+  },
+  {
+   "id": "abu-hurayrah",
+   "ar": "أبو هريرة عبد الرحمن بن صخر الدوسي",
+   "en": "Abū Hurayrah ʿAbd al-Raḥmān ibn Ṣakhr al-Dawsī"
+  },
+  {
+   "id": "ibn-ayyash",
+   "ar": "عبد الله بن عياش بن أبي ربيعة المخزومي",
+   "en": "ʿAbd Allāh ibn ʿAyyāsh ibn Abī Rabīʿah al-Makhzūmī"
+  },
+  {
+   "id": "ibn-al-saib",
+   "ar": "أبو السائب عبد الله بن السائب المخزومي",
+   "en": "Abū al-Sāʾib ʿAbd Allāh ibn al-Sāʾib al-Makhzūmī"
+  },
+  {
+   "id": "al-husayn-ibn-ali",
+   "ar": "الحسين بن علي بن أبي طالب",
+   "en": "al-Ḥusayn ibn ʿAlī ibn Abī Ṭālib"
+  },
+  {
+   "id": "nafi",
+   "ar": "نافع بن عبد الرحمن بن أبي نعيم",
+   "en": "Nāfiʿ ibn ʿAbd al-Raḥmān ibn Abī Nuʿaym"
+  },
+  {
+   "id": "qalun",
+   "ar": "قالون عيسى بن مينا",
+   "en": "Qālūn ʿĪsá ibn Mīnā"
+  },
+  {
+   "id": "warsh",
+   "ar": "ورش عثمان بن سعيد",
+   "en": "Warsh ʿUthmān ibn Saʿīd"
+  },
+  {
+   "id": "abu-jafar",
+   "ar": "أبو جعفر يزيد بن القعقاع",
+   "en": "Abū Jaʿfar Yazīd ibn al-Qaʿqāʿ"
+  },
+  {
+   "id": "al-araj",
+   "ar": "عبد الرحمن بن هرمز الأعرج",
+   "en": "ʿAbd al-Raḥmān ibn Hurmuz al-Aʿraj"
+  },
+  {
+   "id": "muslim-ibn-jundab",
+   "ar": "مسلم بن جندب",
+   "en": "Muslim ibn Jundab"
+  },
+  {
+   "id": "al-zuhri",
+   "ar": "محمد بن مسلم بن شهاب الزهري",
+   "en": "Muḥammad ibn Muslim ibn Shihāb al-Zuhrī"
+  },
+  {
+   "id": "salih-ibn-khawwat",
+   "ar": "صالح بن خوات",
+   "en": "Ṣāliḥ ibn Khawwāt"
+  },
+  {
+   "id": "shaybah-ibn-nisah",
+   "ar": "شيبة بن نصاح",
+   "en": "Shaybah ibn Niṣāḥ"
+  },
+  {
+   "id": "yazid-ibn-ruman",
+   "ar": "يزيد بن رومان",
+   "en": "Yazīd ibn Rūmān"
+  },
+  {
+   "id": "said-ibn-al-musayyab",
+   "ar": "سعيد بن المسيب",
+   "en": "Saʿīd ibn al-Musayyab"
+  },
+  {
+   "id": "ibn-kathir",
+   "ar": "عبد الله بن كثير الداري",
+   "en": "ʿAbd Allāh ibn Kathīr al-Dārī"
+  },
+  {
+   "id": "al-bazzi",
+   "ar": "البزي أحمد بن محمد بن أبي بزة",
+   "en": "al-Bazzī Aḥmad ibn Muḥammad ibn Abī Bazzah"
+  },
+  {
+   "id": "qunbul",
+   "ar": "قنبل محمد بن عبد الرحمن المخزومي",
+   "en": "Qunbul Muḥammad ibn ʿAbd al-Raḥmān al-Makhzūmī"
+  },
+  {
+   "id": "al-qawwas",
+   "ar": "أبو الحسن أحمد بن محمد القواس",
+   "en": "Abū al-Ḥasan Aḥmad ibn Muḥammad al-Qawwās"
+  },
+  {
+   "id": "abu-al-ikhrit",
+   "ar": "أبو الإخريط وهب بن واضح",
+   "en": "Abū al-Ikhrīṭ Wahb ibn Wāḍiḥ"
+  },
+  {
+   "id": "ikrimah-ibn-sulayman",
+   "ar": "عكرمة بن سليمان بن كثير بن عامر",
+   "en": "ʿIkrimah ibn Sulaymān ibn Kathīr ibn ʿĀmir"
+  },
+  {
+   "id": "abd-allah-ibn-ziyad",
+   "ar": "عبد الله بن زياد بن عبد الله بن يسار",
+   "en": "ʿAbd Allāh ibn Ziyād ibn ʿAbd Allāh ibn Yasār"
+  },
+  {
+   "id": "al-qust",
+   "ar": "إسماعيل بن عبد الله بن قسطنطين القسط",
+   "en": "Ismāʿīl ibn ʿAbd Allāh ibn Qusṭanṭīn al-Qusṭ"
+  },
+  {
+   "id": "maruf-ibn-mushkan",
+   "ar": "معروف بن مشكان",
+   "en": "Maʿrūf ibn Mushkān"
+  },
+  {
+   "id": "shibl-ibn-abbad",
+   "ar": "شبل بن عباد",
+   "en": "Shibl ibn ʿAbbād"
+  },
+  {
+   "id": "mujahid-ibn-jabr",
+   "ar": "مجاهد بن جبر",
+   "en": "Mujāhid ibn Jabr"
+  },
+  {
+   "id": "dirbas",
+   "ar": "درباس مولى ابن عباس",
+   "en": "Dirbās, freedman of Ibn ʿAbbās"
+  },
+  {
+   "id": "abu-amr",
+   "ar": "أبو عمرو زبان بن العلاء",
+   "en": "Abū ʿAmr Zabbān ibn al-ʿAlāʾ"
+  },
+  {
+   "id": "al-yazidi",
+   "ar": "يحيى بن المبارك اليزيدي",
+   "en": "Yaḥyá ibn al-Mubārak al-Yazīdī"
+  },
+  {
+   "id": "al-duri",
+   "ar": "أبو عمر حفص بن عمر الدوري",
+   "en": "Abū ʿUmar Ḥafṣ ibn ʿUmar al-Dūrī"
+  },
+  {
+   "id": "al-susi",
+   "ar": "أبو شعيب صالح بن زياد السوسي",
+   "en": "Abū Shuʿayb Ṣāliḥ ibn Ziyād al-Sūsī"
+  },
+  {
+   "id": "al-hasan-al-basri",
+   "ar": "الحسن البصري",
+   "en": "al-Ḥasan al-Baṣrī"
+  },
+  {
+   "id": "abu-al-aliyah",
+   "ar": "أبو العالية رفيع بن مهران الرياحي",
+   "en": "Abū al-ʿĀliyah Rufayʿ ibn Mihrān al-Riyāḥī"
+  },
+  {
+   "id": "humayd-ibn-qays",
+   "ar": "حميد بن قيس الأعرج",
+   "en": "Ḥumayd ibn Qays al-Aʿraj"
+  },
+  {
+   "id": "ibn-abi-ishaq",
+   "ar": "عبد الله بن أبي إسحاق الحضرمي",
+   "en": "ʿAbd Allāh ibn Abī Isḥāq al-Ḥaḍramī"
+  },
+  {
+   "id": "ata-ibn-abi-rabah",
+   "ar": "عطاء بن أبي رباح",
+   "en": "ʿAṭāʾ ibn Abī Rabāḥ"
+  },
+  {
+   "id": "ikrimah-ibn-khalid",
+   "ar": "عكرمة بن خالد",
+   "en": "ʿIkrimah ibn Khālid"
+  },
+  {
+   "id": "ikrimah",
+   "ar": "عكرمة مولى ابن عباس",
+   "en": "ʿIkrimah, freedman of Ibn ʿAbbās"
+  },
+  {
+   "id": "ibn-muhaysin",
+   "ar": "محمد بن عبد الرحمن بن محيصن",
+   "en": "Muḥammad ibn ʿAbd al-Raḥmān ibn Muḥayṣin"
+  },
+  {
+   "id": "nasr-ibn-asim",
+   "ar": "نصر بن عاصم",
+   "en": "Naṣr ibn ʿĀṣim"
+  },
+  {
+   "id": "yahya-ibn-yamar",
+   "ar": "يحيى بن يعمر",
+   "en": "Yaḥyá ibn Yaʿmar"
+  },
+  {
+   "id": "said-ibn-jubayr",
+   "ar": "سعيد بن جبير",
+   "en": "Saʿīd ibn Jubayr"
+  },
+  {
+   "id": "hittan",
+   "ar": "حطان بن عبد الله الرقاشي",
+   "en": "Ḥiṭṭān ibn ʿAbd Allāh al-Raqāshī"
+  },
+  {
+   "id": "abu-al-aswad",
+   "ar": "أبو الأسود الدؤلي",
+   "en": "Abū al-Aswad al-Duʾalī"
+  },
+  {
+   "id": "ibn-amir",
+   "ar": "عبد الله بن عامر اليحصبي",
+   "en": "ʿAbd Allāh ibn ʿĀmir al-Yaḥṣubī"
+  },
+  {
+   "id": "hisham",
+   "ar": "هشام بن عمار",
+   "en": "Hishām ibn ʿAmmār"
+  },
+  {
+   "id": "ibn-dhakwan",
+   "ar": "عبد الله بن أحمد بن بشر بن ذكوان",
+   "en": "ʿAbd Allāh ibn Aḥmad ibn Bishr ibn Dhakwān"
+  },
+  {
+   "id": "ayyub-ibn-tamim",
+   "ar": "أيوب بن تميم",
+   "en": "Ayyūb ibn Tamīm"
+  },
+  {
+   "id": "irak-ibn-khalid",
+   "ar": "عراك بن خالد",
+   "en": "ʿIrāk ibn Khālid"
+  },
+  {
+   "id": "suwayd-ibn-abd-al-aziz",
+   "ar": "سويد بن عبد العزيز",
+   "en": "Suwayd ibn ʿAbd al-ʿAzīz"
+  },
+  {
+   "id": "sadaqah-ibn-khalid",
+   "ar": "صدقة بن خالد",
+   "en": "Ṣadaqah ibn Khālid"
+  },
+  {
+   "id": "al-dhimari",
+   "ar": "يحيى بن الحارث الذماري",
+   "en": "Yaḥyá ibn al-Ḥārith al-Dhimārī"
+  },
+  {
+   "id": "al-mughirah",
+   "ar": "المغيرة بن أبي شهاب المخزومي",
+   "en": "al-Mughīrah ibn Abī Shihāb al-Makhzūmī"
+  },
+  {
+   "id": "hamzah",
+   "ar": "حمزة بن حبيب الزيات",
+   "en": "Ḥamzah ibn Ḥabīb al-Zayyāt"
+  },
+  {
+   "id": "khalaf",
+   "ar": "خلف بن هشام البزار",
+   "en": "Khalaf ibn Hishām al-Bazzār"
+  },
+  {
+   "id": "khallad",
+   "ar": "خلاد بن خالد",
+   "en": "Khallād ibn Khālid"
+  },
+  {
+   "id": "sulaym",
+   "ar": "سليم بن عيسى",
+   "en": "Sulaym ibn ʿĪsá"
+  },
+  {
+   "id": "al-amash",
+   "ar": "سليمان بن مهران الأعمش",
+   "en": "Sulaymān ibn Mihrān al-Aʿmash"
+  },
+  {
+   "id": "humran-ibn-ayan",
+   "ar": "حمران بن أعين",
+   "en": "Ḥumrān ibn Aʿyan"
+  },
+  {
+   "id": "abu-ishaq-al-sabii",
+   "ar": "أبو إسحاق عمرو بن عبد الله السبيعي",
+   "en": "Abū Isḥāq ʿAmr ibn ʿAbd Allāh al-Sabīʿī"
+  },
+  {
+   "id": "ibn-abi-layla",
+   "ar": "محمد بن عبد الرحمن بن أبي ليلى",
+   "en": "Muḥammad ibn ʿAbd al-Raḥmān ibn Abī Laylá"
+  },
+  {
+   "id": "talhah-ibn-musarrif",
+   "ar": "طلحة بن مصرف",
+   "en": "Ṭalḥah ibn Muṣarrif"
+  },
+  {
+   "id": "jafar-al-sadiq",
+   "ar": "جعفر الصادق بن محمد الباقر",
+   "en": "Jaʿfar al-Ṣādiq ibn Muḥammad al-Bāqir"
+  },
+  {
+   "id": "mansur-ibn-al-mutamir",
+   "ar": "منصور بن المعتمر",
+   "en": "Manṣūr ibn al-Muʿtamir"
+  },
+  {
+   "id": "mughirah-ibn-miqsam",
+   "ar": "مغيرة بن مقسم",
+   "en": "Mughīrah ibn Miqsam"
+  },
+  {
+   "id": "muhammad-al-baqir",
+   "ar": "محمد الباقر بن علي زين العابدين",
+   "en": "Muḥammad al-Bāqir ibn ʿAlī Zayn al-ʿĀbidīn"
+  },
+  {
+   "id": "zayn-al-abidin",
+   "ar": "زين العابدين علي بن الحسين",
+   "en": "Zayn al-ʿĀbidīn ʿAlī ibn al-Ḥusayn"
+  },
+  {
+   "id": "yahya-ibn-waththab",
+   "ar": "يحيى بن وثاب",
+   "en": "Yaḥyá ibn Waththāb"
+  },
+  {
+   "id": "alqamah",
+   "ar": "علقمة بن قيس",
+   "en": "ʿAlqamah ibn Qays"
+  },
+  {
+   "id": "al-aswad",
+   "ar": "الأسود بن يزيد بن قيس",
+   "en": "al-Aswad ibn Yazīd ibn Qays"
+  },
+  {
+   "id": "zayd-ibn-wahb",
+   "ar": "زيد بن وهب",
+   "en": "Zayd ibn Wahb"
+  },
+  {
+   "id": "abidah-al-salmani",
+   "ar": "عبيدة بن عمرو السلماني",
+   "en": "ʿAbīdah ibn ʿAmr al-Salmānī"
+  },
+  {
+   "id": "masruq",
+   "ar": "مسروق بن الأجدع",
+   "en": "Masrūq ibn al-Ajdaʿ"
+  },
+  {
+   "id": "ubayd-ibn-nudaylah",
+   "ar": "عبيد بن نضيلة",
+   "en": "ʿUbayd ibn Nuḍaylah"
+  },
+  {
+   "id": "asim-ibn-damrah",
+   "ar": "عاصم بن ضمرة",
+   "en": "ʿĀṣim ibn Ḍamrah"
+  },
+  {
+   "id": "al-harith",
+   "ar": "الحارث بن عبد الله الهمداني",
+   "en": "al-Ḥārith ibn ʿAbd Allāh al-Hamdānī"
+  },
+  {
+   "id": "al-minhal",
+   "ar": "المنهال بن عمرو",
+   "en": "al-Minhāl ibn ʿAmr"
+  },
+  {
+   "id": "al-kisai",
+   "ar": "علي بن حمزة الكسائي",
+   "en": "ʿAlī ibn Ḥamzah al-Kisāʾī"
+  },
+  {
+   "id": "abu-al-harith",
+   "ar": "أبو الحارث الليث بن خالد",
+   "en": "Abū al-Ḥārith al-Layth ibn Khālid"
+  },
+  {
+   "id": "isa-ibn-umar",
+   "ar": "عيسى بن عمر الهمداني",
+   "en": "ʿĪsá ibn ʿUmar al-Hamdānī"
+  },
+  {
+   "id": "ismail-ibn-jafar",
+   "ar": "إسماعيل بن جعفر بن أبي كثير المدني",
+   "en": "Ismāʿīl ibn Jaʿfar ibn Abī Kathīr al-Madanī"
+  },
+  {
+   "id": "zaidah-ibn-qudamah",
+   "ar": "زائدة بن قدامة",
+   "en": "Zāʾidah ibn Qudāmah"
+  },
+  {
+   "id": "ibn-wardan",
+   "ar": "عيسى بن وردان",
+   "en": "ʿĪsá ibn Wardān"
+  },
+  {
+   "id": "ibn-jammaz",
+   "ar": "سليمان بن مسلم بن جماز",
+   "en": "Sulaymān ibn Muslim ibn Jammāz"
+  },
+  {
+   "id": "yaqub",
+   "ar": "يعقوب بن إسحاق الحضرمي",
+   "en": "Yaʿqūb ibn Isḥāq al-Ḥaḍramī"
+  },
+  {
+   "id": "ruways",
+   "ar": "رويس محمد بن المتوكل",
+   "en": "Ruways Muḥammad ibn al-Mutawakkil"
+  },
+  {
+   "id": "rawh",
+   "ar": "روح بن عبد المؤمن",
+   "en": "Rawḥ ibn ʿAbd al-Muʾmin"
+  },
+  {
+   "id": "sallam",
+   "ar": "سلام بن سليمان المزني الطويل",
+   "en": "Sallām ibn Sulaymān al-Muzanī al-Ṭawīl"
+  },
+  {
+   "id": "shihab-ibn-shurnafah",
+   "ar": "شهاب بن شرنفة",
+   "en": "Shihāb ibn Shurnafah"
+  },
+  {
+   "id": "mahdi-ibn-maymun",
+   "ar": "مهدي بن ميمون",
+   "en": "Mahdī ibn Maymūn"
+  },
+  {
+   "id": "abu-al-ashhab",
+   "ar": "أبو الأشهب جعفر بن حيان العطاردي",
+   "en": "Abū al-Ashhab Jaʿfar ibn Ḥayyān al-ʿUṭāridī"
+  },
+  {
+   "id": "asim-al-jahdari",
+   "ar": "عاصم بن العجاج الجحدري",
+   "en": "ʿĀṣim ibn al-ʿAjjāj al-Jaḥdarī"
+  },
+  {
+   "id": "yunus-ibn-ubayd",
+   "ar": "يونس بن عبيد",
+   "en": "Yūnus ibn ʿUbayd"
+  },
+  {
+   "id": "sulayman-ibn-qattah",
+   "ar": "سليمان بن قتة",
+   "en": "Sulaymān ibn Qattah"
+  },
+  {
+   "id": "harun-ibn-musa",
+   "ar": "هارون بن موسى الأعور",
+   "en": "Hārūn ibn Mūsá al-Aʿwar"
+  },
+  {
+   "id": "al-mualla-ibn-isa",
+   "ar": "المعلا بن عيسى",
+   "en": "al-Muʿallá ibn ʿĪsá"
+  },
+  {
+   "id": "shuayb-ibn-al-habhab",
+   "ar": "شعيب بن الحبحاب",
+   "en": "Shuʿayb ibn al-Ḥabḥāb"
+  },
+  {
+   "id": "abu-raja",
+   "ar": "أبو رجاء عمران بن ملحان العطاردي",
+   "en": "Abū Rajāʾ ʿImrān ibn Milḥān al-ʿUṭāridī"
+  },
+  {
+   "id": "ishaq-al-warraq",
+   "ar": "إسحاق الوراق",
+   "en": "Isḥāq al-Warrāq"
+  },
+  {
+   "id": "idris",
+   "ar": "إدريس بن عبد الكريم الحداد",
+   "en": "Idrīs ibn ʿAbd al-Karīm al-Ḥaddād"
+  },
+  {
+   "id": "yaqub-al-asha",
+   "ar": "يعقوب بن محمد بن خليفة الأعشى",
+   "en": "Yaʿqūb ibn Muḥammad ibn Khalīfah al-Aʿshá"
+  },
+  {
+   "id": "abu-zayd",
+   "ar": "أبو زيد سعيد بن أوس الأنصاري",
+   "en": "Abū Zayd Saʿīd ibn Aws al-Anṣārī"
+  },
+  {
+   "id": "al-mufaddal",
+   "ar": "المفضل الضبي",
+   "en": "al-Mufaḍḍal al-Ḍabbī"
+  },
+  {
+   "id": "aban-al-attar",
+   "ar": "أبان العطار",
+   "en": "Abān al-ʿAṭṭār"
+  },
+  {
+   "id": "ishaq-al-musayyabi",
+   "ar": "إسحاق المسيبي",
+   "en": "Isḥāq al-Musayyabī"
+  },
+  {
+   "id": "yahya-ibn-adam",
+   "ar": "يحيى بن آدم",
+   "en": "Yaḥyá ibn Ādam"
+  },
+  {
+   "id": "isa-ibn-abd-al-rahman",
+   "ar": "عيسى بن عبد الرحمن بن أبي ليلى",
+   "en": "ʿĪsá ibn ʿAbd al-Raḥmān ibn Abī Laylá"
+  },
+  {
+   "id": "abd-al-rahman-ibn-abi-layla",
+   "ar": "عبد الرحمن بن أبي ليلى",
+   "en": "ʿAbd al-Raḥmān ibn Abī Laylá"
+  }
+ ]
+}

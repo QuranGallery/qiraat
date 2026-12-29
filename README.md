@@ -4,8 +4,9 @@ The ten readings of the Quran (القراءات العشر) and how they reached
 to the texts read today, such as Ḥafṣ, Warsh and Qālūn. It is open data, and every entry will be cited to the books of the scholars of
 qirāʾāt.
 
-> **Status: just started.** There is no data here yet. Nothing in this repository should be used for recitation, teaching or
-> printing until a qualified scholar of qirāʾāt has reviewed it and the release says so.
+> **Status: just started.** The first data is the chain from the Prophet ﷺ to the ten imams and their twenty transmitters. Every link has
+> its page, but none is `verified` yet: each still needs a second, independent book. No reading of any word is entered yet. Nothing in this
+> repository should be used for recitation, teaching or printing until a qualified scholar of qirāʾāt has reviewed it and the release says so.
 
 ## Why
 
@@ -36,7 +37,8 @@ gather as many books as possible, and to count nothing as checked just because i
 7. **The research.** Mistakes found in books, prints and digital copies, and how each is known.
 
 [GOAL.md](GOAL.md) has the full goal, the order of work and the rules every entry must meet.
-[GUIDELINES.md](GUIDELINES.md) says how the work is done, and [SOURCES.md](SOURCES.md) lists the books and editions.
+[GUIDELINES.md](GUIDELINES.md) says how the work is done, [SOURCES.md](SOURCES.md) lists the books and editions, and
+[FORMAT.md](FORMAT.md) explains the files in `data/`.
 
 ## The terms
 

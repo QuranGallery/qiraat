@@ -1,0 +1,4464 @@
+{
+ "format": 1,
+ "links": [
+  {
+   "from": "hafs-ibn-sulayman",
+   "to": "asim",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/155",
+     "quote": "وقرأ حفص وأبو بكر على إمام الكوفة وقارئها أبى بكر عاصم بن أبى النجود",
+     "says": "recited to"
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "96",
+     "quote": "قرأت على عاصم بن أبى النجود",
+     "says": "recited to",
+     "note": "The speaker is Ḥafṣ ibn Sulaymān, named in the line before."
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "shubah",
+   "to": "asim",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/155",
+     "quote": "وقرأ حفص وأبو بكر على إمام الكوفة وقارئها أبى بكر عاصم بن أبى النجود",
+     "says": "recited to"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "asim",
+   "to": "al-sulami",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/155",
+     "quote": "وقرأ عاصم على أبى عبد الرحمن عبد الله بن حبيب بن ربيعة السلمى الضرير وعلى أبى مريم زر بن حبيش ابن حباشة الأسدى وعلى أبى عمرو سعد بن الياس الشيبانى",
+     "says": "recited to"
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "70",
+     "quote": "وكان أخذ القراءة عن أبى عبد الرحمن",
+     "says": "took from"
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "101",
+     "quote": "ورجال عاصم: أبو عبد الرحمن عبد الله بن حبيب السلمي، وأبو مريم زر بن حبيش",
+     "says": "took from"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "asim",
+   "to": "zirr-ibn-hubaysh",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/155",
+     "quote": "وقرأ عاصم على أبى عبد الرحمن عبد الله بن حبيب بن ربيعة السلمى الضرير وعلى أبى مريم زر بن حبيش ابن حباشة الأسدى وعلى أبى عمرو سعد بن الياس الشيبانى",
+     "says": "recited to"
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "70",
+     "quote": "وعرض على زر بن حبيش",
+     "says": "recited to",
+     "note": "The page goes on with ʿĀṣim's own words: no one taught him to recite a single letter except Abū ʿAbd al-Raḥmān al-Sulamī, and on his way back from him he would present it to Zirr."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "101",
+     "quote": "ورجال عاصم: أبو عبد الرحمن عبد الله بن حبيب السلمي، وأبو مريم زر بن حبيش",
+     "says": "took from"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "asim",
+   "to": "al-shaybani",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/155",
+     "quote": "وقرأ عاصم على أبى عبد الرحمن عبد الله بن حبيب بن ربيعة السلمى الضرير وعلى أبى مريم زر بن حبيش ابن حباشة الأسدى وعلى أبى عمرو سعد بن الياس الشيبانى",
+     "says": "recited to"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "al-sulami",
+   "to": "ibn-masud",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/155",
+     "quote": "وقرأ هؤلاء الثلاثة على عبد الله بن مسعود",
+     "says": "recited to"
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "69",
+     "quote": "وكان أخذ القراءة عن عثمان وعن على بن أبى طالب وزيد بن ثابت وعبد الله ابن مسعود وأبى بن كعب",
+     "says": "took from"
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "101",
+     "quote": "وأخذ أبو عبد الرحمن عن عثمان بن عفان، وعلي بن أبي طالب، وأبي بن كعب، وزيد بن ثابت، وعبد الله ابن مسعود عن النبي ﷺ",
+     "says": "took from"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "zirr-ibn-hubaysh",
+   "to": "ibn-masud",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/155",
+     "quote": "وقرأ هؤلاء الثلاثة على عبد الله بن مسعود",
+     "says": "recited to"
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "70",
+     "quote": "وكان زر قد قرأ على عبد الله",
+     "says": "recited to",
+     "note": "The editor's footnote 3 on this page says that ʿAbd Allāh is Ibn Masʿūd."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "101-102",
+     "quote": "وأخذ زر عن عثمان بن عفان وابن مسعود رضي الله عنهما عن النبي ﷺ",
+     "says": "took from"
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "74",
+     "quote": "وقرأ يحيى أيضا على زر بن حبيش ، وزر قرأ على على وعثمان وعبد الله",
+     "says": "recited to"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "al-shaybani",
+   "to": "ibn-masud",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/155",
+     "quote": "وقرأ هؤلاء الثلاثة على عبد الله بن مسعود",
+     "says": "recited to"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "al-sulami",
+   "to": "uthman-ibn-affan",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/155",
+     "quote": "وقرأ السلمى وزر أيضا على عثمان بن عفان وعلى بن أبى طالب",
+     "says": "recited to"
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "69",
+     "quote": "وكان أخذ القراءة عن عثمان وعن على بن أبى طالب وزيد بن ثابت وعبد الله ابن مسعود وأبى بن كعب",
+     "says": "took from"
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "101",
+     "quote": "وأخذ أبو عبد الرحمن عن عثمان بن عفان، وعلي بن أبي طالب، وأبي بن كعب، وزيد بن ثابت، وعبد الله ابن مسعود عن النبي ﷺ",
+     "says": "took from"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "al-sulami",
+   "to": "ali-ibn-abi-talib",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/155",
+     "quote": "وقرأ السلمى وزر أيضا على عثمان بن عفان وعلى بن أبى طالب",
+     "says": "recited to"
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "70",
+     "quote": "وكان أبو عبد الرحمن قد قرأ على على",
+     "says": "recited to"
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "101",
+     "quote": "وأخذ أبو عبد الرحمن عن عثمان بن عفان، وعلي بن أبي طالب، وأبي بن كعب، وزيد بن ثابت، وعبد الله ابن مسعود عن النبي ﷺ",
+     "says": "took from"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "zirr-ibn-hubaysh",
+   "to": "uthman-ibn-affan",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/155",
+     "quote": "وقرأ السلمى وزر أيضا على عثمان بن عفان وعلى بن أبى طالب",
+     "says": "recited to"
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "101-102",
+     "quote": "وأخذ زر عن عثمان بن عفان وابن مسعود رضي الله عنهما عن النبي ﷺ",
+     "says": "took from"
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "74",
+     "quote": "وقرأ يحيى أيضا على زر بن حبيش ، وزر قرأ على على وعثمان وعبد الله",
+     "says": "recited to"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "zirr-ibn-hubaysh",
+   "to": "ali-ibn-abi-talib",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/155",
+     "quote": "وقرأ السلمى وزر أيضا على عثمان بن عفان وعلى بن أبى طالب",
+     "says": "recited to"
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "74",
+     "quote": "وقرأ يحيى أيضا على زر بن حبيش ، وزر قرأ على على وعثمان وعبد الله",
+     "says": "recited to"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "al-sulami",
+   "to": "ubayy-ibn-kab",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/155",
+     "quote": "وقرأ السلمى أيضا على أبى بن كعب وزيد ابن ثابت",
+     "says": "recited to"
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "69",
+     "quote": "وكان أخذ القراءة عن عثمان وعن على بن أبى طالب وزيد بن ثابت وعبد الله ابن مسعود وأبى بن كعب",
+     "says": "took from"
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "101",
+     "quote": "وأخذ أبو عبد الرحمن عن عثمان بن عفان، وعلي بن أبي طالب، وأبي بن كعب، وزيد بن ثابت، وعبد الله ابن مسعود عن النبي ﷺ",
+     "says": "took from"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "al-sulami",
+   "to": "zayd-ibn-thabit",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/155",
+     "quote": "وقرأ السلمى أيضا على أبى بن كعب وزيد ابن ثابت",
+     "says": "recited to"
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "69",
+     "quote": "وكان أخذ القراءة عن عثمان وعن على بن أبى طالب وزيد بن ثابت وعبد الله ابن مسعود وأبى بن كعب",
+     "says": "took from"
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "101",
+     "quote": "وأخذ أبو عبد الرحمن عن عثمان بن عفان، وعلي بن أبي طالب، وأبي بن كعب، وزيد بن ثابت، وعبد الله ابن مسعود عن النبي ﷺ",
+     "says": "took from"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "ibn-masud",
+   "to": "prophet-muhammad",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/155",
+     "quote": "وقرأ ابن مسعود وعثمان وعلى وأبى وزيد على رسول الله صلى الله عليه وسلم",
+     "says": "recited to"
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "101",
+     "quote": "وأخذ أبو عبد الرحمن عن عثمان بن عفان، وعلي بن أبي طالب، وأبي بن كعب، وزيد بن ثابت، وعبد الله ابن مسعود عن النبي ﷺ",
+     "says": "took from"
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "73",
+     "quote": "وقرأ علقمة على عبد الله ، وقرأ عبد الله على النبى صلى الله عليه وسلم",
+     "says": "recited to"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "uthman-ibn-affan",
+   "to": "prophet-muhammad",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/155",
+     "quote": "وقرأ ابن مسعود وعثمان وعلى وأبى وزيد على رسول الله صلى الله عليه وسلم",
+     "says": "recited to"
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "101",
+     "quote": "وأخذ أبو عبد الرحمن عن عثمان بن عفان، وعلي بن أبي طالب، وأبي بن كعب، وزيد بن ثابت، وعبد الله ابن مسعود عن النبي ﷺ",
+     "says": "took from"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "ali-ibn-abi-talib",
+   "to": "prophet-muhammad",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/155",
+     "quote": "وقرأ ابن مسعود وعثمان وعلى وأبى وزيد على رسول الله صلى الله عليه وسلم",
+     "says": "recited to"
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "101",
+     "quote": "وأخذ أبو عبد الرحمن عن عثمان بن عفان، وعلي بن أبي طالب، وأبي بن كعب، وزيد بن ثابت، وعبد الله ابن مسعود عن النبي ﷺ",
+     "says": "took from"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "ubayy-ibn-kab",
+   "to": "prophet-muhammad",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/155",
+     "quote": "وقرأ ابن مسعود وعثمان وعلى وأبى وزيد على رسول الله صلى الله عليه وسلم",
+     "says": "recited to"
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "101",
+     "quote": "وأخذ أبو عبد الرحمن عن عثمان بن عفان، وعلي بن أبي طالب، وأبي بن كعب، وزيد بن ثابت، وعبد الله ابن مسعود عن النبي ﷺ",
+     "says": "took from"
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "56",
+     "quote": "وكان عبد الله بن عياش قد قرأ على أبى ابن كعب رضى الله تعالى عنه ، وقرأ أبى على النبى صلى الله عليه وسلم",
+     "says": "recited to",
+     "note": "On p. 55 Ubayy says that the Prophet presented the Quran to him. Abū ʿUbayd explains there that this was so that Ubayy would learn the reading of the Prophet, not the other way round."
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "zayd-ibn-thabit",
+   "to": "prophet-muhammad",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/155",
+     "quote": "وقرأ ابن مسعود وعثمان وعلى وأبى وزيد على رسول الله صلى الله عليه وسلم",
+     "says": "recited to"
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "101",
+     "quote": "وأخذ أبو عبد الرحمن عن عثمان بن عفان، وعلي بن أبي طالب، وأبي بن كعب، وزيد بن ثابت، وعبد الله ابن مسعود عن النبي ﷺ",
+     "says": "took from"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "qalun",
+   "to": "nafi",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/111",
+     "quote": "وقرأ قالون وورش على امام المدينة ومقرئها أبى رويم ويقال أبو الحسن نافع بن عبد الرحمن ابن أبى نعيم الليثى مولاهم المدنى",
+     "says": "recited to"
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "64",
+     "quote": "وأخذ القراءة عنه سليمان بن مسلم بن جماز ، وإسماعيل بن جعفر بن أبى كثير وأخوه يعقوب بن جعفر ، وإسحق بن محمد بن عبد الله المسيبى ، وإسماعيل وأبو بكر ابنا أبى أويس، وعيسى بن مينا قالون ، ومحمد بن عمر الواقدى ، وعبد الملك بن قريب الأصمعى، وعثمان بن سعيد الملقب بورش",
+     "says": "took from",
+     "note": "\"From him\" is from Nāfiʿ, whose chapter this is. The editor added the heading \"the pupils of Nāfiʿ\" above it."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "107",
+     "quote": "وقال: قرأت على قالون، وقال: قرأت على نافع",
+     "says": "recited to"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "warsh",
+   "to": "nafi",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/111",
+     "quote": "وقرأ قالون وورش على امام المدينة ومقرئها أبى رويم ويقال أبو الحسن نافع بن عبد الرحمن ابن أبى نعيم الليثى مولاهم المدنى",
+     "says": "recited to"
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "64",
+     "quote": "وأخذ القراءة عنه سليمان بن مسلم بن جماز ، وإسماعيل بن جعفر بن أبى كثير وأخوه يعقوب بن جعفر ، وإسحق بن محمد بن عبد الله المسيبى ، وإسماعيل وأبو بكر ابنا أبى أويس، وعيسى بن مينا قالون ، ومحمد بن عمر الواقدى ، وعبد الملك بن قريب الأصمعى، وعثمان بن سعيد الملقب بورش",
+     "says": "took from",
+     "note": "\"From him\" is from Nāfiʿ, whose chapter this is. The editor added the heading \"the pupils of Nāfiʿ\" above it."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "108",
+     "quote": "وقال: قرأت على ورش، وقال: قرأت على نافع",
+     "says": "recited to"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "nafi",
+   "to": "abu-jafar",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/112",
+     "quote": "وقرأ نافع على سبعين من التابعين منهم أبو جعفر وعبد الرحمن بن هرمز الأعرج ومسلم بن جندب ومحمد بن مسلم بن شهاب الزهرى وصالح بن خوات وشيبة بن نصاح ويزيد بن رومان",
+     "says": "recited to"
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "95-96",
+     "quote": "ورجال نافع الذين سماهم خمسة: أبو جعفر يزيد بن القعقاع القارئ، وأبو داود عبد الرحمن بن هرمز الأعرج، وشيبة بن نصاح القاضي، وأبو عبد الله مسلم بن جندب الهذلي القاص، وأبو روح يزيد بن رومان",
+     "says": "took from"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "nafi",
+   "to": "al-araj",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/112",
+     "quote": "وقرأ نافع على سبعين من التابعين منهم أبو جعفر وعبد الرحمن بن هرمز الأعرج ومسلم بن جندب ومحمد بن مسلم بن شهاب الزهرى وصالح بن خوات وشيبة بن نصاح ويزيد بن رومان",
+     "says": "recited to"
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "55",
+     "quote": "أخبرنا نافع أنه قرأ على الأعرج ، وأن الأعرج ، قال : قرأت على أبى هريرة رضى الله تعالى عنه ، وقال أبو هريرة : قرأت على أبى بن كعب",
+     "says": "recited to"
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "95-96",
+     "quote": "ورجال نافع الذين سماهم خمسة: أبو جعفر يزيد بن القعقاع القارئ، وأبو داود عبد الرحمن بن هرمز الأعرج، وشيبة بن نصاح القاضي، وأبو عبد الله مسلم بن جندب الهذلي القاص، وأبو روح يزيد بن رومان",
+     "says": "took from"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "nafi",
+   "to": "muslim-ibn-jundab",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/112",
+     "quote": "وقرأ نافع على سبعين من التابعين منهم أبو جعفر وعبد الرحمن بن هرمز الأعرج ومسلم بن جندب ومحمد بن مسلم بن شهاب الزهرى وصالح بن خوات وشيبة بن نصاح ويزيد بن رومان",
+     "says": "recited to"
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "95-96",
+     "quote": "ورجال نافع الذين سماهم خمسة: أبو جعفر يزيد بن القعقاع القارئ، وأبو داود عبد الرحمن بن هرمز الأعرج، وشيبة بن نصاح القاضي، وأبو عبد الله مسلم بن جندب الهذلي القاص، وأبو روح يزيد بن رومان",
+     "says": "took from"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "nafi",
+   "to": "al-zuhri",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/112",
+     "quote": "وقرأ نافع على سبعين من التابعين منهم أبو جعفر وعبد الرحمن بن هرمز الأعرج ومسلم بن جندب ومحمد بن مسلم بن شهاب الزهرى وصالح بن خوات وشيبة بن نصاح ويزيد بن رومان",
+     "says": "recited to"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "nafi",
+   "to": "salih-ibn-khawwat",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/112",
+     "quote": "وقرأ نافع على سبعين من التابعين منهم أبو جعفر وعبد الرحمن بن هرمز الأعرج ومسلم بن جندب ومحمد بن مسلم بن شهاب الزهرى وصالح بن خوات وشيبة بن نصاح ويزيد بن رومان",
+     "says": "recited to"
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "61",
+     "quote": "أن نافعا قرأ على صالح بن خوات",
+     "says": "recited to"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "nafi",
+   "to": "shaybah-ibn-nisah",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/112",
+     "quote": "وقرأ نافع على سبعين من التابعين منهم أبو جعفر وعبد الرحمن بن هرمز الأعرج ومسلم بن جندب ومحمد بن مسلم بن شهاب الزهرى وصالح بن خوات وشيبة بن نصاح ويزيد بن رومان",
+     "says": "recited to"
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "95-96",
+     "quote": "ورجال نافع الذين سماهم خمسة: أبو جعفر يزيد بن القعقاع القارئ، وأبو داود عبد الرحمن بن هرمز الأعرج، وشيبة بن نصاح القاضي، وأبو عبد الله مسلم بن جندب الهذلي القاص، وأبو روح يزيد بن رومان",
+     "says": "took from"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "nafi",
+   "to": "yazid-ibn-ruman",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/112",
+     "quote": "وقرأ نافع على سبعين من التابعين منهم أبو جعفر وعبد الرحمن بن هرمز الأعرج ومسلم بن جندب ومحمد بن مسلم بن شهاب الزهرى وصالح بن خوات وشيبة بن نصاح ويزيد بن رومان",
+     "says": "recited to"
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "95-96",
+     "quote": "ورجال نافع الذين سماهم خمسة: أبو جعفر يزيد بن القعقاع القارئ، وأبو داود عبد الرحمن بن هرمز الأعرج، وشيبة بن نصاح القاضي، وأبو عبد الله مسلم بن جندب الهذلي القاص، وأبو روح يزيد بن رومان",
+     "says": "took from"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "al-araj",
+   "to": "ibn-abbas",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/112",
+     "quote": "وقرأ الاعرج على عبد الله بن عباس وأبى هريرة ، وعبد الله بن عياش بن أبى ربيعة المخزومى",
+     "says": "recited to"
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "54",
+     "quote": "وكان عبد الرحمن قد قرأ على أبى هريرة وابن عباس ، رضى الله تعالى عنهما",
+     "says": "recited to"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "al-araj",
+   "to": "abu-hurayrah",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/112",
+     "quote": "وقرأ الاعرج على عبد الله بن عباس وأبى هريرة ، وعبد الله بن عياش بن أبى ربيعة المخزومى",
+     "says": "recited to"
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "54",
+     "quote": "وكان عبد الرحمن قد قرأ على أبى هريرة وابن عباس ، رضى الله تعالى عنهما",
+     "says": "recited to"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "al-araj",
+   "to": "ibn-ayyash",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/112",
+     "quote": "وقرأ الاعرج على عبد الله بن عباس وأبى هريرة ، وعبد الله بن عياش بن أبى ربيعة المخزومى",
+     "says": "recited to"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "muslim-ibn-jundab",
+   "to": "ibn-ayyash",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/112",
+     "quote": "وقرأ مسلم وشيبة وابن رومان على عبد الله بن عياش بن أبى ربيعة أيضا",
+     "says": "recited to"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "shaybah-ibn-nisah",
+   "to": "ibn-ayyash",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/112",
+     "quote": "وقرأ مسلم وشيبة وابن رومان على عبد الله بن عياش بن أبى ربيعة أيضا",
+     "says": "recited to"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "yazid-ibn-ruman",
+   "to": "ibn-ayyash",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/112",
+     "quote": "وقرأ مسلم وشيبة وابن رومان على عبد الله بن عياش بن أبى ربيعة أيضا",
+     "says": "recited to"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "shaybah-ibn-nisah",
+   "to": "umar-ibn-al-khattab",
+   "type": "heard from",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/112",
+     "quote": "وسمع شيبة القراءة من عمر بن الخطاب",
+     "says": "heard from"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "salih-ibn-khawwat",
+   "to": "abu-hurayrah",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/112",
+     "quote": "وقرأ صالح على أبى هريرة",
+     "says": "recited to"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "al-zuhri",
+   "to": "said-ibn-al-musayyab",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/112",
+     "quote": "وقرأ الزهرى على سعيد بن المسيب",
+     "says": "recited to"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "said-ibn-al-musayyab",
+   "to": "ibn-abbas",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/112",
+     "quote": "وقرأ سعيد على ابن عباس وأبى هريرة",
+     "says": "recited to"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "said-ibn-al-musayyab",
+   "to": "abu-hurayrah",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/112",
+     "quote": "وقرأ سعيد على ابن عباس وأبى هريرة",
+     "says": "recited to"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "ibn-abbas",
+   "to": "ubayy-ibn-kab",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/112",
+     "quote": "وقرأ ابن عباس وأبو هريرة وابن عياش على أبى بن كعب",
+     "says": "recited to"
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "65",
+     "quote": "قرأ على مجاهد بن جبر، وقرأ مجاهد على ابن عباس رضى الله تعالى عنهما، وقرأ ابن عباس على أبى بن كعب رضى الله تعالى عنه",
+     "says": "recited to"
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "96",
+     "quote": "وأخذ هؤلاء القراءة عن أبي هريرة وابن عباس، وعبد الله ابن عياش بن أبي ربيعة عن أبي بن كعب عن النبي ﷺ",
+     "says": "took from",
+     "note": "The page says this of the five teachers of Nāfiʿ together, so it is not used as evidence for which of them took from which Companion."
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "abu-hurayrah",
+   "to": "ubayy-ibn-kab",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/112",
+     "quote": "وقرأ ابن عباس وأبو هريرة وابن عياش على أبى بن كعب",
+     "says": "recited to"
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "55",
+     "quote": "أخبرنا نافع أنه قرأ على الأعرج ، وأن الأعرج ، قال : قرأت على أبى هريرة رضى الله تعالى عنه ، وقال أبو هريرة : قرأت على أبى بن كعب",
+     "says": "recited to"
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "96",
+     "quote": "وأخذ هؤلاء القراءة عن أبي هريرة وابن عباس، وعبد الله ابن عياش بن أبي ربيعة عن أبي بن كعب عن النبي ﷺ",
+     "says": "took from",
+     "note": "The page says this of the five teachers of Nāfiʿ together, so it is not used as evidence for which of them took from which Companion."
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "ibn-ayyash",
+   "to": "ubayy-ibn-kab",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/112",
+     "quote": "وقرأ ابن عباس وأبو هريرة وابن عياش على أبى بن كعب",
+     "says": "recited to"
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "56",
+     "quote": "وكان عبد الله بن عياش قد قرأ على أبى ابن كعب رضى الله تعالى عنه ، وقرأ أبى على النبى صلى الله عليه وسلم",
+     "says": "recited to"
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "96",
+     "quote": "وأخذ هؤلاء القراءة عن أبي هريرة وابن عباس، وعبد الله ابن عياش بن أبي ربيعة عن أبي بن كعب عن النبي ﷺ",
+     "says": "took from",
+     "note": "The page says this of the five teachers of Nāfiʿ together, so it is not used as evidence for which of them took from which Companion."
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "ibn-abbas",
+   "to": "zayd-ibn-thabit",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/112",
+     "quote": "وقرأ ابن عباس أيضا على زيد بن ثابت",
+     "says": "recited to"
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "97",
+     "quote": "وأخذ عبد الله بن السائب عن أبي نفسه، وأخذ مجاهد ودرباس عن ابن عباس عن أبي بن كعب، وزيد ابن ثابت عن النبي ﷺ",
+     "says": "took from"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "umar-ibn-al-khattab",
+   "to": "prophet-muhammad",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/112",
+     "quote": "وقرأ أبى وزيد وعمر رضى الله عنهم على رسول الله صلى الله عليه وسلم",
+     "says": "recited to"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "al-bazzi",
+   "to": "al-qawwas",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/120",
+     "quote": "وقرأ البزى وقنبل على أبى الحسن أحمد بن محمد بن علقمة بن نافع بن عمر بن صبح بن عون المكى النبال المعروف بالقواس",
+     "says": "recited to"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "qunbul",
+   "to": "al-qawwas",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/120",
+     "quote": "وقرأ البزى وقنبل على أبى الحسن أحمد بن محمد بن علقمة بن نافع بن عمر بن صبح بن عون المكى النبال المعروف بالقواس",
+     "says": "recited to"
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "92",
+     "quote": "وأخبرنى أنه قرأ على أحمد بن محمد بن عون النبال القواس ، وأخبره أنه قرأ على أبى الإخريط وهب بن واضح، قال : وأخبرنى وهب أنه قرأ على إسماعيل بن عبد الله بن القسط ، وأخبره إسماعيل أنه قرأ على شبل بن عباد ومعروف بن مشكان ، وأخبراه أنهما قرآ على ابن كثير",
+     "says": "recited to"
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "109-110",
+     "quote": "قال: قرأت على قنبل، وقال: قرأت على أبي الحسن أحمد بن محمد بن عون القواس، وقال: قرأت على أبي الإخريط وهب بن واضح، وقال: قرأت على إسماعيل بن عبد الله القسط، وقال: قرأت على شبل ابن عباد ومعروف بن مشكان، وقالا: قرأنا على ابن كثير",
+     "says": "recited to"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "al-qawwas",
+   "to": "abu-al-ikhrit",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/120",
+     "quote": "وقرأ القواس على أبى الإخريط وهب بن واضح المكى",
+     "says": "recited to"
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "92",
+     "quote": "وأخبرنى أنه قرأ على أحمد بن محمد بن عون النبال القواس ، وأخبره أنه قرأ على أبى الإخريط وهب بن واضح، قال : وأخبرنى وهب أنه قرأ على إسماعيل بن عبد الله بن القسط ، وأخبره إسماعيل أنه قرأ على شبل بن عباد ومعروف بن مشكان ، وأخبراه أنهما قرآ على ابن كثير",
+     "says": "recited to"
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "109-110",
+     "quote": "قال: قرأت على قنبل، وقال: قرأت على أبي الحسن أحمد بن محمد بن عون القواس، وقال: قرأت على أبي الإخريط وهب بن واضح، وقال: قرأت على إسماعيل بن عبد الله القسط، وقال: قرأت على شبل ابن عباد ومعروف بن مشكان، وقالا: قرأنا على ابن كثير",
+     "says": "recited to"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "al-bazzi",
+   "to": "abu-al-ikhrit",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/120",
+     "quote": "زاد البزى فقرأ على أبى الإخريط المذكور وعلى أبى القاسم عكرمة بن سليمان بن كثير بن عامر المكى وعلى عبد الله بن زياد بن عبد الله بن يسار المكى",
+     "says": "recited to"
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "93",
+     "quote": "وقرأت على أبى الإخريط وهب بن واضح",
+     "says": "recited to"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "al-bazzi",
+   "to": "ikrimah-ibn-sulayman",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/120",
+     "quote": "زاد البزى فقرأ على أبى الإخريط المذكور وعلى أبى القاسم عكرمة بن سليمان بن كثير بن عامر المكى وعلى عبد الله بن زياد بن عبد الله بن يسار المكى",
+     "says": "recited to"
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "92",
+     "quote": "قال : قرأت على عكرمة بن سليمان بن كثير بن عامر",
+     "says": "recited to",
+     "note": "The speaker is Abū al-Ḥasan ibn Abī Bazzah, who is al-Bazzī, named in the line before."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "110-111",
+     "quote": "حدثنا ابن أبي بزة، قال: قرأت على عكرمة بن سليمان بن عامر، وقال: قرأت على إسماعيل بن عبد الله القسط، وقال: قرأت على ابن كثير نفسه. كذا قال البزي",
+     "says": "recited to"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "al-bazzi",
+   "to": "abd-allah-ibn-ziyad",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/120",
+     "quote": "زاد البزى فقرأ على أبى الإخريط المذكور وعلى أبى القاسم عكرمة بن سليمان بن كثير بن عامر المكى وعلى عبد الله بن زياد بن عبد الله بن يسار المكى",
+     "says": "recited to"
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "93",
+     "quote": "وقرأت على عبد الله بن زياد بن عبد الله بن يسار",
+     "says": "recited to"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "abu-al-ikhrit",
+   "to": "al-qust",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/120",
+     "quote": "وقرأ الثلاثة على أبى إسحاق إسماعيل بن عبد الله بن قسطنطين المكى المعروف بالقسط",
+     "says": "recited to"
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "92",
+     "quote": "وأخبرنى أنه قرأ على أحمد بن محمد بن عون النبال القواس ، وأخبره أنه قرأ على أبى الإخريط وهب بن واضح، قال : وأخبرنى وهب أنه قرأ على إسماعيل بن عبد الله بن القسط ، وأخبره إسماعيل أنه قرأ على شبل بن عباد ومعروف بن مشكان ، وأخبراه أنهما قرآ على ابن كثير",
+     "says": "recited to"
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "109-110",
+     "quote": "قال: قرأت على قنبل، وقال: قرأت على أبي الحسن أحمد بن محمد بن عون القواس، وقال: قرأت على أبي الإخريط وهب بن واضح، وقال: قرأت على إسماعيل بن عبد الله القسط، وقال: قرأت على شبل ابن عباد ومعروف بن مشكان، وقالا: قرأنا على ابن كثير",
+     "says": "recited to"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "ikrimah-ibn-sulayman",
+   "to": "al-qust",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/120",
+     "quote": "وقرأ الثلاثة على أبى إسحاق إسماعيل بن عبد الله بن قسطنطين المكى المعروف بالقسط",
+     "says": "recited to"
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "93",
+     "quote": "وأخبرنى أنه قرأ على شبل بن عباد وعلى إسماعيل بن عبد الله ابن قسطنطين مولى بنى ميسرة ، وأخبراه أنهما قرآ على ابن كثير",
+     "says": "recited to",
+     "note": "The page is speaking of ʿIkrimah ibn Sulaymān, named at the end of p. 92."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "110-111",
+     "quote": "حدثنا ابن أبي بزة، قال: قرأت على عكرمة بن سليمان بن عامر، وقال: قرأت على إسماعيل بن عبد الله القسط، وقال: قرأت على ابن كثير نفسه. كذا قال البزي",
+     "says": "recited to"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "abd-allah-ibn-ziyad",
+   "to": "al-qust",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/120",
+     "quote": "وقرأ الثلاثة على أبى إسحاق إسماعيل بن عبد الله بن قسطنطين المكى المعروف بالقسط",
+     "says": "recited to"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "al-qust",
+   "to": "maruf-ibn-mushkan",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/120",
+     "quote": "وقرأ القسط على أبى الوليد معروف بن مشكان وعلى شبل بن عباد المكيين",
+     "says": "recited to"
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "92",
+     "quote": "وأخبرنى أنه قرأ على أحمد بن محمد بن عون النبال القواس ، وأخبره أنه قرأ على أبى الإخريط وهب بن واضح، قال : وأخبرنى وهب أنه قرأ على إسماعيل بن عبد الله بن القسط ، وأخبره إسماعيل أنه قرأ على شبل بن عباد ومعروف بن مشكان ، وأخبراه أنهما قرآ على ابن كثير",
+     "says": "recited to"
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "109-110",
+     "quote": "قال: قرأت على قنبل، وقال: قرأت على أبي الحسن أحمد بن محمد بن عون القواس، وقال: قرأت على أبي الإخريط وهب بن واضح، وقال: قرأت على إسماعيل بن عبد الله القسط، وقال: قرأت على شبل ابن عباد ومعروف بن مشكان، وقالا: قرأنا على ابن كثير",
+     "says": "recited to"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "al-qust",
+   "to": "shibl-ibn-abbad",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/120",
+     "quote": "وقرأ القسط على أبى الوليد معروف بن مشكان وعلى شبل بن عباد المكيين",
+     "says": "recited to"
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "92",
+     "quote": "وأخبرنى أنه قرأ على أحمد بن محمد بن عون النبال القواس ، وأخبره أنه قرأ على أبى الإخريط وهب بن واضح، قال : وأخبرنى وهب أنه قرأ على إسماعيل بن عبد الله بن القسط ، وأخبره إسماعيل أنه قرأ على شبل بن عباد ومعروف بن مشكان ، وأخبراه أنهما قرآ على ابن كثير",
+     "says": "recited to"
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "109-110",
+     "quote": "قال: قرأت على قنبل، وقال: قرأت على أبي الحسن أحمد بن محمد بن عون القواس، وقال: قرأت على أبي الإخريط وهب بن واضح، وقال: قرأت على إسماعيل بن عبد الله القسط، وقال: قرأت على شبل ابن عباد ومعروف بن مشكان، وقالا: قرأنا على ابن كثير",
+     "says": "recited to"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "al-qust",
+   "to": "ibn-kathir",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/120",
+     "quote": "وقرأ القسط أيضا ومعروف وشبل على شيخ مكة وإمامها فى القراءة أبى معبد عبد الله بن كثير",
+     "says": "recited to"
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "93",
+     "quote": "وأخبرنى أنه قرأ على شبل بن عباد وعلى إسماعيل بن عبد الله ابن قسطنطين مولى بنى ميسرة ، وأخبراه أنهما قرآ على ابن كثير",
+     "says": "recited to"
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "110-111",
+     "quote": "حدثنا ابن أبي بزة، قال: قرأت على عكرمة بن سليمان بن عامر، وقال: قرأت على إسماعيل بن عبد الله القسط، وقال: قرأت على ابن كثير نفسه. كذا قال البزي",
+     "says": "recited to",
+     "note": "The page adds: \"so said al-Bazzī\". In the chain of Qunbul on pp. 109-110 al-Qusṭ reaches Ibn Kathīr through Shibl and Maʿrūf."
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "maruf-ibn-mushkan",
+   "to": "ibn-kathir",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/120",
+     "quote": "وقرأ القسط أيضا ومعروف وشبل على شيخ مكة وإمامها فى القراءة أبى معبد عبد الله بن كثير",
+     "says": "recited to"
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "92",
+     "quote": "وأخبرنى أنه قرأ على أحمد بن محمد بن عون النبال القواس ، وأخبره أنه قرأ على أبى الإخريط وهب بن واضح، قال : وأخبرنى وهب أنه قرأ على إسماعيل بن عبد الله بن القسط ، وأخبره إسماعيل أنه قرأ على شبل بن عباد ومعروف بن مشكان ، وأخبراه أنهما قرآ على ابن كثير",
+     "says": "recited to"
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "109-110",
+     "quote": "قال: قرأت على قنبل، وقال: قرأت على أبي الحسن أحمد بن محمد بن عون القواس، وقال: قرأت على أبي الإخريط وهب بن واضح، وقال: قرأت على إسماعيل بن عبد الله القسط، وقال: قرأت على شبل ابن عباد ومعروف بن مشكان، وقالا: قرأنا على ابن كثير",
+     "says": "recited to"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "shibl-ibn-abbad",
+   "to": "ibn-kathir",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/120",
+     "quote": "وقرأ القسط أيضا ومعروف وشبل على شيخ مكة وإمامها فى القراءة أبى معبد عبد الله بن كثير",
+     "says": "recited to"
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "92",
+     "quote": "وأخبرنى أنه قرأ على أحمد بن محمد بن عون النبال القواس ، وأخبره أنه قرأ على أبى الإخريط وهب بن واضح، قال : وأخبرنى وهب أنه قرأ على إسماعيل بن عبد الله بن القسط ، وأخبره إسماعيل أنه قرأ على شبل بن عباد ومعروف بن مشكان ، وأخبراه أنهما قرآ على ابن كثير",
+     "says": "recited to"
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "109-110",
+     "quote": "قال: قرأت على قنبل، وقال: قرأت على أبي الحسن أحمد بن محمد بن عون القواس، وقال: قرأت على أبي الإخريط وهب بن واضح، وقال: قرأت على إسماعيل بن عبد الله القسط، وقال: قرأت على شبل ابن عباد ومعروف بن مشكان، وقالا: قرأنا على ابن كثير",
+     "says": "recited to"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "ibn-kathir",
+   "to": "ibn-al-saib",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/120",
+     "quote": "وقرأ ابن كثير على أبى السائب عبد الله بن السائب بن أبى السائب المخزومى وعلى أبى الحجاج مجاهد بن جبر المكى وعلى درباس مولى ابن عباس",
+     "says": "recited to"
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "97",
+     "quote": "ورجال ابن كثير ثلاثة: عبد الله بن السائب المخزومي صاحب النبي ﷺ، ومجاهد بن جبر أبو الحجاج مولى قيس بن السائب، ودرباس مولى ابن عباس",
+     "says": "took from"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "ibn-kathir",
+   "to": "mujahid-ibn-jabr",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/120",
+     "quote": "وقرأ ابن كثير على أبى السائب عبد الله بن السائب بن أبى السائب المخزومى وعلى أبى الحجاج مجاهد بن جبر المكى وعلى درباس مولى ابن عباس",
+     "says": "recited to"
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "65",
+     "quote": "قرأ على مجاهد بن جبر، وقرأ مجاهد على ابن عباس رضى الله تعالى عنهما، وقرأ ابن عباس على أبى بن كعب رضى الله تعالى عنه",
+     "says": "recited to"
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "97",
+     "quote": "ورجال ابن كثير ثلاثة: عبد الله بن السائب المخزومي صاحب النبي ﷺ، ومجاهد بن جبر أبو الحجاج مولى قيس بن السائب، ودرباس مولى ابن عباس",
+     "says": "took from"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "ibn-kathir",
+   "to": "dirbas",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/120",
+     "quote": "وقرأ ابن كثير على أبى السائب عبد الله بن السائب بن أبى السائب المخزومى وعلى أبى الحجاج مجاهد بن جبر المكى وعلى درباس مولى ابن عباس",
+     "says": "recited to"
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "65",
+     "quote": "وكان قرأ على درباس مولى ابن عباس رضى الله تعالى عنهما ، وقرأ درباس على ابن عباس . وقد قرأ ابن كثير أيضا على درباس",
+     "says": "recited to"
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "97",
+     "quote": "ورجال ابن كثير ثلاثة: عبد الله بن السائب المخزومي صاحب النبي ﷺ، ومجاهد بن جبر أبو الحجاج مولى قيس بن السائب، ودرباس مولى ابن عباس",
+     "says": "took from"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "ibn-al-saib",
+   "to": "ubayy-ibn-kab",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/120",
+     "quote": "وقرأ عبد الله بن السائب على أبى بن كعب وعمر بن الخطاب رضى الله عنهما",
+     "says": "recited to"
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "97",
+     "quote": "وأخذ عبد الله بن السائب عن أبي نفسه، وأخذ مجاهد ودرباس عن ابن عباس عن أبي بن كعب، وزيد ابن ثابت عن النبي ﷺ",
+     "says": "took from"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "ibn-al-saib",
+   "to": "umar-ibn-al-khattab",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/120",
+     "quote": "وقرأ عبد الله بن السائب على أبى بن كعب وعمر بن الخطاب رضى الله عنهما",
+     "says": "recited to"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "mujahid-ibn-jabr",
+   "to": "ibn-abbas",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/120",
+     "quote": "وقرأ مجاهد على عبد الله بن عباس وعبد الله بن السائب",
+     "says": "recited to"
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "65",
+     "quote": "قرأ على مجاهد بن جبر، وقرأ مجاهد على ابن عباس رضى الله تعالى عنهما، وقرأ ابن عباس على أبى بن كعب رضى الله تعالى عنه",
+     "says": "recited to"
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "97",
+     "quote": "وأخذ عبد الله بن السائب عن أبي نفسه، وأخذ مجاهد ودرباس عن ابن عباس عن أبي بن كعب، وزيد ابن ثابت عن النبي ﷺ",
+     "says": "took from"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "mujahid-ibn-jabr",
+   "to": "ibn-al-saib",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/120",
+     "quote": "وقرأ مجاهد على عبد الله بن عباس وعبد الله بن السائب",
+     "says": "recited to"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "dirbas",
+   "to": "ibn-abbas",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/120",
+     "quote": "وقرأ درباس على مولاه ابن عباس",
+     "says": "recited to"
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "65",
+     "quote": "وكان قرأ على درباس مولى ابن عباس رضى الله تعالى عنهما ، وقرأ درباس على ابن عباس . وقد قرأ ابن كثير أيضا على درباس",
+     "says": "recited to"
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "97",
+     "quote": "وأخذ عبد الله بن السائب عن أبي نفسه، وأخذ مجاهد ودرباس عن ابن عباس عن أبي بن كعب، وزيد ابن ثابت عن النبي ﷺ",
+     "says": "took from"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "al-susi",
+   "to": "al-yazidi",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/133",
+     "quote": "وقرأ السوسى والدورى على أبى محمد يحيى بن المبارك بن المغيرة اليزيدى",
+     "says": "recited to"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "al-duri",
+   "to": "al-yazidi",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/133",
+     "quote": "وقرأ السوسى والدورى على أبى محمد يحيى بن المبارك بن المغيرة اليزيدى",
+     "says": "recited to"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "al-yazidi",
+   "to": "abu-amr",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/133",
+     "quote": "وقرأ اليزيدى على إمام البصرة ومقرئها أبى عمرو زبان بن العلاء",
+     "says": "recited to"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "abu-amr",
+   "to": "abu-jafar",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/133",
+     "quote": "وقرأ أبو عمرو على أبى جعفر يزيد بن القعقاع ويزيد بن رومان وشيبة بن نصاح وعبد الله بن كثير ومجاهد بن جبر والحسن البصرى وأبى العالية رفيع بن مهران الرياحى وحميد بن قيس الأعرج المكى وعبد الله بن أبى اسحاق الحضرمى وعطاء بن أبى رباح وعكرمة ابن خالد وعكرمة مولى ابن عباس ومحمد بن عبد الرحمن بن محيصن وعاصم بن أبى النجود ونصر بن عاصم ويحيى بن يعمر",
+     "says": "recited to"
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "99",
+     "quote": "ومن أهل المدينة: يزيد بن القعقاع، ويزيد بن رومان، وشيبة بن نصاح. ومن أهل البصرة: الحسن بن أبي الحسن، ويحيى بن يعمر، وغيرهما",
+     "says": "took from"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "abu-amr",
+   "to": "yazid-ibn-ruman",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/133",
+     "quote": "وقرأ أبو عمرو على أبى جعفر يزيد بن القعقاع ويزيد بن رومان وشيبة بن نصاح وعبد الله بن كثير ومجاهد بن جبر والحسن البصرى وأبى العالية رفيع بن مهران الرياحى وحميد بن قيس الأعرج المكى وعبد الله بن أبى اسحاق الحضرمى وعطاء بن أبى رباح وعكرمة ابن خالد وعكرمة مولى ابن عباس ومحمد بن عبد الرحمن بن محيصن وعاصم بن أبى النجود ونصر بن عاصم ويحيى بن يعمر",
+     "says": "recited to"
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "99",
+     "quote": "ومن أهل المدينة: يزيد بن القعقاع، ويزيد بن رومان، وشيبة بن نصاح. ومن أهل البصرة: الحسن بن أبي الحسن، ويحيى بن يعمر، وغيرهما",
+     "says": "took from"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "abu-amr",
+   "to": "shaybah-ibn-nisah",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/133",
+     "quote": "وقرأ أبو عمرو على أبى جعفر يزيد بن القعقاع ويزيد بن رومان وشيبة بن نصاح وعبد الله بن كثير ومجاهد بن جبر والحسن البصرى وأبى العالية رفيع بن مهران الرياحى وحميد بن قيس الأعرج المكى وعبد الله بن أبى اسحاق الحضرمى وعطاء بن أبى رباح وعكرمة ابن خالد وعكرمة مولى ابن عباس ومحمد بن عبد الرحمن بن محيصن وعاصم بن أبى النجود ونصر بن عاصم ويحيى بن يعمر",
+     "says": "recited to"
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "99",
+     "quote": "ومن أهل المدينة: يزيد بن القعقاع، ويزيد بن رومان، وشيبة بن نصاح. ومن أهل البصرة: الحسن بن أبي الحسن، ويحيى بن يعمر، وغيرهما",
+     "says": "took from"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "abu-amr",
+   "to": "ibn-kathir",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/133",
+     "quote": "وقرأ أبو عمرو على أبى جعفر يزيد بن القعقاع ويزيد بن رومان وشيبة بن نصاح وعبد الله بن كثير ومجاهد بن جبر والحسن البصرى وأبى العالية رفيع بن مهران الرياحى وحميد بن قيس الأعرج المكى وعبد الله بن أبى اسحاق الحضرمى وعطاء بن أبى رباح وعكرمة ابن خالد وعكرمة مولى ابن عباس ومحمد بن عبد الرحمن بن محيصن وعاصم بن أبى النجود ونصر بن عاصم ويحيى بن يعمر",
+     "says": "recited to"
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "97-98",
+     "quote": "فمن أهل مكة: مجاهد، وسعيد بن جبير، وعكرمة بن خالد، وعطاء ابن أبي رباح، وعبد الله بن كثير، ومحمد بن عبد الرحمن ابن محيصن، وحميد بن قيس الأعرج",
+     "says": "took from"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "abu-amr",
+   "to": "mujahid-ibn-jabr",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/133",
+     "quote": "وقرأ أبو عمرو على أبى جعفر يزيد بن القعقاع ويزيد بن رومان وشيبة بن نصاح وعبد الله بن كثير ومجاهد بن جبر والحسن البصرى وأبى العالية رفيع بن مهران الرياحى وحميد بن قيس الأعرج المكى وعبد الله بن أبى اسحاق الحضرمى وعطاء بن أبى رباح وعكرمة ابن خالد وعكرمة مولى ابن عباس ومحمد بن عبد الرحمن بن محيصن وعاصم بن أبى النجود ونصر بن عاصم ويحيى بن يعمر",
+     "says": "recited to"
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "84",
+     "quote": "سألت أبا عمرو على من قرأت ؟ فقال : على مجاهد وسعيد بن جبير وغيرهما",
+     "says": "recited to"
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "97-98",
+     "quote": "فمن أهل مكة: مجاهد، وسعيد بن جبير، وعكرمة بن خالد، وعطاء ابن أبي رباح، وعبد الله بن كثير، ومحمد بن عبد الرحمن ابن محيصن، وحميد بن قيس الأعرج",
+     "says": "took from"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "abu-amr",
+   "to": "al-hasan-al-basri",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/133",
+     "quote": "وقرأ أبو عمرو على أبى جعفر يزيد بن القعقاع ويزيد بن رومان وشيبة بن نصاح وعبد الله بن كثير ومجاهد بن جبر والحسن البصرى وأبى العالية رفيع بن مهران الرياحى وحميد بن قيس الأعرج المكى وعبد الله بن أبى اسحاق الحضرمى وعطاء بن أبى رباح وعكرمة ابن خالد وعكرمة مولى ابن عباس ومحمد بن عبد الرحمن بن محيصن وعاصم بن أبى النجود ونصر بن عاصم ويحيى بن يعمر",
+     "says": "recited to"
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "99",
+     "quote": "ومن أهل المدينة: يزيد بن القعقاع، ويزيد بن رومان، وشيبة بن نصاح. ومن أهل البصرة: الحسن بن أبي الحسن، ويحيى بن يعمر، وغيرهما",
+     "says": "took from"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "abu-amr",
+   "to": "abu-al-aliyah",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/133",
+     "quote": "وقرأ أبو عمرو على أبى جعفر يزيد بن القعقاع ويزيد بن رومان وشيبة بن نصاح وعبد الله بن كثير ومجاهد بن جبر والحسن البصرى وأبى العالية رفيع بن مهران الرياحى وحميد بن قيس الأعرج المكى وعبد الله بن أبى اسحاق الحضرمى وعطاء بن أبى رباح وعكرمة ابن خالد وعكرمة مولى ابن عباس ومحمد بن عبد الرحمن بن محيصن وعاصم بن أبى النجود ونصر بن عاصم ويحيى بن يعمر",
+     "says": "recited to"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "abu-amr",
+   "to": "humayd-ibn-qays",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/133",
+     "quote": "وقرأ أبو عمرو على أبى جعفر يزيد بن القعقاع ويزيد بن رومان وشيبة بن نصاح وعبد الله بن كثير ومجاهد بن جبر والحسن البصرى وأبى العالية رفيع بن مهران الرياحى وحميد بن قيس الأعرج المكى وعبد الله بن أبى اسحاق الحضرمى وعطاء بن أبى رباح وعكرمة ابن خالد وعكرمة مولى ابن عباس ومحمد بن عبد الرحمن بن محيصن وعاصم بن أبى النجود ونصر بن عاصم ويحيى بن يعمر",
+     "says": "recited to"
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "97-98",
+     "quote": "فمن أهل مكة: مجاهد، وسعيد بن جبير، وعكرمة بن خالد، وعطاء ابن أبي رباح، وعبد الله بن كثير، ومحمد بن عبد الرحمن ابن محيصن، وحميد بن قيس الأعرج",
+     "says": "took from"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "abu-amr",
+   "to": "ibn-abi-ishaq",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/133",
+     "quote": "وقرأ أبو عمرو على أبى جعفر يزيد بن القعقاع ويزيد بن رومان وشيبة بن نصاح وعبد الله بن كثير ومجاهد بن جبر والحسن البصرى وأبى العالية رفيع بن مهران الرياحى وحميد بن قيس الأعرج المكى وعبد الله بن أبى اسحاق الحضرمى وعطاء بن أبى رباح وعكرمة ابن خالد وعكرمة مولى ابن عباس ومحمد بن عبد الرحمن بن محيصن وعاصم بن أبى النجود ونصر بن عاصم ويحيى بن يعمر",
+     "says": "recited to"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "abu-amr",
+   "to": "ata-ibn-abi-rabah",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/133",
+     "quote": "وقرأ أبو عمرو على أبى جعفر يزيد بن القعقاع ويزيد بن رومان وشيبة بن نصاح وعبد الله بن كثير ومجاهد بن جبر والحسن البصرى وأبى العالية رفيع بن مهران الرياحى وحميد بن قيس الأعرج المكى وعبد الله بن أبى اسحاق الحضرمى وعطاء بن أبى رباح وعكرمة ابن خالد وعكرمة مولى ابن عباس ومحمد بن عبد الرحمن بن محيصن وعاصم بن أبى النجود ونصر بن عاصم ويحيى بن يعمر",
+     "says": "recited to"
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "97-98",
+     "quote": "فمن أهل مكة: مجاهد، وسعيد بن جبير، وعكرمة بن خالد، وعطاء ابن أبي رباح، وعبد الله بن كثير، ومحمد بن عبد الرحمن ابن محيصن، وحميد بن قيس الأعرج",
+     "says": "took from"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "abu-amr",
+   "to": "ikrimah-ibn-khalid",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/133",
+     "quote": "وقرأ أبو عمرو على أبى جعفر يزيد بن القعقاع ويزيد بن رومان وشيبة بن نصاح وعبد الله بن كثير ومجاهد بن جبر والحسن البصرى وأبى العالية رفيع بن مهران الرياحى وحميد بن قيس الأعرج المكى وعبد الله بن أبى اسحاق الحضرمى وعطاء بن أبى رباح وعكرمة ابن خالد وعكرمة مولى ابن عباس ومحمد بن عبد الرحمن بن محيصن وعاصم بن أبى النجود ونصر بن عاصم ويحيى بن يعمر",
+     "says": "recited to"
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "97-98",
+     "quote": "فمن أهل مكة: مجاهد، وسعيد بن جبير، وعكرمة بن خالد، وعطاء ابن أبي رباح، وعبد الله بن كثير، ومحمد بن عبد الرحمن ابن محيصن، وحميد بن قيس الأعرج",
+     "says": "took from"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "abu-amr",
+   "to": "ikrimah",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/133",
+     "quote": "وقرأ أبو عمرو على أبى جعفر يزيد بن القعقاع ويزيد بن رومان وشيبة بن نصاح وعبد الله بن كثير ومجاهد بن جبر والحسن البصرى وأبى العالية رفيع بن مهران الرياحى وحميد بن قيس الأعرج المكى وعبد الله بن أبى اسحاق الحضرمى وعطاء بن أبى رباح وعكرمة ابن خالد وعكرمة مولى ابن عباس ومحمد بن عبد الرحمن بن محيصن وعاصم بن أبى النجود ونصر بن عاصم ويحيى بن يعمر",
+     "says": "recited to"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "abu-amr",
+   "to": "ibn-muhaysin",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/133",
+     "quote": "وقرأ أبو عمرو على أبى جعفر يزيد بن القعقاع ويزيد بن رومان وشيبة بن نصاح وعبد الله بن كثير ومجاهد بن جبر والحسن البصرى وأبى العالية رفيع بن مهران الرياحى وحميد بن قيس الأعرج المكى وعبد الله بن أبى اسحاق الحضرمى وعطاء بن أبى رباح وعكرمة ابن خالد وعكرمة مولى ابن عباس ومحمد بن عبد الرحمن بن محيصن وعاصم بن أبى النجود ونصر بن عاصم ويحيى بن يعمر",
+     "says": "recited to"
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "97-98",
+     "quote": "فمن أهل مكة: مجاهد، وسعيد بن جبير، وعكرمة بن خالد، وعطاء ابن أبي رباح، وعبد الله بن كثير، ومحمد بن عبد الرحمن ابن محيصن، وحميد بن قيس الأعرج",
+     "says": "took from"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "abu-amr",
+   "to": "asim",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/133",
+     "quote": "وقرأ أبو عمرو على أبى جعفر يزيد بن القعقاع ويزيد بن رومان وشيبة بن نصاح وعبد الله بن كثير ومجاهد بن جبر والحسن البصرى وأبى العالية رفيع بن مهران الرياحى وحميد بن قيس الأعرج المكى وعبد الله بن أبى اسحاق الحضرمى وعطاء بن أبى رباح وعكرمة ابن خالد وعكرمة مولى ابن عباس ومحمد بن عبد الرحمن بن محيصن وعاصم بن أبى النجود ونصر بن عاصم ويحيى بن يعمر",
+     "says": "recited to"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "abu-amr",
+   "to": "nasr-ibn-asim",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/133",
+     "quote": "وقرأ أبو عمرو على أبى جعفر يزيد بن القعقاع ويزيد بن رومان وشيبة بن نصاح وعبد الله بن كثير ومجاهد بن جبر والحسن البصرى وأبى العالية رفيع بن مهران الرياحى وحميد بن قيس الأعرج المكى وعبد الله بن أبى اسحاق الحضرمى وعطاء بن أبى رباح وعكرمة ابن خالد وعكرمة مولى ابن عباس ومحمد بن عبد الرحمن بن محيصن وعاصم بن أبى النجود ونصر بن عاصم ويحيى بن يعمر",
+     "says": "recited to"
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "84",
+     "quote": "لكنى لا آخذ قراءتى عن نصر بن عاصم ولا أصحابه ، ولكن عن أهل الحجاز",
+     "says": "took from",
+     "denies": true,
+     "note": "Abū ʿAmr's own words, as Hārūn reports them. On the same page Abū Isḥāq reports the opposite from him."
+    }
+   ],
+   "status": "disputed"
+  },
+  {
+   "from": "abu-amr",
+   "to": "yahya-ibn-yamar",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/133",
+     "quote": "وقرأ أبو عمرو على أبى جعفر يزيد بن القعقاع ويزيد بن رومان وشيبة بن نصاح وعبد الله بن كثير ومجاهد بن جبر والحسن البصرى وأبى العالية رفيع بن مهران الرياحى وحميد بن قيس الأعرج المكى وعبد الله بن أبى اسحاق الحضرمى وعطاء بن أبى رباح وعكرمة ابن خالد وعكرمة مولى ابن عباس ومحمد بن عبد الرحمن بن محيصن وعاصم بن أبى النجود ونصر بن عاصم ويحيى بن يعمر",
+     "says": "recited to"
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "99",
+     "quote": "ومن أهل المدينة: يزيد بن القعقاع، ويزيد بن رومان، وشيبة بن نصاح. ومن أهل البصرة: الحسن بن أبي الحسن، ويحيى بن يعمر، وغيرهما",
+     "says": "took from"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "al-hasan-al-basri",
+   "to": "hittan",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/133",
+     "quote": "وقرأ الحسن على حطان بن عبد الله الرقاشى وأبى العالية الرياحى",
+     "says": "recited to"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "al-hasan-al-basri",
+   "to": "abu-al-aliyah",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/133",
+     "quote": "وقرأ الحسن على حطان بن عبد الله الرقاشى وأبى العالية الرياحى",
+     "says": "recited to"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "hittan",
+   "to": "abu-musa-al-ashari",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/133",
+     "quote": "وقرأ حطان على أبى موسى الأشعرى",
+     "says": "recited to"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "abu-al-aliyah",
+   "to": "umar-ibn-al-khattab",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/133",
+     "quote": "وقرأ أبو العالية على عمر بن الخطاب وأبى بن كعب وزيد بن ثابت وابن عباس",
+     "says": "recited to"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "abu-al-aliyah",
+   "to": "ubayy-ibn-kab",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/133",
+     "quote": "وقرأ أبو العالية على عمر بن الخطاب وأبى بن كعب وزيد بن ثابت وابن عباس",
+     "says": "recited to"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "abu-al-aliyah",
+   "to": "zayd-ibn-thabit",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/133",
+     "quote": "وقرأ أبو العالية على عمر بن الخطاب وأبى بن كعب وزيد بن ثابت وابن عباس",
+     "says": "recited to"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "abu-al-aliyah",
+   "to": "ibn-abbas",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/133",
+     "quote": "وقرأ أبو العالية على عمر بن الخطاب وأبى بن كعب وزيد بن ثابت وابن عباس",
+     "says": "recited to"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "humayd-ibn-qays",
+   "to": "mujahid-ibn-jabr",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/133",
+     "quote": "وقرأ حميد على مجاهد",
+     "says": "recited to"
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "93",
+     "quote": "وأن حميدا قرأ على مجاهد",
+     "says": "recited to"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "ibn-abi-ishaq",
+   "to": "yahya-ibn-yamar",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/133",
+     "quote": "وقرأ عبد الله بن أبى اسحاق على يحيى بن يعمر ونصر بن عاصم",
+     "says": "recited to"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "ibn-abi-ishaq",
+   "to": "nasr-ibn-asim",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/133",
+     "quote": "وقرأ عبد الله بن أبى اسحاق على يحيى بن يعمر ونصر بن عاصم",
+     "says": "recited to"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "ata-ibn-abi-rabah",
+   "to": "abu-hurayrah",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/133",
+     "quote": "وقرأ عطاء على أبى هريرة",
+     "says": "recited to"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "ikrimah",
+   "to": "ibn-abbas",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/133",
+     "quote": "وقرأ عكرمة مولى ابن عباس على ابن عباس",
+     "says": "recited to"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "ibn-muhaysin",
+   "to": "mujahid-ibn-jabr",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/133",
+     "quote": "وقرأ ابن محيصن على مجاهد ودرباس",
+     "says": "recited to"
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "65",
+     "quote": "وأخذ عن مجاهد أيضا",
+     "says": "took from",
+     "note": "The page is speaking of Ibn Muḥayṣin."
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "ibn-muhaysin",
+   "to": "dirbas",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/133",
+     "quote": "وقرأ ابن محيصن على مجاهد ودرباس",
+     "says": "recited to"
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "65",
+     "quote": "وكان قرأ على درباس مولى ابن عباس رضى الله تعالى عنهما ، وقرأ درباس على ابن عباس . وقد قرأ ابن كثير أيضا على درباس",
+     "says": "recited to"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "nasr-ibn-asim",
+   "to": "abu-al-aswad",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/133",
+     "quote": "وقرأ نصر بن عاصم ويحيى بن يعمر على أبى الأسود",
+     "says": "recited to"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "yahya-ibn-yamar",
+   "to": "abu-al-aswad",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/133",
+     "quote": "وقرأ نصر بن عاصم ويحيى بن يعمر على أبى الأسود",
+     "says": "recited to"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "abu-al-aswad",
+   "to": "uthman-ibn-affan",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/133",
+     "quote": "وقرأ أبو الأسود على عثمان وعلى رضى الله عنهما",
+     "says": "recited to"
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "74",
+     "quote": "وقرأ حمران على أبى الأسود الدؤلى ، وقرأ أبو الأسود على على وعثمان",
+     "says": "recited to"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "abu-al-aswad",
+   "to": "ali-ibn-abi-talib",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/133",
+     "quote": "وقرأ أبو الأسود على عثمان وعلى رضى الله عنهما",
+     "says": "recited to"
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "74",
+     "quote": "وقرأ حمران على أبى الأسود الدؤلى ، وقرأ أبو الأسود على على وعثمان",
+     "says": "recited to"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "abu-musa-al-ashari",
+   "to": "prophet-muhammad",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/133-134",
+     "quote": "وقرأ أبو موسى الأشعرى وعمر بن الخطاب وأبى بن كعب وزيد بن ثابت وعثمان وعلى رضى الله عنهم على رسول الله صلى الله عليه وسلم",
+     "says": "recited to"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "hisham",
+   "to": "ayyub-ibn-tamim",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/143",
+     "quote": "وقرأ هشام وابن ذكوان على أبى سليمان أيوب بن تميم التميمى الدمشقى",
+     "says": "recited to"
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "87",
+     "quote": "قال هشام : وحدثنا سويد بن عبد العزيز وأيوب بن تميم القارئ عن يحيى ابن الحارث الذمارى أنه حدثهما",
+     "says": "heard from"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "ibn-dhakwan",
+   "to": "ayyub-ibn-tamim",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/143",
+     "quote": "وقرأ هشام وابن ذكوان على أبى سليمان أيوب بن تميم التميمى الدمشقى",
+     "says": "recited to"
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "87",
+     "quote": "حدثنا عبد الله بن أحمد ابن ذكوان ، قال : حدثنا أيوب بن تميم عن يحيى بن الحارث الذمارى",
+     "says": "heard from"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "hisham",
+   "to": "irak-ibn-khalid",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/144",
+     "quote": "وقرأ هشام أيضا على أبى الضحاك عراك بن خالد بن يزيد بن صالح المزى الدمشقى وعلى أبى محمد سويد بن عبد العزيز بن نمير الواسطى وعلى أبى العباس صدقة بن خالد الدمشقى",
+     "says": "recited to"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "hisham",
+   "to": "suwayd-ibn-abd-al-aziz",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/144",
+     "quote": "وقرأ هشام أيضا على أبى الضحاك عراك بن خالد بن يزيد بن صالح المزى الدمشقى وعلى أبى محمد سويد بن عبد العزيز بن نمير الواسطى وعلى أبى العباس صدقة بن خالد الدمشقى",
+     "says": "recited to"
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "87",
+     "quote": "قال هشام : وحدثنا سويد بن عبد العزيز وأيوب بن تميم القارئ عن يحيى ابن الحارث الذمارى أنه حدثهما",
+     "says": "heard from"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "hisham",
+   "to": "sadaqah-ibn-khalid",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/144",
+     "quote": "وقرأ هشام أيضا على أبى الضحاك عراك بن خالد بن يزيد بن صالح المزى الدمشقى وعلى أبى محمد سويد بن عبد العزيز بن نمير الواسطى وعلى أبى العباس صدقة بن خالد الدمشقى",
+     "says": "recited to"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "ayyub-ibn-tamim",
+   "to": "al-dhimari",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/144",
+     "quote": "وقرأ أيوب وعراك وسويد وصدقة على أبى عمر ويحيى ابن الحارث الذمارى",
+     "says": "recited to"
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "87",
+     "quote": "قال هشام : وحدثنا سويد بن عبد العزيز وأيوب بن تميم القارئ عن يحيى ابن الحارث الذمارى أنه حدثهما",
+     "says": "heard from"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "irak-ibn-khalid",
+   "to": "al-dhimari",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/144",
+     "quote": "وقرأ أيوب وعراك وسويد وصدقة على أبى عمر ويحيى ابن الحارث الذمارى",
+     "says": "recited to"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "suwayd-ibn-abd-al-aziz",
+   "to": "al-dhimari",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/144",
+     "quote": "وقرأ أيوب وعراك وسويد وصدقة على أبى عمر ويحيى ابن الحارث الذمارى",
+     "says": "recited to"
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "87",
+     "quote": "قال هشام : وحدثنا سويد بن عبد العزيز وأيوب بن تميم القارئ عن يحيى ابن الحارث الذمارى أنه حدثهما",
+     "says": "heard from"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "sadaqah-ibn-khalid",
+   "to": "al-dhimari",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/144",
+     "quote": "وقرأ أيوب وعراك وسويد وصدقة على أبى عمر ويحيى ابن الحارث الذمارى",
+     "says": "recited to"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "al-dhimari",
+   "to": "ibn-amir",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/144",
+     "quote": "وقرأ الذمارى على امام أهل الشام أبى عمران عبد الله ابن عامر",
+     "says": "recited to"
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "86",
+     "quote": "قال : قرأت على عبد الله ابن عامر اليحصبى ، وقرأ عبد الله على المغيرة بن أبى شهاب المخزومى ، وقرأ المغيرة على عثمان بن عفان رضى الله تعالى عنه",
+     "says": "recited to"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "ibn-amir",
+   "to": "al-mughirah",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/144",
+     "quote": "وقرأ ابن عامر على أبى هاشم المغيرة بن أبى شهاب عبد الله بن عمرو ابن المغيرة المخزومى بلا خلاف عند المحققين",
+     "says": "recited to"
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "86",
+     "quote": "قال : قرأت على عبد الله ابن عامر اليحصبى ، وقرأ عبد الله على المغيرة بن أبى شهاب المخزومى ، وقرأ المغيرة على عثمان بن عفان رضى الله تعالى عنه",
+     "says": "recited to"
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "99-100",
+     "quote": "ورجال ابن عامر: أبو الدرداء، عويمر بن عامر صاحب النبي ﷺ، والمغيرة بن أبي شهاب المخزومي",
+     "says": "took from"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "ibn-amir",
+   "to": "abu-al-darda",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/144",
+     "quote": "وعلى أبى الدرداء عويمر بن زيد ابن قيس فيما قطع به الحافظ أبو عمرو الدانى وصح عندنا عنه",
+     "says": "recited to"
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "99-100",
+     "quote": "ورجال ابن عامر: أبو الدرداء، عويمر بن عامر صاحب النبي ﷺ، والمغيرة بن أبي شهاب المخزومي",
+     "says": "took from"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "al-mughirah",
+   "to": "uthman-ibn-affan",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/144",
+     "quote": "وقرأ المغيرة على عثمان بن عفان رضى الله عنه",
+     "says": "recited to"
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "86",
+     "quote": "قال : قرأت على عبد الله ابن عامر اليحصبى ، وقرأ عبد الله على المغيرة بن أبى شهاب المخزومى ، وقرأ المغيرة على عثمان بن عفان رضى الله تعالى عنه",
+     "says": "recited to"
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "100",
+     "quote": "وأخذ أبو الدرداء عن النبي ﷺ، وأخذ المغيرة عن عثمان بن عفان ﵁ عن النبي ﷺ",
+     "says": "took from"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "abu-al-darda",
+   "to": "prophet-muhammad",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/144",
+     "quote": "وقرأ عثمان وأبو الدرداء على رسول الله صلى الله عليه وسلم",
+     "says": "recited to"
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "100",
+     "quote": "وأخذ أبو الدرداء عن النبي ﷺ، وأخذ المغيرة عن عثمان بن عفان ﵁ عن النبي ﷺ",
+     "says": "took from"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "ibn-amir",
+   "to": "uthman-ibn-affan",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "sabah-dayf-1972",
+     "page": "86",
+     "quote": "الوليد بن مسلم حدثنا عن يحيى بن الحارث عن عبد الله بن عامر أنه قرأ على عثمان",
+     "says": "recited to",
+     "reported": true,
+     "note": "Hishām cites this report only to say that the other, through al-Mughīrah, is sounder."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "100-101",
+     "quote": "وقد روينا عن الوليد بن مسلم عن يحيى ابن الحارث الذماري أن ابن عامر قرأ على عثمان نفسه، وليس بصحيح",
+     "says": "recited to",
+     "denies": true
+    }
+   ],
+   "status": "disputed"
+  },
+  {
+   "from": "khallad",
+   "to": "sulaym",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/165",
+     "quote": "وقرأ خلاد وخلف على أبى عيسى سليم بن عيسى بن سليم بن عامر بن غالب الحنفى مولاهم الكوفى",
+     "says": "recited to"
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "98",
+     "quote": "عن خلاد عن سليم ، عن حمزة",
+     "says": "took from"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "khalaf",
+   "to": "sulaym",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/165",
+     "quote": "وقرأ خلاد وخلف على أبى عيسى سليم بن عيسى بن سليم بن عامر بن غالب الحنفى مولاهم الكوفى",
+     "says": "recited to"
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "97",
+     "quote": "حدثنى خلف بن هشام ، عن سليم ، عن حمزة",
+     "says": "took from"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "sulaym",
+   "to": "hamzah",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/165",
+     "quote": "وقرأ سليم على إمام الكوفة أبى عمارة حمزة بن حبيب بن عمارة بن إسماعيل الكوفى الزيات",
+     "says": "recited to"
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "73",
+     "quote": "وقرأ سليم على حمزة الزيات",
+     "says": "recited to"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "hamzah",
+   "to": "al-amash",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/165",
+     "quote": "وقرأ حمزة على أبى محمد سليمان بن مهران الأعمش عرضا وقيل الحروف فقط",
+     "says": "recited to"
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "72",
+     "quote": "وكان حمزة قد قرأ على الأعمش بها",
+     "says": "recited to"
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "73",
+     "quote": "قلت لحمزة : قرأت على الأعمش ؟ قال : لا ، ولكنى سألته عن هذه الحروف حرفا حرفا",
+     "says": "recited to",
+     "denies": true,
+     "note": "Ḥamzah's own answer, as Ḥajjāj reports it."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "102-103",
+     "quote": "ورجال حمزة جماعة منهم: أبو محمد سليمان بن مهران الأعمش ومحمد بن عبد الرحمن بن أبي ليلى القاضي، وحمران ابن أعين، وأبو إسحاق السبيعي ومنصور ابن المعتمر، ومغيرة ابن مقسم، وجعفر بن محمد الصادق، وغيرهم",
+     "says": "took from"
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "73",
+     "quote": "قلت لابن داود : قرأ حمزة على الأعمش ؟ قال : من أين قرأ على الأعمش ؟ إنما سأله",
+     "says": "recited to",
+     "denies": true,
+     "note": "The answer of Ibn Dāwūd, as Muḥammad ibn Yaḥyá al-Azdī reports it."
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "72",
+     "quote": "ويقال إنه لم يقرأ عليه، ولكنه سمع قراءته",
+     "says": "recited to",
+     "denies": true,
+     "reported": true,
+     "note": "The page first says that Ḥamzah recited to him, then adds that, as is said, he did not, but only heard his reading."
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "74",
+     "quote": "وقرأ حمزة أيضا على سليمان بن مهران الأعمش ، وقرأ سليمان على يحيى بن وثاب",
+     "says": "recited to"
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "74",
+     "quote": "قرأ حمزة على الأعمش وابن أبى ليلى",
+     "says": "recited to",
+     "note": "The words of Sulaym ibn ʿĪsá, as Khalaf passes them on."
+    }
+   ],
+   "status": "disputed"
+  },
+  {
+   "from": "hamzah",
+   "to": "humran-ibn-ayan",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/165",
+     "quote": "وقرأ حمزة أيضا على أبى حمزة حمران بن أعين وعلى أبى إسحاق عمرو بن عبد الله السبيعى وعلى محمد بن عبد الرحمن بن أبى ليلى وعلى أبى محمد طلحة بن مصرف اليامى وعلى أبى عبد الله جعفر الصادق",
+     "says": "recited to"
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "73",
+     "quote": "فقال على ابن أبى ليلى وحمران بن أعين ، قلت فحمران على من قرأ ؟ قال : على عبيد بن نضيلة الخزاعى ، وقرأ عبيد على علقمة ، وقرأ علقمة على عبد الله",
+     "says": "recited to"
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "102-103",
+     "quote": "ورجال حمزة جماعة منهم: أبو محمد سليمان بن مهران الأعمش ومحمد بن عبد الرحمن بن أبي ليلى القاضي، وحمران ابن أعين، وأبو إسحاق السبيعي ومنصور ابن المعتمر، ومغيرة ابن مقسم، وجعفر بن محمد الصادق، وغيرهم",
+     "says": "took from"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "hamzah",
+   "to": "abu-ishaq-al-sabii",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/165",
+     "quote": "وقرأ حمزة أيضا على أبى حمزة حمران بن أعين وعلى أبى إسحاق عمرو بن عبد الله السبيعى وعلى محمد بن عبد الرحمن بن أبى ليلى وعلى أبى محمد طلحة بن مصرف اليامى وعلى أبى عبد الله جعفر الصادق",
+     "says": "recited to"
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "102-103",
+     "quote": "ورجال حمزة جماعة منهم: أبو محمد سليمان بن مهران الأعمش ومحمد بن عبد الرحمن بن أبي ليلى القاضي، وحمران ابن أعين، وأبو إسحاق السبيعي ومنصور ابن المعتمر، ومغيرة ابن مقسم، وجعفر بن محمد الصادق، وغيرهم",
+     "says": "took from"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "hamzah",
+   "to": "ibn-abi-layla",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/165",
+     "quote": "وقرأ حمزة أيضا على أبى حمزة حمران بن أعين وعلى أبى إسحاق عمرو بن عبد الله السبيعى وعلى محمد بن عبد الرحمن بن أبى ليلى وعلى أبى محمد طلحة بن مصرف اليامى وعلى أبى عبد الله جعفر الصادق",
+     "says": "recited to"
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "72",
+     "quote": "وقرأ على ابن أبى ليلى ، وقرأ ابن أبى ليلى على المنهال بن عمرو ، وقرأ المنهال على سعيد بن جبير ، وقرأ سعيد على ابن عباس رضى الله تعالى عنهما وقرأ ابن عباس على أبى بن كعب رضى الله تعالى عنه ، وقرأ أبى بن كعب على النبى صلى الله عليه وسلم",
+     "says": "recited to"
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "102-103",
+     "quote": "ورجال حمزة جماعة منهم: أبو محمد سليمان بن مهران الأعمش ومحمد بن عبد الرحمن بن أبي ليلى القاضي، وحمران ابن أعين، وأبو إسحاق السبيعي ومنصور ابن المعتمر، ومغيرة ابن مقسم، وجعفر بن محمد الصادق، وغيرهم",
+     "says": "took from"
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "74",
+     "quote": "قرأ حمزة على الأعمش وابن أبى ليلى",
+     "says": "recited to",
+     "note": "The words of Sulaym ibn ʿĪsá, as Khalaf passes them on."
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "hamzah",
+   "to": "talhah-ibn-musarrif",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/165",
+     "quote": "وقرأ حمزة أيضا على أبى حمزة حمران بن أعين وعلى أبى إسحاق عمرو بن عبد الله السبيعى وعلى محمد بن عبد الرحمن بن أبى ليلى وعلى أبى محمد طلحة بن مصرف اليامى وعلى أبى عبد الله جعفر الصادق",
+     "says": "recited to"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "hamzah",
+   "to": "jafar-al-sadiq",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/165",
+     "quote": "وقرأ حمزة أيضا على أبى حمزة حمران بن أعين وعلى أبى إسحاق عمرو بن عبد الله السبيعى وعلى محمد بن عبد الرحمن بن أبى ليلى وعلى أبى محمد طلحة بن مصرف اليامى وعلى أبى عبد الله جعفر الصادق",
+     "says": "recited to"
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "102-103",
+     "quote": "ورجال حمزة جماعة منهم: أبو محمد سليمان بن مهران الأعمش ومحمد بن عبد الرحمن بن أبي ليلى القاضي، وحمران ابن أعين، وأبو إسحاق السبيعي ومنصور ابن المعتمر، ومغيرة ابن مقسم، وجعفر بن محمد الصادق، وغيرهم",
+     "says": "took from"
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "74",
+     "quote": "وقرأ حمزة أيضا على جعفر بن محمد بن على بن الحسين بن على بن أبى طالب",
+     "says": "recited to"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "al-amash",
+   "to": "yahya-ibn-waththab",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/165",
+     "quote": "وقرأ الأعمش وطلحة على أبى محمد يحيى بن وثاب الأسدى",
+     "says": "recited to"
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "103",
+     "quote": "وأخذ الأعمش عن يحيى بن وثاب",
+     "says": "took from"
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "74",
+     "quote": "وقرأ حمزة أيضا على سليمان بن مهران الأعمش ، وقرأ سليمان على يحيى بن وثاب",
+     "says": "recited to"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "talhah-ibn-musarrif",
+   "to": "yahya-ibn-waththab",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/165",
+     "quote": "وقرأ الأعمش وطلحة على أبى محمد يحيى بن وثاب الأسدى",
+     "says": "recited to"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "yahya-ibn-waththab",
+   "to": "alqamah",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/165",
+     "quote": "وقرأ يحيى على أبى شبل علقمة بن قيس وعلى ابن أخيه الأسود بن يزيد بن قيس وعلى زر بن حبيش وعلى زيد بن وهب وعلى عبيدة ابن عمرو السلمانى ، وعلى مسروق بن الأجدع",
+     "says": "recited to"
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "103-104",
+     "quote": "وأخذ يحيى عن جماعة من أصحاب ابن مسعود: علقمة، والأسود، وعبيد بن نضلة الخزاعي، وزر بن حبيش، وأبي عبد الرحمن السلمي، وغيرهم عن ابن مسعود عن النبي ﷺ",
+     "says": "took from"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "yahya-ibn-waththab",
+   "to": "al-aswad",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/165",
+     "quote": "وقرأ يحيى على أبى شبل علقمة بن قيس وعلى ابن أخيه الأسود بن يزيد بن قيس وعلى زر بن حبيش وعلى زيد بن وهب وعلى عبيدة ابن عمرو السلمانى ، وعلى مسروق بن الأجدع",
+     "says": "recited to"
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "103-104",
+     "quote": "وأخذ يحيى عن جماعة من أصحاب ابن مسعود: علقمة، والأسود، وعبيد بن نضلة الخزاعي، وزر بن حبيش، وأبي عبد الرحمن السلمي، وغيرهم عن ابن مسعود عن النبي ﷺ",
+     "says": "took from"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "yahya-ibn-waththab",
+   "to": "zirr-ibn-hubaysh",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/165",
+     "quote": "وقرأ يحيى على أبى شبل علقمة بن قيس وعلى ابن أخيه الأسود بن يزيد بن قيس وعلى زر بن حبيش وعلى زيد بن وهب وعلى عبيدة ابن عمرو السلمانى ، وعلى مسروق بن الأجدع",
+     "says": "recited to"
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "103-104",
+     "quote": "وأخذ يحيى عن جماعة من أصحاب ابن مسعود: علقمة، والأسود، وعبيد بن نضلة الخزاعي، وزر بن حبيش، وأبي عبد الرحمن السلمي، وغيرهم عن ابن مسعود عن النبي ﷺ",
+     "says": "took from"
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "74",
+     "quote": "وقرأ يحيى أيضا على زر بن حبيش ، وزر قرأ على على وعثمان وعبد الله",
+     "says": "recited to"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "yahya-ibn-waththab",
+   "to": "zayd-ibn-wahb",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/165",
+     "quote": "وقرأ يحيى على أبى شبل علقمة بن قيس وعلى ابن أخيه الأسود بن يزيد بن قيس وعلى زر بن حبيش وعلى زيد بن وهب وعلى عبيدة ابن عمرو السلمانى ، وعلى مسروق بن الأجدع",
+     "says": "recited to"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "yahya-ibn-waththab",
+   "to": "abidah-al-salmani",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/165",
+     "quote": "وقرأ يحيى على أبى شبل علقمة بن قيس وعلى ابن أخيه الأسود بن يزيد بن قيس وعلى زر بن حبيش وعلى زيد بن وهب وعلى عبيدة ابن عمرو السلمانى ، وعلى مسروق بن الأجدع",
+     "says": "recited to"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "yahya-ibn-waththab",
+   "to": "masruq",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/165",
+     "quote": "وقرأ يحيى على أبى شبل علقمة بن قيس وعلى ابن أخيه الأسود بن يزيد بن قيس وعلى زر بن حبيش وعلى زيد بن وهب وعلى عبيدة ابن عمرو السلمانى ، وعلى مسروق بن الأجدع",
+     "says": "recited to"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "humran-ibn-ayan",
+   "to": "abu-al-aswad",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/165",
+     "quote": "وقرأ حمران على أبى الأسود الديلمى وتقدم سنده، وعلى عبيد بن نضيلة",
+     "says": "recited to"
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "74",
+     "quote": "وقرأ حمران على أبى الأسود الدؤلى ، وقرأ أبو الأسود على على وعثمان",
+     "says": "recited to"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "humran-ibn-ayan",
+   "to": "ubayd-ibn-nudaylah",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/165",
+     "quote": "وقرأ حمران على أبى الأسود الديلمى وتقدم سنده، وعلى عبيد بن نضيلة",
+     "says": "recited to"
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "73",
+     "quote": "فقال على ابن أبى ليلى وحمران بن أعين ، قلت فحمران على من قرأ ؟ قال : على عبيد بن نضيلة الخزاعى ، وقرأ عبيد على علقمة ، وقرأ علقمة على عبد الله",
+     "says": "recited to"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "ubayd-ibn-nudaylah",
+   "to": "alqamah",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/165",
+     "quote": "وقرأ عبيد على علقمة",
+     "says": "recited to"
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "73",
+     "quote": "فقال على ابن أبى ليلى وحمران بن أعين ، قلت فحمران على من قرأ ؟ قال : على عبيد بن نضيلة الخزاعى ، وقرأ عبيد على علقمة ، وقرأ علقمة على عبد الله",
+     "says": "recited to"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "humran-ibn-ayan",
+   "to": "muhammad-al-baqir",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/165",
+     "quote": "وقرأ حمران أيضا على محمد الباقر",
+     "says": "recited to"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "abu-ishaq-al-sabii",
+   "to": "al-sulami",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/165",
+     "quote": "وقرأ أبو إسحاق على أبى عبد الرحمن السلمى وعلى زر بن حبيش وتقدم سندهما وعلى عاصم بن ضمرة وعلى الحارث بن عبد الله الهمذانى",
+     "says": "recited to"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "abu-ishaq-al-sabii",
+   "to": "zirr-ibn-hubaysh",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/165",
+     "quote": "وقرأ أبو إسحاق على أبى عبد الرحمن السلمى وعلى زر بن حبيش وتقدم سندهما وعلى عاصم بن ضمرة وعلى الحارث بن عبد الله الهمذانى",
+     "says": "recited to"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "abu-ishaq-al-sabii",
+   "to": "asim-ibn-damrah",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/165",
+     "quote": "وقرأ أبو إسحاق على أبى عبد الرحمن السلمى وعلى زر بن حبيش وتقدم سندهما وعلى عاصم بن ضمرة وعلى الحارث بن عبد الله الهمذانى",
+     "says": "recited to"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "abu-ishaq-al-sabii",
+   "to": "al-harith",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/165",
+     "quote": "وقرأ أبو إسحاق على أبى عبد الرحمن السلمى وعلى زر بن حبيش وتقدم سندهما وعلى عاصم بن ضمرة وعلى الحارث بن عبد الله الهمذانى",
+     "says": "recited to"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "asim-ibn-damrah",
+   "to": "ali-ibn-abi-talib",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/165",
+     "quote": "وقرأ عاصم والحارث على على",
+     "says": "recited to"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "al-harith",
+   "to": "ali-ibn-abi-talib",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/165",
+     "quote": "وقرأ عاصم والحارث على على",
+     "says": "recited to"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "ibn-abi-layla",
+   "to": "al-minhal",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/165",
+     "quote": "وقرأ ابن أبى ليلى على المنهال بن عمرو وغيره",
+     "says": "recited to"
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "72",
+     "quote": "وقرأ على ابن أبى ليلى ، وقرأ ابن أبى ليلى على المنهال بن عمرو ، وقرأ المنهال على سعيد بن جبير ، وقرأ سعيد على ابن عباس رضى الله تعالى عنهما وقرأ ابن عباس على أبى بن كعب رضى الله تعالى عنه ، وقرأ أبى بن كعب على النبى صلى الله عليه وسلم",
+     "says": "recited to"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "al-minhal",
+   "to": "said-ibn-jubayr",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/165",
+     "quote": "وقرأ المنهال على سعيد بن جبير",
+     "says": "recited to"
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "72",
+     "quote": "وقرأ على ابن أبى ليلى ، وقرأ ابن أبى ليلى على المنهال بن عمرو ، وقرأ المنهال على سعيد بن جبير ، وقرأ سعيد على ابن عباس رضى الله تعالى عنهما وقرأ ابن عباس على أبى بن كعب رضى الله تعالى عنه ، وقرأ أبى بن كعب على النبى صلى الله عليه وسلم",
+     "says": "recited to"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "alqamah",
+   "to": "ibn-masud",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/165",
+     "quote": "وقرأ علقمة والأسود وابن وهب ومسروق وعاصم بن ضمرة والحارث أيضا على عبد الله بن مسعود",
+     "says": "recited to"
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "73",
+     "quote": "فقال على ابن أبى ليلى وحمران بن أعين ، قلت فحمران على من قرأ ؟ قال : على عبيد بن نضيلة الخزاعى ، وقرأ عبيد على علقمة ، وقرأ علقمة على عبد الله",
+     "says": "recited to"
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "103-104",
+     "quote": "وأخذ يحيى عن جماعة من أصحاب ابن مسعود: علقمة، والأسود، وعبيد بن نضلة الخزاعي، وزر بن حبيش، وأبي عبد الرحمن السلمي، وغيرهم عن ابن مسعود عن النبي ﷺ",
+     "says": "took from"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "al-aswad",
+   "to": "ibn-masud",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/165",
+     "quote": "وقرأ علقمة والأسود وابن وهب ومسروق وعاصم بن ضمرة والحارث أيضا على عبد الله بن مسعود",
+     "says": "recited to"
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "103-104",
+     "quote": "وأخذ يحيى عن جماعة من أصحاب ابن مسعود: علقمة، والأسود، وعبيد بن نضلة الخزاعي، وزر بن حبيش، وأبي عبد الرحمن السلمي، وغيرهم عن ابن مسعود عن النبي ﷺ",
+     "says": "took from"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "zayd-ibn-wahb",
+   "to": "ibn-masud",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/165",
+     "quote": "وقرأ علقمة والأسود وابن وهب ومسروق وعاصم بن ضمرة والحارث أيضا على عبد الله بن مسعود",
+     "says": "recited to"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "masruq",
+   "to": "ibn-masud",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/165",
+     "quote": "وقرأ علقمة والأسود وابن وهب ومسروق وعاصم بن ضمرة والحارث أيضا على عبد الله بن مسعود",
+     "says": "recited to"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "asim-ibn-damrah",
+   "to": "ibn-masud",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/165",
+     "quote": "وقرأ علقمة والأسود وابن وهب ومسروق وعاصم بن ضمرة والحارث أيضا على عبد الله بن مسعود",
+     "says": "recited to"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "al-harith",
+   "to": "ibn-masud",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/165",
+     "quote": "وقرأ علقمة والأسود وابن وهب ومسروق وعاصم بن ضمرة والحارث أيضا على عبد الله بن مسعود",
+     "says": "recited to"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "jafar-al-sadiq",
+   "to": "muhammad-al-baqir",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/165",
+     "quote": "وقرأ جعفر الصادق على أبيه محمد الباقر",
+     "says": "recited to"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "muhammad-al-baqir",
+   "to": "zayn-al-abidin",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/165",
+     "quote": "وقرأ الباقر على أبيه زين العابدين",
+     "says": "recited to"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "zayn-al-abidin",
+   "to": "al-husayn-ibn-ali",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/165",
+     "quote": "وقرأ زين العابدين على أبيه سيد شباب أهل الجنة الحسين",
+     "says": "recited to"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "al-husayn-ibn-ali",
+   "to": "ali-ibn-abi-talib",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/165",
+     "quote": "وقرأ الحسين على أبيه على بن أبى طالب",
+     "says": "recited to"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "said-ibn-jubayr",
+   "to": "ibn-abbas",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "sabah-dayf-1972",
+     "page": "72",
+     "quote": "وقرأ على ابن أبى ليلى ، وقرأ ابن أبى ليلى على المنهال بن عمرو ، وقرأ المنهال على سعيد بن جبير ، وقرأ سعيد على ابن عباس رضى الله تعالى عنهما وقرأ ابن عباس على أبى بن كعب رضى الله تعالى عنه ، وقرأ أبى بن كعب على النبى صلى الله عليه وسلم",
+     "says": "recited to"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "abu-al-harith",
+   "to": "al-kisai",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/172",
+     "quote": "وقرأ أبو الحارث والدورى على أبى الحسن على بن حمزة بن عبد الله بن بهمن ابن فيروز الكسائى الكوفى",
+     "says": "recited to"
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "98",
+     "quote": "عن أبى الحارث الليث بن خالد ، عن الكسائى",
+     "says": "took from"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "al-duri",
+   "to": "al-kisai",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/172",
+     "quote": "وقرأ أبو الحارث والدورى على أبى الحسن على بن حمزة بن عبد الله بن بهمن ابن فيروز الكسائى الكوفى",
+     "says": "recited to"
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "98",
+     "quote": "وقرأ أبو عمر على الكسائى",
+     "says": "recited to"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "al-kisai",
+   "to": "hamzah",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/172",
+     "quote": "وقرأ الكسائى على حمزة وعليه اعتماده",
+     "says": "recited to"
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "78",
+     "quote": "وكان على بن حمزة الكسائى قد قرأ على حمزة",
+     "says": "recited to"
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "104-105",
+     "quote": "ورجال الكسائي: حمزة بن حبيب الزيات، وعيسى بن عمر الهمداني، ومحمد بن أبي ليلى، وغيرهم من مشيخة الكوفيين",
+     "says": "took from"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "al-kisai",
+   "to": "ibn-abi-layla",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/172",
+     "quote": "وقرأ أيضا على محمد ابن عبد الرحمن بن أبى ليلى",
+     "says": "recited to"
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "104-105",
+     "quote": "ورجال الكسائي: حمزة بن حبيب الزيات، وعيسى بن عمر الهمداني، ومحمد بن أبي ليلى، وغيرهم من مشيخة الكوفيين",
+     "says": "took from"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "al-kisai",
+   "to": "isa-ibn-umar",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/172",
+     "quote": "وقرأ أيضا على عيسى بن عمر الهمذانى",
+     "says": "recited to"
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "104-105",
+     "quote": "ورجال الكسائي: حمزة بن حبيب الزيات، وعيسى بن عمر الهمداني، ومحمد بن أبي ليلى، وغيرهم من مشيخة الكوفيين",
+     "says": "took from"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "al-kisai",
+   "to": "shubah",
+   "type": "took from",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/172",
+     "quote": "وروى أيضا الحروف عن أبى بكر بن عياش وعن إسماعيل بن جعفر وعن زائدة بن قدامة",
+     "says": "took from"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "al-kisai",
+   "to": "ismail-ibn-jafar",
+   "type": "took from",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/172",
+     "quote": "وروى أيضا الحروف عن أبى بكر بن عياش وعن إسماعيل بن جعفر وعن زائدة بن قدامة",
+     "says": "took from"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "al-kisai",
+   "to": "zaidah-ibn-qudamah",
+   "type": "took from",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/172",
+     "quote": "وروى أيضا الحروف عن أبى بكر بن عياش وعن إسماعيل بن جعفر وعن زائدة بن قدامة",
+     "says": "took from"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "isa-ibn-umar",
+   "to": "asim",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/172",
+     "quote": "وقرأ عيسى بن عمر على عاصم وطلحة بن مصرف والأعمش",
+     "says": "recited to"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "isa-ibn-umar",
+   "to": "talhah-ibn-musarrif",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/172",
+     "quote": "وقرأ عيسى بن عمر على عاصم وطلحة بن مصرف والأعمش",
+     "says": "recited to"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "isa-ibn-umar",
+   "to": "al-amash",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/172",
+     "quote": "وقرأ عيسى بن عمر على عاصم وطلحة بن مصرف والأعمش",
+     "says": "recited to"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "ismail-ibn-jafar",
+   "to": "shaybah-ibn-nisah",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/172",
+     "quote": "وقرأ إسماعيل بن جعفر على شيبة ابن نصاح ونافع",
+     "says": "recited to"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "ismail-ibn-jafar",
+   "to": "nafi",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/172",
+     "quote": "وقرأ إسماعيل بن جعفر على شيبة ابن نصاح ونافع",
+     "says": "recited to"
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "64",
+     "quote": "وأخذ القراءة عنه سليمان بن مسلم بن جماز ، وإسماعيل بن جعفر بن أبى كثير وأخوه يعقوب بن جعفر ، وإسحق بن محمد بن عبد الله المسيبى ، وإسماعيل وأبو بكر ابنا أبى أويس، وعيسى بن مينا قالون ، ومحمد بن عمر الواقدى ، وعبد الملك بن قريب الأصمعى، وعثمان بن سعيد الملقب بورش",
+     "says": "took from",
+     "note": "\"From him\" is from Nāfiʿ, whose chapter this is. The editor added the heading \"the pupils of Nāfiʿ\" above it."
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "ismail-ibn-jafar",
+   "to": "ibn-jammaz",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/172",
+     "quote": "وقرأ أيضا إسماعيل على سليمان بن محمد بن مسلم ابن جماز وعيسى بن وردان",
+     "says": "recited to"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "ismail-ibn-jafar",
+   "to": "ibn-wardan",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/172",
+     "quote": "وقرأ أيضا إسماعيل على سليمان بن محمد بن مسلم ابن جماز وعيسى بن وردان",
+     "says": "recited to"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "zaidah-ibn-qudamah",
+   "to": "al-amash",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/172",
+     "quote": "وقرأ زائدة بن قدامة على الأعمش",
+     "says": "recited to"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "al-duri",
+   "to": "ismail-ibn-jafar",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/178",
+     "quote": "وقرأ الدورى والهاشمى على أبى اسحاق اسماعيل بن جعفر ابن أبى كثير المدنى",
+     "says": "recited to"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "ibn-jammaz",
+   "to": "abu-jafar",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/178",
+     "quote": "وقرأ ابن جماز وابن وردان على إمام قراء المدينة أبى جعفر يزيد بن القعقاع المخزومى المدنى",
+     "says": "recited to"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "ibn-wardan",
+   "to": "abu-jafar",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/178",
+     "quote": "وقرأ ابن جماز وابن وردان على إمام قراء المدينة أبى جعفر يزيد بن القعقاع المخزومى المدنى",
+     "says": "recited to"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "ismail-ibn-jafar",
+   "to": "abu-jafar",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/178",
+     "quote": "وقيل إن اسماعيل بن جعفر قرأ على أبى جعفر نفسه، أثبت ذلك بعض حفاظنا",
+     "says": "recited to",
+     "reported": true
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "abu-jafar",
+   "to": "ibn-ayyash",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/178",
+     "quote": "وقرأ أبو جعفر على مولاه عبد الله بن عياش بن أبى ربيعة المخزومى وعلى الحبر البحر عبد الله بن عباس الهاشمى وعلى أبى هريرة عبد الرحمن بن صخر الدوسى",
+     "says": "recited to"
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "56",
+     "quote": "أخذ القراءة عن ابن عباس وعن أبى هريرة رضى الله تعالى عنهما ، وعن مولاه عبد الله ابن عياش بن أبى ربيعة المخزومى",
+     "says": "took from"
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "56-57",
+     "quote": "قرأ أبو جعفر على عبد الله بن عياش",
+     "says": "recited to",
+     "note": "The words of Aḥmad ibn Ṣāliḥ, as Rawḥ ibn al-Faraj passes them on."
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "abu-jafar",
+   "to": "ibn-abbas",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/178",
+     "quote": "وقرأ أبو جعفر على مولاه عبد الله بن عياش بن أبى ربيعة المخزومى وعلى الحبر البحر عبد الله بن عباس الهاشمى وعلى أبى هريرة عبد الرحمن بن صخر الدوسى",
+     "says": "recited to"
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "56",
+     "quote": "أخذ القراءة عن ابن عباس وعن أبى هريرة رضى الله تعالى عنهما ، وعن مولاه عبد الله ابن عياش بن أبى ربيعة المخزومى",
+     "says": "took from"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "abu-jafar",
+   "to": "abu-hurayrah",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/178",
+     "quote": "وقرأ أبو جعفر على مولاه عبد الله بن عياش بن أبى ربيعة المخزومى وعلى الحبر البحر عبد الله بن عباس الهاشمى وعلى أبى هريرة عبد الرحمن بن صخر الدوسى",
+     "says": "recited to"
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "56",
+     "quote": "أخذ القراءة عن ابن عباس وعن أبى هريرة رضى الله تعالى عنهما ، وعن مولاه عبد الله ابن عياش بن أبى ربيعة المخزومى",
+     "says": "took from"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "abu-hurayrah",
+   "to": "zayd-ibn-thabit",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/178",
+     "quote": "وقرأ أبو هريرة وابن عباس أيضا على زيد بن ثابت",
+     "says": "recited to"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "abu-jafar",
+   "to": "zayd-ibn-thabit",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/178",
+     "quote": "وقيل إن أبا جعفر قرأ على زيد نفسه وذلك محتمل",
+     "says": "recited to",
+     "reported": true
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "rawh",
+   "to": "yaqub",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/185",
+     "quote": "وقرأ روح ورويس على إمام البصرة أبى محمد يعقوب بن إسحاق بن زيد بن عبد الله ابن أبى إسحاق الحضرمى مولاهم البصرى",
+     "says": "recited to"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "ruways",
+   "to": "yaqub",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/185",
+     "quote": "وقرأ روح ورويس على إمام البصرة أبى محمد يعقوب بن إسحاق بن زيد بن عبد الله ابن أبى إسحاق الحضرمى مولاهم البصرى",
+     "says": "recited to"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "yaqub",
+   "to": "sallam",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/185",
+     "quote": "وقرأ يعقوب على أبى المنذر سلام بن سليمان المزنى مولاهم الطويل وعلى شهاب بن شريفة وعلى أبى يحيى مهدى بن ميمون المعولى وعلى أبى الأشهب جعفر بن حيان العطاردى",
+     "says": "recited to"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "yaqub",
+   "to": "shihab-ibn-shurnafah",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/185",
+     "quote": "وقرأ يعقوب على أبى المنذر سلام بن سليمان المزنى مولاهم الطويل وعلى شهاب بن شريفة وعلى أبى يحيى مهدى بن ميمون المعولى وعلى أبى الأشهب جعفر بن حيان العطاردى",
+     "says": "recited to"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "yaqub",
+   "to": "mahdi-ibn-maymun",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/185",
+     "quote": "وقرأ يعقوب على أبى المنذر سلام بن سليمان المزنى مولاهم الطويل وعلى شهاب بن شريفة وعلى أبى يحيى مهدى بن ميمون المعولى وعلى أبى الأشهب جعفر بن حيان العطاردى",
+     "says": "recited to"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "yaqub",
+   "to": "abu-al-ashhab",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/185",
+     "quote": "وقرأ يعقوب على أبى المنذر سلام بن سليمان المزنى مولاهم الطويل وعلى شهاب بن شريفة وعلى أبى يحيى مهدى بن ميمون المعولى وعلى أبى الأشهب جعفر بن حيان العطاردى",
+     "says": "recited to"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "yaqub",
+   "to": "abu-amr",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/185",
+     "quote": "وقيل إنه قرأ على أبى عمرو نفسه",
+     "says": "recited to",
+     "reported": true
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "sallam",
+   "to": "asim",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/185-186",
+     "quote": "وقرأ سلام على عاصم الكوفى وعلى أبى عمرو",
+     "says": "recited to"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "sallam",
+   "to": "abu-amr",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/185-186",
+     "quote": "وقرأ سلام على عاصم الكوفى وعلى أبى عمرو",
+     "says": "recited to"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "sallam",
+   "to": "asim-al-jahdari",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/186",
+     "quote": "وقرأ سلام أيضا على أبى المجشر عاصم بن العجاج الجحدرى البصرى وعلى أبى عبد الله يونس بن عبيد بن دينار العبقسى مولاهم البصرى وقرآ على الحسن بن أبى الحسن البصرى",
+     "says": "recited to"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "sallam",
+   "to": "yunus-ibn-ubayd",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/186",
+     "quote": "وقرأ سلام أيضا على أبى المجشر عاصم بن العجاج الجحدرى البصرى وعلى أبى عبد الله يونس بن عبيد بن دينار العبقسى مولاهم البصرى وقرآ على الحسن بن أبى الحسن البصرى",
+     "says": "recited to"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "asim-al-jahdari",
+   "to": "al-hasan-al-basri",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/186",
+     "quote": "وقرأ سلام أيضا على أبى المجشر عاصم بن العجاج الجحدرى البصرى وعلى أبى عبد الله يونس بن عبيد بن دينار العبقسى مولاهم البصرى وقرآ على الحسن بن أبى الحسن البصرى",
+     "says": "recited to"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "yunus-ibn-ubayd",
+   "to": "al-hasan-al-basri",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/186",
+     "quote": "وقرأ سلام أيضا على أبى المجشر عاصم بن العجاج الجحدرى البصرى وعلى أبى عبد الله يونس بن عبيد بن دينار العبقسى مولاهم البصرى وقرآ على الحسن بن أبى الحسن البصرى",
+     "says": "recited to"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "asim-al-jahdari",
+   "to": "sulayman-ibn-qattah",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/186",
+     "quote": "وقرأ الجحدرى أيضا على سليمان بن قتة التيمى مولاهم البصرى وقرأ على عبد الله بن عباس",
+     "says": "recited to",
+     "note": "The word التيمى is damaged in this print."
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "sulayman-ibn-qattah",
+   "to": "ibn-abbas",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/186",
+     "quote": "وقرأ الجحدرى أيضا على سليمان بن قتة التيمى مولاهم البصرى وقرأ على عبد الله بن عباس",
+     "says": "recited to",
+     "note": "The word التيمى is damaged in this print."
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "shihab-ibn-shurnafah",
+   "to": "harun-ibn-musa",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/186",
+     "quote": "وقرأ شهاب على أبى عبد الله هارون بن موسى العتكى الأعور النحوى وعلى المعلا بن عيسى",
+     "says": "recited to"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "shihab-ibn-shurnafah",
+   "to": "al-mualla-ibn-isa",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/186",
+     "quote": "وقرأ شهاب على أبى عبد الله هارون بن موسى العتكى الأعور النحوى وعلى المعلا بن عيسى",
+     "says": "recited to"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "harun-ibn-musa",
+   "to": "asim-al-jahdari",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/186",
+     "quote": "وقرأ هارون على عاصم الجحدرى وأبى عمرو بسندهما",
+     "says": "recited to"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "harun-ibn-musa",
+   "to": "abu-amr",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/186",
+     "quote": "وقرأ هارون على عاصم الجحدرى وأبى عمرو بسندهما",
+     "says": "recited to"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "harun-ibn-musa",
+   "to": "ibn-abi-ishaq",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/186",
+     "quote": "وقرأ هارون أيضا على عبد الله بن أبى إسحاق الحضرمى",
+     "says": "recited to"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "al-mualla-ibn-isa",
+   "to": "asim-al-jahdari",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/186",
+     "quote": "وقرأ المعلا على عاصم الجحدرى بسنده",
+     "says": "recited to"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "mahdi-ibn-maymun",
+   "to": "shuayb-ibn-al-habhab",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/186",
+     "quote": "وقرأ مهدى على شعيب ابن الحجاب وقرأ على أبى العالية الرياحى",
+     "says": "recited to",
+     "note": "The name is printed الحجاب. See mistake m0009."
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "shuayb-ibn-al-habhab",
+   "to": "abu-al-aliyah",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/186",
+     "quote": "وقرأ مهدى على شعيب ابن الحجاب وقرأ على أبى العالية الرياحى",
+     "says": "recited to",
+     "note": "The name is printed الحجاب. See mistake m0009."
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "abu-al-ashhab",
+   "to": "abu-raja",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/186",
+     "quote": "وقرأ أبو الاشهب على أبى رجا عمران بن ملحان العطاردى وقرأ أبو رجا على أبى موسى الأشعرى",
+     "says": "recited to"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "abu-raja",
+   "to": "abu-musa-al-ashari",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/186",
+     "quote": "وقرأ أبو الاشهب على أبى رجا عمران بن ملحان العطاردى وقرأ أبو رجا على أبى موسى الأشعرى",
+     "says": "recited to"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "idris",
+   "to": "khalaf",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/190",
+     "quote": "وقرأ الحداد والوراق على الإمام أبى محمد خلف بن هشام بن ثعلب البزار",
+     "says": "recited to"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "ishaq-al-warraq",
+   "to": "khalaf",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/190",
+     "quote": "وقرأ الحداد والوراق على الإمام أبى محمد خلف بن هشام بن ثعلب البزار",
+     "says": "recited to"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "khalaf",
+   "to": "yaqub-al-asha",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/191",
+     "quote": "وقرأ خلف على سليم صاحب حمزة كما تقدم وعلى يعقوب بن خليفة الاعشى صاحب أبى بكر وعلى أبى زيد سعيد بن أوس الأنصارى صاحب المفضل الضبى وأبان العطار",
+     "says": "recited to"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "khalaf",
+   "to": "abu-zayd",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/191",
+     "quote": "وقرأ خلف على سليم صاحب حمزة كما تقدم وعلى يعقوب بن خليفة الاعشى صاحب أبى بكر وعلى أبى زيد سعيد بن أوس الأنصارى صاحب المفضل الضبى وأبان العطار",
+     "says": "recited to"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "al-mufaddal",
+   "to": "asim",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/191",
+     "quote": "وقرأ أبو بكر والمفضل وأبان على عاصم",
+     "says": "recited to"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "aban-al-attar",
+   "to": "asim",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/191",
+     "quote": "وقرأ أبو بكر والمفضل وأبان على عاصم",
+     "says": "recited to"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "khalaf",
+   "to": "ishaq-al-musayyabi",
+   "type": "took from",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/191",
+     "quote": "وروى الحروف عن إسحاق المسيبى صاحب نافع وعن يحيى بن آدم عن أبى بكر أيضا وعن الكسائى ولم يقرأ عليه عرضا",
+     "says": "took from"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "khalaf",
+   "to": "yahya-ibn-adam",
+   "type": "took from",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/191",
+     "quote": "وروى الحروف عن إسحاق المسيبى صاحب نافع وعن يحيى بن آدم عن أبى بكر أيضا وعن الكسائى ولم يقرأ عليه عرضا",
+     "says": "took from"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "khalaf",
+   "to": "al-kisai",
+   "type": "took from",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/191",
+     "quote": "وروى الحروف عن إسحاق المسيبى صاحب نافع وعن يحيى بن آدم عن أبى بكر أيضا وعن الكسائى ولم يقرأ عليه عرضا",
+     "says": "took from"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "yahya-ibn-adam",
+   "to": "shubah",
+   "type": "took from",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/191",
+     "quote": "وروى الحروف عن إسحاق المسيبى صاحب نافع وعن يحيى بن آدم عن أبى بكر أيضا وعن الكسائى ولم يقرأ عليه عرضا",
+     "says": "took from"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "ibn-jammaz",
+   "to": "nafi",
+   "type": "took from",
+   "evidence": [
+    {
+     "book": "sabah-dayf-1972",
+     "page": "64",
+     "quote": "وأخذ القراءة عنه سليمان بن مسلم بن جماز ، وإسماعيل بن جعفر بن أبى كثير وأخوه يعقوب بن جعفر ، وإسحق بن محمد بن عبد الله المسيبى ، وإسماعيل وأبو بكر ابنا أبى أويس، وعيسى بن مينا قالون ، ومحمد بن عمر الواقدى ، وعبد الملك بن قريب الأصمعى، وعثمان بن سعيد الملقب بورش",
+     "says": "took from",
+     "note": "\"From him\" is from Nāfiʿ, whose chapter this is. The editor added the heading \"the pupils of Nāfiʿ\" above it."
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "ishaq-al-musayyabi",
+   "to": "nafi",
+   "type": "took from",
+   "evidence": [
+    {
+     "book": "sabah-dayf-1972",
+     "page": "64",
+     "quote": "وأخذ القراءة عنه سليمان بن مسلم بن جماز ، وإسماعيل بن جعفر بن أبى كثير وأخوه يعقوب بن جعفر ، وإسحق بن محمد بن عبد الله المسيبى ، وإسماعيل وأبو بكر ابنا أبى أويس، وعيسى بن مينا قالون ، ومحمد بن عمر الواقدى ، وعبد الملك بن قريب الأصمعى، وعثمان بن سعيد الملقب بورش",
+     "says": "took from",
+     "note": "\"From him\" is from Nāfiʿ, whose chapter this is. The editor added the heading \"the pupils of Nāfiʿ\" above it."
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "abu-amr",
+   "to": "said-ibn-jubayr",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "sabah-dayf-1972",
+     "page": "84",
+     "quote": "سألت أبا عمرو على من قرأت ؟ فقال : على مجاهد وسعيد بن جبير وغيرهما",
+     "says": "recited to"
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "97-98",
+     "quote": "فمن أهل مكة: مجاهد، وسعيد بن جبير، وعكرمة بن خالد، وعطاء ابن أبي رباح، وعبد الله بن كثير، ومحمد بن عبد الرحمن ابن محيصن، وحميد بن قيس الأعرج",
+     "says": "took from"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "abu-al-ikhrit",
+   "to": "maruf-ibn-mushkan",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "sabah-dayf-1972",
+     "page": "92",
+     "quote": "فقرأ عليهما ، وأخبراه بهذا الإسناد",
+     "says": "recited to",
+     "note": "The page is speaking of Wahb, who is Abū al-Ikhrīṭ. The two men are Maʿrūf ibn Mushkān and Shibl ibn ʿAbbād, named in the line before."
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "abu-al-ikhrit",
+   "to": "shibl-ibn-abbad",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "sabah-dayf-1972",
+     "page": "92",
+     "quote": "فقرأ عليهما ، وأخبراه بهذا الإسناد",
+     "says": "recited to",
+     "note": "The page is speaking of Wahb, who is Abū al-Ikhrīṭ. The two men are Maʿrūf ibn Mushkān and Shibl ibn ʿAbbād, named in the line before."
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "ikrimah-ibn-sulayman",
+   "to": "shibl-ibn-abbad",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "sabah-dayf-1972",
+     "page": "93",
+     "quote": "وأخبرنى أنه قرأ على شبل بن عباد وعلى إسماعيل بن عبد الله ابن قسطنطين مولى بنى ميسرة ، وأخبراه أنهما قرآ على ابن كثير",
+     "says": "recited to",
+     "note": "The page is speaking of ʿIkrimah ibn Sulaymān, named at the end of p. 92."
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "shibl-ibn-abbad",
+   "to": "ibn-muhaysin",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "sabah-dayf-1972",
+     "page": "93",
+     "quote": "وقرأ شبل على محمد بن عبد الله بن محيصن وعلى عبد الله بن كثير الدارى المكى",
+     "says": "recited to"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "al-duri",
+   "to": "sulaym",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "sabah-dayf-1972",
+     "page": "97",
+     "quote": "وأخبره أبو عمر أنه قرأ على سليم ابن عيسى ، وأخبره سليم أنه قرأ على حمزة",
+     "says": "recited to"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "hamzah",
+   "to": "mansur-ibn-al-mutamir",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "102-103",
+     "quote": "ورجال حمزة جماعة منهم: أبو محمد سليمان بن مهران الأعمش ومحمد بن عبد الرحمن بن أبي ليلى القاضي، وحمران ابن أعين، وأبو إسحاق السبيعي ومنصور ابن المعتمر، ومغيرة ابن مقسم، وجعفر بن محمد الصادق، وغيرهم",
+     "says": "took from"
+    },
+    {
+     "book": "ghayah-sharaf-1429",
+     "page": "3/1299",
+     "quote": "عرض عليه (ت) حمزة",
+     "says": "recited to"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "hamzah",
+   "to": "mughirah-ibn-miqsam",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "102-103",
+     "quote": "ورجال حمزة جماعة منهم: أبو محمد سليمان بن مهران الأعمش ومحمد بن عبد الرحمن بن أبي ليلى القاضي، وحمران ابن أعين، وأبو إسحاق السبيعي ومنصور ابن المعتمر، ومغيرة ابن مقسم، وجعفر بن محمد الصادق، وغيرهم",
+     "says": "took from"
+    },
+    {
+     "book": "ghayah-sharaf-1429",
+     "page": "3/1289",
+     "quote": "عرض عليه حمزة",
+     "says": "recited to"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "yahya-ibn-waththab",
+   "to": "ubayd-ibn-nudaylah",
+   "type": "took from",
+   "evidence": [
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "103-104",
+     "quote": "وأخذ يحيى عن جماعة من أصحاب ابن مسعود: علقمة، والأسود، وعبيد بن نضلة الخزاعي، وزر بن حبيش، وأبي عبد الرحمن السلمي، وغيرهم عن ابن مسعود عن النبي ﷺ",
+     "says": "took from"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "yahya-ibn-waththab",
+   "to": "al-sulami",
+   "type": "took from",
+   "evidence": [
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "103-104",
+     "quote": "وأخذ يحيى عن جماعة من أصحاب ابن مسعود: علقمة، والأسود، وعبيد بن نضلة الخزاعي، وزر بن حبيش، وأبي عبد الرحمن السلمي، وغيرهم عن ابن مسعود عن النبي ﷺ",
+     "says": "took from"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "ubayd-ibn-nudaylah",
+   "to": "ibn-masud",
+   "type": "took from",
+   "evidence": [
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "103-104",
+     "quote": "وأخذ يحيى عن جماعة من أصحاب ابن مسعود: علقمة، والأسود، وعبيد بن نضلة الخزاعي، وزر بن حبيش، وأبي عبد الرحمن السلمي، وغيرهم عن ابن مسعود عن النبي ﷺ",
+     "says": "took from"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "talhah-ibn-musarrif",
+   "to": "al-amash",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "sabah-dayf-1972",
+     "page": "73",
+     "quote": "قرأ على الأعمش طلحة ومنصور ابن المعتمر وإبراهيم التيمى",
+     "says": "recited to",
+     "note": "The words of Ibn Dāwūd, as Muḥammad ibn Yaḥyá al-Azdī reports them. The page says only Ṭalḥah."
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "mansur-ibn-al-mutamir",
+   "to": "al-amash",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "sabah-dayf-1972",
+     "page": "73",
+     "quote": "قرأ على الأعمش طلحة ومنصور ابن المعتمر وإبراهيم التيمى",
+     "says": "recited to",
+     "note": "The words of Ibn Dāwūd, as Muḥammad ibn Yaḥyá al-Azdī reports them."
+    },
+    {
+     "book": "ghayah-sharaf-1429",
+     "page": "3/1299",
+     "quote": "عرض القرآن على (ت) الأعمش",
+     "says": "recited to"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "yaqub-al-asha",
+   "to": "shubah",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/191",
+     "quote": "وقرأ خلف على سليم صاحب حمزة كما تقدم وعلى يعقوب بن خليفة الاعشى صاحب أبى بكر وعلى أبى زيد سعيد بن أوس الأنصارى صاحب المفضل الضبى وأبان العطار",
+     "says": "took from",
+     "note": "The page calls him the ṣāḥib (companion, pupil) of his teacher, and the next sentence continues the chain from that teacher."
+    },
+    {
+     "book": "ghayah-sharaf-1429",
+     "page": "3/1395",
+     "quote": "أخذ القراءة عرضا عن (ج) أبي بكر شعبة وهو أجل أصحابه",
+     "says": "recited to"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "abu-zayd",
+   "to": "al-mufaddal",
+   "type": "took from",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/191",
+     "quote": "وقرأ خلف على سليم صاحب حمزة كما تقدم وعلى يعقوب بن خليفة الاعشى صاحب أبى بكر وعلى أبى زيد سعيد بن أوس الأنصارى صاحب المفضل الضبى وأبان العطار",
+     "says": "took from",
+     "note": "The page calls him the ṣāḥib (companion, pupil) of his teacher, and the next sentence continues the chain from that teacher."
+    },
+    {
+     "book": "ghayah-sharaf-1429",
+     "page": "1/464",
+     "quote": "روى القراءة عن (س ج ك) المفضل عن عاصم",
+     "says": "took from"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "abu-zayd",
+   "to": "aban-al-attar",
+   "type": "took from",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/191",
+     "quote": "وقرأ خلف على سليم صاحب حمزة كما تقدم وعلى يعقوب بن خليفة الاعشى صاحب أبى بكر وعلى أبى زيد سعيد بن أوس الأنصارى صاحب المفضل الضبى وأبان العطار",
+     "says": "took from",
+     "note": "The page calls him the ṣāḥib (companion, pupil) of his teacher, and the next sentence continues the chain from that teacher."
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "abidah-al-salmani",
+   "to": "ibn-masud",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "ghayah-sharaf-1429",
+     "page": "2/733",
+     "quote": "أخذ القراءة عرضا عن عبد الله بن مسعود",
+     "says": "recited to"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "mughirah-ibn-miqsam",
+   "to": "asim",
+   "type": "took from",
+   "evidence": [
+    {
+     "book": "ghayah-sharaf-1429",
+     "page": "3/1289",
+     "quote": "روى القراءة عن عاصم بن أبي النجود",
+     "says": "took from"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "ikrimah-ibn-khalid",
+   "to": "ibn-abbas",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "ghayah-sharaf-1429",
+     "page": "2/754",
+     "quote": "روى القراءة عرضا عن أصحاب ابن عباس ولا يبعد أن يكون عرض عليه فقد روى عنه كثيرا وقطع الحافظ أبو العلاء بأنه قرأ عليه",
+     "says": "recited to",
+     "reported": true,
+     "note": "Ibn al-Jazarī himself says that he recited to pupils of Ibn ʿAbbās, without naming them, and that reciting to Ibn ʿAbbās is not unlikely. The definite statement is that of Abū al-ʿAlāʾ."
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "ibn-abi-layla",
+   "to": "isa-ibn-abd-al-rahman",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "sabah-dayf-1972",
+     "page": "74",
+     "quote": "وقرأ ابن أبى ليلى على أخيه، وقرأ أخوه على أبيه عبد الرحمن ، وقرأ عبد الرحمن على على",
+     "says": "recited to",
+     "note": "The page does not name the brother. Ghāyat al-Nihāyah names him ʿĪsá."
+    },
+    {
+     "book": "ghayah-sharaf-1429",
+     "page": "3/1113",
+     "quote": "أخذ القراءة عرضا عن أخيه (ج) عيسى",
+     "says": "recited to"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "isa-ibn-abd-al-rahman",
+   "to": "abd-al-rahman-ibn-abi-layla",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "sabah-dayf-1972",
+     "page": "74",
+     "quote": "وقرأ ابن أبى ليلى على أخيه، وقرأ أخوه على أبيه عبد الرحمن ، وقرأ عبد الرحمن على على",
+     "says": "recited to",
+     "note": "The page does not name the brother. Ghāyat al-Nihāyah names him ʿĪsá."
+    },
+    {
+     "book": "ghayah-sharaf-1429",
+     "page": "2/874",
+     "quote": "عرض القرآن على (ج) أبيه عن علي",
+     "says": "recited to"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "abd-al-rahman-ibn-abi-layla",
+   "to": "ali-ibn-abi-talib",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "sabah-dayf-1972",
+     "page": "74",
+     "quote": "وقرأ ابن أبى ليلى على أخيه، وقرأ أخوه على أبيه عبد الرحمن ، وقرأ عبد الرحمن على على",
+     "says": "recited to"
+    },
+    {
+     "book": "ghayah-sharaf-1429",
+     "page": "2/566",
+     "quote": "أخذ القراءة عرضا عن (ج) علي بن أبي طالب",
+     "says": "recited to"
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "abu-ishaq-al-sabii",
+   "to": "abidah-al-salmani",
+   "type": "recited to",
+   "evidence": [
+    {
+     "book": "ghayah-sharaf-1429",
+     "page": "2/733",
+     "quote": "أخذ القراءة عنه عرضا إبراهيم النخعي وأبو إسحاق",
+     "says": "recited to",
+     "note": "The page has only Abū Isḥāq; the editor's footnote 3300 says that he is al-Sabīʿī."
+    }
+   ],
+   "status": "unverified"
+  },
+  {
+   "from": "abu-zayd",
+   "to": "abu-amr",
+   "type": "took from",
+   "evidence": [
+    {
+     "book": "ghayah-sharaf-1429",
+     "page": "1/464",
+     "quote": "روى القراءة عن (س ج ك) المفضل عن عاصم وعن (ع) أبي عمرو بن العلاء",
+     "says": "took from"
+    }
+   ],
+   "status": "unverified"
+  }
+ ]
+}

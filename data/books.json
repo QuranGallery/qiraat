@@ -1,0 +1,61 @@
+{
+ "format": 1,
+ "books": [
+  {
+   "id": "sabah-dayf-1972",
+   "title": "al-Sabʿah",
+   "author": "ibn-mujahid",
+   "editor": "Shawqī Ḍayf",
+   "publisher": "Dār al-Maʿārif, Egypt",
+   "edition": "1972",
+   "confirmed": "title page",
+   "examined": true,
+   "built_on": [],
+   "volumes": 1
+  },
+  {
+   "id": "taysir-shaghdali-1436",
+   "title": "al-Taysīr",
+   "author": "al-dani",
+   "editor": "Khalaf al-Shaghdalī",
+   "publisher": "Dār al-Andalus, Ḥāʾil",
+   "edition": "1st, 1436/2015",
+   "confirmed": "title page",
+   "examined": true,
+   "built_on": [
+    "sabah-dayf-1972"
+   ],
+   "volumes": 1
+  },
+  {
+   "id": "nashr-dabba",
+   "title": "al-Nashr",
+   "author": "ibn-al-jazari",
+   "editor": "ʿAlī Muḥammad al-Ḍabbāʿ",
+   "publisher": "Dār al-Kutub al-ʿIlmiyyah, Beirut (photo-reprint)",
+   "edition": "no year given",
+   "confirmed": "title page",
+   "examined": true,
+   "built_on": [
+    "sabah-dayf-1972",
+    "taysir-shaghdali-1436"
+   ],
+   "volumes": 2
+  },
+  {
+   "id": "ghayah-sharaf-1429",
+   "title": "Ghāyat al-Nihāyah",
+   "author": "ibn-al-jazari",
+   "editor": "Jamāl al-Dīn Sharaf, Majdī al-Sayyid",
+   "publisher": "Dār al-Ṣaḥābah, Ṭanṭā",
+   "edition": "1st, 1429/2009",
+   "confirmed": "title page",
+   "examined": true,
+   "built_on": [
+    "nashr-dabba",
+    "taysir-shaghdali-1436"
+   ],
+   "volumes": 3
+  }
+ ]
+}
