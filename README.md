@@ -1,7 +1,8 @@
 # qiraat
 
-The ten readings of the Quran (القراءات العشر) and their transmissions, such as Ḥafṣ, Warsh and Qālūn, as open data. Every entry
-will be cited to the books of the scholars of qirāʾāt.
+The ten readings of the Quran (القراءات العشر) and how they reached us: from the Prophet Muḥammad ﷺ, person by person and book by book,
+to the texts read today, such as Ḥafṣ, Warsh and Qālūn. It is open data, and every entry will be cited to the books of the scholars of
+qirāʾāt.
 
 > **Status: just started.** There is no data here yet. Nothing in this repository should be used for recitation, teaching or
 > printing until a qualified scholar of qirāʾāt has reviewed it and the release says so.
@@ -13,21 +14,26 @@ in one place as data that shows, for each entry, the book and page it came from.
 
 ## What will make it different
 
-The readings can already be found on websites, in apps and in datasets. This project does not try to be the biggest or the first. Each
-entry is meant to answer the questions that are hard to answer elsewhere:
+The readings can already be found on websites, in apps and in datasets. The aim here is to
+gather as many books as possible, and to count nothing as checked just because it was gathered. Each entry is meant to answer the questions that are hard to answer elsewhere:
 
 - **Where does it say so?** Book, edition, page and the Arabic words themselves.
+- **How did it reach us?** The chain behind each reading, link by link, with a page for every link.
 - **Who else says so?** A second book that does not depend on the first is named where one exists. Where none is found, the entry says
   so. Which book was built on which is recorded, so one source repeated five times still counts once.
-- **Where do the books differ?** Disagreements and gaps are shown, not smoothed over.
+- **Where do the books differ, or make mistakes?** Disagreements, gaps and mistakes are shown with the research, not smoothed over.
 - **Who has checked it?** A scholar's review is recorded by name and is cancelled if the entry changes.
 
 ## What it will hold
 
-1. **The map.** The readers, their transmitters (*riwāyāt*) and the main paths (*ṭuruq*): names, dates, cities and status.
+1. **The chain.** Who read to whom, from the Prophet ﷺ through the Companions to the ten imams, their transmitters (*riwāyāt*), the paths
+   (*ṭuruq*), the books and the printed muṣḥafs.
 2. **The general rules (*uṣūl*).** How each riwāyah treats madd, hamzah, imālah, idghām and the rest.
 3. **The word differences (*farsh*).** Surah by surah: which word, which reading, and who reads it.
 4. **The verse counts.** The counting systems, and where they place the end of a verse differently.
+5. **The texts.** Each riwāyah as a full text to read by itself, and all of them side by side to compare.
+6. **The books.** A record of every book of qirāʾāt we can find, with its text where we have the right to share it.
+7. **The research.** Mistakes found in books, prints and digital copies, and how each is known.
 
 [GOAL.md](GOAL.md) has the full goal, the order of work and the rules every entry must meet.
 [GUIDELINES.md](GUIDELINES.md) says how the work is done, and [SOURCES.md](SOURCES.md) lists the books and editions.

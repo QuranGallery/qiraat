@@ -5,14 +5,15 @@ If the two disagree, GOAL.md wins and this file is corrected.
 
 > **Status: in force.** The open questions at the end are for a scholar. Until they are answered, the stricter reading applies.
 
-## 1. Four layers, kept apart
+## 1. Five layers, kept apart
 
 | Layer | Holds | Written by |
 |---|---|---|
 | Sources | Each book: author, edition, editor, publisher, year, and the books it was built on | Hand |
 | Evidence | What a page says: source, volume, page, short Arabic quotation, and which reading it gives to whom | Hand, from the page |
-| Entries | What we conclude: this place, these readings, these transmitters, resting on that evidence | Hand |
-| Outputs | Tables, statistics and other formats | Generated, never edited by hand |
+| Research | Mistakes found in books and copies, and open questions about them (section 8) | Hand |
+| Entries | What we conclude: this place, these readings, these transmitters; or this link between two people. Each rests on that evidence | Hand |
+| Outputs | The full texts, comparisons, the graph, tables and other formats | Generated, never edited by hand |
 
 What a book says and what we conclude from it are never mixed. If a conclusion turns out wrong, the evidence still stands.
 
@@ -49,7 +50,7 @@ A book that is not in this table has not been examined yet, and until it is, not
 ## 3. Names and identifiers
 
 - An identifier is permanent. It is never renamed, reused or given a new meaning.
-- It is written in plain lowercase ASCII and always carries the full chain: `nafi`, `nafi.warsh`, `nafi.warsh.azraq`. The chain is
+- It is written in plain lowercase ASCII. The identifier of a reading, riwāyah or path always carries the full chain: `nafi`, `nafi.warsh`, `nafi.warsh.azraq`. The chain is
   needed because one man can appear twice: al-Dūrī transmits from both Abū ʿAmr and al-Kisāʾī, and Khalaf is both a transmitter from
   Ḥamzah and one of the ten.
 - Arabic names and transliterations are data. They can be corrected without touching the identifier.
@@ -76,10 +77,13 @@ A book that is not in this table has not been examined yet, and until it is, not
 - **Silence is not evidence.** If a book does not mention a place, that is not recorded as agreement. The one
   exception is a book that states its own rule for silence: *al-Durrah* (verse 8) says it mentions a reader only where he differs from
   the reader he is based on. Such a reading cites that rule and is marked as worked out by us.
-- **More than one way.** When a transmitter has two ways, both are recorded, each with its path. We do not choose a default. If a
+- **More than one way.** When a transmitter has two ways, both are recorded, each with its path and its own status. We do not choose a default. If a
   book prefers one, that is recorded as the book's view.
 - **Paths are not mixed.** What is true by the path of *al-Shāṭibiyyah* may not be true by the path of *al-Ṭayyibah*. Every entry says
   which path it speaks for.
+- **Why the readings differ is recorded as the scholars explain it.** Books on the reasons for the readings (*tawjīh*) explain the grammar
+  and meaning of each. Their explanation is kept apart from the reading itself and cited to its author. It never decides whether a
+  reading is sound.
 - **Rules and word differences are linked, not repeated.** What follows from a general rule is stated once, in the rule.
 
 ## 6. Status
@@ -92,16 +96,118 @@ The first row that fits is the status:
 | Status | Meaning |
 |---|---|
 | `unknown` | No page read so far gives the reading |
-| `disputed` | Books that speak for the same path differ, on pages that have been read, in identified editions. Every view is recorded with its source |
+| `disputed` | Books that speak for the same path differ, on pages that have been read, in identified editions, or a confirmed mistake of the author stands against a book. Every view is recorded with its source |
 | `verified` | Two independent books agree, on pages that have been read, in editions confirmed from the title page, and the other rules in GOAL.md are met |
 | `unverified` | Anything else |
 
+- A book that gives two ways and a book that gives only one of them do not differ about the one they share. The other way has its own
+  status, and it is `disputed` only if a book rejects it.
 - A difference between two paths is not a dispute. It is two ways, each recorded under its path.
 - The status is worked out by the checks from what each piece of evidence says. Nobody types it in.
 - Scholar review is recorded separately: who, when, which entries and which version. It covers the entry and everything the entry rests
   on. **Any later change to the entry, its evidence, its sources or a linked rule cancels the review.**
 
-## 7. How an entry is made
+## 7. The chain of transmission
+
+The chain is a graph: points joined by links.
+
+- **The points** are people, readings with their riwāyahs and paths, books, muṣḥafs and other written copies, and printed editions.
+- **The links** say how one point leads to the next:
+
+| Link | Meaning |
+|---|---|
+| recited to | A student recited to a teacher (*ʿarḍ*) |
+| heard from | A student heard the reading from a teacher (*samāʿ*) |
+| took from | The book says only that he took or transmitted the reading, not how |
+| wrote | A person wrote a book |
+| collected | A person gathered or wrote out a copy of the Quran |
+| copied from | One written copy was made from another |
+| transmits | A book transmits a riwāyah or path. The link names the chain the book gives, as a list of links in order |
+| built on | A book was made from another book |
+| follows | A printed muṣḥaf says it follows this riwāyah, path or book |
+
+- **A link is recorded as the book words it.** If the book does not say how the reading was taken, we do not guess. A new kind of link is
+  added to this table before it is used.
+- **Every link has its own evidence.** For example, *al-Nashr* 1/155 says that Ḥafṣ recited to ʿĀṣim, ʿĀṣim to Abū ʿAbd al-Raḥmān
+  al-Sulamī, Zirr and al-Shaybānī, those three to Ibn Masʿūd, and Ibn Masʿūd to the Prophet ﷺ. That is several links, not one. The same
+  page gives al-Sulamī and Zirr other teachers too, and all of them are recorded.
+- **A chain of the reader is not a chain of each word.** The books give the chain for a reading as a whole. We do not claim that a
+  Companion read one particular word in one particular way unless a book says so.
+- **A person is not a role.** Al-Dūrī is one person with two roles, `abu-amr.duri` and `kisai.duri`. The person has an identifier of his
+  own, and each role points to him.
+- **Doubted links stay, marked.** *Ghāyat al-Nihāyah* 1/23 says that Ibn al-Munābirī did not read to Ibn Faraḥ, as al-Hudhalī
+  supposed, but to Zayd, who read to him. Both statements are recorded, with who made each.
+- **The written line is recorded beside the recited one:** the collection under Abū Bakr and the copies under ʿUthmān (*al-Nashr* 1/7),
+  then the books, then the printed muṣḥafs. A printed muṣḥaf is linked through what its own closing pages say about its sources.
+- **No unbroken line is claimed until every link in it has a page.** This matters most for the centuries between Ibn al-Jazarī (d. 833)
+  and the first printed muṣḥafs, for which our first books are not enough.
+- **Each link has one status,** and the first row that fits is the status:
+
+| Status | For a link |
+|---|---|
+| `unknown` | A link is needed here, and no page read so far gives it |
+| `disputed` | Pages that have been read, in identified editions, say both that the link exists and that it does not, or one denies the way it was taken |
+| `verified` | Two independent books state it, on pages that have been read, in editions confirmed from the title page |
+| `unverified` | Anything else |
+
+  A book that says only "took from" does not differ from one that says "recited to". It says less.
+
+## 8. Mistakes and research
+
+A mistake can enter at five points, and they are not the same:
+
+| Kind | Where it entered |
+|---|---|
+| Digital | Our digital copy differs from the printed page |
+| Print | The printed edition differs from its manuscripts, or from another edition of the same book |
+| Copyist | The manuscripts differ among themselves |
+| Author | The author himself was mistaken, or is said to be |
+| Ours | We read or recorded it wrongly |
+
+- **The words of the book stay as they are.** The mistake is a separate record: the place, the words as they stand, the proposed
+  correction, the kind, who says so, and the evidence.
+- **Start with the nearest cause.** Check the printed page before blaming the printer, and other editions before blaming the author.
+- **We do not declare an author mistaken by ourselves.** Either a scholar says so, with a page, or it is recorded as a question.
+- **A mistake is `suspected`, `confirmed` or `rejected`.** Rejected ones are kept with the reason, so nobody has to do the work again.
+- **What a confirmed mistake changes.** If it is digital, in print, by a copyist or ours, what the evidence says is corrected, linked to
+  the record of the mistake, and whatever rested on it is worked out again. The quotation itself stays as printed; only a digital mistake
+  or our own changes the quotation. If it is the author's own, his view stays in the evidence and the entry stays `disputed`, with the correction
+  beside it. A disagreement never disappears because one side was judged mistaken.
+
+## 9. The texts: reading one, comparing many
+
+- **Each riwāyah has its own full text,** complete in itself. Nobody has to know Ḥafṣ to read Warsh.
+- **The texts are outputs.** They are generated from the rules and the word differences, never typed or corrected by hand. An error in a
+  text is corrected in the entry behind it.
+- **A text follows one named path.** Where a transmitter has two ways by the same path, the text shows both at that place. Ways from
+  different paths are never joined into one text. Where a book says which ways go together, or may not be joined, that is recorded and
+  shown. Where no page read so far says so, the text says that this is not known.
+- **Nothing is filled in quietly.** Every place whose reading is not `verified` is marked in the text with its status. A surah is offered as a text
+  only when its rules and word differences have been entered.
+- **Each text is compared with a printed muṣḥaf of that riwāyah,** where there is one, and every difference is explained.
+- **Comparing works by place.** Every text uses the places of section 4, so any two, or all twenty, can be set side by side even
+  where the words or the verse numbers differ. From any difference one can reach its evidence and the chain of its reader.
+- **The label stays on the text.** Until a scholar has reviewed it, every text says that it is not for recitation, teaching or printing.
+
+## 10. Digitizing the books
+
+- **As many books as we can find.** Each one is recorded in SOURCES.md even if we have no copy yet. More books means more witnesses to
+  check. It does not make a claim true by itself (section 2).
+- **Page by page.** The text keeps the volume, page and edition of the print it came from.
+- **Checked against the print.** A digital text is marked `not compared`, `partly compared` or `compared` with the printed page.
+- **Different editions are kept apart.** They are compared, never blended into a text that no book has.
+- **The right to share comes first.** An old author's words, a modern editor's work and a modern author's book are different cases. A full
+  text is published only when the right to do so is recorded. Otherwise we publish the record of the book and short quotations.
+
+## 11. How an entry is made
+
+We do not start from nothing. Scholars have already compared the readings verse by verse, and SOURCES.md lists such books. For each surah,
+the list of places comes from them first. The steps below then test each place against the older books. A comparison book tells us where
+to look. It is a witness only if section 2 allows it, and being complete does not make it one. If two of them list different
+places, the difference is looked into.
+
+Modern works help to find a place. What they point to is confirmed in a classical book, and that book is cited. Their wording is never
+published. An explanation found only in a modern work is left out, or credited to its author.
 
 1. **Read.** Find the passage and record the evidence.
 2. **Conclude.** Write the entry from the evidence only.
@@ -113,15 +219,20 @@ The first row that fits is the status:
 Software and AI may do steps 1 to 4, but they are never evidence. A dataset, website, app or other project is never evidence either.
 It may show where to look. Datasets often copy each other, so many of them agreeing proves nothing.
 
-## 8. Automatic checks
+## 12. Automatic checks
 
 The checks are written before the first data is added. They run on every change, and a failure stops the change. They confirm that:
 
 - every file matches the published format, and an unknown field is an error;
 - every identifier exists and is unique, and none has disappeared since the last release;
-- every citation has a source, edition, page and quotation, and the quotation is found on that page of our copy;
+- every citation has a source, edition, page and quotation, and the quotation is found on that page of our copy, after the
+  digital mistakes recorded for that page are corrected;
 - every place in the Quran matches its word, or the words on either side of it;
 - every word difference accounts for all twenty transmitters;
+- every link joins two points that exist, has its own evidence, and no one is his own teacher through any
+  chain of `recited to`, `heard from` and `took from` links, unless a book says that two people took from each other. `disputed` links are
+  left out of this last test;
+- no evidence still carries a `confirmed` mistake that section 8 says must be corrected;
 - each status is the one that sections 2 and 6 give;
 - the four readings beyond the ten do not appear among the ten;
 - the outputs are exactly what the data generates.
@@ -129,29 +240,31 @@ The checks are written before the first data is added. They run on every change,
 A check is never loosened to let an entry through. Passing the checks shows that the data is consistent. It does not show that it is
 correct: only the books and the scholars can show that.
 
-## 9. Text and files
+## 13. Text and files
 
 - Plain JSON in UTF-8, one file per surah for word differences, so that it can be read in fifty years without our software.
 - Arabic is stored exactly as read. It is simplified only for comparing or searching, never in the stored text.
 - The format has a version number. A change that breaks it comes with a script that converts the old data.
 
-## 10. Changes and corrections
+## 14. Changes and corrections
 
 - A wrong entry that has been released is withdrawn, with the reason. It does not silently disappear.
 - Every correction names the page that shows it.
 - Versions stay at 0.x until a scholar has reviewed the first complete part.
 
-## 11. Rights
+## 15. Rights
 
 - The data and documents are under CC BY 4.0 ([LICENSE](LICENSE)): free to use, with credit. Quotations from books
   and the ruler text are not ours to license; the ruler text keeps its own licence.
-- Quotations are short. Whole chapters, scans and printed muṣḥafs are not added. The one exception is the plain text used
-  as the ruler (section 4), with its origin and licence.
+- Quotations are short. Scans and printed muṣḥafs are not added. The full text of a book is added only under section 10. The plain text
+  used as the ruler (section 4) is added with its origin and licence.
+- The full texts of the riwāyahs are made from our own entries. If any part of the ruler text goes into them, its licence must allow
+  changed copies. If it does not, another ruler text is chosen. Each full text states its own licence.
 - Anything reused from another project keeps its licence and is credited. If its origin or licence is unknown, it is not used.
 
-## 12. When a surah is finished
+## 16. When a surah is finished
 
-Every word difference in it is recorded, all twenty transmitters are accounted for in each, the second reading (section 7) is done,
+Every word difference in it is recorded, all twenty transmitters are accounted for in each, the second reading (section 11) is done,
 the checks pass, and what is still `unknown`, `unverified` or `disputed` is listed. It is **final** only after scholar review.
 
 ## Open questions for a scholar
