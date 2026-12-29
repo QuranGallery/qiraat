@@ -23,6 +23,7 @@ What a book says and what we conclude from it are never mixed. If a conclusion t
   confirmed). A page without its edition cannot be checked.
 - **Edition details are read from the title page**, not taken from a catalogue or from software. [SOURCES.md](SOURCES.md) lists each
   edition and how it was confirmed. Until its title page has been read, no entry that needs that edition can be `verified`.
+  Only `title page` in that list counts; `stated in the copy` and `catalogue` do not.
 - **A poem is cited by its verse and its words.** Verse numbers differ between printings, so a number alone is not a citation.
 - **The author's words and the editor's are separate.** An introduction or footnote by a modern editor is cited as the editor's.
 - **Each source records whether it has been examined, and which books it was built on.** "Examined, and built on none of our books" is a
@@ -62,8 +63,7 @@ A book that is not in this table has not been examined yet, and until it is, not
   allow a reading to match no word, one word or several, and a place to lie between two words. In 9:100 Ibn Kathīr reads `من تحتها`
   where the rest of the seven read `تحتها` (*al-Taysīr*, ed. Pretzl, edition not yet confirmed, p. 119).
   A place between two words is checked by the words on either side of it.
-- **The ruler.** Positions are counted on the text of Ḥafṣ in the Madinah muṣḥaf, with the Kufan verse count, because most existing
-  tools already use it. The exact file, its version and its checksum are fixed when it is added.
+- **The ruler.** Positions are counted on the text of Ḥafṣ in the Madinah muṣḥaf, with the Kufan verse count. The exact file, its version and its checksum are fixed when it is added.
 - **No reading is the "normal" one.** The ruler only measures. The other readings are not described as departures from it.
 - **Two different counts.** The counting system a reader is associated with, and the one a printed muṣḥaf of his reading uses, are
   recorded separately. One is never worked out from the other.
