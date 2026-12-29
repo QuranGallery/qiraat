@@ -180,6 +180,10 @@ A mistake can enter at five points, and they are not the same:
   or our own changes the quotation. If it is the author's own, his view stays in the evidence and the entry stays `disputed`, with the correction
   beside it. A disagreement never disappears because one side was judged mistaken.
 
+- **Notes are written while working.** Every decision, finding, dead end and open question is written down when it comes up, with why,
+  where (book, edition, page) and how it was checked. Nothing rests on memory. A note is not evidence: what it says enters the data only
+  through sections 2 to 8.
+
 ## 9. The texts: reading one, comparing many
 
 - **Each riwāyah has its own full text,** complete in itself. Nobody has to know Ḥafṣ to read Warsh.
