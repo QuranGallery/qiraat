@@ -86,6 +86,10 @@ A book that is not in this table has not been examined yet, and until it is, not
 - **Why the readings differ is recorded as the scholars explain it.** Books on the reasons for the readings (*tawjīh*) explain the grammar
   and meaning of each. Their explanation is kept apart from the reading itself and cited to its author. It never decides whether a
   reading is sound.
+- **How it sounds is recorded in the same reading.** When a page says how a reading is pronounced, such as imālah, tashīl, ishmām or the
+  length of a madd, that is recorded with the evidence, in the book's own terms. No page should have to be read again for it. This is a
+  side task: it never holds up an entry, and nobody searches for it separately yet. Phonetic symbols (IPA) may be generated later from
+  these records. They are an aid, never evidence, and never a replacement for learning from a teacher.
 - **Rules and word differences are linked, not repeated.** What follows from a general rule is stated once, in the rule.
 
 ## 6. Status
