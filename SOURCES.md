@@ -11,7 +11,7 @@ section 2, no entry that needs an edition can be `verified` until its title page
 | Book | Author (d. AH) | Editor | Publisher | Edition | Confirmed by |
 |---|---|---|---|---|---|
 | *al-Sabʿah* | Ibn Mujāhid (324) | Shawqī Ḍayf | Dār al-Maʿārif, Egypt | 1972, no edition number given | title page; cited from the scan only, see below |
-| *al-Mabsūṭ* | Ibn Mihrān (381) | Subayʿ Ḥamzah Ḥākimī | Majmaʿ al-Lughah al-ʿArabiyyah, Damascus | 1981 by the copy; the preface is dated 1401/1980 | title page; 9 pages compared |
+| *al-Mabsūṭ* | Ibn Mihrān (381) | Subayʿ Ḥamzah Ḥākimī | Majmaʿ al-Lughah al-ʿArabiyyah, Damascus | 1981 by the copy; the preface is dated 1401/1980 | title page; 9 pages compared; cited from the scan |
 | *al-Taysīr* (main) | al-Dānī (444) | Khalaf al-Shaghdalī | Dār al-Andalus, Ḥāʾil | 1st, 1436/2015 | title page; 11 pages compared |
 | *al-Taysīr* (second copy) | al-Dānī (444) | Otto Pretzl | Dār al-Kitāb al-ʿArabī, Beirut | 2nd, 1404/1984 | catalogue; 8 pages compared with a scan that does not name the publisher |
 | *Irshād al-Mubtadī* | al-Qalānisī (521) | ʿUthmān Maḥmūd Ghazzāl | Dār al-Kutub al-ʿIlmiyyah, Beirut | 1st, 1428/2007 | title page; 8 pages compared |
@@ -39,7 +39,9 @@ Scans whose title page has been read. A book here has not been examined yet (GUI
 |---|---|---|---|---|
 | *al-Ghāyah* | Ibn Mihrān (381) | Muḥammad Ghiyāth al-Janbāz | Dār al-Shawwāf | 2nd, 1411/1990 |
 | *al-Tadhkirah* | Ṭāhir ibn Ghalbūn (399) | Ayman Rushdī Suwayd | series *Uṣūl al-Nashr*, 1 | none given on the first or last pages |
+| *al-Muntahá*, on fifteen readings | al-Khuzāʿī (408) | Muḥammad Shafāʿat Rabbānī | King Fahd Complex, Madinah | 1434 |
 | *al-Hādī* | Ibn Sufyān (415 in *al-Nashr* 1/66; 413 on the title page) | Khālid Ḥasan Abū al-Jūd | Dār ʿIbād al-Raḥmān, Cairo | 1st, 1432/2011 |
+| *Bayān al-Sabab al-Mūjib li-Ikhtilāf al-Qirāʾāt* | al-Mahdawī (about 440 by the editor) | Ḥātim al-Ḍāmin | offprint of *Majallat Maʿhad al-Makhṭūṭāt al-ʿArabiyyah*, vol. 29, part 1 | 1405/1985 |
 | *al-Tabṣirah* | Makkī ibn Abī Ṭālib (437) | Muḥammad Ghawth al-Nadwī | al-Dār al-Salafiyyah, Bombay | 2nd, 1402/1982 |
 | *al-Rawḍah* | Abū ʿAlī al-Mālikī (438) | Nabīl Āl Ismāʿīl | thesis, Imām Muḥammad ibn Saʿūd University | 1415; to the end of the general rules |
 | *Jāmiʿ al-Bayān* | al-Dānī (444) | Ṭalḥah ibn Muḥammad Tawfīq | thesis, Umm al-Qurā University | 1415; word differences to the end of al-Anʿām only |
@@ -70,7 +72,7 @@ Scans whose title page has been read. A book here has not been examined yet (GUI
 | *Itḥāf Fuḍalāʾ al-Bashar* | al-Bannāʾ (1117) | Shaʿbān Muḥammad Ismāʿīl | ʿĀlam al-Kutub, Beirut, and Maktabat al-Kulliyyāt al-Azhariyyah, Cairo | 1st, 1407/1987 |
 | *al-Maṣāḥif* | Ibn Abī Dāwūd (316) | Muḥibb al-Dīn Wāʿiẓ | Dār al-Bashāʾir al-Islāmiyyah, Beirut | 2nd, 1423/2002 |
 
-*Al-Rawḍah* of al-Muʿaddil is in hand as a manuscript, not as a printed edition.
+*Al-Rawḍah* of al-Muʿaddil and *Jamʿ al-Uṣūl* of al-Dīwānī are in hand as manuscripts, not as printed editions.
 
 ## Books that already compare the readings
 
@@ -92,8 +94,8 @@ sources.
 ## Books to find
 
 The first list comes from *al-Nashr* 1/58-98, where Ibn al-Jazarī names the books he transmits from: 57 headings. The titles are
-as our copy gives them, and different books share a title, so the author is given. 27 are in hand, 4 only in part or as a manuscript,
-and 26 are still to be found. Some may survive only in manuscript, or not at all.
+as our copy gives them, and different books share a title, so the author is given. 28 are in hand, 5 only in part or as a manuscript,
+and 24 are still to be found. Some may survive only in manuscript, or not at all.
 
 | Title in *al-Nashr* | Author | Page | State |
 |---|---|---|---|
@@ -139,13 +141,13 @@ and 26 are still to be found. Some may survive only in manuscript, or not at all
 | الغاية | Ibn Mihrān | 1/89 | in hand |
 | المصباح | al-Shahrazūrī | 1/90 | in hand |
 | الكامل | al-Hudhalī | 1/91 | in hand |
-| المنتهى في القراءات العشر | al-Khuzāʿī | 1/93 | to be found |
+| المنتهى في القراءات العشر | al-Khuzāʿī | 1/93 | in hand |
 | الإشارة في القراءات العشر | Abū Naṣr al-ʿIrāqī | 1/93 | to be found |
 | المفيد في القراءات الثمان | Muḥammad al-Ḥaḍramī | 1/93 | to be found |
 | الكنز في القراءات العشر | al-Wāsiṭī | 1/94 | in hand |
 | الكفاية في القراءات العشر | al-Wāsiṭī | 1/94 | to be found |
 | الشفعة في القراءات السبعة | Shuʿlah | 1/94 | to be found |
-| جمع الأصول في مشهور المنقول | al-Dīwānī | 1/95 | to be found |
+| جمع الأصول في مشهور المنقول | al-Dīwānī | 1/95 | manuscript |
 | روضة القرير في الخلف بين الإرشاد والتيسير | al-Dīwānī | 1/95 | small part, with a commentary |
 | عقد اللآلي في القراءات السبع العوالي | Abū Ḥayyān | 1/95 | to be found |
 | القصيدة الحصرية | al-Ḥuṣrī | 1/96 | in hand |
