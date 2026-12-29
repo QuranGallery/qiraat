@@ -42,8 +42,8 @@ What the books say about themselves and each other so far (editions in SOURCES.m
 | *Taḥbīr al-Taysīr* (Ibn al-Jazarī) | *al-Taysīr* | its introduction, p. 93 |
 | *Itḥāf* (al-Bannāʾ) | *al-Nashr*, *al-Ṭayyibah* and others | its introduction, p. 5 |
 | *al-Budūr al-Zāhirah* (al-Qāḍī) | *al-Shāṭibiyyah*, *al-Durrah*, *al-Taysīr*, *al-Taḥbīr* | its introduction, 1/5 |
-| *al-Ḥujjah* (al-Fārisī) | *al-Sabʿah*, which it explains | its introduction, 1/3 |
-| *al-Kashf* (Makkī) | his own *al-Tabṣirah*, which it explains | its introduction, 1/3 |
+| *al-Ḥujjah* (al-Fārisī) | the book of Ibn Mujāhid on the readings (*al-Sabʿah*), which it explains | its introduction, 1/6 |
+| *al-Kashf* (Makkī) | his own *al-Tabṣirah*, which it explains | its introduction, 1/3-6 |
 
 So none of these eight can be the second witness for a book it was built on. They are still useful for finding and explaining a passage.
 A book that is not in this table has not been examined yet, and until it is, nothing can be `verified` by it. *Al-Taysīr*, *al-Sabʿah*,
