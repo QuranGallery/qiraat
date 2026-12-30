@@ -102,7 +102,7 @@ sources.
 
 The first list comes from *al-Nashr* 1/58-98, where Ibn al-Jazarī names the books he transmits from: 57 headings. The titles are
 as our copy gives them, and different books share a title, so the author is given. 31 are in hand, 5 only in part or as a manuscript,
-and 21 are still to be found. Some may survive only in manuscript, or not at all.
+1 is printed but not in hand, and 20 are still to be found. Some may survive only in manuscript, or not at all.
 
 | Title in *al-Nashr* | Author | Page | State |
 |---|---|---|---|
@@ -139,7 +139,7 @@ and 21 are still to be found. Some may survive only in manuscript, or not at all
 | الجامع في القراءات العشر | Ibn Fāris al-Khayyāṭ | 1/84 | in hand |
 | التذكار في القراءات العشر | Ibn Shīṭā | 1/84 | to be found |
 | المفيد في القراءات العشر | Ibn Masrūr | 1/84 | to be found |
-| الكفاية | Sibṭ al-Khayyāṭ | 1/85 | to be found |
+| الكفاية | Sibṭ al-Khayyāṭ | 1/85 | printed, no copy found (Aḥmad ibn Ḥammūd al-Ruwaynī, Muʾassasat al-Ḍuḥā, Beirut, 2021) |
 | الموضح والمفتاح | Ibn Khayrūn | 1/86 | to be found |
 | الإرشاد | al-Qalānisī | 1/86 | in hand |
 | الكفاية الكبرى | al-Qalānisī | 1/87 | in hand |
