@@ -105,6 +105,7 @@ leaves; of the others only the first and last leaves and the title leaves, unles
 | Yusufağa library, Konya, 167 pictures | the book of Abū al-ʿAlāʾ al-ʿAṭṭār on what the transmitters of Yaʿqūb differ in; it stops at al-Falaq | no date |
 | BULAC library, Paris, MS.ARA.1994, 313 pictures | *Kanz al-Maʿānī* of al-Jaʿbarī, first volume: from the start to *usārá* (al-Baqarah 85) | 1753 in the library's description |
 | BULAC library, Paris, MS.ARA.1995, 469 pictures | *Kanz al-Maʿānī* of al-Jaʿbarī, second volume of the same copy: from *usārá* (al-Baqarah 85) to the end, then lists of words written with or without *alif*; the first and last leaves and three between them were looked at | Monday, 14 Ramaḍān 1166, by ʿAbd al-Karīm al-Sijtānī |
+| BULAC library, Paris, MS.ARA.193, leaves 30r-38r | *Bayān Khilāf al-Tashhīr wa-mā Aghfalahu Mawrid al-Ẓamʾān*, on the spellings that are differed on and the practice in them, by ʿAbd al-Raḥmān ibn al-Qāḍī (1082) in its heading; it has its opening and its closing note, and only these two leaves were looked at | no date on these leaves; the volume is of 1848-1871 in the library's description |
 | National Library of Iran, Tehran, 332 pictures | *Kanz al-Maʿānī* of al-Jaʿbarī, first volume: from the start to the end of the general rules | no date; its closing note names the author's own copy as its source |
 | National Library of Iran, Tehran, 375 pictures | *al-Nashr* of Ibn al-Jazarī, from the start to the author's closing note | the year in the copyist's note is not yet read with certainty |
 | University of Tehran, 3639, 263 pictures | *al-Shifāʾ* of Abū al-Faḍl al-Bukhārī, from the start to al-Nās; within one line the text passes from al-Baqarah 28 to 93, so what stood between is missing; about every thirtieth picture was looked at, not all | Ramaḍān 1099 |
@@ -351,6 +352,7 @@ fortieth page, not on every page.
 | *al-Qaṣd al-Nāfiʿ*, on *al-Durar al-Lawāmiʿ* | Muḥammad ibn Ibrāhīm al-Sharīshī (718) | al-Tilmīdī Muḥammad Maḥmūd | Jeddah | 1st, 1413/1993 |
 | *al-Farīdah al-Bāriziyyah*, on *al-Shāṭibiyyah* | Hibat Allāh ibn al-Bārizī (738) | ʿAbd Allāh al-Sulaymānī | master's thesis, Umm al-Qurā University | 1416-1417 |
 | *Tuḥfat al-Ikhwān fī al-Khulf bayna al-Shāṭibiyyah wal-ʿUnwān* | Ibn al-Jazarī (833) | Aḥmad al-Ruwaythī | Dār Kunūz Ishbīliyā, Riyadh | 1st, 1430/2009 |
+| *al-Tidhkār fī Qirāʾat Abān ibn Yazīd al-ʿAṭṭār*, a poem | Ibn al-Jazarī (833) | none | manuscript, copied in Makkah by ʿAbd al-Qādir ibn Muṣṭafá | Jumādá I 919; whole |
 | *Taḥṣīl al-Manāfiʿ*, on *al-Durar al-Lawāmiʿ* | al-Simlālī al-Karrāmī | a group under Muḥammad Maḥmūd wuld Muḥammad al-Amīn | Maktabat al-Tawbah, Riyadh | 1st, 1422/2001 |
 | *al-Tanwīr*, on what *al-Nashr* adds | Aḥmad al-Ṭībī (979) | ʿAbd al-ʿAzīz al-Muzaynī | master's thesis, Islamic University of Madinah | 1426-1427 |
 | Commentary on *al-Shāṭibiyyah* | Ibn ʿAbd al-Ḥaqq al-Sunbāṭī (995) | Yaḥyá Zamzamī | doctoral thesis, Umm al-Qurā University | 1418, two volumes; pp. 55 and 100 of the text are missing in our copies |
