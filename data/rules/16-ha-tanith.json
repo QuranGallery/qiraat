@@ -1,0 +1,1233 @@
+{
+ "format": 1,
+ "rule": "ha-tanith",
+ "title": "Stopping on the hāʾ of the feminine",
+ "agreed": [
+  {
+   "scope": "When an alif comes before the hāʾ, as in الصلاة (2:3), الزكاة (2:43) and مناة (53:20)",
+   "book": "nashr-dabba",
+   "page": "2/83",
+   "quote": "إلا أن الفتح عند الألف إجماع",
+   "says": "Nobody tilts it."
+  },
+  {
+   "scope": "When an alif comes before the hāʾ, as in الصلاة (2:3), الزكاة (2:43) and مناة (53:20)",
+   "book": "taysir-shaghdali-1436",
+   "page": "232",
+   "quote": "إلا ما كان قبل الهاء فيه ألف؛ فلا يجوز الإمالة فيه",
+   "says": "A tilt is not allowed there."
+  }
+ ],
+ "entries": [
+  {
+   "id": "ha-tanith.fifteen",
+   "title": "One of the fifteen letters",
+   "scope": "When one stops on the hāʾ of the feminine and the letter before it is one of these fifteen: fāʾ, jīm, thāʾ, tāʾ, zāy, yāʾ, nūn, bāʾ, lām, dhāl, wāw, dāl, shīn, mīm, sīn, as in خليفة (2:30), رحمة (2:157) and جنة (2:35)",
+   "ways": [
+    {
+     "id": "open",
+     "description": "The letter before the hāʾ keeps its open fatḥah"
+    },
+    {
+     "id": "tilted",
+     "description": "The letter before the hāʾ is tilted, its fatḥah towards a kasrah"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "228",
+     "quote": "اعلم أن الكسائي كان يقف على هاء التأنيث وما ضارعها في اللفظ بالإمالة",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "kisai"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "A general statement. The exceptions follow on pages 229 to 231, and this is not among them."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "252",
+     "quote": "اعلم أن الكسائي كان يقف على هاء التأنيث وما ضارعها في اللفظ بالإمالة",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "kisai"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "A general statement. The exceptions follow, and this is not among them."
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "28",
+     "verse": "339",
+     "quote": "وفى هاء تأنيث الوقوف وقبلها ممال الكسائى غير عشر ليعدلا",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "kisai"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "\"But for ten\" letters, which the next verse names, and these are not among them."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/84",
+     "quote": "اتفق الرواة عنه على الإمالة عند الحروف الخمسة عشر",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "kisai"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "On al-Kisāʾī."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "232",
+     "quote": "ووقف الباقون بالفتح",
+     "gives": [
+      {
+       "way": "open",
+       "rest_of": "seven",
+       "except": [
+        "kisai"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "253",
+     "quote": "ووقف الباقون بالفتح",
+     "gives": [
+      {
+       "way": "open",
+       "rest_of": "ten",
+       "except": [
+        "kisai"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/87",
+     "quote": "والذى عليه العمل عند أئمة الأمصار هو الفتح عن جميع القراء إلا فى قراءة الكسائى وماذكر عن حمزة",
+     "gives": [
+      {
+       "way": "open",
+       "rest_of": "ten",
+       "except": [
+        "kisai",
+        "hamzah"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "\"The practice.\" The page tells of a tilt from others by one book each: from Khalaf in his own reading, Ibn ʿĀmir and Warsh, and between the two from others of Nāfiʿ and Ibn ʿĀmir, from Abū ʿAmr and Abū Jaʿfar. We do not count these."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/86",
+     "quote": "وذهب جماعة من أهل الأداء إلى الإمالة عن حمزة من روايتيه ورووا ذلك عنه كمارووه عن الكسائى",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "hamzah"
+       ]
+      },
+      {
+       "way": "open",
+       "readers": [
+        "hamzah"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "On Ḥamzah: a group of those who teach have him tilt as al-Kisāʾī does. That the others have him open is what we take from \"a group\". One book, by Ibn Sawār, has it by Khalaf from him, and not by Khallād (page 87)."
+    }
+   ],
+   "why": [
+    {
+     "way": "tilted",
+     "book": "nashr-dabba",
+     "page": "2/82",
+     "quote": "شبه الهاء بالألف فأمال ماقبلها كما يميل ماقبل الألف",
+     "says": "The words of Sībawayh: whoever does this takes the hāʾ to be like an alif, and tilts what comes before it as he tilts what comes before an alif."
+    }
+   ]
+  },
+  {
+   "id": "ha-tanith.nine",
+   "title": "A ḥāʾ, an ʿayn, or a letter said with a raised tongue",
+   "scope": "When one stops on the hāʾ of the feminine and the letter before it is a ḥāʾ, an ʿayn, or one of the seven letters qāf, ẓāʾ, khāʾ, ṣād, ḍād, ghayn, ṭāʾ, as in النطيحة (5:3), القارعة (101:1) and بسطة (2:247)",
+   "ways": [
+    {
+     "id": "open",
+     "description": "The letter before the hāʾ keeps its open fatḥah"
+    },
+    {
+     "id": "tilted",
+     "description": "The letter before the hāʾ is tilted, its fatḥah towards a kasrah"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "231",
+     "quote": "فإن ابن مجاهد وأصحابه كانوا لا يرون إمالة الهاء وما قبلها مع ذلك",
+     "gives": [
+      {
+       "way": "open",
+       "readers": [
+        "kisai"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On al-Kisāʾī: Ibn Mujāhid and his companions did not hold with a tilt there. Al-Dānī chooses this way, and adds that there is no text from al-Kisāʾī himself that takes these out."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "232",
+     "quote": "وبإطلاق القياس في ذلك قرأت على أبي الفتح عن قراءته على عبد الباقي",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "kisai"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On al-Kisāʾī. Al-Dānī read with Abū al-Fatḥ by the rule without exceptions."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "253",
+     "quote": "فإن ابن مجاهد وأصحابه كانوا لا يرون إمالة الهاء وما قبلها مع ذلك",
+     "gives": [
+      {
+       "way": "open",
+       "readers": [
+        "kisai"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On al-Kisāʾī: Ibn Mujāhid and his companions did not hold with a tilt there. Al-Dānī chooses this way, and adds that there is no text from al-Kisāʾī himself that takes these out."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "253",
+     "quote": "وبإطلاق القياس في ذلك قرأت على أبي الفتح عن قراءته على عبد الباقي أي في الروايتين وهو طريق الكتاب",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "kisai"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On al-Kisāʾī. Al-Dānī read with Abū al-Fatḥ by the rule without exceptions. \"In both transmissions, and it is the path of the book.\""
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "28",
+     "verse": "339",
+     "quote": "وفى هاء تأنيث الوقوف وقبلها ممال الكسائى غير عشر ليعدلا",
+     "gives": [
+      {
+       "way": "open",
+       "readers": [
+        "kisai"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "\"But for ten\" letters, which the next verse names, and these are nine of them."
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "28",
+     "verse": "342",
+     "quote": "وبعضهم سوى ألف عند الكسائى ميلا",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "kisai"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "\"And some of them\" have al-Kisāʾī tilt before every letter but an alif."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/83",
+     "quote": "إلا أن الفتح عند الألف إجماع وعند التسعة الباقية على المختار",
+     "gives": [
+      {
+       "way": "open",
+       "readers": [
+        "kisai"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "On al-Kisāʾī: open before the nine by the way that is chosen."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/86",
+     "quote": "وذهب آخرون إلى إطلاق الإمالة عند جميع الحروف ولم يستثنوا شيئاً سوى الألف",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "kisai"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "On al-Kisāʾī. Al-Dānī read so with Abū al-Fatḥ."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "232",
+     "quote": "ووقف الباقون بالفتح",
+     "gives": [
+      {
+       "way": "open",
+       "rest_of": "seven",
+       "except": [
+        "kisai"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "253",
+     "quote": "ووقف الباقون بالفتح",
+     "gives": [
+      {
+       "way": "open",
+       "rest_of": "ten",
+       "except": [
+        "kisai"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/87",
+     "quote": "والذى عليه العمل عند أئمة الأمصار هو الفتح عن جميع القراء إلا فى قراءة الكسائى وماذكر عن حمزة",
+     "gives": [
+      {
+       "way": "open",
+       "rest_of": "ten",
+       "except": [
+        "kisai",
+        "hamzah"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "\"The practice.\" The page tells of a tilt from others by one book each: from Khalaf in his own reading, Ibn ʿĀmir and Warsh, and between the two from others of Nāfiʿ and Ibn ʿĀmir, from Abū ʿAmr and Abū Jaʿfar. We do not count these."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/86",
+     "quote": "وذهب جماعة من أهل الأداء إلى الإمالة عن حمزة من روايتيه ورووا ذلك عنه كمارووه عن الكسائى",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "hamzah"
+       ]
+      },
+      {
+       "way": "open",
+       "readers": [
+        "hamzah"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "On Ḥamzah: a group of those who teach have him tilt as al-Kisāʾī does. That the others have him open is what we take from \"a group\". One book, by Ibn Sawār, has it by Khalaf from him, and not by Khallād (page 87)."
+    }
+   ],
+   "why": [
+    {
+     "way": "tilted",
+     "book": "nashr-dabba",
+     "page": "2/82",
+     "quote": "شبه الهاء بالألف فأمال ماقبلها كما يميل ماقبل الألف",
+     "says": "The words of Sībawayh: whoever does this takes the hāʾ to be like an alif, and tilts what comes before it as he tilts what comes before an alif."
+    }
+   ]
+  },
+  {
+   "id": "ha-tanith.kaf-ra-after-i",
+   "title": "A kāf or a rāʾ after a yāʾ or a kasrah",
+   "scope": "When one stops on the hāʾ of the feminine and the letter before it is a kāf or a rāʾ, and before that comes a yāʾ without a vowel or a kasrah, even with a letter without a vowel between, as in الأيكة (15:78), الملائكة (2:31), كبيرة (2:45) and سدرة (53:14)",
+   "note": "فطرت (30:30) has a part of its own.",
+   "ways": [
+    {
+     "id": "open",
+     "description": "The letter before the hāʾ keeps its open fatḥah"
+    },
+    {
+     "id": "tilted",
+     "description": "The letter before the hāʾ is tilted, its fatḥah towards a kasrah"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "228",
+     "quote": "اعلم أن الكسائي كان يقف على هاء التأنيث وما ضارعها في اللفظ بالإمالة",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "kisai"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "A general statement. The exceptions follow on pages 229 to 231, and this is not among them."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "252",
+     "quote": "اعلم أن الكسائي كان يقف على هاء التأنيث وما ضارعها في اللفظ بالإمالة",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "kisai"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "A general statement. The exceptions follow, and this is not among them."
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "28",
+     "verse": "340",
+     "quote": "وأكهر بعد الياء يسكن ميلا",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "kisai"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On hamzah, kāf, hāʾ and rāʾ after a yāʾ without a vowel. The next verse adds: or after a kasrah, and a letter without a vowel between them is no barrier."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/84",
+     "quote": "فمتى كان قبل حرف من هذه الأربعة ياء ساكنة أو كسرة أميلت وإلا فتحت",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "kisai"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "On hamzah, kāf, hāʾ and rāʾ: when a yāʾ without a vowel or a kasrah is before them it is tilted, if not, open. \"This is the way of most, and it is the chosen one.\" A letter without a vowel between the kasrah and these does not prevent it."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "232",
+     "quote": "ووقف الباقون بالفتح",
+     "gives": [
+      {
+       "way": "open",
+       "rest_of": "seven",
+       "except": [
+        "kisai"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "253",
+     "quote": "ووقف الباقون بالفتح",
+     "gives": [
+      {
+       "way": "open",
+       "rest_of": "ten",
+       "except": [
+        "kisai"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/87",
+     "quote": "والذى عليه العمل عند أئمة الأمصار هو الفتح عن جميع القراء إلا فى قراءة الكسائى وماذكر عن حمزة",
+     "gives": [
+      {
+       "way": "open",
+       "rest_of": "ten",
+       "except": [
+        "kisai",
+        "hamzah"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "\"The practice.\" The page tells of a tilt from others by one book each: from Khalaf in his own reading, Ibn ʿĀmir and Warsh, and between the two from others of Nāfiʿ and Ibn ʿĀmir, from Abū ʿAmr and Abū Jaʿfar. We do not count these."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/86",
+     "quote": "وذهب جماعة من أهل الأداء إلى الإمالة عن حمزة من روايتيه ورووا ذلك عنه كمارووه عن الكسائى",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "hamzah"
+       ]
+      },
+      {
+       "way": "open",
+       "readers": [
+        "hamzah"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "On Ḥamzah: a group of those who teach have him tilt as al-Kisāʾī does. That the others have him open is what we take from \"a group\". One book, by Ibn Sawār, has it by Khalaf from him, and not by Khallād (page 87)."
+    }
+   ],
+   "why": [
+    {
+     "way": "tilted",
+     "book": "nashr-dabba",
+     "page": "2/82",
+     "quote": "شبه الهاء بالألف فأمال ماقبلها كما يميل ماقبل الألف",
+     "says": "The words of Sībawayh: whoever does this takes the hāʾ to be like an alif, and tilts what comes before it as he tilts what comes before an alif."
+    }
+   ]
+  },
+  {
+   "id": "ha-tanith.hamzah-ha-after-i",
+   "title": "A hamzah or a hāʾ after a yāʾ or a kasrah",
+   "scope": "When one stops on the hāʾ of the feminine and the letter before it is a hamzah or a hāʾ, and before that comes a yāʾ without a vowel or a kasrah, even with a letter without a vowel between, as in كهيئة (3:49), فئة (2:249), آلهة (6:19) and وجهة (2:148)",
+   "ways": [
+    {
+     "id": "open",
+     "description": "The letter before the hāʾ keeps its open fatḥah"
+    },
+    {
+     "id": "tilted",
+     "description": "The letter before the hāʾ is tilted, its fatḥah towards a kasrah"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "228",
+     "quote": "اعلم أن الكسائي كان يقف على هاء التأنيث وما ضارعها في اللفظ بالإمالة",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "kisai"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "A general statement. The exceptions follow on pages 229 to 231, and this is not among them."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "252",
+     "quote": "اعلم أن الكسائي كان يقف على هاء التأنيث وما ضارعها في اللفظ بالإمالة",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "kisai"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "A general statement. The exceptions follow, and this is not among them."
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "28",
+     "verse": "340",
+     "quote": "وأكهر بعد الياء يسكن ميلا",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "kisai"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On hamzah, kāf, hāʾ and rāʾ after a yāʾ without a vowel. The next verse adds: or after a kasrah, and a letter without a vowel between them is no barrier."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/84",
+     "quote": "فمتى كان قبل حرف من هذه الأربعة ياء ساكنة أو كسرة أميلت وإلا فتحت",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "kisai"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "On hamzah, kāf, hāʾ and rāʾ: when a yāʾ without a vowel or a kasrah is before them it is tilted, if not, open. \"This is the way of most, and it is the chosen one.\" A letter without a vowel between the kasrah and these does not prevent it."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/86",
+     "quote": "وذهب جماعة من العراقيين إلى إجراء الهمزة والهاء مجرى الأحرف العشرة التى هى فى القسم الثانى فلم يميلوا عندهما",
+     "gives": [
+      {
+       "way": "open",
+       "readers": [
+        "kisai"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "On al-Kisāʾī. The page names men of Iraq, and none of the books of the other path. One of them, al-Hamadānī, does tilt the hāʾ right after a kasrah, as in فاكهة, and opens it when a letter comes between, as in وجهة."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "232",
+     "quote": "ووقف الباقون بالفتح",
+     "gives": [
+      {
+       "way": "open",
+       "rest_of": "seven",
+       "except": [
+        "kisai"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "253",
+     "quote": "ووقف الباقون بالفتح",
+     "gives": [
+      {
+       "way": "open",
+       "rest_of": "ten",
+       "except": [
+        "kisai"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/87",
+     "quote": "والذى عليه العمل عند أئمة الأمصار هو الفتح عن جميع القراء إلا فى قراءة الكسائى وماذكر عن حمزة",
+     "gives": [
+      {
+       "way": "open",
+       "rest_of": "ten",
+       "except": [
+        "kisai",
+        "hamzah"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "\"The practice.\" The page tells of a tilt from others by one book each: from Khalaf in his own reading, Ibn ʿĀmir and Warsh, and between the two from others of Nāfiʿ and Ibn ʿĀmir, from Abū ʿAmr and Abū Jaʿfar. We do not count these."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/86",
+     "quote": "وذهب جماعة من أهل الأداء إلى الإمالة عن حمزة من روايتيه ورووا ذلك عنه كمارووه عن الكسائى",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "hamzah"
+       ]
+      },
+      {
+       "way": "open",
+       "readers": [
+        "hamzah"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "On Ḥamzah: a group of those who teach have him tilt as al-Kisāʾī does. That the others have him open is what we take from \"a group\". One book, by Ibn Sawār, has it by Khalaf from him, and not by Khallād (page 87)."
+    }
+   ],
+   "why": [
+    {
+     "way": "tilted",
+     "book": "nashr-dabba",
+     "page": "2/82",
+     "quote": "شبه الهاء بالألف فأمال ماقبلها كما يميل ماقبل الألف",
+     "says": "The words of Sībawayh: whoever does this takes the hāʾ to be like an alif, and tilts what comes before it as he tilts what comes before an alif."
+    }
+   ]
+  },
+  {
+   "id": "ha-tanith.akhar-other",
+   "title": "A hamzah, kāf, hāʾ or rāʾ after anything else",
+   "scope": "When one stops on the hāʾ of the feminine and the letter before it is a hamzah, a kāf, a hāʾ or a rāʾ, and before that comes no yāʾ without a vowel and no kasrah, as in امرأة (4:12), التهلكة (2:195), سفاهة (7:66) and حسرة (3:156)",
+   "note": "Al-Nashr 2/86 also has middle ways from single teachers, who tilt before some of these four letters and not before others.",
+   "ways": [
+    {
+     "id": "open",
+     "description": "The letter before the hāʾ keeps its open fatḥah"
+    },
+    {
+     "id": "tilted",
+     "description": "The letter before the hāʾ is tilted, its fatḥah towards a kasrah"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "231",
+     "quote": "فإن ابن مجاهد وأصحابه كانوا لا يرون إمالة الهاء وما قبلها مع ذلك",
+     "gives": [
+      {
+       "way": "open",
+       "readers": [
+        "kisai"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On al-Kisāʾī: Ibn Mujāhid and his companions did not hold with a tilt there. Al-Dānī chooses this way, and adds that there is no text from al-Kisāʾī himself that takes these out."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "232",
+     "quote": "وبإطلاق القياس في ذلك قرأت على أبي الفتح عن قراءته على عبد الباقي",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "kisai"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On al-Kisāʾī. Al-Dānī read with Abū al-Fatḥ by the rule without exceptions."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "253",
+     "quote": "فإن ابن مجاهد وأصحابه كانوا لا يرون إمالة الهاء وما قبلها مع ذلك",
+     "gives": [
+      {
+       "way": "open",
+       "readers": [
+        "kisai"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On al-Kisāʾī: Ibn Mujāhid and his companions did not hold with a tilt there. Al-Dānī chooses this way, and adds that there is no text from al-Kisāʾī himself that takes these out."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "253",
+     "quote": "وبإطلاق القياس في ذلك قرأت على أبي الفتح عن قراءته على عبد الباقي أي في الروايتين وهو طريق الكتاب",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "kisai"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On al-Kisāʾī. Al-Dānī read with Abū al-Fatḥ by the rule without exceptions. \"In both transmissions, and it is the path of the book.\""
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "28",
+     "verse": "341",
+     "quote": "ويضعف بعد الفتح والضم أرجلا",
+     "gives": [
+      {
+       "way": "open",
+       "readers": [
+        "kisai"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On the same four letters: the tilt is weak after a fatḥah or a ḍammah."
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "28",
+     "verse": "342",
+     "quote": "وبعضهم سوى ألف عند الكسائى ميلا",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "kisai"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "\"And some of them\" have al-Kisāʾī tilt before every letter but an alif."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/84",
+     "quote": "فمتى كان قبل حرف من هذه الأربعة ياء ساكنة أو كسرة أميلت وإلا فتحت",
+     "gives": [
+      {
+       "way": "open",
+       "readers": [
+        "kisai"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "On hamzah, kāf, hāʾ and rāʾ: when a yāʾ without a vowel or a kasrah is before them it is tilted, if not, open. \"This is the way of most, and it is the chosen one.\""
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/86",
+     "quote": "وذهب آخرون إلى إطلاق الإمالة عند جميع الحروف ولم يستثنوا شيئاً سوى الألف",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "kisai"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "On al-Kisāʾī. Al-Dānī read so with Abū al-Fatḥ."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "232",
+     "quote": "ووقف الباقون بالفتح",
+     "gives": [
+      {
+       "way": "open",
+       "rest_of": "seven",
+       "except": [
+        "kisai"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "253",
+     "quote": "ووقف الباقون بالفتح",
+     "gives": [
+      {
+       "way": "open",
+       "rest_of": "ten",
+       "except": [
+        "kisai"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/87",
+     "quote": "والذى عليه العمل عند أئمة الأمصار هو الفتح عن جميع القراء إلا فى قراءة الكسائى وماذكر عن حمزة",
+     "gives": [
+      {
+       "way": "open",
+       "rest_of": "ten",
+       "except": [
+        "kisai",
+        "hamzah"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "\"The practice.\" The page tells of a tilt from others by one book each: from Khalaf in his own reading, Ibn ʿĀmir and Warsh, and between the two from others of Nāfiʿ and Ibn ʿĀmir, from Abū ʿAmr and Abū Jaʿfar. We do not count these."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/86",
+     "quote": "وذهب جماعة من أهل الأداء إلى الإمالة عن حمزة من روايتيه ورووا ذلك عنه كمارووه عن الكسائى",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "hamzah"
+       ]
+      },
+      {
+       "way": "open",
+       "readers": [
+        "hamzah"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "On Ḥamzah: a group of those who teach have him tilt as al-Kisāʾī does. That the others have him open is what we take from \"a group\". One book, by Ibn Sawār, has it by Khalaf from him, and not by Khallād (page 87)."
+    }
+   ],
+   "why": [
+    {
+     "way": "tilted",
+     "book": "nashr-dabba",
+     "page": "2/82",
+     "quote": "شبه الهاء بالألف فأمال ماقبلها كما يميل ماقبل الألف",
+     "says": "The words of Sībawayh: whoever does this takes the hāʾ to be like an alif, and tilts what comes before it as he tilts what comes before an alif."
+    }
+   ]
+  },
+  {
+   "id": "ha-tanith.fitrat",
+   "title": "فطرت (30:30)",
+   "scope": "When one stops on the hāʾ of the feminine and the letter before it is the rāʾ of فطرت الله (30:30)",
+   "note": "The word is written with a tāʾ. Al-Nashr 2/130 has Ibn Kathīr, Abū ʿAmr, al-Kisāʾī and Yaʿqūb stop on it with a hāʾ. The others stop with a tāʾ, so neither way is theirs, and they are not in the table. One written copy of Taḥbīr (p. 252) has فطرة among the words that are left open. The editor notes that the other three do not have it.",
+   "ways": [
+    {
+     "id": "open",
+     "description": "The letter before the hāʾ keeps its open fatḥah"
+    },
+    {
+     "id": "tilted",
+     "description": "The letter before the hāʾ is tilted, its fatḥah towards a kasrah"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "228",
+     "quote": "اعلم أن الكسائي كان يقف على هاء التأنيث وما ضارعها في اللفظ بالإمالة",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "kisai"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "A general statement. The exceptions follow on pages 229 to 231, and this is not among them."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/85",
+     "quote": "وقد استثنى جماعة من هؤلاء: فطرت وهى فى الروم",
+     "gives": [
+      {
+       "way": "open",
+       "readers": [
+        "kisai"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "On al-Kisāʾī. The ṭāʾ between the kasrah and the rāʾ is a strong letter, and they take it for a barrier."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/85",
+     "quote": "وذهب سائر القراء إلى الامالة طردا للقاعدة",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "kisai"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "On al-Kisāʾī. The page says that al-Taysīr settles on this, and that al-Shāṭibī has it too. Page 86 calls both ways good and sound."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "232",
+     "quote": "ووقف الباقون بالفتح",
+     "gives": [
+      {
+       "way": "open",
+       "readers": [
+        "ibn-kathir",
+        "abu-amr"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On those among the others who stop on this word with a hāʾ."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "253",
+     "quote": "ووقف الباقون بالفتح",
+     "gives": [
+      {
+       "way": "open",
+       "readers": [
+        "ibn-kathir",
+        "abu-amr",
+        "yaqub"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On those among the others who stop on this word with a hāʾ."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/87",
+     "quote": "والذى عليه العمل عند أئمة الأمصار هو الفتح عن جميع القراء إلا فى قراءة الكسائى وماذكر عن حمزة",
+     "gives": [
+      {
+       "way": "open",
+       "readers": [
+        "ibn-kathir",
+        "abu-amr",
+        "yaqub"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "On those among the others who stop on this word with a hāʾ."
+    }
+   ],
+   "why": [
+    {
+     "way": "tilted",
+     "book": "nashr-dabba",
+     "page": "2/82",
+     "quote": "شبه الهاء بالألف فأمال ماقبلها كما يميل ماقبل الألف",
+     "says": "The words of Sībawayh: whoever does this takes the hāʾ to be like an alif, and tilts what comes before it as he tilts what comes before an alif."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  {
+   "scope": "What is meant by the hāʾ of the feminine",
+   "book": "nashr-dabba",
+   "page": "2/82",
+   "quote": "وهى الهاء التى تكون فى الوصل تاء آخر الاسم نحو: نعمة ورحمة",
+   "says": "It is a tāʾ when one goes on, and turns into a hāʾ when one stops."
+  },
+  {
+   "scope": "الهاء in همزة (104:1), خليفة (2:30) and the like",
+   "book": "nashr-dabba",
+   "page": "2/82",
+   "quote": "والامالة فى هاء التأنيث وما شابهها من نحو (همزة، ولمزة، وخليفة، وبصيرة) هى لغة الناس اليوم",
+   "says": "What is like the hāʾ of the feminine goes with it. The page adds that this tilt is how the people of most lands spoke in the time of its author."
+  },
+  {
+   "scope": "التوراة (3:3), تقاة (3:28), مرضاة (2:207), مزجاة (12:88) and مشكاة (24:35)",
+   "book": "nashr-dabba",
+   "page": "2/83",
+   "quote": "فليس من هذا الباب بل من الباب قبله تمال ألفه وصلا ووقفاً",
+   "says": "These are not of this chapter: it is their alif that is tilted, in stopping and in going on."
+  },
+  {
+   "scope": "The hāʾ added in stopping, as in كتابيه (69:19)",
+   "book": "nashr-dabba",
+   "page": "2/88",
+   "quote": "لاتدخلها الامالة",
+   "says": "It is not tilted. Two men allowed it, al-Khāqānī and Thaʿlab. Ibn Mujāhid rejected this strongly, and it is called a clear error (page 89)."
+  },
+  {
+   "scope": "A hāʾ that belongs to the root, as in توجه (28:22)",
+   "book": "nashr-dabba",
+   "page": "2/89",
+   "quote": "لا يجوز إمالتها",
+   "says": "It is never tilted. Nor is the hāʾ of a pronoun, as in يسره (80:20)."
+  },
+  {
+   "scope": "Whether the hāʾ itself is tilted",
+   "book": "nashr-dabba",
+   "page": "2/88",
+   "quote": "اختلفوا فى هاء التأنيث هل هى ممالة مع ما قبلها أو أن الممال هو ما قبلها وأنها نفسها ليست ممالة",
+   "says": "Those who teach differ on this. The page goes on to say that the difference is one of words only."
+  }
+ ],
+ "left": [
+  "Words of the feminine that are written with a tāʾ, as رحمت (2:218) and نعمت (2:231), are in these parts only for those who stop on them with a hāʾ. Who does so belongs to the chapter on stopping by the written form.",
+  "Al-Nashr 2/87 has the tilt from Ḥamzah by \"Idrīs from Khalaf\". We take it to be Khalaf as a transmitter of Ḥamzah, and not his own reading.",
+  "We did not find this chapter in al-Mabsūṭ and al-Sabʿah beside what they say of the alif.",
+  "The words of Ṭayyibat al-Nashr itself. For its path, al-Nashr is cited."
+ ]
+}

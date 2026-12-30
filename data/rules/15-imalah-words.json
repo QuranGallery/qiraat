@@ -1,0 +1,6110 @@
+{
+ "format": 1,
+ "rule": "imalah-words",
+ "title": "The alif, open or tilted: single words",
+ "agreed": [],
+ "entries": [
+  {
+   "id": "imalah-words.rama",
+   "title": "رمى (8:17)",
+   "scope": "In رمى (8:17)",
+   "ways": [
+    {
+     "id": "open",
+     "description": "The alif is open (fatḥ)"
+    },
+    {
+     "id": "between",
+     "description": "The alif is between the two (taqlīl)"
+    },
+    {
+     "id": "tilted",
+     "description": "The alif is tilted towards a yāʾ (imālah)"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "209-210",
+     "quote": "وأمال أبو بكر ﴿رمى﴾ في الأنفال، و﴿أعمى﴾ في الموضعين في (سبحان)",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "asim.shubah"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "211",
+     "quote": "وأمال ذلك حمزة والكسائي على أصلهما",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "hamzah",
+        "kisai"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On all that has come so far."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "209",
+     "quote": "وقرأ ورش جميع ذلك بين اللفظين إلا ما كان من ذلك في سورة أواخر آيها على هاء ألف",
+     "gives": [
+      {
+       "way": "between",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "A general statement."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "211",
+     "quote": "وقرأ الباقون بإخلاص الفتح في جميع ما تقدم",
+     "gives": [
+      {
+       "way": "open",
+       "rest_of": "seven",
+       "except": [
+        "hamzah",
+        "kisai",
+        "nafi.warsh",
+        "asim.shubah"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "241",
+     "quote": "وقرأ ورش جميع ذلك بين اللفظين إلا ما كان من ذلك في سورة أواخر آيها على هاء ألف",
+     "gives": [
+      {
+       "way": "between",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "A general statement on words from a yāʾ."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "241",
+     "quote": "وأمال أبو بكر [رمى] في الأنفال",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "asim.shubah"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "242",
+     "quote": "وأمال ذلك حمزة والكسائي وخلف على أصلهم",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "hamzah",
+        "kisai",
+        "khalaf"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "242",
+     "quote": "وقرأ الباقون بإخلاص الفتح في جميع [ذلك]",
+     "gives": [
+      {
+       "way": "open",
+       "rest_of": "ten",
+       "except": [
+        "hamzah",
+        "kisai",
+        "khalaf",
+        "nafi.warsh",
+        "asim.shubah"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "26",
+     "verse": "314",
+     "quote": "وذوات اليا له الخلف جملا",
+     "gives": [
+      {
+       "way": "open",
+       "readers": [
+        "nafi.warsh"
+       ]
+      },
+      {
+       "way": "between",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On Warsh: there is a difference from him in words from a yāʾ. A general statement."
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "25",
+     "verse": "309",
+     "quote": "رمى صحبة أعمى فى الإسراء ثانيا",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "hamzah",
+        "kisai",
+        "asim.shubah"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "\"Ṣuḥbah\" stands for Ḥamzah, al-Kisāʾī and Shuʿbah."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "18",
+     "verse": "45",
+     "quote": "وافتح الباب إذ علا",
+     "gives": [
+      {
+       "way": "open",
+       "readers": [
+        "abu-jafar"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The sign is that of Abū Jaʿfar: he is open in the whole chapter."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "18",
+     "verse": "44",
+     "quote": "ولا تمل حز سوى أعمى بسبحان أولا",
+     "gives": [
+      {
+       "way": "open",
+       "readers": [
+        "yaqub"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "Yaʿqūb tilts nothing but the first أعمى in al-Isrāʾ, and what verse 45 adds: كافرين in 27:43. In verse 45 Ruways has كافرين and الكافرين in all places, and Rawḥ the yāʾ of يس."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/35",
+     "quote": "فان حمزة والكسائى وخلفاً أمالوا كل ألف منقلبة عن ياء حيث وقعت فى القرآن",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "hamzah",
+        "kisai",
+        "khalaf"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ]
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/41",
+     "quote": "ووافقهم حفص على إمالة (مجراها) فى سورة هود ولم يمل غيره",
+     "gives": [
+      {
+       "way": "open",
+       "readers": [
+        "asim.hafs"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "\"And he tilts nothing else.\""
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/42",
+     "quote": "فوافق على إمالته أبو بكر من جميع طرق المغاربة ولم يذكره أكثر العراقيين",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "asim.shubah"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "\"Most of the people of Iraq do not mention it.\""
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/49-50",
+     "quote": "فروى عنه امالة ذلك كله بين بين",
+     "gives": [
+      {
+       "way": "between",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "On Warsh by way of al-Azraq. On words from a yāʾ that do not end a verse. Page 50 calls both ways sound."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/50",
+     "quote": "وروى عنه ذلك كله بالفتح",
+     "gives": [
+      {
+       "way": "open",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "On Warsh by way of al-Azraq. On words from a yāʾ that do not end a verse. The page calls both ways sound, and says that al-Shāṭibī gives both."
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "116",
+     "quote": "ويميل عاصم برواية يحيى عن أبي بكر",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "asim.shubah"
+       ]
+      }
+     ],
+     "note": "The page has this by Yaḥyā from him."
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "144",
+     "quote": "وكان أبو بكر يروى عن عاصم فتح ذلك كله إلا",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "asim.shubah"
+       ]
+      }
+     ],
+     "note": "This word is among those taken out. For أعمى the page points to 17:72, where the word comes twice, without saying which."
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "145",
+     "quote": "فكان يفتح فى روايته عن عاصم ذلك كله ولا يميل إلا",
+     "gives": [
+      {
+       "way": "open",
+       "readers": [
+        "asim.hafs"
+       ]
+      }
+     ],
+     "note": "On Ḥafṣ. The one word that is taken out is مجراها (11:41)."
+    }
+   ],
+   "why": []
+  },
+  {
+   "id": "imalah-words.ama1",
+   "title": "أعمى, the first in 17:72",
+   "scope": "In the first أعمى of 17:72",
+   "ways": [
+    {
+     "id": "open",
+     "description": "The alif is open (fatḥ)"
+    },
+    {
+     "id": "between",
+     "description": "The alif is between the two (taqlīl)"
+    },
+    {
+     "id": "tilted",
+     "description": "The alif is tilted towards a yāʾ (imālah)"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "209-210",
+     "quote": "وأمال أبو بكر ﴿رمى﴾ في الأنفال، و﴿أعمى﴾ في الموضعين في (سبحان)",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "asim.shubah"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "210",
+     "quote": "وتابعه أبو عمرو على إمالة ﴿أعمى﴾ في الأول لا غير",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "abu-amr"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "211",
+     "quote": "وأمال ذلك حمزة والكسائي على أصلهما",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "hamzah",
+        "kisai"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On all that has come so far."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "209",
+     "quote": "وقرأ ورش جميع ذلك بين اللفظين إلا ما كان من ذلك في سورة أواخر آيها على هاء ألف",
+     "gives": [
+      {
+       "way": "between",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "A general statement."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "211",
+     "quote": "وقرأ الباقون بإخلاص الفتح في جميع ما تقدم",
+     "gives": [
+      {
+       "way": "open",
+       "rest_of": "seven",
+       "except": [
+        "hamzah",
+        "kisai",
+        "nafi.warsh",
+        "asim.shubah",
+        "abu-amr"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "241",
+     "quote": "وقرأ ورش جميع ذلك بين اللفظين إلا ما كان من ذلك في سورة أواخر آيها على هاء ألف",
+     "gives": [
+      {
+       "way": "between",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "A general statement on words from a yāʾ."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "241",
+     "quote": "[وأعمى في الموضعين في سبحان]",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "asim.shubah"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On Abū Bakr, who is Shuʿbah."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "241",
+     "quote": "وتابعه أبو عمرو ويعقوب على إمالة أعمى في الأول لا غير",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "abu-amr",
+        "yaqub"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "242",
+     "quote": "وأمال ذلك حمزة والكسائي وخلف على أصلهم",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "hamzah",
+        "kisai",
+        "khalaf"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "242",
+     "quote": "وقرأ الباقون بإخلاص الفتح في جميع [ذلك]",
+     "gives": [
+      {
+       "way": "open",
+       "rest_of": "ten",
+       "except": [
+        "hamzah",
+        "kisai",
+        "khalaf",
+        "nafi.warsh",
+        "asim.shubah",
+        "abu-amr",
+        "yaqub"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "26",
+     "verse": "314",
+     "quote": "وذوات اليا له الخلف جملا",
+     "gives": [
+      {
+       "way": "open",
+       "readers": [
+        "nafi.warsh"
+       ]
+      },
+      {
+       "way": "between",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On Warsh: there is a difference from him in words from a yāʾ. A general statement."
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "25",
+     "verse": "310",
+     "quote": "وأعمى فى الاسرا حكم صحبة اولا",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "hamzah",
+        "kisai",
+        "asim.shubah",
+        "abu-amr"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "\"Ṣuḥbah\" stands for Ḥamzah, al-Kisāʾī and Shuʿbah. The first letter of the word before it stands for Abū ʿAmr."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "18",
+     "verse": "45",
+     "quote": "وافتح الباب إذ علا",
+     "gives": [
+      {
+       "way": "open",
+       "readers": [
+        "abu-jafar"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The sign is that of Abū Jaʿfar: he is open in the whole chapter."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "18",
+     "verse": "44",
+     "quote": "ولا تمل حز سوى أعمى بسبحان أولا",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "yaqub"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The sign is that of Yaʿqūb."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/35",
+     "quote": "فان حمزة والكسائى وخلفاً أمالوا كل ألف منقلبة عن ياء حيث وقعت فى القرآن",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "hamzah",
+        "kisai",
+        "khalaf"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ]
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/41",
+     "quote": "ووافقهم حفص على إمالة (مجراها) فى سورة هود ولم يمل غيره",
+     "gives": [
+      {
+       "way": "open",
+       "readers": [
+        "asim.hafs"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "\"And he tilts nothing else.\""
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/43",
+     "quote": "فوافق على إمالتهما أبو بكر من جميع طرقه",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "asim.shubah"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ]
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/43",
+     "quote": "ووافق على إمالة الأول أبو عمرو ويعقوب",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "abu-amr",
+        "yaqub"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ]
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/49-50",
+     "quote": "فروى عنه امالة ذلك كله بين بين",
+     "gives": [
+      {
+       "way": "between",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "On Warsh by way of al-Azraq. On words from a yāʾ that do not end a verse. Page 50 calls both ways sound."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/50",
+     "quote": "وروى عنه ذلك كله بالفتح",
+     "gives": [
+      {
+       "way": "open",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "On Warsh by way of al-Azraq. On words from a yāʾ that do not end a verse. The page calls both ways sound, and says that al-Shāṭibī gives both."
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "116",
+     "quote": "وفي روايتهما في سبحان",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "asim.shubah"
+       ]
+      }
+     ],
+     "note": "By Yaḥyā and Ḥammād from Abū Bakr, who is Shuʿbah. The words follow, and then: \"tilted in both\"."
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "117",
+     "quote": "ويعقوب برواية رويس الأول منهما ويفتحون الثاني",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "abu-amr",
+        "yaqub.ruways"
+       ]
+      }
+     ],
+     "note": "Abū ʿAmr heads the list of those who do so."
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "144",
+     "quote": "وكان أبو بكر يروى عن عاصم فتح ذلك كله إلا",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "asim.shubah"
+       ]
+      }
+     ],
+     "note": "This word is among those taken out. For أعمى the page points to 17:72, where the word comes twice, without saying which."
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "145",
+     "quote": "فكان يفتح فى روايته عن عاصم ذلك كله ولا يميل إلا",
+     "gives": [
+      {
+       "way": "open",
+       "readers": [
+        "asim.hafs"
+       ]
+      }
+     ],
+     "note": "On Ḥafṣ. The one word that is taken out is مجراها (11:41)."
+    }
+   ],
+   "why": []
+  },
+  {
+   "id": "imalah-words.ama2",
+   "title": "أعمى, the second in 17:72",
+   "scope": "In the second أعمى of 17:72",
+   "ways": [
+    {
+     "id": "open",
+     "description": "The alif is open (fatḥ)"
+    },
+    {
+     "id": "between",
+     "description": "The alif is between the two (taqlīl)"
+    },
+    {
+     "id": "tilted",
+     "description": "The alif is tilted towards a yāʾ (imālah)"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "209-210",
+     "quote": "وأمال أبو بكر ﴿رمى﴾ في الأنفال، و﴿أعمى﴾ في الموضعين في (سبحان)",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "asim.shubah"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "210",
+     "quote": "وفتح ما عدا ذلك",
+     "gives": [
+      {
+       "way": "open",
+       "readers": [
+        "abu-amr"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On Abū ʿAmr."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "211",
+     "quote": "وأمال ذلك حمزة والكسائي على أصلهما",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "hamzah",
+        "kisai"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On all that has come so far."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "209",
+     "quote": "وقرأ ورش جميع ذلك بين اللفظين إلا ما كان من ذلك في سورة أواخر آيها على هاء ألف",
+     "gives": [
+      {
+       "way": "between",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "A general statement."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "211",
+     "quote": "وقرأ الباقون بإخلاص الفتح في جميع ما تقدم",
+     "gives": [
+      {
+       "way": "open",
+       "rest_of": "seven",
+       "except": [
+        "hamzah",
+        "kisai",
+        "nafi.warsh",
+        "asim.shubah"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "241",
+     "quote": "وقرأ ورش جميع ذلك بين اللفظين إلا ما كان من ذلك في سورة أواخر آيها على هاء ألف",
+     "gives": [
+      {
+       "way": "between",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "A general statement on words from a yāʾ."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "241",
+     "quote": "[وأعمى في الموضعين في سبحان]",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "asim.shubah"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On Abū Bakr, who is Shuʿbah."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "241",
+     "quote": "وفتح ما عدا ذلك",
+     "gives": [
+      {
+       "way": "open",
+       "readers": [
+        "abu-amr",
+        "yaqub"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On Abū ʿAmr and Yaʿqūb."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "242",
+     "quote": "وأمال ذلك حمزة والكسائي وخلف على أصلهم",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "hamzah",
+        "kisai",
+        "khalaf"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "242",
+     "quote": "وقرأ الباقون بإخلاص الفتح في جميع [ذلك]",
+     "gives": [
+      {
+       "way": "open",
+       "rest_of": "ten",
+       "except": [
+        "hamzah",
+        "kisai",
+        "khalaf",
+        "nafi.warsh",
+        "asim.shubah"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "26",
+     "verse": "314",
+     "quote": "وذوات اليا له الخلف جملا",
+     "gives": [
+      {
+       "way": "open",
+       "readers": [
+        "nafi.warsh"
+       ]
+      },
+      {
+       "way": "between",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On Warsh: there is a difference from him in words from a yāʾ. A general statement."
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "25",
+     "verse": "309",
+     "quote": "رمى صحبة أعمى فى الإسراء ثانيا",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "hamzah",
+        "kisai",
+        "asim.shubah"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "\"Ṣuḥbah\" stands for Ḥamzah, al-Kisāʾī and Shuʿbah."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "18",
+     "verse": "45",
+     "quote": "وافتح الباب إذ علا",
+     "gives": [
+      {
+       "way": "open",
+       "readers": [
+        "abu-jafar"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The sign is that of Abū Jaʿfar: he is open in the whole chapter."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "18",
+     "verse": "44",
+     "quote": "ولا تمل حز سوى أعمى بسبحان أولا",
+     "gives": [
+      {
+       "way": "open",
+       "readers": [
+        "yaqub"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "Yaʿqūb tilts nothing but the first أعمى in al-Isrāʾ, and what verse 45 adds: كافرين in 27:43. In verse 45 Ruways has كافرين and الكافرين in all places, and Rawḥ the yāʾ of يس."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/35",
+     "quote": "فان حمزة والكسائى وخلفاً أمالوا كل ألف منقلبة عن ياء حيث وقعت فى القرآن",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "hamzah",
+        "kisai",
+        "khalaf"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ]
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/41",
+     "quote": "ووافقهم حفص على إمالة (مجراها) فى سورة هود ولم يمل غيره",
+     "gives": [
+      {
+       "way": "open",
+       "readers": [
+        "asim.hafs"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "\"And he tilts nothing else.\""
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/43",
+     "quote": "فوافق على إمالتهما أبو بكر من جميع طرقه",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "asim.shubah"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ]
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/49-50",
+     "quote": "فروى عنه امالة ذلك كله بين بين",
+     "gives": [
+      {
+       "way": "between",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "On Warsh by way of al-Azraq. On words from a yāʾ that do not end a verse. Page 50 calls both ways sound."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/50",
+     "quote": "وروى عنه ذلك كله بالفتح",
+     "gives": [
+      {
+       "way": "open",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "On Warsh by way of al-Azraq. On words from a yāʾ that do not end a verse. The page calls both ways sound, and says that al-Shāṭibī gives both."
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "116",
+     "quote": "وفي روايتهما في سبحان",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "asim.shubah"
+       ]
+      }
+     ],
+     "note": "By Yaḥyā and Ḥammād from Abū Bakr, who is Shuʿbah. The words follow, and then: \"tilted in both\"."
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "117",
+     "quote": "ويعقوب برواية رويس الأول منهما ويفتحون الثاني",
+     "gives": [
+      {
+       "way": "open",
+       "readers": [
+        "abu-amr",
+        "yaqub.ruways"
+       ]
+      }
+     ],
+     "note": "Abū ʿAmr heads the list of those who do so."
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "144",
+     "quote": "وكان أبو بكر يروى عن عاصم فتح ذلك كله إلا",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "asim.shubah"
+       ]
+      }
+     ],
+     "note": "This word is among those taken out. For أعمى the page points to 17:72, where the word comes twice, without saying which."
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "145",
+     "quote": "فكان يفتح فى روايته عن عاصم ذلك كله ولا يميل إلا",
+     "gives": [
+      {
+       "way": "open",
+       "readers": [
+        "asim.hafs"
+       ]
+      }
+     ],
+     "note": "On Ḥafṣ. The one word that is taken out is مجراها (11:41)."
+    }
+   ],
+   "why": []
+  },
+  {
+   "id": "imalah-words.siwa",
+   "title": "سوى and سدى, when stopping",
+   "scope": "When one stops on سوى (20:58) and سدى (75:36)",
+   "ways": [
+    {
+     "id": "open",
+     "description": "The alif is open (fatḥ)"
+    },
+    {
+     "id": "tilted",
+     "description": "The alif is tilted towards a yāʾ (imālah)"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "25",
+     "verse": "309",
+     "quote": "سوى وسدى فى الوقف عنهم تسبلا",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "hamzah",
+        "kisai",
+        "asim.shubah"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "\"From them\": Ḥamzah, al-Kisāʾī and Shuʿbah, who are named just before."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "18",
+     "verse": "45",
+     "quote": "وافتح الباب إذ علا",
+     "gives": [
+      {
+       "way": "open",
+       "readers": [
+        "abu-jafar"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The sign is that of Abū Jaʿfar: he is open in the whole chapter."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "18",
+     "verse": "44",
+     "quote": "ولا تمل حز سوى أعمى بسبحان أولا",
+     "gives": [
+      {
+       "way": "open",
+       "readers": [
+        "yaqub"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "Yaʿqūb tilts nothing but the first أعمى in al-Isrāʾ, and what verse 45 adds: كافرين in 27:43. In verse 45 Ruways has كافرين and الكافرين in all places, and Rawḥ the yāʾ of يس."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/41",
+     "quote": "ووافقهم حفص على إمالة (مجراها) فى سورة هود ولم يمل غيره",
+     "gives": [
+      {
+       "way": "open",
+       "readers": [
+        "asim.hafs"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "\"And he tilts nothing else.\""
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/43",
+     "quote": "فروى المصريون والمغاربة قاطبة عن شعيب عنه الإمالة فى الوقف مع من أمال",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "asim.shubah"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "On Abū Bakr, who is Shuʿbah."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/43",
+     "quote": "والوجهان جميعا عنه صحيحان والفتح طريق العراقيين قاطبة",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "asim.shubah"
+       ]
+      },
+      {
+       "way": "open",
+       "readers": [
+        "asim.shubah"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "On Abū Bakr, who is Shuʿbah."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/35",
+     "quote": "فان حمزة والكسائى وخلفاً أمالوا كل ألف منقلبة عن ياء حيث وقعت فى القرآن",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "hamzah",
+        "kisai",
+        "khalaf"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "A general statement."
+    }
+   ],
+   "why": []
+  },
+  {
+   "id": "imalah-words.inah",
+   "title": "إناه (33:53)",
+   "scope": "In إناه (33:53)",
+   "ways": [
+    {
+     "id": "open",
+     "description": "The alif is open (fatḥ)"
+    },
+    {
+     "id": "between",
+     "description": "The alif is between the two (taqlīl)"
+    },
+    {
+     "id": "tilted",
+     "description": "The alif is tilted towards a yāʾ (imālah)"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "213",
+     "quote": "واتفق مع حمزة على الإمالة في قوله",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "hamzah",
+        "kisai"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On al-Kisāʾī. A list of words follows, on to page 214, and this is in it."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "214",
+     "quote": "وتابعهما هشام على الإمالة في ﴿إناه﴾ فقط",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "ibn-amir.hisham"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "214",
+     "quote": "وفتح الباقون جميع ذلك",
+     "gives": [
+      {
+       "way": "open",
+       "rest_of": "seven",
+       "except": [
+        "hamzah",
+        "kisai",
+        "ibn-amir.hisham",
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The page then points back to the way of Warsh, so he is not counted here."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "209",
+     "quote": "وقرأ ورش جميع ذلك بين اللفظين إلا ما كان من ذلك في سورة أواخر آيها على هاء ألف",
+     "gives": [
+      {
+       "way": "between",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "A general statement on words from a yāʾ, to which page 214 points back."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "241",
+     "quote": "وقرأ ورش جميع ذلك بين اللفظين إلا ما كان من ذلك في سورة أواخر آيها على هاء ألف",
+     "gives": [
+      {
+       "way": "between",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "A general statement on words from a yāʾ."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "243",
+     "quote": "واتفق مع حمزة وخلف على الإمالة",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "hamzah",
+        "kisai",
+        "khalaf"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On al-Kisāʾī. A list of words follows, on to page 244, and this is in it."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "244",
+     "quote": "وتابعهما هشام على الإمالة في (إناه) فقط",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "ibn-amir.hisham"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "244",
+     "quote": "وفتح الباقون جميع ذلك",
+     "gives": [
+      {
+       "way": "open",
+       "rest_of": "ten",
+       "except": [
+        "hamzah",
+        "kisai",
+        "khalaf",
+        "nafi.warsh",
+        "ibn-amir.hisham"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The page then points back to the way of Warsh, so he is not counted here."
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "26",
+     "verse": "314",
+     "quote": "وذوات اليا له الخلف جملا",
+     "gives": [
+      {
+       "way": "open",
+       "readers": [
+        "nafi.warsh"
+       ]
+      },
+      {
+       "way": "between",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On Warsh: there is a difference from him in words from a yāʾ. A general statement."
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "26",
+     "verse": "313",
+     "quote": "إناه له شاف",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "ibn-amir.hisham",
+        "hamzah",
+        "kisai"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The first letters of the words are the signs of the readers."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "18",
+     "verse": "45",
+     "quote": "وافتح الباب إذ علا",
+     "gives": [
+      {
+       "way": "open",
+       "readers": [
+        "abu-jafar"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The sign is that of Abū Jaʿfar: he is open in the whole chapter."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "18",
+     "verse": "44",
+     "quote": "ولا تمل حز سوى أعمى بسبحان أولا",
+     "gives": [
+      {
+       "way": "open",
+       "readers": [
+        "yaqub"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "Yaʿqūb tilts nothing but the first أعمى in al-Isrāʾ, and what verse 45 adds: كافرين in 27:43. In verse 45 Ruways has كافرين and الكافرين in all places, and Rawḥ the yāʾ of يس."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/35",
+     "quote": "فان حمزة والكسائى وخلفاً أمالوا كل ألف منقلبة عن ياء حيث وقعت فى القرآن",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "hamzah",
+        "kisai",
+        "khalaf"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ]
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/41",
+     "quote": "ووافقهم حفص على إمالة (مجراها) فى سورة هود ولم يمل غيره",
+     "gives": [
+      {
+       "way": "open",
+       "readers": [
+        "asim.hafs"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "\"And he tilts nothing else.\""
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/43",
+     "quote": "فرواه عنه بالإمالة مع من أمال الجمهور من طريق الحلوانى",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "ibn-amir.hisham"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "On Hishām."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/43",
+     "quote": "ورواه الداجونى عن أصحابه عنه بالفتح",
+     "gives": [
+      {
+       "way": "open",
+       "readers": [
+        "ibn-amir.hisham"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "On Hishām. The page calls both ways sound."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/49-50",
+     "quote": "فروى عنه امالة ذلك كله بين بين",
+     "gives": [
+      {
+       "way": "between",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "On Warsh by way of al-Azraq. On words from a yāʾ that do not end a verse. Page 50 calls both ways sound."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/50",
+     "quote": "وروى عنه ذلك كله بالفتح",
+     "gives": [
+      {
+       "way": "open",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "On Warsh by way of al-Azraq. On words from a yāʾ that do not end a verse. The page calls both ways sound, and says that al-Shāṭibī gives both."
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "118",
+     "quote": "ويميل حمزة والكسائي وخلف",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "hamzah",
+        "kisai",
+        "khalaf"
+       ]
+      }
+     ],
+     "note": "Four words follow, and this is one."
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "118",
+     "quote": "وقرأت في رواية خلاد بالفتح والكسر فيها",
+     "gives": [
+      {
+       "way": "open",
+       "readers": [
+        "hamzah.khallad"
+       ]
+      },
+      {
+       "way": "tilted",
+       "readers": [
+        "hamzah.khallad"
+       ]
+      }
+     ],
+     "note": "The page adds that the kasrah is sounder and more common."
+    }
+   ],
+   "why": []
+  },
+  {
+   "id": "imalah-words.naa-isra",
+   "title": "نأى (17:83)",
+   "scope": "In the alif of نأى (17:83)",
+   "note": "The table is on the hamzah and its alif. Al-Nashr 2/44 has al-Kisāʾī, Khalaf for himself, and Khalaf from Ḥamzah tilt the nūn before it as well, and tells of a difference from Shuʿbah in it. How Ibn Dhakwān and Abū Jaʿfar read the word itself is left for the surah. Al-Nashr 2/44 counts four ways from Shuʿbah for the two places together. The tables show the one that most have.",
+   "ways": [
+    {
+     "id": "open",
+     "description": "The alif is open (fatḥ)"
+    },
+    {
+     "id": "between",
+     "description": "The alif is between the two (taqlīl)"
+    },
+    {
+     "id": "tilted",
+     "description": "The alif is tilted towards a yāʾ (imālah)"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "26",
+     "verse": "312",
+     "quote": "نأى شرع يمن باختلاف وشعبة فى الاسرا وهم",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "hamzah",
+        "kisai",
+        "asim.shubah"
+       ]
+      },
+      {
+       "way": "tilted",
+       "readers": [
+        "abu-amr.susi"
+       ]
+      },
+      {
+       "way": "open",
+       "readers": [
+        "abu-amr.susi"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The first letters of the words are the signs of the readers. \"With a difference\" is on al-Sūsī. Al-Nashr 2/44 does not accept the tilted way from him."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "18",
+     "verse": "45",
+     "quote": "وافتح الباب إذ علا",
+     "gives": [
+      {
+       "way": "open",
+       "readers": [
+        "abu-jafar"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The sign is that of Abū Jaʿfar: he is open in the whole chapter."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "18",
+     "verse": "44",
+     "quote": "ولا تمل حز سوى أعمى بسبحان أولا",
+     "gives": [
+      {
+       "way": "open",
+       "readers": [
+        "yaqub"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "Yaʿqūb tilts nothing but the first أعمى in al-Isrāʾ, and what verse 45 adds: كافرين in 27:43. In verse 45 Ruways has كافرين and الكافرين in all places, and Rawḥ the yāʾ of يس."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/41",
+     "quote": "ووافقهم حفص على إمالة (مجراها) فى سورة هود ولم يمل غيره",
+     "gives": [
+      {
+       "way": "open",
+       "readers": [
+        "asim.hafs"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "\"And he tilts nothing else.\""
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/43",
+     "quote": "فوافق على إمالته فى سبحان فقط أبو بكر",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "asim.shubah"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ]
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/49-50",
+     "quote": "فروى عنه امالة ذلك كله بين بين",
+     "gives": [
+      {
+       "way": "between",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "On Warsh by way of al-Azraq. On words from a yāʾ that do not end a verse. Page 50 calls both ways sound."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/50",
+     "quote": "وروى عنه ذلك كله بالفتح",
+     "gives": [
+      {
+       "way": "open",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "On Warsh by way of al-Azraq. On words from a yāʾ that do not end a verse. The page calls both ways sound, and says that al-Shāṭibī gives both."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/35",
+     "quote": "فان حمزة والكسائى وخلفاً أمالوا كل ألف منقلبة عن ياء حيث وقعت فى القرآن",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "hamzah",
+        "kisai",
+        "khalaf"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "A general statement."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/44",
+     "quote": "وأجمع الرواة عن السوسى من جميع الطرق على الفتح",
+     "gives": [
+      {
+       "way": "open",
+       "readers": [
+        "abu-amr.susi"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "The page says that Fāris b. Aḥmad stands alone in tilting it from al-Sūsī, by one of his two ways, and that al-Shāṭibī followed him in that."
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "143",
+     "quote": "كانت قراءته وسطاً فى ذلك كله",
+     "gives": [
+      {
+       "way": "between",
+       "readers": [
+        "nafi"
+       ]
+      }
+     ],
+     "note": "On Nāfiʿ. The page then has a report by al-Musayyabī that he opens all of it, and says that the first is the word of Qālūn and Warsh. The page names the word without a surah, and we take it for both places."
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "143",
+     "quote": "وكان ابن كثير يفتح ذلك كله",
+     "gives": [
+      {
+       "way": "open",
+       "readers": [
+        "ibn-kathir"
+       ]
+      }
+     ],
+     "note": "The page ends: \"like Nāfiʿ\". It has just told of a report that Nāfiʿ opens."
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "144",
+     "quote": "وكان أبو بكر يروى عن عاصم فتح ذلك كله إلا",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "asim.shubah"
+       ]
+      }
+     ],
+     "note": "This word is among those taken out. For أعمى the page points to 17:72, where the word comes twice, without saying which."
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "145",
+     "quote": "فكان يفتح فى روايته عن عاصم ذلك كله ولا يميل إلا",
+     "gives": [
+      {
+       "way": "open",
+       "readers": [
+        "asim.hafs"
+       ]
+      }
+     ],
+     "note": "On Ḥafṣ. The one word that is taken out is مجراها (11:41)."
+    }
+   ],
+   "why": []
+  },
+  {
+   "id": "imalah-words.naa-fussilat",
+   "title": "نأى (41:51)",
+   "scope": "In the alif of نأى (41:51)",
+   "note": "The table is on the hamzah and its alif. Al-Nashr 2/44 has al-Kisāʾī, Khalaf for himself, and Khalaf from Ḥamzah tilt the nūn before it as well. Al-Nashr 2/44 counts four ways from Shuʿbah for the two places together. The tables show the one that most have.",
+   "ways": [
+    {
+     "id": "open",
+     "description": "The alif is open (fatḥ)"
+    },
+    {
+     "id": "between",
+     "description": "The alif is between the two (taqlīl)"
+    },
+    {
+     "id": "tilted",
+     "description": "The alif is tilted towards a yāʾ (imālah)"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "26",
+     "verse": "312",
+     "quote": "نأى شرع يمن باختلاف وشعبة فى الاسرا وهم",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "hamzah",
+        "kisai"
+       ]
+      },
+      {
+       "way": "tilted",
+       "readers": [
+        "abu-amr.susi"
+       ]
+      },
+      {
+       "way": "open",
+       "readers": [
+        "abu-amr.susi"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The first letters of the words are the signs of the readers. \"With a difference\" is on al-Sūsī. Shuʿbah is named for al-Isrāʾ only. Al-Nashr 2/44 does not accept the tilted way from al-Sūsī."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "18",
+     "verse": "45",
+     "quote": "وافتح الباب إذ علا",
+     "gives": [
+      {
+       "way": "open",
+       "readers": [
+        "abu-jafar"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The sign is that of Abū Jaʿfar: he is open in the whole chapter."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "18",
+     "verse": "44",
+     "quote": "ولا تمل حز سوى أعمى بسبحان أولا",
+     "gives": [
+      {
+       "way": "open",
+       "readers": [
+        "yaqub"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "Yaʿqūb tilts nothing but the first أعمى in al-Isrāʾ, and what verse 45 adds: كافرين in 27:43. In verse 45 Ruways has كافرين and الكافرين in all places, and Rawḥ the yāʾ of يس."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/41",
+     "quote": "ووافقهم حفص على إمالة (مجراها) فى سورة هود ولم يمل غيره",
+     "gives": [
+      {
+       "way": "open",
+       "readers": [
+        "asim.hafs"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "\"And he tilts nothing else.\""
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/43",
+     "quote": "فوافق على إمالته فى سبحان فقط أبو بكر",
+     "gives": [
+      {
+       "way": "open",
+       "readers": [
+        "asim.shubah"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "\"Only in al-Isrāʾ\", so not here."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/49-50",
+     "quote": "فروى عنه امالة ذلك كله بين بين",
+     "gives": [
+      {
+       "way": "between",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "On Warsh by way of al-Azraq. On words from a yāʾ that do not end a verse. Page 50 calls both ways sound."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/50",
+     "quote": "وروى عنه ذلك كله بالفتح",
+     "gives": [
+      {
+       "way": "open",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "On Warsh by way of al-Azraq. On words from a yāʾ that do not end a verse. The page calls both ways sound, and says that al-Shāṭibī gives both."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/35",
+     "quote": "فان حمزة والكسائى وخلفاً أمالوا كل ألف منقلبة عن ياء حيث وقعت فى القرآن",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "hamzah",
+        "kisai",
+        "khalaf"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "A general statement."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/44",
+     "quote": "وأجمع الرواة عن السوسى من جميع الطرق على الفتح",
+     "gives": [
+      {
+       "way": "open",
+       "readers": [
+        "abu-amr.susi"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "The page says that Fāris b. Aḥmad stands alone in tilting it from al-Sūsī, by one of his two ways, and that al-Shāṭibī followed him in that."
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "143",
+     "quote": "كانت قراءته وسطاً فى ذلك كله",
+     "gives": [
+      {
+       "way": "between",
+       "readers": [
+        "nafi"
+       ]
+      }
+     ],
+     "note": "On Nāfiʿ. The page then has a report by al-Musayyabī that he opens all of it, and says that the first is the word of Qālūn and Warsh. The page names the word without a surah, and we take it for both places."
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "143",
+     "quote": "وكان ابن كثير يفتح ذلك كله",
+     "gives": [
+      {
+       "way": "open",
+       "readers": [
+        "ibn-kathir"
+       ]
+      }
+     ],
+     "note": "The page ends: \"like Nāfiʿ\". It has just told of a report that Nāfiʿ opens."
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "144",
+     "quote": "وكان أبو بكر يروى عن عاصم فتح ذلك كله إلا",
+     "gives": [
+      {
+       "way": "open",
+       "readers": [
+        "asim.shubah"
+       ]
+      }
+     ],
+     "note": "The page says of this place, by name, that he opens it."
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "145",
+     "quote": "فكان يفتح فى روايته عن عاصم ذلك كله ولا يميل إلا",
+     "gives": [
+      {
+       "way": "open",
+       "readers": [
+        "asim.hafs"
+       ]
+      }
+     ],
+     "note": "On Ḥafṣ. The one word that is taken out is مجراها (11:41)."
+    }
+   ],
+   "why": []
+  },
+  {
+   "id": "imalah-words.muzjat",
+   "title": "مزجاة (12:88)",
+   "scope": "In مزجاة (12:88)",
+   "ways": [
+    {
+     "id": "open",
+     "description": "The alif is open (fatḥ)"
+    },
+    {
+     "id": "between",
+     "description": "The alif is between the two (taqlīl)"
+    },
+    {
+     "id": "tilted",
+     "description": "The alif is tilted towards a yāʾ (imālah)"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "213",
+     "quote": "واتفق مع حمزة على الإمالة في قوله",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "hamzah",
+        "kisai"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On al-Kisāʾī. A list of words follows, on to page 214, and this is in it."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "214",
+     "quote": "وفتح الباقون جميع ذلك",
+     "gives": [
+      {
+       "way": "open",
+       "rest_of": "seven",
+       "except": [
+        "hamzah",
+        "kisai",
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The page then points back to the way of Warsh, so he is not counted here."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "209",
+     "quote": "وقرأ ورش جميع ذلك بين اللفظين إلا ما كان من ذلك في سورة أواخر آيها على هاء ألف",
+     "gives": [
+      {
+       "way": "between",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "A general statement on words from a yāʾ, to which page 214 points back."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "241",
+     "quote": "وقرأ ورش جميع ذلك بين اللفظين إلا ما كان من ذلك في سورة أواخر آيها على هاء ألف",
+     "gives": [
+      {
+       "way": "between",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "A general statement on words from a yāʾ."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "243",
+     "quote": "واتفق مع حمزة وخلف على الإمالة",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "hamzah",
+        "kisai",
+        "khalaf"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On al-Kisāʾī. A list of words follows, on to page 244, and this is in it."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "244",
+     "quote": "وفتح الباقون جميع ذلك",
+     "gives": [
+      {
+       "way": "open",
+       "rest_of": "ten",
+       "except": [
+        "hamzah",
+        "kisai",
+        "khalaf",
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The page then points back to the way of Warsh, so he is not counted here."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "18",
+     "verse": "45",
+     "quote": "وافتح الباب إذ علا",
+     "gives": [
+      {
+       "way": "open",
+       "readers": [
+        "abu-jafar"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The sign is that of Abū Jaʿfar: he is open in the whole chapter."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "18",
+     "verse": "44",
+     "quote": "ولا تمل حز سوى أعمى بسبحان أولا",
+     "gives": [
+      {
+       "way": "open",
+       "readers": [
+        "yaqub"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "Yaʿqūb tilts nothing but the first أعمى in al-Isrāʾ, and what verse 45 adds: كافرين in 27:43. In verse 45 Ruways has كافرين and الكافرين in all places, and Rawḥ the yāʾ of يس."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/35",
+     "quote": "فان حمزة والكسائى وخلفاً أمالوا كل ألف منقلبة عن ياء حيث وقعت فى القرآن",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "hamzah",
+        "kisai",
+        "khalaf"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ]
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/41",
+     "quote": "ووافقهم حفص على إمالة (مجراها) فى سورة هود ولم يمل غيره",
+     "gives": [
+      {
+       "way": "open",
+       "readers": [
+        "asim.hafs"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "\"And he tilts nothing else.\""
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/42",
+     "quote": "فاختلف عن ابن ذكوان فى إمالة هذه الثلاثة",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "ibn-amir.ibn-dhakwan"
+       ]
+      },
+      {
+       "way": "open",
+       "readers": [
+        "ibn-amir.ibn-dhakwan"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "The other two are أتى أمر الله (16:1) and يلقاه (17:13). Page 43 calls both ways sound from him."
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "118",
+     "quote": "ويميل حمزة والكسائي وخلف",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "hamzah",
+        "kisai",
+        "khalaf"
+       ]
+      }
+     ],
+     "note": "Four words follow, and this is one."
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "118",
+     "quote": "وقرأت في رواية خلاد بالفتح والكسر فيها",
+     "gives": [
+      {
+       "way": "open",
+       "readers": [
+        "hamzah.khallad"
+       ]
+      },
+      {
+       "way": "tilted",
+       "readers": [
+        "hamzah.khallad"
+       ]
+      }
+     ],
+     "note": "The page adds that the kasrah is sounder and more common."
+    }
+   ],
+   "why": []
+  },
+  {
+   "id": "imalah-words.majraha",
+   "title": "مجراها (11:41)",
+   "scope": "In مجراها (11:41)",
+   "note": "Whether the mīm has a fatḥah or a ḍammah is another difference, and is left for the surah.",
+   "ways": [
+    {
+     "id": "open",
+     "description": "The alif is open (fatḥ)"
+    },
+    {
+     "id": "between",
+     "description": "The alif is between the two (taqlīl)"
+    },
+    {
+     "id": "tilted",
+     "description": "The alif is tilted towards a yāʾ (imālah)"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "211",
+     "quote": "وأمال ذلك حمزة والكسائي على أصلهما",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "hamzah",
+        "kisai"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On all that has come so far."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "210",
+     "quote": "وأمال حفص ﴿مجراها﴾ في هود لا غير",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "asim.hafs"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "208-209",
+     "quote": "وقرأ أبو عمرو ما كان من جميع ما تقدم فيه راء بعدها ياء بالإمالة",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "abu-amr"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "A general statement."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "209",
+     "quote": "وقرأ ورش جميع ذلك بين اللفظين إلا ما كان من ذلك في سورة أواخر آيها على هاء ألف",
+     "gives": [
+      {
+       "way": "between",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "A general statement."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "211",
+     "quote": "وقرأ الباقون بإخلاص الفتح في جميع ما تقدم",
+     "gives": [
+      {
+       "way": "open",
+       "rest_of": "seven",
+       "except": [
+        "hamzah",
+        "kisai",
+        "nafi.warsh",
+        "asim.hafs",
+        "abu-amr"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "241",
+     "quote": "وقرأ ورش جميع ذلك بين اللفظين إلا ما كان من ذلك في سورة أواخر آيها على هاء ألف",
+     "gives": [
+      {
+       "way": "between",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "A general statement on words from a yāʾ."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "241",
+     "quote": "وأمال حفص ﴿مجراها﴾ في هود لا غير",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "asim.hafs"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "242",
+     "quote": "وأمال ذلك حمزة والكسائي وخلف على أصلهم",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "hamzah",
+        "kisai",
+        "khalaf"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "240",
+     "quote": "وقرأ أبو عمرو ما كان من جميع ما تقدم فيه راء بعدها ياء بالإمالة",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "abu-amr"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "A general statement."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "242",
+     "quote": "وقرأ الباقون بإخلاص الفتح في جميع [ذلك]",
+     "gives": [
+      {
+       "way": "open",
+       "rest_of": "ten",
+       "except": [
+        "hamzah",
+        "kisai",
+        "khalaf",
+        "nafi.warsh",
+        "asim.hafs",
+        "abu-amr"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "26",
+     "verse": "314",
+     "quote": "وذو الراء ورش بين بين",
+     "gives": [
+      {
+       "way": "between",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "\"What has the rāʾ\"."
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "25",
+     "verse": "311",
+     "quote": "وما بعد راء شاع حكما وحفصهم يوالى بمجراها وفى هود أنزلا",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "abu-amr",
+        "hamzah",
+        "kisai",
+        "asim.hafs"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The first letters of the words are the signs of the readers."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "18",
+     "verse": "45",
+     "quote": "وافتح الباب إذ علا",
+     "gives": [
+      {
+       "way": "open",
+       "readers": [
+        "abu-jafar"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The sign is that of Abū Jaʿfar: he is open in the whole chapter."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "18",
+     "verse": "44",
+     "quote": "ولا تمل حز سوى أعمى بسبحان أولا",
+     "gives": [
+      {
+       "way": "open",
+       "readers": [
+        "yaqub"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "Yaʿqūb tilts nothing but the first أعمى in al-Isrāʾ, and what verse 45 adds: كافرين in 27:43. In verse 45 Ruways has كافرين and الكافرين in all places, and Rawḥ the yāʾ of يس."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/40",
+     "quote": "ووافقهم أبو عمرو من جميع ماتقدم على ماكان فيه راء بعدها ألف ممالة بأى وزن كان",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "abu-amr"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "\"He agrees with them\": with Ḥamzah, al-Kisāʾī and Khalaf."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/41",
+     "quote": "ووافقهم حفص على إمالة (مجراها) فى سورة هود ولم يمل غيره",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "asim.hafs"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ]
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/41",
+     "quote": "وأبو عمرو وابن ذكوان على أصلهما",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "abu-amr"
+       ]
+      },
+      {
+       "way": "tilted",
+       "readers": [
+        "ibn-amir.ibn-dhakwan"
+       ]
+      },
+      {
+       "way": "open",
+       "readers": [
+        "ibn-amir.ibn-dhakwan"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "\"By their own rules\": Abū ʿAmr tilts what has a rāʾ, and from Ibn Dhakwān there are both ways (page 40)."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/41",
+     "quote": "فرواه الازرق عنه بالإمالة بين بين",
+     "gives": [
+      {
+       "way": "between",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "On Warsh, in all that has the rāʾ."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/41",
+     "quote": "ورواه الأصبهانى بالفتح",
+     "gives": [
+      {
+       "way": "open",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "On Warsh, in all that has the rāʾ."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/35",
+     "quote": "فان حمزة والكسائى وخلفاً أمالوا كل ألف منقلبة عن ياء حيث وقعت فى القرآن",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "hamzah",
+        "kisai",
+        "khalaf"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "A general statement."
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "113",
+     "quote": "ويكسر أبو عمرو وحمزة والكسائي وخلف ، وورش من طريق البخاري ، كل راء بعدها ياء",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "abu-amr",
+        "hamzah",
+        "kisai",
+        "khalaf"
+       ]
+      }
+     ],
+     "note": "By kasrah the book means tilting. Warsh is named by one way only, so we do not count him."
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "113",
+     "quote": "ويكسر في رواية حفص",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "asim.hafs"
+       ]
+      }
+     ],
+     "note": "The word follows, and then: \"only\"."
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "145",
+     "quote": "فكان يفتح فى روايته عن عاصم ذلك كله ولا يميل إلا",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "asim.hafs"
+       ]
+      }
+     ],
+     "note": "On Ḥafṣ. This is the one word that is taken out."
+    }
+   ],
+   "why": []
+  },
+  {
+   "id": "imalah-words.arakahum",
+   "title": "أراكهم (8:43)",
+   "scope": "In أراكهم (8:43)",
+   "ways": [
+    {
+     "id": "open",
+     "description": "The alif is open (fatḥ)"
+    },
+    {
+     "id": "between",
+     "description": "The alif is between the two (taqlīl)"
+    },
+    {
+     "id": "tilted",
+     "description": "The alif is tilted towards a yāʾ (imālah)"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "211",
+     "quote": "وأمال ذلك حمزة والكسائي على أصلهما",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "hamzah",
+        "kisai"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "A general statement. On all that pages 202 to 210 list."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "208-209",
+     "quote": "وقرأ أبو عمرو ما كان من جميع ما تقدم فيه راء بعدها ياء بالإمالة",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "abu-amr"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "A general statement. By the yāʾ after the rāʾ, the letter is meant with which the alif is written."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "211",
+     "quote": "وقرأ الباقون بإخلاص الفتح في جميع ما تقدم",
+     "gives": [
+      {
+       "way": "open",
+       "rest_of": "seven",
+       "except": [
+        "hamzah",
+        "kisai",
+        "nafi.warsh",
+        "abu-amr"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "A general statement."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "238",
+     "quote": "اعلم أن حمزة والكسائي وخلفاً كانوا يميلون كل ما كان من الأسماء والأفعالِ من ذوات الياء",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "hamzah",
+        "kisai",
+        "khalaf"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "A general statement."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "240",
+     "quote": "وقرأ أبو عمرو ما كان من جميع ما تقدم فيه راء بعدها ياء بالإمالة",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "abu-amr"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "A general statement."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "242",
+     "quote": "وقرأ الباقون بإخلاص الفتح في جميع [ذلك]",
+     "gives": [
+      {
+       "way": "open",
+       "rest_of": "ten",
+       "except": [
+        "hamzah",
+        "kisai",
+        "khalaf",
+        "nafi.warsh",
+        "abu-amr"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "A general statement."
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "26",
+     "verse": "314",
+     "quote": "وفى أراكهم وذوات اليا له الخلف جملا",
+     "gives": [
+      {
+       "way": "open",
+       "readers": [
+        "nafi.warsh"
+       ]
+      },
+      {
+       "way": "between",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On Warsh."
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "25",
+     "verse": "311",
+     "quote": "وما بعد راء شاع حكما",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "abu-amr",
+        "hamzah",
+        "kisai"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "A general statement. The first letters of the words are the signs of the readers."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "18",
+     "verse": "45",
+     "quote": "وافتح الباب إذ علا",
+     "gives": [
+      {
+       "way": "open",
+       "readers": [
+        "abu-jafar"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The sign is that of Abū Jaʿfar: he is open in the whole chapter."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "18",
+     "verse": "44",
+     "quote": "ولا تمل حز سوى أعمى بسبحان أولا",
+     "gives": [
+      {
+       "way": "open",
+       "readers": [
+        "yaqub"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "Yaʿqūb tilts nothing but the first أعمى in al-Isrāʾ, and what verse 45 adds: كافرين in 27:43. In verse 45 Ruways has كافرين and الكافرين in all places, and Rawḥ the yāʾ of يس."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/40",
+     "quote": "ووافقهم أبو عمرو من جميع ماتقدم على ماكان فيه راء بعدها ألف ممالة بأى وزن كان",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "abu-amr"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "\"He agrees with them\": with Ḥamzah, al-Kisāʾī and Khalaf."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/40",
+     "quote": "واختلف فى ذلك كله عن ابن ذكوان فرواه الصورى عنه كذلك بالإمالة ورواه الأخفش بالفتح",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "ibn-amir.ibn-dhakwan"
+       ]
+      },
+      {
+       "way": "open",
+       "readers": [
+        "ibn-amir.ibn-dhakwan"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ]
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/41",
+     "quote": "ووافقهم حفص على إمالة (مجراها) فى سورة هود ولم يمل غيره",
+     "gives": [
+      {
+       "way": "open",
+       "readers": [
+        "asim.hafs"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "\"And he tilts nothing else.\""
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/41",
+     "quote": "ورواه الأصبهانى بالفتح",
+     "gives": [
+      {
+       "way": "open",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "On Warsh, in all that has the rāʾ."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/41",
+     "quote": "فقطع له بالفتح فيه صاحب العنوان وشيخه عبد الجبار",
+     "gives": [
+      {
+       "way": "open",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "On Warsh by way of al-Azraq. Page 42 adds that al-Shāṭibī gives both ways, and calls both sound."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/41",
+     "quote": "وقطع بين بين صاحب تلخيص العبارات والتيسير والتذكرة والهداية",
+     "gives": [
+      {
+       "way": "between",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "On Warsh by way of al-Azraq. Page 42 calls both ways sound."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/35",
+     "quote": "فان حمزة والكسائى وخلفاً أمالوا كل ألف منقلبة عن ياء حيث وقعت فى القرآن",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "hamzah",
+        "kisai",
+        "khalaf"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "A general statement."
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "113",
+     "quote": "ويكسر أبو عمرو وحمزة والكسائي وخلف ، وورش من طريق البخاري ، كل راء بعدها ياء",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "abu-amr",
+        "hamzah",
+        "kisai",
+        "khalaf"
+       ]
+      }
+     ],
+     "note": "A general statement. By kasrah the book means tilting. Warsh is named by one way only, so we do not count him."
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "143",
+     "quote": "وكان ابن كثير يفتح ذلك كله",
+     "gives": [
+      {
+       "way": "open",
+       "readers": [
+        "ibn-kathir"
+       ]
+      }
+     ],
+     "note": "A general statement. The page ends: \"like Nāfiʿ\". It has just told of a report that Nāfiʿ opens."
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "144",
+     "quote": "كسر الراء مثل",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "abu-amr"
+       ]
+      }
+     ],
+     "note": "A general statement. On Abū ʿAmr, when a rāʾ has a yāʾ after it."
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "144",
+     "quote": "وكان أبو بكر يروى عن عاصم فتح ذلك كله إلا",
+     "gives": [
+      {
+       "way": "open",
+       "readers": [
+        "asim.shubah"
+       ]
+      }
+     ],
+     "note": "A general statement. The words that are taken out follow."
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "145",
+     "quote": "فكان يفتح فى روايته عن عاصم ذلك كله ولا يميل إلا",
+     "gives": [
+      {
+       "way": "open",
+       "readers": [
+        "asim.hafs"
+       ]
+      }
+     ],
+     "note": "A general statement. On Ḥafṣ. The one word that is taken out is مجراها (11:41)."
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "146",
+     "quote": "وابن عامر يفتح ذلك كله",
+     "gives": [
+      {
+       "way": "open",
+       "readers": [
+        "ibn-amir"
+       ]
+      }
+     ],
+     "note": "A general statement."
+    }
+   ],
+   "why": []
+  },
+  {
+   "id": "imalah-words.atika",
+   "title": "آتيك (27:39, 27:40)",
+   "scope": "In أنا آتيك به (27:39, 27:40), in the vowel of the hamzah and the alif after it",
+   "ways": [
+    {
+     "id": "open",
+     "description": "The alif is open (fatḥ)"
+    },
+    {
+     "id": "tilted",
+     "description": "The alif is tilted towards a yāʾ (imālah)"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "219",
+     "quote": "وعن خلاد في هذه الثلاثة المواضع خلاف، وبالفتح آخذ له",
+     "gives": [
+      {
+       "way": "open",
+       "readers": [
+        "hamzah.khallad"
+       ]
+      },
+      {
+       "way": "tilted",
+       "readers": [
+        "hamzah.khallad"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "\"There is a difference from him, and I hold to the open way for him.\""
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "219",
+     "quote": "وتفرد حمزة - أيضا - بإمالة فتحة الهمزة إشماما",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "hamzah"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "\"Ishmām\" is the book's word here for how it is tilted. The editor takes it for the way between the two. We follow the word \"tilting\" in the text."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "219",
+     "quote": "وتفرد حمزة",
+     "gives": [
+      {
+       "way": "open",
+       "rest_of": "seven",
+       "except": [
+        "hamzah"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "\"Ḥamzah alone\", so we count the others as open."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "246",
+     "quote": "وتفرد حمزة أيضاً بإمالة فتحة الهمزة في قوله تعالى (أنا آتيك به)",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "hamzah"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "247",
+     "quote": "[وافقه خلف لنفسه في آتيك]",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "khalaf"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "247",
+     "quote": "وعن خلاد في هذه الثلاثة [المواضع] خلاف وبالفتح آخذ له",
+     "gives": [
+      {
+       "way": "open",
+       "readers": [
+        "hamzah.khallad"
+       ]
+      },
+      {
+       "way": "tilted",
+       "readers": [
+        "hamzah.khallad"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "246",
+     "quote": "وتفرد حمزة أيضاً",
+     "gives": [
+      {
+       "way": "open",
+       "rest_of": "ten",
+       "except": [
+        "hamzah",
+        "khalaf"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "\"Ḥamzah alone\", with Khalaf added on page 247, so we count the others as open."
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "27",
+     "verse": "329",
+     "quote": "ضعافا وحرفا النمل آتيك قولا",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "hamzah.khallad"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The first letters of the words are the signs of the readers. The verse after it adds that there is a difference from Khallād."
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "27",
+     "verse": "330",
+     "quote": "بخلف ضممناه مشارب لامع",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "hamzah.khalaf"
+       ]
+      },
+      {
+       "way": "tilted",
+       "readers": [
+        "hamzah.khallad"
+       ]
+      },
+      {
+       "way": "open",
+       "readers": [
+        "hamzah.khallad"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "\"With a difference\" is on Khallād, who is named by a sign at the end of the verse before. The sign of Khalaf from Ḥamzah follows."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "18",
+     "verse": "45",
+     "quote": "وافتح الباب إذ علا",
+     "gives": [
+      {
+       "way": "open",
+       "readers": [
+        "abu-jafar"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The sign is that of Abū Jaʿfar: he is open in the whole chapter."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "18",
+     "verse": "44",
+     "quote": "ولا تمل حز سوى أعمى بسبحان أولا",
+     "gives": [
+      {
+       "way": "open",
+       "readers": [
+        "yaqub"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "Yaʿqūb tilts nothing but the first أعمى in al-Isrāʾ, and what verse 45 adds: كافرين in 27:43. In verse 45 Ruways has كافرين and الكافرين in all places, and Rawḥ the yāʾ of يس."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/41",
+     "quote": "ووافقهم حفص على إمالة (مجراها) فى سورة هود ولم يمل غيره",
+     "gives": [
+      {
+       "way": "open",
+       "readers": [
+        "asim.hafs"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "\"And he tilts nothing else.\""
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/63",
+     "quote": "فأماله فى الموضعين خلف فى اختياره عن حمزة",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "khalaf",
+        "hamzah.khalaf"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "We understand it as: Khalaf in his own choice, and from Ḥamzah."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/64",
+     "quote": "وأطلق الوجهين فى الشاطبية وكذلك فى التيسير وقال إنه يأخذ بالفتح",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "hamzah.khallad"
+       ]
+      },
+      {
+       "way": "open",
+       "readers": [
+        "hamzah.khallad"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "On Khallād."
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "118",
+     "quote": "ويميل أيضاً في رواية خلف وأبي عمر وابن سعدان عن سليم",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "hamzah.khalaf"
+       ]
+      }
+     ],
+     "note": "On Ḥamzah."
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "118",
+     "quote": "ولا يميلهما في رواية خلاد ورجاء",
+     "gives": [
+      {
+       "way": "open",
+       "readers": [
+        "hamzah.khallad"
+       ]
+      }
+     ],
+     "note": "On Ḥamzah."
+    }
+   ],
+   "why": []
+  },
+  {
+   "id": "imalah-words.diafan",
+   "title": "ضعافا (4:9)",
+   "scope": "In ضعافا (4:9)",
+   "ways": [
+    {
+     "id": "open",
+     "description": "The alif is open (fatḥ)"
+    },
+    {
+     "id": "tilted",
+     "description": "The alif is tilted towards a yāʾ (imālah)"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "219",
+     "quote": "وعن خلاد في هذه الثلاثة المواضع خلاف، وبالفتح آخذ له",
+     "gives": [
+      {
+       "way": "open",
+       "readers": [
+        "hamzah.khallad"
+       ]
+      },
+      {
+       "way": "tilted",
+       "readers": [
+        "hamzah.khallad"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "\"There is a difference from him, and I hold to the open way for him.\""
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "219",
+     "quote": "وبإمالة فتحة العين في قوله تعالى: ﴿ضعافا﴾ في النساء",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "hamzah"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "219",
+     "quote": "وتفرد حمزة",
+     "gives": [
+      {
+       "way": "open",
+       "rest_of": "seven",
+       "except": [
+        "hamzah"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "\"Ḥamzah alone\", so we count the others as open."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "247",
+     "quote": "فتحة العين في قوله تعالى (ضعافاً) في النساء",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "hamzah"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On Ḥamzah."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "247",
+     "quote": "وعن خلاد في هذه الثلاثة [المواضع] خلاف وبالفتح آخذ له",
+     "gives": [
+      {
+       "way": "open",
+       "readers": [
+        "hamzah.khallad"
+       ]
+      },
+      {
+       "way": "tilted",
+       "readers": [
+        "hamzah.khallad"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "246",
+     "quote": "وتفرد حمزة أيضاً",
+     "gives": [
+      {
+       "way": "open",
+       "rest_of": "ten",
+       "except": [
+        "hamzah"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "\"Ḥamzah alone\", so we count the others as open."
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "27",
+     "verse": "329",
+     "quote": "ضعافا وحرفا النمل آتيك قولا",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "hamzah.khallad"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The first letters of the words are the signs of the readers. The verse after it adds that there is a difference from Khallād."
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "27",
+     "verse": "330",
+     "quote": "بخلف ضممناه مشارب لامع",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "hamzah.khalaf"
+       ]
+      },
+      {
+       "way": "tilted",
+       "readers": [
+        "hamzah.khallad"
+       ]
+      },
+      {
+       "way": "open",
+       "readers": [
+        "hamzah.khallad"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "\"With a difference\" is on Khallād, who is named by a sign at the end of the verse before. The sign of Khalaf from Ḥamzah follows."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "18",
+     "verse": "45",
+     "quote": "وافتح الباب إذ علا",
+     "gives": [
+      {
+       "way": "open",
+       "readers": [
+        "abu-jafar"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The sign is that of Abū Jaʿfar: he is open in the whole chapter."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "18",
+     "verse": "44",
+     "quote": "ولا تمل حز سوى أعمى بسبحان أولا",
+     "gives": [
+      {
+       "way": "open",
+       "readers": [
+        "yaqub"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "Yaʿqūb tilts nothing but the first أعمى in al-Isrāʾ, and what verse 45 adds: كافرين in 27:43. In verse 45 Ruways has كافرين and الكافرين in all places, and Rawḥ the yāʾ of يس."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "18",
+     "verse": "43",
+     "quote": "وبالفتح قهار البوار ضعاف",
+     "gives": [
+      {
+       "way": "open",
+       "readers": [
+        "khalaf"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On Khalaf. His sign, at فد, comes in verse 44."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/41",
+     "quote": "ووافقهم حفص على إمالة (مجراها) فى سورة هود ولم يمل غيره",
+     "gives": [
+      {
+       "way": "open",
+       "readers": [
+        "asim.hafs"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "\"And he tilts nothing else.\""
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/63",
+     "quote": "فأماله حمزة من رواية خلف",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "hamzah.khalaf"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ]
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/63",
+     "quote": "وأطلق الوجهين صاحب التيسير والشاطبية والتبصرة والتذكرة",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "hamzah.khallad"
+       ]
+      },
+      {
+       "way": "open",
+       "readers": [
+        "hamzah.khallad"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "On Khallād. The page adds that the open way is the one well known from him. It says that al-Dānī holds to the open way for him."
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "118",
+     "quote": "العجلي وخلف وابن سعدان عن سليم",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "hamzah.khalaf"
+       ]
+      }
+     ],
+     "note": "On Ḥamzah, who tilts it by these."
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "118",
+     "quote": "خلف في اختياره واختلف عنه",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "khalaf"
+       ]
+      },
+      {
+       "way": "open",
+       "readers": [
+        "khalaf"
+       ]
+      }
+     ],
+     "note": "\"And so Khalaf in his choice, and there is a difference from him.\""
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "118",
+     "quote": "ولا يميله في رواية خلاد وأبي عمر ورجاء مثل الكسائي",
+     "gives": [
+      {
+       "way": "open",
+       "readers": [
+        "hamzah.khallad",
+        "kisai"
+       ]
+      }
+     ],
+     "note": "On Ḥamzah. \"Like al-Kisāʾī.\""
+    }
+   ],
+   "why": []
+  },
+  {
+   "id": "imalah-words.masharib",
+   "title": "مشارب (36:73)",
+   "scope": "In مشارب (36:73)",
+   "ways": [
+    {
+     "id": "open",
+     "description": "The alif is open (fatḥ)"
+    },
+    {
+     "id": "tilted",
+     "description": "The alif is tilted towards a yāʾ (imālah)"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "223",
+     "quote": "وتفرد هشام بالإمالة",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "ibn-amir.hisham"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The words follow."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "224",
+     "quote": "وقرأ الباقون بإخلاص الفتح في جميع ذلك",
+     "gives": [
+      {
+       "way": "open",
+       "rest_of": "seven",
+       "except": [
+        "ibn-amir.hisham",
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The page leaves out what belongs to the way of Warsh with the letter rāʾ, so he is not counted here."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "250",
+     "quote": "وتفرد هشام بالإمالة في قوله تعالى",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "ibn-amir.hisham"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The words follow."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "250",
+     "quote": "وقرأ الباقون بإخلاص الفتح في جميع ذلك إلا ما كان من مذهب ورش في الراءات",
+     "gives": [
+      {
+       "way": "open",
+       "rest_of": "ten",
+       "except": [
+        "ibn-amir.hisham",
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The page leaves out the way of Warsh with the letter rāʾ, so he is not counted here."
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "27",
+     "verse": "330",
+     "quote": "مشارب لامع وآنية فى هل أتاك لأعدلا",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "ibn-amir.hisham"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The first letters of the words are the signs of the readers."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "18",
+     "verse": "45",
+     "quote": "وافتح الباب إذ علا",
+     "gives": [
+      {
+       "way": "open",
+       "readers": [
+        "abu-jafar"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The sign is that of Abū Jaʿfar: he is open in the whole chapter."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "18",
+     "verse": "44",
+     "quote": "ولا تمل حز سوى أعمى بسبحان أولا",
+     "gives": [
+      {
+       "way": "open",
+       "readers": [
+        "yaqub"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "Yaʿqūb tilts nothing but the first أعمى in al-Isrāʾ, and what verse 45 adds: كافرين in 27:43. In verse 45 Ruways has كافرين and الكافرين in all places, and Rawḥ the yāʾ of يس."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/41",
+     "quote": "ووافقهم حفص على إمالة (مجراها) فى سورة هود ولم يمل غيره",
+     "gives": [
+      {
+       "way": "open",
+       "readers": [
+        "asim.hafs"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "\"And he tilts nothing else.\""
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/65",
+     "quote": "فروى إمالته عن هشام جمهور المغاربة وغيرهم وهو الذى فى التيسير والشاطبية",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "ibn-amir.hisham"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ]
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/65",
+     "quote": "وكذا رواه الصورى عن ابن ذكوان ورواه الأخفش عنه بالفتح",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "ibn-amir.ibn-dhakwan"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "On Ibn Dhakwān. By al-Ṣūrī it is tilted."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/65",
+     "quote": "وكذا رواه الصورى عن ابن ذكوان ورواه الأخفش عنه بالفتح",
+     "gives": [
+      {
+       "way": "open",
+       "readers": [
+        "ibn-amir.ibn-dhakwan"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "On Ibn Dhakwān. By al-Akhfash, whose report al-Taysīr has, it is open."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/65",
+     "quote": "وكذا رواه الداجونى عن هشام",
+     "gives": [
+      {
+       "way": "open",
+       "readers": [
+        "ibn-amir.hisham"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "\"So\", that is, open."
+    }
+   ],
+   "why": []
+  },
+  {
+   "id": "imalah-words.aniyah",
+   "title": "آنية (88:5)",
+   "scope": "In آنية (88:5)",
+   "ways": [
+    {
+     "id": "open",
+     "description": "The alif is open (fatḥ)"
+    },
+    {
+     "id": "tilted",
+     "description": "The alif is tilted towards a yāʾ (imālah)"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "223",
+     "quote": "وتفرد هشام بالإمالة",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "ibn-amir.hisham"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The words follow."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "224",
+     "quote": "وقرأ الباقون بإخلاص الفتح في جميع ذلك",
+     "gives": [
+      {
+       "way": "open",
+       "rest_of": "seven",
+       "except": [
+        "ibn-amir.hisham"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The page leaves out the way of Warsh with the letter rāʾ. There is no rāʾ here, so he is among the others."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "250",
+     "quote": "وتفرد هشام بالإمالة في قوله تعالى",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "ibn-amir.hisham"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The words follow."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "250",
+     "quote": "وقرأ الباقون بإخلاص الفتح في جميع ذلك إلا ما كان من مذهب ورش في الراءات",
+     "gives": [
+      {
+       "way": "open",
+       "rest_of": "ten",
+       "except": [
+        "ibn-amir.hisham"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The page leaves out the way of Warsh with the letter rāʾ. There is no rāʾ here, so he is among the others."
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "27",
+     "verse": "330",
+     "quote": "مشارب لامع وآنية فى هل أتاك لأعدلا",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "ibn-amir.hisham"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The first letters of the words are the signs of the readers."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "18",
+     "verse": "45",
+     "quote": "وافتح الباب إذ علا",
+     "gives": [
+      {
+       "way": "open",
+       "readers": [
+        "abu-jafar"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The sign is that of Abū Jaʿfar: he is open in the whole chapter."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "18",
+     "verse": "44",
+     "quote": "ولا تمل حز سوى أعمى بسبحان أولا",
+     "gives": [
+      {
+       "way": "open",
+       "readers": [
+        "yaqub"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "Yaʿqūb tilts nothing but the first أعمى in al-Isrāʾ, and what verse 45 adds: كافرين in 27:43. In verse 45 Ruways has كافرين and الكافرين in all places, and Rawḥ the yāʾ of يس."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/41",
+     "quote": "ووافقهم حفص على إمالة (مجراها) فى سورة هود ولم يمل غيره",
+     "gives": [
+      {
+       "way": "open",
+       "readers": [
+        "asim.hafs"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "\"And he tilts nothing else.\""
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/65",
+     "quote": "فروى إمالته الحلوانى",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "ibn-amir.hisham"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "On Hishām. The page says that the people of the west mention no other way from him."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/65",
+     "quote": "وروى فتحه الداجونى وهو الذى لم يذكر العراقيون عن هشام سواه",
+     "gives": [
+      {
+       "way": "open",
+       "readers": [
+        "ibn-amir.hisham"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "Page 66 calls both ways sound."
+    }
+   ],
+   "why": []
+  },
+  {
+   "id": "imalah-words.abid",
+   "title": "عابدون and عابد (109)",
+   "scope": "In عابدون (109:3, 109:5) and عابد (109:4)",
+   "ways": [
+    {
+     "id": "open",
+     "description": "The alif is open (fatḥ)"
+    },
+    {
+     "id": "tilted",
+     "description": "The alif is tilted towards a yāʾ (imālah)"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "223",
+     "quote": "وتفرد هشام بالإمالة",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "ibn-amir.hisham"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The words follow."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "224",
+     "quote": "وقرأ الباقون بإخلاص الفتح في جميع ذلك",
+     "gives": [
+      {
+       "way": "open",
+       "rest_of": "seven",
+       "except": [
+        "ibn-amir.hisham"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The page leaves out the way of Warsh with the letter rāʾ. There is no rāʾ here, so he is among the others."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "250",
+     "quote": "وتفرد هشام بالإمالة في قوله تعالى",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "ibn-amir.hisham"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The words follow."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "250",
+     "quote": "وقرأ الباقون بإخلاص الفتح في جميع ذلك إلا ما كان من مذهب ورش في الراءات",
+     "gives": [
+      {
+       "way": "open",
+       "rest_of": "ten",
+       "except": [
+        "ibn-amir.hisham"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The page leaves out the way of Warsh with the letter rāʾ. There is no rāʾ here, so he is among the others."
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "27",
+     "verse": "331",
+     "quote": "وفى الكافرون عابدون وعابد",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "ibn-amir.hisham"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "It goes on from the verse before, whose last word has the sign of Hishām."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "18",
+     "verse": "45",
+     "quote": "وافتح الباب إذ علا",
+     "gives": [
+      {
+       "way": "open",
+       "readers": [
+        "abu-jafar"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The sign is that of Abū Jaʿfar: he is open in the whole chapter."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "18",
+     "verse": "44",
+     "quote": "ولا تمل حز سوى أعمى بسبحان أولا",
+     "gives": [
+      {
+       "way": "open",
+       "readers": [
+        "yaqub"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "Yaʿqūb tilts nothing but the first أعمى in al-Isrāʾ, and what verse 45 adds: كافرين in 27:43. In verse 45 Ruways has كافرين and الكافرين in all places, and Rawḥ the yāʾ of يس."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/41",
+     "quote": "ووافقهم حفص على إمالة (مجراها) فى سورة هود ولم يمل غيره",
+     "gives": [
+      {
+       "way": "open",
+       "readers": [
+        "asim.hafs"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "\"And he tilts nothing else.\""
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/66",
+     "quote": "فروى إمالته الحلوانى عنه وروى فتحه الداجونى",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "ibn-amir.hisham"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "On Hishām. By al-Ḥulwānī he tilts it. This is the way that al-Taysīr 224 has."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/66",
+     "quote": "فروى إمالته الحلوانى عنه وروى فتحه الداجونى",
+     "gives": [
+      {
+       "way": "open",
+       "readers": [
+        "ibn-amir.hisham"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "On Hishām."
+    }
+   ],
+   "why": []
+  },
+  {
+   "id": "imalah-words.mihrab-kasr",
+   "title": "المحراب with a kasrah",
+   "scope": "In المحراب when it has a kasrah (3:39, 19:11)",
+   "ways": [
+    {
+     "id": "open",
+     "description": "The alif is open (fatḥ)"
+    },
+    {
+     "id": "tilted",
+     "description": "The alif is tilted towards a yāʾ (imālah)"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "224",
+     "quote": "وتفرد ابن ذكوان في قراءتي على أبي الفتح بالإمالة",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "ibn-amir.ibn-dhakwan"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The words follow: عمران and المحراب wherever they come, إكراههن (24:33) and الإكرام (55:27, 55:78)."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "224",
+     "quote": "وقرأت على الفارسي عن النقاش بإمالة الراء من ﴿المحراب﴾ حيث وقع فقط",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "ibn-amir.ibn-dhakwan"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On Ibn Dhakwān."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "224",
+     "quote": "وقرأت على أبي الحسن بإمالة الراء من ﴿المحراب﴾ في موضع الخفض",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "ibn-amir.ibn-dhakwan"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On Ibn Dhakwān."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "224",
+     "quote": "وقرأ الباقون بإخلاص الفتح في جميع ذلك",
+     "gives": [
+      {
+       "way": "open",
+       "rest_of": "seven",
+       "except": [
+        "ibn-amir.ibn-dhakwan",
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The page leaves out what belongs to the way of Warsh with the letter rāʾ, so he is not counted here."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "250",
+     "quote": "وتفرد ابن ذكوان من قراءتي على أبي الفتح بإمالة الراءِ",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "ibn-amir.ibn-dhakwan"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The words follow: عمران and المحراب wherever they come."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "250",
+     "quote": "وقرأت على الفارسي عن النقاش بإمالة الراء من المحراب حيث وقع فقط",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "ibn-amir.ibn-dhakwan"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On Ibn Dhakwān."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "250",
+     "quote": "وقرأت على أبي الحسن بإمالة الراء من المحراب في موضع الخفض",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "ibn-amir.ibn-dhakwan"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On Ibn Dhakwān."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "250",
+     "quote": "وقرأ الباقون بإخلاص الفتح في جميع ذلك إلا ما كان من مذهب ورش في الراءات",
+     "gives": [
+      {
+       "way": "open",
+       "rest_of": "ten",
+       "except": [
+        "ibn-amir.ibn-dhakwan",
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The page leaves out the way of Warsh with the letter rāʾ, so he is not counted here."
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "27",
+     "verse": "333",
+     "quote": "وكل بخلف لابن ذكوان غير ما يجر من المحراب",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "ibn-amir.ibn-dhakwan"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "\"Except\" المحراب with a kasrah, so there he only tilts it."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "18",
+     "verse": "45",
+     "quote": "وافتح الباب إذ علا",
+     "gives": [
+      {
+       "way": "open",
+       "readers": [
+        "abu-jafar"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The sign is that of Abū Jaʿfar: he is open in the whole chapter."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "18",
+     "verse": "44",
+     "quote": "ولا تمل حز سوى أعمى بسبحان أولا",
+     "gives": [
+      {
+       "way": "open",
+       "readers": [
+        "yaqub"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "Yaʿqūb tilts nothing but the first أعمى in al-Isrāʾ, and what verse 45 adds: كافرين in 27:43. In verse 45 Ruways has كافرين and الكافرين in all places, and Rawḥ the yāʾ of يس."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/41",
+     "quote": "ووافقهم حفص على إمالة (مجراها) فى سورة هود ولم يمل غيره",
+     "gives": [
+      {
+       "way": "open",
+       "readers": [
+        "asim.hafs"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "\"And he tilts nothing else.\""
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/64",
+     "quote": "فاماله ابن ذكوان من جميع طرقه إذا كان مجروراً",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "ibn-amir.ibn-dhakwan"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ]
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "112",
+     "quote": "وابن عامر يميل منها",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "ibn-amir"
+       ]
+      }
+     ],
+     "note": "Four words follow: حمارك (2:259), الحمار (62:5), المحراب (3:39) and هار (9:109)."
+    }
+   ],
+   "why": []
+  },
+  {
+   "id": "imalah-words.mihrab",
+   "title": "المحراب with a fatḥah",
+   "scope": "In المحراب when it has a fatḥah (3:37, 38:21)",
+   "ways": [
+    {
+     "id": "open",
+     "description": "The alif is open (fatḥ)"
+    },
+    {
+     "id": "tilted",
+     "description": "The alif is tilted towards a yāʾ (imālah)"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "224",
+     "quote": "وتفرد ابن ذكوان في قراءتي على أبي الفتح بالإمالة",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "ibn-amir.ibn-dhakwan"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The words follow: عمران and المحراب wherever they come, إكراههن (24:33) and الإكرام (55:27, 55:78)."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "224",
+     "quote": "وقرأت على الفارسي عن النقاش بإمالة الراء من ﴿المحراب﴾ حيث وقع فقط",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "ibn-amir.ibn-dhakwan"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On Ibn Dhakwān."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "224",
+     "quote": "وقرأت على أبي الحسن بإمالة الراء من ﴿المحراب﴾ في موضع الخفض",
+     "gives": [
+      {
+       "way": "open",
+       "readers": [
+        "ibn-amir.ibn-dhakwan"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On Ibn Dhakwān. In the two places with a kasrah, so not here."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "224",
+     "quote": "وقرأ الباقون بإخلاص الفتح في جميع ذلك",
+     "gives": [
+      {
+       "way": "open",
+       "rest_of": "seven",
+       "except": [
+        "ibn-amir.ibn-dhakwan",
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The page leaves out what belongs to the way of Warsh with the letter rāʾ, so he is not counted here."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "250",
+     "quote": "وتفرد ابن ذكوان من قراءتي على أبي الفتح بإمالة الراءِ",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "ibn-amir.ibn-dhakwan"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The words follow: عمران and المحراب wherever they come."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "250",
+     "quote": "وقرأت على الفارسي عن النقاش بإمالة الراء من المحراب حيث وقع فقط",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "ibn-amir.ibn-dhakwan"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On Ibn Dhakwān."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "250",
+     "quote": "وقرأت على أبي الحسن بإمالة الراء من المحراب في موضع الخفض",
+     "gives": [
+      {
+       "way": "open",
+       "readers": [
+        "ibn-amir.ibn-dhakwan"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On Ibn Dhakwān. In the two places with a kasrah, so not here."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "250",
+     "quote": "وقرأ الباقون بإخلاص الفتح في جميع ذلك إلا ما كان من مذهب ورش في الراءات",
+     "gives": [
+      {
+       "way": "open",
+       "rest_of": "ten",
+       "except": [
+        "ibn-amir.ibn-dhakwan",
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The page leaves out the way of Warsh with the letter rāʾ, so he is not counted here."
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "27",
+     "verse": "332",
+     "quote": "حمارك والمحراب إكراههن والحمار وفى الإكرام عمران مثلا",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "ibn-amir.ibn-dhakwan"
+       ]
+      },
+      {
+       "way": "open",
+       "readers": [
+        "ibn-amir.ibn-dhakwan"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The first letters of the words are the signs of the readers. Verse 333 says that there is a difference from him in each of them, but for المحراب when it has a kasrah."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "18",
+     "verse": "45",
+     "quote": "وافتح الباب إذ علا",
+     "gives": [
+      {
+       "way": "open",
+       "readers": [
+        "abu-jafar"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The sign is that of Abū Jaʿfar: he is open in the whole chapter."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "18",
+     "verse": "44",
+     "quote": "ولا تمل حز سوى أعمى بسبحان أولا",
+     "gives": [
+      {
+       "way": "open",
+       "readers": [
+        "yaqub"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "Yaʿqūb tilts nothing but the first أعمى in al-Isrāʾ, and what verse 45 adds: كافرين in 27:43. In verse 45 Ruways has كافرين and الكافرين in all places, and Rawḥ the yāʾ of يس."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/41",
+     "quote": "ووافقهم حفص على إمالة (مجراها) فى سورة هود ولم يمل غيره",
+     "gives": [
+      {
+       "way": "open",
+       "readers": [
+        "asim.hafs"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "\"And he tilts nothing else.\""
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/64",
+     "quote": "ونص على الوجهين لابن ذكوان صاحب التيسير والشاطبية والإعلان",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "ibn-amir.ibn-dhakwan"
+       ]
+      },
+      {
+       "way": "open",
+       "readers": [
+        "ibn-amir.ibn-dhakwan"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "On the two places where it has a fatḥah."
+    }
+   ],
+   "why": []
+  },
+  {
+   "id": "imalah-words.imran",
+   "title": "عمران",
+   "scope": "In عمران (3:33, 3:35, 66:12)",
+   "ways": [
+    {
+     "id": "open",
+     "description": "The alif is open (fatḥ)"
+    },
+    {
+     "id": "tilted",
+     "description": "The alif is tilted towards a yāʾ (imālah)"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "224",
+     "quote": "وتفرد ابن ذكوان في قراءتي على أبي الفتح بالإمالة",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "ibn-amir.ibn-dhakwan"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The words follow: عمران and المحراب wherever they come, إكراههن (24:33) and الإكرام (55:27, 55:78)."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "224",
+     "quote": "وقرأت على الفارسي عن النقاش بإمالة الراء من ﴿المحراب﴾ حيث وقع فقط",
+     "gives": [
+      {
+       "way": "open",
+       "readers": [
+        "ibn-amir.ibn-dhakwan"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On Ibn Dhakwān. \"Only\" المحراب, so not these words."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "224",
+     "quote": "وقرأت على أبي الحسن بإمالة الراء من ﴿المحراب﴾ في موضع الخفض",
+     "gives": [
+      {
+       "way": "open",
+       "readers": [
+        "ibn-amir.ibn-dhakwan"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On Ibn Dhakwān. In the two places with a kasrah, so not here."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "224",
+     "quote": "وقرأ الباقون بإخلاص الفتح في جميع ذلك",
+     "gives": [
+      {
+       "way": "open",
+       "rest_of": "seven",
+       "except": [
+        "ibn-amir.ibn-dhakwan",
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The page leaves out what belongs to the way of Warsh with the letter rāʾ, so he is not counted here."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "250",
+     "quote": "وتفرد ابن ذكوان من قراءتي على أبي الفتح بإمالة الراءِ",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "ibn-amir.ibn-dhakwan"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The words follow: عمران and المحراب wherever they come."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "250",
+     "quote": "وقرأت على الفارسي عن النقاش بإمالة الراء من المحراب حيث وقع فقط",
+     "gives": [
+      {
+       "way": "open",
+       "readers": [
+        "ibn-amir.ibn-dhakwan"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On Ibn Dhakwān. \"Only\" المحراب, so not these words."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "250",
+     "quote": "وقرأت على أبي الحسن بإمالة الراء من المحراب في موضع الخفض",
+     "gives": [
+      {
+       "way": "open",
+       "readers": [
+        "ibn-amir.ibn-dhakwan"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On Ibn Dhakwān. In the two places with a kasrah, so not here."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "250",
+     "quote": "وقرأ الباقون بإخلاص الفتح في جميع ذلك إلا ما كان من مذهب ورش في الراءات",
+     "gives": [
+      {
+       "way": "open",
+       "rest_of": "ten",
+       "except": [
+        "ibn-amir.ibn-dhakwan",
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The page leaves out the way of Warsh with the letter rāʾ, so he is not counted here."
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "27",
+     "verse": "332",
+     "quote": "حمارك والمحراب إكراههن والحمار وفى الإكرام عمران مثلا",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "ibn-amir.ibn-dhakwan"
+       ]
+      },
+      {
+       "way": "open",
+       "readers": [
+        "ibn-amir.ibn-dhakwan"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The first letters of the words are the signs of the readers. Verse 333 says that there is a difference from him in each of them, but for المحراب when it has a kasrah."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "18",
+     "verse": "45",
+     "quote": "وافتح الباب إذ علا",
+     "gives": [
+      {
+       "way": "open",
+       "readers": [
+        "abu-jafar"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The sign is that of Abū Jaʿfar: he is open in the whole chapter."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "18",
+     "verse": "44",
+     "quote": "ولا تمل حز سوى أعمى بسبحان أولا",
+     "gives": [
+      {
+       "way": "open",
+       "readers": [
+        "yaqub"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "Yaʿqūb tilts nothing but the first أعمى in al-Isrāʾ, and what verse 45 adds: كافرين in 27:43. In verse 45 Ruways has كافرين and الكافرين in all places, and Rawḥ the yāʾ of يس."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/41",
+     "quote": "ووافقهم حفص على إمالة (مجراها) فى سورة هود ولم يمل غيره",
+     "gives": [
+      {
+       "way": "open",
+       "readers": [
+        "asim.hafs"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "\"And he tilts nothing else.\""
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/64",
+     "quote": "فروى بعضهم إمالة هذه الثلاثة الأحرف عنه",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "ibn-amir.ibn-dhakwan"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "On Ibn Dhakwān. Page 65 says that al-Taysīr has it from a way that is not its own, and that al-Shāṭibī gives both ways."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/65",
+     "quote": "وروى سائر أهل الأداء من أصحاب الكتب وغيرهم عن ابن ذكوان الفتح",
+     "gives": [
+      {
+       "way": "open",
+       "readers": [
+        "ibn-amir.ibn-dhakwan"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "The page calls both ways sound."
+    }
+   ],
+   "why": []
+  },
+  {
+   "id": "imalah-words.ikram",
+   "title": "الإكرام and إكراههن",
+   "scope": "In الإكرام (55:27, 55:78) and إكراههن (24:33)",
+   "ways": [
+    {
+     "id": "open",
+     "description": "The alif is open (fatḥ)"
+    },
+    {
+     "id": "tilted",
+     "description": "The alif is tilted towards a yāʾ (imālah)"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "224",
+     "quote": "وتفرد ابن ذكوان في قراءتي على أبي الفتح بالإمالة",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "ibn-amir.ibn-dhakwan"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The words follow: عمران and المحراب wherever they come, إكراههن (24:33) and الإكرام (55:27, 55:78)."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "224",
+     "quote": "وقرأت على الفارسي عن النقاش بإمالة الراء من ﴿المحراب﴾ حيث وقع فقط",
+     "gives": [
+      {
+       "way": "open",
+       "readers": [
+        "ibn-amir.ibn-dhakwan"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On Ibn Dhakwān. \"Only\" المحراب, so not these words."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "224",
+     "quote": "وقرأت على أبي الحسن بإمالة الراء من ﴿المحراب﴾ في موضع الخفض",
+     "gives": [
+      {
+       "way": "open",
+       "readers": [
+        "ibn-amir.ibn-dhakwan"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On Ibn Dhakwān. In the two places with a kasrah, so not here."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "224",
+     "quote": "وقرأ الباقون بإخلاص الفتح في جميع ذلك",
+     "gives": [
+      {
+       "way": "open",
+       "rest_of": "seven",
+       "except": [
+        "ibn-amir.ibn-dhakwan",
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The page leaves out what belongs to the way of Warsh with the letter rāʾ, so he is not counted here."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "250",
+     "quote": "وتفرد ابن ذكوان من قراءتي على أبي الفتح بإمالة الراءِ",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "ibn-amir.ibn-dhakwan"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The words follow, and end with إكراههن (24:33) and الإكرام (55:27, 55:78)."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "250",
+     "quote": "وقرأت على الفارسي عن النقاش بإمالة الراء من المحراب حيث وقع فقط",
+     "gives": [
+      {
+       "way": "open",
+       "readers": [
+        "ibn-amir.ibn-dhakwan"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On Ibn Dhakwān. \"Only\" المحراب, so not these words."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "250",
+     "quote": "وقرأت على أبي الحسن بإمالة الراء من المحراب في موضع الخفض",
+     "gives": [
+      {
+       "way": "open",
+       "readers": [
+        "ibn-amir.ibn-dhakwan"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On Ibn Dhakwān. In the two places with a kasrah, so not here."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "250",
+     "quote": "وقرأ الباقون بإخلاص الفتح في جميع ذلك إلا ما كان من مذهب ورش في الراءات",
+     "gives": [
+      {
+       "way": "open",
+       "rest_of": "ten",
+       "except": [
+        "ibn-amir.ibn-dhakwan",
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The page leaves out the way of Warsh with the letter rāʾ, so he is not counted here."
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "27",
+     "verse": "332",
+     "quote": "حمارك والمحراب إكراههن والحمار وفى الإكرام عمران مثلا",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "ibn-amir.ibn-dhakwan"
+       ]
+      },
+      {
+       "way": "open",
+       "readers": [
+        "ibn-amir.ibn-dhakwan"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The first letters of the words are the signs of the readers. Verse 333 says that there is a difference from him in each of them, but for المحراب when it has a kasrah."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "18",
+     "verse": "45",
+     "quote": "وافتح الباب إذ علا",
+     "gives": [
+      {
+       "way": "open",
+       "readers": [
+        "abu-jafar"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The sign is that of Abū Jaʿfar: he is open in the whole chapter."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "18",
+     "verse": "44",
+     "quote": "ولا تمل حز سوى أعمى بسبحان أولا",
+     "gives": [
+      {
+       "way": "open",
+       "readers": [
+        "yaqub"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "Yaʿqūb tilts nothing but the first أعمى in al-Isrāʾ, and what verse 45 adds: كافرين in 27:43. In verse 45 Ruways has كافرين and الكافرين in all places, and Rawḥ the yāʾ of يس."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/41",
+     "quote": "ووافقهم حفص على إمالة (مجراها) فى سورة هود ولم يمل غيره",
+     "gives": [
+      {
+       "way": "open",
+       "readers": [
+        "asim.hafs"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "\"And he tilts nothing else.\""
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/64",
+     "quote": "فروى بعضهم إمالة هذه الثلاثة الأحرف عنه",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "ibn-amir.ibn-dhakwan"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "On Ibn Dhakwān. Page 65 says that al-Taysīr has it from a way that is not its own, and that al-Shāṭibī gives both ways."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/65",
+     "quote": "وروى سائر أهل الأداء من أصحاب الكتب وغيرهم عن ابن ذكوان الفتح",
+     "gives": [
+      {
+       "way": "open",
+       "readers": [
+        "ibn-amir.ibn-dhakwan"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "The page calls both ways sound."
+    }
+   ],
+   "why": []
+  },
+  {
+   "id": "imalah-words.har",
+   "title": "هار (9:109)",
+   "scope": "In هار (9:109)",
+   "ways": [
+    {
+     "id": "open",
+     "description": "The alif is open (fatḥ)"
+    },
+    {
+     "id": "between",
+     "description": "The alif is between the two (taqlīl)"
+    },
+    {
+     "id": "tilted",
+     "description": "The alif is tilted towards a yāʾ (imālah)"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "26",
+     "verse": "323",
+     "quote": "وهار روى مرو بخلف صد حلا",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "kisai",
+        "asim.shubah",
+        "abu-amr"
+       ]
+      },
+      {
+       "way": "open",
+       "readers": [
+        "ibn-amir.ibn-dhakwan"
+       ]
+      },
+      {
+       "way": "tilted",
+       "readers": [
+        "ibn-amir.ibn-dhakwan"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The first letters of the words are the signs of the readers. \"With a difference\" is on Ibn Dhakwān. The next verse begins with the sign of Qālūn, who tilts it too."
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "26",
+     "verse": "324",
+     "quote": "بدار وجبارين والجار تمموا",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "nafi.qalun"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The first word carries the sign of Qālūn, for هار in the verse before."
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "26",
+     "verse": "324",
+     "quote": "وورش جميع الباب كان مقللا",
+     "gives": [
+      {
+       "way": "between",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "18",
+     "verse": "45",
+     "quote": "وافتح الباب إذ علا",
+     "gives": [
+      {
+       "way": "open",
+       "readers": [
+        "abu-jafar"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The sign is that of Abū Jaʿfar: he is open in the whole chapter."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "18",
+     "verse": "44",
+     "quote": "ولا تمل حز سوى أعمى بسبحان أولا",
+     "gives": [
+      {
+       "way": "open",
+       "readers": [
+        "yaqub"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "Yaʿqūb tilts nothing but the first أعمى in al-Isrāʾ, and what verse 45 adds: كافرين in 27:43. In verse 45 Ruways has كافرين and الكافرين in all places, and Rawḥ the yāʾ of يس."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/41",
+     "quote": "ووافقهم حفص على إمالة (مجراها) فى سورة هود ولم يمل غيره",
+     "gives": [
+      {
+       "way": "open",
+       "readers": [
+        "asim.hafs"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "\"And he tilts nothing else.\""
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/57",
+     "quote": "وقد اتفق على إمالته أبو عمرو والكسائى وأبو بكر",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "abu-amr",
+        "kisai",
+        "asim.shubah"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ]
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/57",
+     "quote": "وكلاهما صحيح عن قالون من الطريقين",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "nafi.qalun"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "The page says that the people of the west mention only the tilted way from him."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/57",
+     "quote": "وكلاهما صحيح عن قالون من الطريقين",
+     "gives": [
+      {
+       "way": "open",
+       "readers": [
+        "nafi.qalun"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ]
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/57",
+     "quote": "فروى عنه الفتح الأخفش من طريق النقاش",
+     "gives": [
+      {
+       "way": "open",
+       "readers": [
+        "ibn-amir.ibn-dhakwan"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "On Ibn Dhakwān. The page says that al-Shāṭibī gives both ways."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/57",
+     "quote": "وروى عنه الإمالة من طريق أبى الحسن بن الأخرم وهى طريق الصورى عن ابن ذكوان",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "ibn-amir.ibn-dhakwan"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ]
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/57",
+     "quote": "وأماله الأزرق عن ورش بين بين وفتحه الباقون",
+     "gives": [
+      {
+       "way": "between",
+       "readers": [
+        "nafi.warsh"
+       ]
+      },
+      {
+       "way": "open",
+       "rest_of": "ten",
+       "except": [
+        "abu-amr",
+        "kisai",
+        "asim.shubah",
+        "nafi.qalun",
+        "nafi.warsh",
+        "ibn-amir.ibn-dhakwan"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ]
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "112",
+     "quote": "وابن عامر يميل منها",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "ibn-amir"
+       ]
+      }
+     ],
+     "note": "Four words follow: حمارك (2:259), الحمار (62:5), المحراب (3:39) and هار (9:109)."
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "112",
+     "quote": "ويميل عاصم في رواية حماد ويحيى عن أبي بكر",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "asim.shubah"
+       ]
+      }
+     ]
+    }
+   ],
+   "why": []
+  }
+ ],
+ "notes": [
+  {
+   "scope": "On نأى by al-Sūsī",
+   "book": "nashr-dabba",
+   "page": "2/44",
+   "quote": "لانعلم بينهم فى ذلك خلافاً",
+   "says": "Al-Nashr says that all the ways from al-Sūsī have it open, and that the tilt in al-Shāṭibiyyah goes back to one teacher, Fāris b. Aḥmad."
+  }
+ ],
+ "left": [
+  "What these words share with others is in the chapter before this one.",
+  "The words of Ṭayyibat al-Nashr itself. For its path, al-Nashr is cited."
+ ]
+}
