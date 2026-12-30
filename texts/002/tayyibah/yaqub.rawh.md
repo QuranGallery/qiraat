@@ -783,7 +783,7 @@ By the path of Ṭayyibat al-Nashr. A stroke separates two ways of the same read
 50. 2:143:44, 2:207:10
    - raʾuf. *unverified*: *al-Nashr* 2/223.
 
-   The books give one rule for the word wherever it comes.
+   The books give one rule for the word wherever it comes. Al-Nashr, 1/397, adds that al-Ḥanbalī alone, in what it tells of Abū Jaʿfar, eases the hamzah wherever the word comes.
 
 51. 2:144:34
    - taʿmalūna: "you do". *unverified*: *al-Nashr* 2/223.

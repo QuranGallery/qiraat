@@ -15,6 +15,7 @@ COUNTS = ("madani-first", "madani-last", "makki", "basri", "shami", "kufi")
 PLACE = re.compile(r"([1-9][0-9]{0,2}):([1-9][0-9]{0,2}):([1-9][0-9]{0,2})")
 VERSE = re.compile(r"[1-9][0-9]{0,3}(-[1-9][0-9]{0,3})?")
 QURAN = re.compile(r"[\u0621-\u063a\u0640-\u0655\u0670\u0671\u06e5-\u06e7]+")
+READ = re.compile(rf"{QURAN.pattern}(?: {QURAN.pattern})*")  # a reading may put two words in one place: من تحتها (9:100)
 TOP = ({"format", "surah", "ruler", "verse_ends", "agreed", "entries", "reports", "left"}, set())
 RECORDS = {
     "ruler": ({"source", "verses"}, set()),
@@ -257,7 +258,7 @@ def check_doc(name, doc, books, readings, mistakes, tools, rule=False):
                     errors.append(f"{where}: two ways are described the same")
                 continue
             for x in w["edits"]:
-                if record(where, x, "edit") and (x["place"] not in entry["places"] or not QURAN.fullmatch(x["from"]) or not (QURAN.fullmatch(x["to"]) or x["to"] == "")):
+                if record(where, x, "edit") and (x["place"] not in entry["places"] or not QURAN.fullmatch(x["from"]) or not (READ.fullmatch(x["to"]) or x["to"] == "")):
                     errors.append(f"{where}: way '{w['id']}' has a wrong edit")
             if w["edits"] and len(errors) == before and {x["place"] for x in w["edits"]} != set(entry["places"]):
                 errors.append(f"{where}: way '{w['id']}' does not reach every place")

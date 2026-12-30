@@ -1,5 +1,6 @@
 """Breaks a copy of the data in one way at a time and expects the check to notice. Run: python3 scripts/test_check.py"""
 import json
+import re
 import sys
 import tempfile
 import unittest
@@ -117,6 +118,7 @@ class Checks(unittest.TestCase):
             (lambda d: d["entries"].append(entry(d)), "used twice"),
             (lambda d: entry(d)["ways"].pop(), "fewer than two ways"),
             (lambda d: entry(d)["ways"][1]["edits"][0].update(place="1:4:2"), "wrong edit"),
+            (lambda d: entry(d)["ways"][1]["edits"][0].update(to="مَلِكِ  يَوْمِ"), "wrong edit"),
             (lambda d: evidence(d).update(page="1/104"), "wrong volume"),
             (lambda d: evidence(d).update(book="no-such-book"), "unknown book"),
             (lambda d: evidence(d).update(quote="malik"), "not a quotation in Arabic"),
@@ -692,6 +694,128 @@ class Checks(unittest.TestCase):
             ("8.walayatihim", "kasr", ["وِلَٰيَتِهِم"]),
         ):
             self.assertEqual(written(entry, way), expected)
+
+    def test_al_quran_wherever_it_comes(self):
+        """The books give Ibn Kathīr القران wherever the noun comes, so no place of it may be without an entry."""
+        for path in sorted((DATA / "surahs").glob("*.json")):
+            doc = json.loads(path.read_text(encoding="utf-8"))
+            places = {p for e in doc["entries"] for p in e["places"]}
+            for place, word in surahs.ruler_words(doc).items():
+                if re.search("قُرْءَ[اٰ]ن", word):
+                    self.assertIn(place, places)
+
+    def test_al_tawbah(self):
+        """The same for al-Tawbah: 129 verses in Kufah, 130 for the others."""
+        doc = json.loads((DATA / "surahs" / "009.json").read_text(encoding="utf-8"))
+        size = {c: 129 + sum((c in d["counted_by"]) - ("kufi" in d["counted_by"]) for d in doc["verse_ends"]["differences"]) for c in surahs.COUNTS}
+        self.assertEqual(size, {c: 129 if c == "kufi" else 130 for c in surahs.COUNTS})
+        read = json.loads(texts.build()["009/readings.json"])["readings"]
+        of = lambda *imams: {t for i in imams for t in surahs.expand(i, READINGS)}
+        known = {
+            ("9.ayman", "kasr"): of("ibn-amir"),
+            ("9.qila", "ishmam"): of("kisai", "ibn-amir.hisham", "yaqub.ruways"),
+            ("9.fa-huwa", "sukun"): of("nafi.qalun", "abu-amr", "kisai", "abu-jafar"),
+            ("9.masajid", "singular"): of("ibn-kathir", "abu-amr", "yaqub"),
+            ("9.yubashshiruhum", "light"): of("hamzah"),
+            ("9.ridwan", "damm"): of("asim.shubah"),
+            ("9.ashiratukum", "plural"): of("asim.shubah"),
+            ("9.uzayr", "tanwin"): of("asim", "kisai", "yaqub"),
+            ("9.yudahiuna", "hamzah"): of("asim"),
+            ("9.ithna-ashar", "sukun"): of("abu-jafar"),
+            ("9.al-nasi", "idgham"): of("abu-jafar", "nafi.warsh"),
+            ("9.yudallu", "yudallu"): of("asim.hafs", "hamzah", "kisai", "khalaf"),
+            ("9.yudallu", "yudillu"): of("yaqub"),
+            ("9.kalimah", "nasb"): of("yaqub"),
+            ("9.karhan", "damm"): of("hamzah", "kisai", "khalaf"),
+            ("9.tuqbala", "ya"): of("hamzah", "kisai", "khalaf"),
+            ("9.muddakhal", "madkhal"): of("yaqub"),
+            ("9.yalmiz", "damm"): of("yaqub"),
+            ("9.nabi", "hamzah"): of("nafi"),
+            ("9.udhun", "sukun"): of("nafi"),
+            ("9.wa-rahmah", "khafd"): of("hamzah"),
+            ("9.tunazzala", "light"): of("ibn-kathir", "abu-amr", "yaqub"),
+            ("9.nafu-nuadhdhib", "nun"): of("asim"),
+            ("9.rusuluhum", "sukun"): of("abu-amr"),
+            ("9.al-ghuyub", "kasr"): of("hamzah", "asim.shubah"),
+            ("9.al-muadhdhirun", "light"): of("yaqub"),
+            ("9.al-saw", "damm"): of("ibn-kathir", "abu-amr"),
+            ("9.qurbah", "damm"): of("nafi.warsh"),
+            ("9.wa-l-ansar", "raf"): of("yaqub"),
+            ("9.min-tahtiha", "min"): of("ibn-kathir"),
+            ("9.salatak", "singular"): of("asim.hafs", "hamzah", "kisai", "khalaf"),
+            ("9.murjawna", "hamzah"): of("ibn-kathir", "abu-amr", "ibn-amir", "yaqub", "asim.shubah"),
+            ("9.walladhina", "without"): of("nafi", "ibn-amir", "abu-jafar"),
+            ("9.assasa", "passive"): of("nafi", "ibn-amir"),
+            ("9.juruf", "sukun"): of("ibn-amir", "hamzah", "khalaf", "asim.shubah"),
+            ("9.illa-an", "ila"): of("yaqub"),
+            ("9.taqattaa", "fath"): of("ibn-amir", "hamzah", "abu-jafar", "yaqub", "asim.hafs"),
+            ("9.fa-yaqtuluna", "passive-first"): of("hamzah", "kisai", "khalaf"),
+            ("9.al-usrah", "damm"): of("abu-jafar"),
+            ("9.yazigh", "ya"): of("hamzah", "asim.hafs"),
+            ("9.rauf", "short"): of("abu-amr", "hamzah", "kisai", "yaqub", "khalaf", "asim.shubah"),
+            ("9.yataun", "hadhf"): of("abu-jafar"),
+            ("9.yarawna", "ta"): of("hamzah", "yaqub"),
+            ("9.al-quran", "naql"): of("ibn-kathir"),
+            ("9.mawtian", "ya"): of("abu-jafar"),
+            ("9.mawtian", "hamzah"): {t for i in READINGS for t in surahs.expand(i, READINGS)},
+        }
+        for path in surahs.PATHS:
+            for (entry, way), readers in known.items():
+                with self.subTest(path=path, entry=entry, way=way):
+                    self.assertEqual({t for t, c in read[entry][path].items() if way in c["ways"]}, readers)
+            second = path == "tayyibah"
+            readers = lambda entry, way: {t for t, c in read[entry][path].items() if way in c["ways"]}
+            # al-Shaṭawī's way for Ibn Wardān is on the first path alone; Warsh, Hishām, Ibn Dhakwān and al-Bazzī have a second way on the second
+            self.assertEqual(readers("9.siqayah-imarah", "plural"), of(*["abu-jafar.ibn-wardan"] * (not second)))
+            self.assertEqual("hamzah" in read["9.al-nasi"][path]["nafi.warsh"]["ways"], second)
+            self.assertEqual("damm" in read["9.juruf"][path]["ibn-amir.hisham"]["ways"], second)
+            self.assertEqual(readers("9.ibrahim", "alif"), of("ibn-amir.hisham", *["ibn-amir.ibn-dhakwan"] * second))
+            self.assertEqual("light" in read["9.tarabbasun"][path]["ibn-kathir.bazzi"]["ways"], second)
+            self.assertEqual(readers("9.bari", "idgham"), of(*["abu-jafar"] * second))
+            self.assertTrue(all(c["ways"] for e in read.values() for c in e[path].values()))
+            disputed = {(i, t) for i, e in read.items() for t, c in e[path].items() for w in c["ways"].values() if w["status"] == "disputed"}
+            self.assertEqual(disputed, set() if second else {("9.siqayah-imarah", "abu-jafar.ibn-wardan")})
+        words = {w["id"]: {way["id"]: way["edits"] for way in w["ways"]} for w in doc["entries"]}
+
+        def written(entry, way):
+            edits = words[entry][way]
+            ruler = surahs.ruler_words(doc)
+            return list(surahs.apply(edits, {x["place"]: ruler[x["place"]] for x in edits}).values())
+
+        for entry, way, expected in (
+            ("9.ayman", "kasr", ["إِيمَٰنَ"]),
+            ("9.masajid", "singular", ["مَسْجِدَ"]),
+            ("9.siqayah-imarah", "plural", ["سُقَاةَ", "وَعَمَرَةَ"]),
+            ("9.yubashshiruhum", "light", ["يَبْشُرُهُمْ"]),
+            ("9.uzayr", "without", ["عُزَيْرُ"]),
+            ("9.yudahiuna", "without", ["يُضَٰهُونَ"]),
+            ("9.ithna-ashar", "sukun", ["ٱثْنَآ", "عْشَرَ"]),
+            ("9.al-nasi", "idgham", ["ٱلنَّسِىُّ"]),
+            ("9.yudallu", "yudillu", ["يُضِلُّ"]),
+            ("9.yudallu", "yadillu", ["يَضِلُّ"]),
+            ("9.kalimah", "nasb", ["وَكَلِمَةَ"]),
+            ("9.muddakhal", "madkhal", ["مَدْخَلًا"]),
+            ("9.yalmiz", "damm", ["يَلْمُزُكَ", "يَلْمُزُونَ"]),
+            ("9.nabi", "hamzah", ["ٱلنَّبِيٓءَ", "ٱلنَّبِيٓءُ", "لِلنَّبِيٓءِ", "ٱلنَّبِيٓءِ"]),
+            ("9.wa-rahmah", "khafd", ["وَرَحْمَةٍ"]),
+            ("9.nafu-nuadhdhib", "passive", ["يُعْفَ", "تُعَذَّبْ", "طَآئِفَةٌ"]),
+            ("9.al-muadhdhirun", "light", ["ٱلْمُعْذِرُونَ"]),
+            ("9.al-saw", "damm", ["ٱلسُّوٓءِ"]),
+            ("9.wa-l-ansar", "raf", ["وَٱلْأَنصَارُ"]),
+            ("9.min-tahtiha", "min", ["مِن تَحْتِهَا"]),
+            ("9.salatak", "plural", ["صَلَوَٰتِكَ"]),
+            ("9.murjawna", "hamzah", ["مُرْجَـُٔونَ"]),
+            ("9.walladhina", "without", ["ٱلَّذِينَ"]),
+            ("9.assasa", "passive", ["أُسِّسَ", "بُنْيَٰنُهُۥ", "أُسِّسَ", "بُنْيَٰنُهُۥ"]),
+            ("9.illa-an", "ila", ["إِلَىٰٓ"]),
+            ("9.taqattaa", "damm", ["تُقَطَّعَ"]),
+            ("9.fa-yaqtuluna", "passive-first", ["فَيُقْتَلُونَ", "وَيَقْتُلُونَ"]),
+            ("9.yazigh", "ta", ["تَزِيغُ"]),
+            ("9.yataun", "hadhf", ["يَطَوْنَ"]),
+            ("9.al-quran", "naql", ["وَٱلْقُرَانِ"]),
+            ("9.mawtian", "ya", ["مَوْطِيًا"]),
+        ):
+            self.assertEqual(written(entry, way), [surahs.unicodedata.normalize("NFC", w) for w in expected])
 
     def test_readers_table(self):
         """A way that is held and also called wrong shows both, and the pair of an imam is then not merged."""

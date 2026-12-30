@@ -771,7 +771,7 @@ By the path of al-Shāṭibiyyah and al-Durrah. A stroke separates two ways of t
 50. 2:143:44, 2:207:10
    - raʾuf. *unverified*: *al-Taysīr* p. 287; *al-Shāṭibiyyah* p. 39, verse 487; *Taḥbīr al-Taysīr* p. 296; *al-Nashr* 2/223.
 
-   The books give one rule for the word wherever it comes.
+   The books give one rule for the word wherever it comes. Al-Nashr, 1/397, adds that al-Ḥanbalī alone, in what it tells of Abū Jaʿfar, eases the hamzah wherever the word comes.
 
 51. 2:144:34
    - yaʿmalūna: "they do". *unverified*: *al-Taysīr* p. 288; *Taḥbīr al-Taysīr* p. 296; *al-Nashr* 2/223.

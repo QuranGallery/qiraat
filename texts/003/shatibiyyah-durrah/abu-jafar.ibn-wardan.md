@@ -455,7 +455,7 @@ By the path of al-Shāṭibiyyah and al-Durrah. A stroke separates two ways of t
 11. 3:30:25
    - raʾūf. *unverified*: *Taḥbīr al-Taysīr* p. 296; *al-Nashr* 2/223.
 
-   The books give one rule for the word wherever it comes.
+   The books give one rule for the word wherever it comes. Al-Nashr, 1/397, adds that al-Ḥanbalī alone, in what it tells of Abū Jaʿfar, eases the hamzah wherever the word comes.
 
 12. 3:36:11
    - bi-mā waḍaʿat: "what she had borne". *unverified*: *Taḥbīr al-Taysīr* p. 321; *al-Nashr* 2/239.

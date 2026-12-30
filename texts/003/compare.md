@@ -331,7 +331,7 @@ Why, as the scholars explain it:
 | long | Nāfiʿ, Ibn Kathīr, Ibn ʿĀmir, Ḥafṣ from ʿĀṣim, Abū Jaʿfar | Nāfiʿ, Ibn Kathīr, Ibn ʿĀmir, Ḥafṣ from ʿĀṣim, Abū Jaʿfar |
 | short | Abū ʿAmr, Shuʿbah from ʿĀṣim, Ḥamzah, al-Kisāʾī, Yaʿqūb, Khalaf (one of the ten) | Abū ʿAmr, Shuʿbah from ʿĀṣim, Ḥamzah, al-Kisāʾī, Yaʿqūb, Khalaf (one of the ten) |
 
-The books give one rule for the word wherever it comes.
+The books give one rule for the word wherever it comes. Al-Nashr, 1/397, adds that al-Ḥanbalī alone, in what it tells of Abū Jaʿfar, eases the hamzah wherever the word comes.
 
 - *al-Taysīr* p. 287 (al-Shāṭibiyyah and al-Durrah). long: Nāfiʿ, Ibn Kathīr, Ibn ʿĀmir, Ḥafṣ from ʿĀṣim; short: the rest of the seven, worked out by us as Abū ʿAmr, Ḥamzah, al-Kisāʾī, Shuʿbah from ʿĀṣim.
   <br><span dir="rtl" lang="ar">الحرميان وابن عامر وحفص: ﴿لرءوف﴾ بالمد حيث وقع، والباقون بالقصر</span>
