@@ -821,7 +821,7 @@ The rule is for every place where two letters without a vowel meet between two w
 - *al-Sabʿah* p. 174 (its own route). kasr: Ibn Dhakwān from Ibn ʿĀmir. The words [بكسر التنوين من رواية ابن ذكوان] stand in the editor's brackets.
   <br><span dir="rtl" lang="ar">غير ابن عامر فإنه خالفهم فى التنوين فى أحرف فقرأ (فتيلاً انظر) و (مبين اقتلوا) و (مسحورًا انظر) و (محظورًا انظر) [بكسر التنوين من رواية ابن ذكوان]</span>
 - *al-Sabʿah* p. 174 (its own route). damm: Ibn Kathīr, Nāfiʿ, al-Kisāʾī, Hishām from Ibn ʿĀmir. The page goes on to take out Ibn ʿĀmir for the tanwīn. The editor adds in brackets that this is from Ibn Dhakwān, so Hishām is counted here.
-  <br><span dir="rtl" lang="ar">فقرأ ابن كثير ونافع وابن عامر والكسائى (فمن اضطر) و (أن اقتلوا) (أو اخرجوا) (ولقد استهزئ) (وقالت اخرج) و (قل ادعوا الله أو ادعوا الرحمن) وما كان مثله بضم ذلك كله</span>
+  <br><span dir="rtl" lang="ar">فقرأ ابن كثير ونافع وابن عامر والكسائى: (فمن اضطر) و (أن اقتلوا) (أو اخرجوا) (ولقد استهزئ) (وقالت اخرج) و (قل ادعوا الله أو ادعوا الرحمن) وما كان مثله بضم ذلك كله</span>
 - *al-Sabʿah* p. 175 (its own route). kasr: ʿĀṣim, Ḥamzah.
   <br><span dir="rtl" lang="ar">وكان عاصم وحمزة يكسران ذلك كله لالتقاء الساكنين</span>
 - *al-Sabʿah* p. 175 (its own route). kasr: Abū ʿAmr. On Abū ʿAmr. The words before it are the wāw and the lām, and two words on which the reports from him differ.
@@ -1262,7 +1262,7 @@ The same wherever the word comes as a noun.
 | Way | By the path of al-Shāṭibiyyah and al-Durrah | By the path of Ṭayyibat al-Nashr |
 |---|---|---|
 | sad | Nāfiʿ, Ibn Kathīr, Abū ʿAmr, Ibn ʿĀmir, ʿĀṣim, Abū Jaʿfar, Rawḥ from Yaʿqūb | Nāfiʿ, Ibn Kathīr, Abū ʿAmr, Ibn ʿĀmir, ʿĀṣim, Abū Jaʿfar, Yaʿqūb |
-| ishmam | Ḥamzah, al-Kisāʾī, Ruways from Yaʿqūb⁺, Khalaf (one of the ten) | Ḥamzah, al-Kisāʾī, Ruways from Yaʿqūb, Khalaf (one of the ten) |
+| ishmam | Ḥamzah, al-Kisāʾī, Ruways from Yaʿqūb, Khalaf (one of the ten) | Ḥamzah, al-Kisāʾī, Ruways from Yaʿqūb, Khalaf (one of the ten) |
 
 The same wherever a ṣād without a vowel comes before a dāl.
 
@@ -1276,16 +1276,16 @@ The same wherever a ṣād without a vowel comes before a dāl.
   <br><span dir="rtl" lang="ar">يكن فأنث وأشمم باب أصدق طب</span>
 - *al-Nashr* 2/250-251 (al-Shāṭibiyyah and al-Durrah, Ṭayyibat al-Nashr). ishmam: Ḥamzah, al-Kisāʾī, Khalaf (one of the ten).
   <br><span dir="rtl" lang="ar">فقرأ حمزة والكسائى وخلف باشمام الصاد الزاى</span>
-- *al-Nashr* 2/251 (Ṭayyibat al-Nashr). ishmam: Ruways from Yaʿqūb. From Ruways.
+- *al-Nashr* 2/251 (al-Shāṭibiyyah and al-Durrah, Ṭayyibat al-Nashr). ishmam: Ruways from Yaʿqūb. From Ruways.
   <br><span dir="rtl" lang="ar">فروى عنه النخاس والجوهرى كذلك بالاشمام جميع ذلك</span>
 - *al-Nashr* 2/251 (Ṭayyibat al-Nashr). sad: Ruways from Yaʿqūb. From Ruways.
   <br><span dir="rtl" lang="ar">وروى عنه أبو الطيب وابن مقسم بالصاد الخالصة</span>
 - *al-Nashr* 2/251 (al-Shāṭibiyyah and al-Durrah, Ṭayyibat al-Nashr). sad: the rest of the ten, worked out by us as Nāfiʿ, Ibn Kathīr, Abū ʿAmr, Ibn ʿĀmir, ʿĀṣim, Abū Jaʿfar, Rawḥ from Yaʿqūb.
   <br><span dir="rtl" lang="ar">بالصاد الخالصة وبه قطع الهذلى وبذلك قرأ الباقون</span>
 - *al-Sabʿah* p. 106 (its own route). ishmam: Ḥamzah. On Ḥamzah. The page gives the rule with other words. The page also tells from Khallād that Sulaym had this sound only in الصراط, when reading in the prayer.
-  <br><span dir="rtl" lang="ar">وكان سليم يحكى ذلك فى الساكنة والمتحركة وكذلك إذا سكنت وأتت بعدها دال مثل (قصد السبيل) و (يصدر الرعاء) و (يصدفون)</span>
+  <br><span dir="rtl" lang="ar">وكان سليم يحكى ذلك فى الساكنة والمتحركة، وكذلك إذا سكنت وأتت بعدها دال مثل: (قصد السبيل) و (يصدر الرعاء) و (يصدفون)</span>
 - *al-Sabʿah* p. 106 (its own route). ishmam: al-Kisāʾī. The page gives the rule with other words.
-  <br><span dir="rtl" lang="ar">وكان الكسائى يتابع حمزة فى (قصد) و (يصدر الرعاء) وما كان مثل ذلك</span>
+  <br><span dir="rtl" lang="ar">وكان الكسائى يتابع حمزة فى: (قصد) و (يصدر الرعاء) وما كان مثل ذلك</span>
 - *al-Sabʿah* p. 107 (its own route). sad: the rest of the seven, worked out by us as Nāfiʿ, Ibn Kathīr, Abū ʿAmr, Ibn ʿĀmir, ʿĀṣim.
   <br><span dir="rtl" lang="ar">وأما الباقون فكلهم يصفى الصاد فى ذلك</span>
 - *al-Mabsūṭ* p. 181 (its own route). ishmam: Ḥamzah, al-Kisāʾī, Khalaf (one of the ten), Ruways from Yaʿqūb.

@@ -531,7 +531,7 @@ By the path of al-Shāṭibiyyah and al-Durrah. A stroke separates two ways of t
    The same wherever the word comes as a noun.
 
 42. 4:87:14, 4:122:18
-   - With ishmām: a sound between ṣād and zāy. *unverified*: *Taḥbīr al-Taysīr* p. 341; *al-Durrah* p. 24, verse 95. The same way, by another route: *al-Mabsūṭ* p. 181.
+   - With ishmām: a sound between ṣād and zāy. *unverified*: *Taḥbīr al-Taysīr* p. 341; *al-Durrah* p. 24, verse 95; *al-Nashr* 2/251.
 
    The same wherever a ṣād without a vowel comes before a dāl.
 
