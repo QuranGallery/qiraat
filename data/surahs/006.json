@@ -4520,6 +4520,101 @@
    "note": "The same wherever the word comes as a noun."
   },
   {
+   "id": "6.bari",
+   "places": {
+    "6:19:35": "بَرِىٓءٌ",
+    "6:78:15": "بَرِىٓءٌ"
+   },
+   "title": "برىء with or without hamzah",
+   "ways": [
+    {
+     "id": "hamzah",
+     "description": "barīʾun, with a hamzah",
+     "edits": []
+    },
+    {
+     "id": "idgham",
+     "description": "bariyyun: a yāʾ with a shaddah, and no hamzah",
+     "edits": [
+      {
+       "place": "6:19:35",
+       "from": "ىٓءٌ",
+       "to": "ىٌّ"
+      },
+      {
+       "place": "6:78:15",
+       "from": "ىٓءٌ",
+       "to": "ىٌّ"
+      }
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/405",
+     "paths": [
+      "tayyibah"
+     ],
+     "quote": "فروى هبة الله من طرقه والهذلى عن أصحابه عن ابن شبيب كلاهما عن ابن وردان بالإدغام كذلك",
+     "gives": [
+      {
+       "way": "idgham",
+       "readers": [
+        "abu-jafar.ibn-wardan"
+       ]
+      }
+     ],
+     "note": "The page speaks of برىء wherever it comes. This is from Ibn Wardān."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/405",
+     "paths": [
+      "tayyibah"
+     ],
+     "quote": "وكذلك روى الهاشمى من طريق الجوهرى والمغازلى والدورى كلاهما عن ابن جماز",
+     "gives": [
+      {
+       "way": "idgham",
+       "readers": [
+        "abu-jafar.ibn-jammaz"
+       ]
+      }
+     ]
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/405",
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "quote": "وروى باقى أصحاب أبى جعفر من الروايتين ذلك بالهمز وبذلك قرأ الباقون",
+     "gives": [
+      {
+       "way": "hamzah",
+       "readers": [
+        "nafi",
+        "ibn-kathir",
+        "abu-amr",
+        "ibn-amir",
+        "asim",
+        "hamzah",
+        "kisai",
+        "abu-jafar",
+        "yaqub",
+        "khalaf"
+       ]
+      }
+     ],
+     "note": "\"From the two transmissions\": from Ibn Wardān and from Ibn Jammāz. Taḥbīr, pp. 222-223, and al-Durrah, v. 29-35, do not name this word among those that Abū Jaʿfar changes."
+    }
+   ],
+   "why": [],
+   "note": "Al-Mabsūṭ, p. 105, gives Abū Jaʿfar no hamzah in برىء, but names other places of it, not these. What Ḥamzah and Hishām do when they stop on the word is told in the rule on stopping on a word with a hamzah."
+  },
+  {
    "id": "6.nahshuruhum",
    "places": {
     "6:22:2": "نَحْشُرُهُمْ",

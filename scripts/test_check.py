@@ -484,6 +484,8 @@ class Checks(unittest.TestCase):
             # these two words end in a kasrah: from Qunbul one book has the kasrah there, on the second path alone
             kasr = of("asim", "hamzah", "abu-amr", "yaqub", "ibn-amir.ibn-dhakwan", *(["ibn-kathir.qunbul"] if path == "tayyibah" else []))
             self.assertEqual({t for t, c in read["6.badin-unzur"][path].items() if "kasr" in c["ways"]}, kasr)
+            # Abū Jaʿfar has برىء without hamzah too, on the second path alone
+            self.assertEqual({t for t, c in read["6.bari"][path].items() if "idgham" in c["ways"]}, of(*["abu-jafar"] * (path == "tayyibah")))
             self.assertTrue(all(c["ways"] for e in read.values() for c in e[path].values()))
         # the words as they are then written, to the last letter
         words = {w["id"]: {way["id"]: way["edits"] for way in w["ways"]} for w in doc["entries"]}
@@ -504,6 +506,7 @@ class Checks(unittest.TestCase):
             ("6.risalatahu", "many", ["رِسَالَٰتِهِۦ"]),
             ("6.ashr-amthaliha", "tanwin", ["عَشْرٌ", "أَمْثَالُهَا"]),
             ("6.maytah-145", "raf-shaddah", ["مَيِّتَةٌ"]),
+            ("6.bari", "idgham", ["بَرِىٌّ", "بَرِىٌّ"]),
         ):
             self.assertEqual(written(entry, way), expected)
 
@@ -605,6 +608,88 @@ class Checks(unittest.TestCase):
             ("7.dhurriyyatahum", "many", ["ذُرِّيَّٰتِهِمْ"]),
             ("7.yadharuhum", "nun-raf", ["وَنَذَرُهُمْ"]),
             ("7.bais", "bay-as", ["بَيْـَٔسٍ"]),
+        ):
+            self.assertEqual(written(entry, way), expected)
+
+    def test_al_anfal(self):
+        """The same for al-Anfāl: 75 verses in Kufah, 77 in Syria, 76 for the others."""
+        doc = json.loads((DATA / "surahs" / "008.json").read_text(encoding="utf-8"))
+        size = {c: 75 + sum((c in d["counted_by"]) - ("kufi" in d["counted_by"]) for d in doc["verse_ends"]["differences"]) for c in surahs.COUNTS}
+        self.assertEqual(size, {"madani-first": 76, "madani-last": 76, "makki": 76, "basri": 76, "shami": 77, "kufi": 75})
+        read = json.loads(texts.build()["008/readings.json"])["readings"]
+        of = lambda *imams: {t for i in imams for t in surahs.expand(i, READINGS)}
+        known = {
+            ("8.murdifin", "fath"): of("nafi", "abu-jafar", "yaqub"),
+            ("8.yughashshikum", "yughshi"): of("nafi", "abu-jafar"),
+            ("8.yughashshikum", "yaghsha"): of("ibn-kathir", "abu-amr"),
+            ("8.yunazzil", "light"): of("ibn-kathir", "abu-amr", "yaqub"),
+            ("8.al-rub", "damm"): of("ibn-amir", "kisai", "abu-jafar", "yaqub"),
+            ("8.wa-lakinna-allah", "light"): of("ibn-amir", "hamzah", "kisai", "khalaf"),
+            ("8.muhinu-kayd", "shaddah"): of("nafi", "ibn-kathir", "abu-amr", "abu-jafar"),
+            ("8.muhinu-kayd", "idafah"): of("asim.hafs"),
+            ("8.wa-anna-allah", "fath"): of("nafi", "ibn-amir", "asim.hafs", "abu-jafar"),
+            ("8.yamiza", "shaddah"): of("hamzah", "kisai", "yaqub", "khalaf"),
+            ("8.yamalun-39", "ta"): of("yaqub.ruways"),
+            ("8.al-udwah", "kasr"): of("ibn-kathir", "abu-amr", "yaqub"),
+            ("8.turja-al-umur", "active"): of("ibn-amir", "hamzah", "kisai", "yaqub", "khalaf"),
+            ("8.yatawaffa", "ta"): of("ibn-amir"),
+            ("8.innahum-la-yujizun", "fath"): of("ibn-amir"),
+            ("8.turhibun", "shaddah"): of("yaqub.ruways"),
+            ("8.li-l-salm", "kasr"): of("asim.shubah"),
+            ("8.nabi", "hamzah"): of("nafi"),
+            ("8.yakun-65", "ta"): of("nafi", "ibn-kathir", "ibn-amir", "abu-jafar"),
+            ("8.yakun-66", "ya"): of("asim", "hamzah", "kisai", "khalaf"),
+            ("8.dafan", "fath"): of("asim", "hamzah", "khalaf"),
+            ("8.dafan", "duafa"): of("abu-jafar"),
+            ("8.an-yakuna-lahu", "ta"): of("abu-amr", "abu-jafar", "yaqub"),
+            ("8.asra-67", "usara"): of("abu-jafar"),
+            ("8.al-asra-70", "usara"): of("abu-amr", "abu-jafar"),
+            ("8.walayatihim", "kasr"): of("hamzah"),
+            ("8.fa-huwa", "sukun"): of("nafi.qalun", "abu-amr", "kisai", "abu-jafar"),
+            ("8.tawallaw-tanazau", "shaddah"): of("ibn-kathir.bazzi"),
+            ("8.yahsabanna-sin", "fath"): of("asim", "ibn-amir", "hamzah", "abu-jafar"),
+            ("8.tasdiyah", "ishmam"): of("hamzah", "kisai", "khalaf", "yaqub.ruways"),
+        }
+        for path in surahs.PATHS:
+            for (entry, way), readers in known.items():
+                with self.subTest(path=path, entry=entry, way=way):
+                    self.assertEqual({t for t, c in read[entry][path].items() if way in c["ways"]}, readers)
+            # Qunbul, Idrīs, al-Bazzī and Ruways have a second way, on the second path alone
+            second = path == "tayyibah"
+            readers = lambda entry, way: {t for t, c in read[entry][path].items() if way in c["ways"]}
+            self.assertEqual(readers("8.hayya", "two"), of("nafi", "abu-jafar", "yaqub", "khalaf", "ibn-kathir.bazzi", "asim.shubah", *["ibn-kathir.qunbul"] * second))
+            self.assertIn("one", read["8.hayya"][path]["ibn-kathir.qunbul"]["ways"])
+            self.assertEqual(readers("8.yahsabanna", "ya"), of("ibn-amir", "hamzah", "abu-jafar", "asim.hafs", *["khalaf.idris"] * second))
+            self.assertIn("ta", read["8.yahsabanna"][path]["khalaf.idris"]["ways"])
+            self.assertEqual("light" in read["8.tawallaw-tanazau"][path]["ibn-kathir.bazzi"]["ways"], second)
+            self.assertEqual("sad" in read["8.tasdiyah"][path]["yaqub.ruways"]["ways"], second)
+            self.assertEqual(readers("8.bari", "idgham"), of(*["abu-jafar"] * second))
+            self.assertIn("hamzah", read["8.bari"][path]["abu-jafar.ibn-wardan"]["ways"])
+            self.assertTrue(all(c["ways"] for e in read.values() for c in e[path].values()))
+            self.assertFalse([1 for e in read.values() for c in e[path].values() for w in c["ways"].values() if w["status"] == "disputed"])
+        # the words as they are then written, to the last letter
+        words = {w["id"]: {way["id"]: way["edits"] for way in w["ways"]} for w in doc["entries"]}
+
+        def written(entry, way):
+            verse = {}
+            for edit in words[entry][way]:
+                surah, v, w = edit["place"].split(":")
+                word = verse.get(edit["place"], doc["ruler"]["verses"][int(v) - 1][int(w) - 1])
+                self.assertIn(edit["from"], word)
+                verse[edit["place"]] = word.replace(edit["from"], edit["to"])
+            return list(verse.values())
+
+        for entry, way, expected in (
+            ("8.yughashshikum", "yughshi", ["يُغْشِيكُمُ", "ٱلنُّعَاسَ"]),
+            ("8.yughashshikum", "yaghsha", ["يَغْشَىٰكُمُ", "ٱلنُّعَاسُ"]),
+            ("8.wa-lakinna-allah", "light", ["وَلَٰكِنِ", "ٱللَّهُ", "وَلَٰكِنِ", "ٱللَّهُ"]),
+            ("8.muhinu-kayd", "shaddah", ["مُوَهِّنٌ", "كَيْدَ"]),
+            ("8.muhinu-kayd", "light", ["مُوهِنٌ", "كَيْدَ"]),
+            ("8.hayya", "two", ["حَيِىَ"]),
+            ("8.bari", "idgham", ["بَرِىٌّ"]),
+            ("8.dafan", "duafa", ["ضُعَفَآءَ"]),
+            ("8.asra-67", "usara", ["أُسَٰرَىٰ"]),
+            ("8.walayatihim", "kasr", ["وِلَٰيَتِهِم"]),
         ):
             self.assertEqual(written(entry, way), expected)
 

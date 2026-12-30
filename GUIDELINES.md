@@ -87,7 +87,7 @@ comes first.
   allow a reading to match no word, one word or several, and a place to lie between two words. In 9:100 Ibn Kathīr reads `من تحتها`
   where the rest of the seven read `تحتها` (*al-Taysīr*, ed. Pretzl, edition not yet confirmed, p. 119).
   A place between two words is checked by the words on either side of it.
-- **The ruler.** Positions are counted on the text of Ḥafṣ in the Madinah muṣḥaf, with the Kufan verse count. For *al-Fātiḥah*, *al-Baqarah*, *Āl ʿImrān*, *al-Nisāʾ*, *al-Māʾidah*, *al-Anʿām* and *al-Aʿrāf* the words were read from the printed page and typed by us. If a file is used for another surah, its version and its checksum are fixed when it is added.
+- **The ruler.** Positions are counted on the text of Ḥafṣ in the Madinah muṣḥaf, with the Kufan verse count. For *al-Fātiḥah*, *al-Baqarah*, *Āl ʿImrān*, *al-Nisāʾ*, *al-Māʾidah*, *al-Anʿām*, *al-Aʿrāf* and *al-Anfāl* the words were read from the printed page and typed by us. If a file is used for another surah, its version and its checksum are fixed when it is added.
 - **No reading is the "normal" one.** The ruler only measures. The other readings are not described as departures from it.
 - **Two different counts.** The counting system a reader is associated with, and the one a printed muṣḥaf of his reading uses, are
   recorded separately. One is never worked out from the other.
