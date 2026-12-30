@@ -450,7 +450,7 @@ The first one, والمحصنات من النساء (4:24), has the fatḥah for
 - *al-Nashr* 2/249 (al-Shāṭibiyyah and al-Durrah, Ṭayyibat al-Nashr). kasr: al-Kisāʾī; fath: the rest of the ten, worked out by us as Nāfiʿ, Ibn Kathīr, Abū ʿAmr, Ibn ʿĀmir, ʿĀṣim, Ḥamzah, Abū Jaʿfar, Yaʿqūb, Khalaf (one of the ten).
   <br><span dir="rtl" lang="ar">فقرأ الكسائى بكسر الصاد حيث وقع معرفاً أو منكراً الا الحرف الأول من هذه السورة وهو (والمحصنات من النساء) فإنه قرأه بفتح الصاد كالجماعة لأن معناه ذوات الأزواج وكذلك قرأ الباقون فى الجميع</span>
 - *al-Sabʿah* p. 230 (its own route). fath: Ibn Kathīr, Nāfiʿ, Abū ʿAmr, ʿĀṣim, Ibn ʿĀmir, Ḥamzah; kasr: al-Kisāʾī.
-  <br><span dir="rtl" lang="ar">فقرأ ابن كثير ونافع وأبو عمرو وعاصم وابن عامر وحمزة (والمحصنت فى كل القرآن بفتح الصاد وقرأ الكسائى (والمحصنت من النسآء إلا ما ملكت أيمنكم) بفتح الصاد فى هذه وحدها وسائر القرآن (المحصنت) و (محصنت) بكسر الصاد</span>
+  <br><span dir="rtl" lang="ar">فقرأ ابن كثير ونافع وأبو عمرو وعاصم وابن عامر وحمزة: (والمحصنت فى كل القرآن بفتح الصاد. وقرأ الكسائى: (والمحصنت من النسآء إلا ما ملكت أيمنكم) بفتح الصاد فى هذه وحدها، وسائر القرآن (المحصنت) و (محصنت) بكسر الصاد</span>
 - *al-Mabsūṭ* p. 178 (its own route). kasr: al-Kisāʾī; fath: the rest of the ten, worked out by us as Nāfiʿ, Ibn Kathīr, Abū ʿAmr, Ibn ʿĀmir, ʿĀṣim, Ḥamzah, Abū Jaʿfar, Yaʿqūb, Khalaf (one of the ten).
   <br><span dir="rtl" lang="ar">قرأ الكسائي وحده (المحصنات) بكسر الصاد في جميع القرآن إلا الحرف الأول في سورة النساء وهو قوله (والمحصنات من النساء) فإنه بفتح الصاد. وسائر القرآن بكسر الصاد. وقرأ الباقون بفتح الصاد (والمحصنات) كل القرآن</span>
 
@@ -775,10 +775,10 @@ The same in 5:6.
   <br><span dir="rtl" lang="ar">ولامستم اقصر تحتها وبها شفا</span>
 - *Taḥbīr al-Taysīr* p. 340 (al-Shāṭibiyyah and al-Durrah). short: Ḥamzah, al-Kisāʾī, Khalaf (one of the ten); alif: the rest of the ten, worked out by us as Nāfiʿ, Ibn Kathīr, Abū ʿAmr, Ibn ʿĀmir, ʿĀṣim, Abū Jaʿfar, Yaʿqūb.
   <br><span dir="rtl" lang="ar">حمزة والكسائي وخلف: (أو لمستم النساء) هنا وفي المائدة بغير ألف والباقون بالألف</span>
-- *al-Nashr* 2/250 (al-Shāṭibiyyah and al-Durrah, Ṭayyibat al-Nashr). short: Ḥamzah, al-Kisāʾī, Khalaf (one of the ten); alif: the rest of the ten, worked out by us as Nāfiʿ, Ibn Kathīr, Abū ʿAmr, Ibn ʿĀmir, ʿĀṣim, Abū Jaʿfar, Yaʿqūb.
+- *al-Nashr* 2/250 (al-Shāṭibiyyah and al-Durrah, Ṭayyibat al-Nashr). short: Ḥamzah, al-Kisāʾī, Khalaf (one of the ten); alif: the rest of the ten, worked out by us as Nāfiʿ, Ibn Kathīr, Abū ʿAmr, Ibn ʿĀmir, ʿĀṣim, Abū Jaʿfar, Yaʿqūb. The print has الياقون for الباقون.
   <br><span dir="rtl" lang="ar">فقرأ حمزة والكسائى وخلف بغير الف فيهما وقرأ الياقون فيهما بالألف</span>
 - *al-Sabʿah* p. 234 (its own route). alif: Ibn Kathīr, Nāfiʿ, ʿĀṣim, Abū ʿAmr, Ibn ʿĀmir; short: Ḥamzah, al-Kisāʾī.
-  <br><span dir="rtl" lang="ar">فقرأ ابن كثير ونافع وعاصم وأبو عمرو وابن عامر (أو لمستم) بالألف ههنا وفى المائدة مثله وقرأ [حمزة والكسائى] (لمستم) بغير ألف</span>
+  <br><span dir="rtl" lang="ar">فقرأ ابن كثير ونافع وعاصم وأبو عمرو وابن عامر: (أو لمستم) بالألف ههنا وفى المائدة مثله. وقرأ [حمزة والكسائى]: (لمستم) بغير ألف</span>
 - *al-Mabsūṭ* p. 180 (its own route). short: Ḥamzah, al-Kisāʾī, Khalaf (one of the ten); alif: the rest of the ten, worked out by us as Nāfiʿ, Ibn Kathīr, Abū ʿAmr, Ibn ʿĀmir, ʿĀṣim, Abū Jaʿfar, Yaʿqūb.
   <br><span dir="rtl" lang="ar">قرأ حمزة والكسائي وخلف (أو لمستم النساء) بغير ألف وفي سورة المائدة مثله. وقرأ الباقون (أو لامستم) بالألف في السورتين</span>
 

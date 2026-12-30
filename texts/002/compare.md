@@ -626,11 +626,11 @@ When Ḥamzah stops, he has a wāw in place of the hamzah. See the general rule 
   <br><span dir="rtl" lang="ar">فأسكن الزاى من (هزوا) حيث أتى: حمزة وخلف</span>
 - *al-Nashr* 2/215 (al-Shāṭibiyyah and al-Durrah, Ṭayyibat al-Nashr). hamzah: the rest of the ten, worked out by us as Nāfiʿ, Ibn Kathīr, Abū ʿAmr, Ibn ʿĀmir, al-Kisāʾī, Abū Jaʿfar, Yaʿqūb, Shuʿbah from ʿĀṣim. The heading names the two ways of the letter, with or without a ḍammah, and the page then names those who leave the ḍammah out. The rest have it, with the hamzah that the page gives to all but Ḥafṣ.
   <br><span dir="rtl" lang="ar">(واختلفوا) فى اسكان العين وضمها منهما</span>
-- *al-Sabʿah* p. 157 (its own route). hamzah: Ibn Kathīr, Abū ʿAmr, Ibn ʿĀmir, al-Kisāʾī. The page adds reports from Abū ʿAmr: one without a vowel on the zāy, and two of a free choice.
+- *al-Sabʿah* p. 157 (its own route). hamzah: Ibn Kathīr, Abū ʿAmr, Ibn ʿĀmir, al-Kisāʾī. Page 158 adds reports from Abū ʿAmr: one without a vowel on the zāy, and two of a free choice.
   <br><span dir="rtl" lang="ar">فقرأ ابن كثير وأبو عمرو وابن عامر والكسائى: (هزوأً) و (كفوأً) بضم الزاى والفاء والهمز</span>
 - *al-Sabʿah* p. 158 (its own route). sukun: Ḥamzah.
   <br><span dir="rtl" lang="ar">وقرأ حمزة ثلاثهن بالهمز أيضاً، غير أنه يسكن الزاى</span>
-- *al-Sabʿah* p. 158 (its own route). hamzah: Shuʿbah from ʿĀṣim; waw: Ḥafṣ from ʿĀṣim. The page adds one report of the wāw from Shuʿbah, and one from Ḥafṣ that ʿĀṣim sometimes said the hamzah, but mostly not.
+- *al-Sabʿah* p. 158 (its own route). hamzah: Shuʿbah from ʿĀṣim; waw: Ḥafṣ from ʿĀṣim. Page 159 adds one report of the wāw from Shuʿbah, and one from Ḥafṣ that ʿĀṣim sometimes said the hamzah, but mostly not.
   <br><span dir="rtl" lang="ar">فروى يحيى، عن أبى بكر، عن عاصم: (هزوأً) و (كفؤًا) و (جزوأً) مثقلات مهموزات. وروى عنه حفص أنه لم يهمز: (هزوًا) و (كفوًا) وثقلهما وأثبت الواو</span>
 - *al-Sabʿah* p. 159 (its own route). hamzah: Warsh from Nāfiʿ, Qālūn from Nāfiʿ. On Nāfiʿ. Ismāʿīl ibn Jaʿfar and others report the zāy without a vowel from him.
   <br><span dir="rtl" lang="ar">فروى ابن جماز وورش وخلف، عن المسيبى وأحمد بن صالح المصرى، عن قالون: أنه ثقل (هزوأً) و (كفوأً) وهمزهما</span>
