@@ -40,7 +40,7 @@ section 2), so no status rests on them. *Al-Bayān* is cited for the verse ends 
 | Book | Author (d. AH) | Editor | Publisher | Edition |
 |---|---|---|---|---|
 | *al-Ghāyah* | Ibn Mihrān (381) | Muḥammad Ghiyāth al-Janbāz | Dār al-Shawwāf | 2nd, 1411/1990 |
-| *al-Irshād fī al-Qirāʾāt ʿan al-Aʾimmah al-Sabʿah* | ʿAbd al-Munʿim ibn Ghalbūn (the year is not legible in our file) | Bāsim ibn Ḥamdī al-Sayyid | doctoral thesis, Islamic University of Madinah | the year is not legible in our file; to the end of the Quran |
+| *al-Irshād fī al-Qirāʾāt ʿan al-Aʾimmah al-Sabʿah* | ʿAbd al-Munʿim ibn Ghalbūn (the year is not legible in our file) | Bāsim ibn Ḥamdī al-Sayyid | doctoral thesis, Islamic University of Madinah | the year is not legible in our file; to the end of the Quran. The page numbers jump and repeat in places, so the chapter is given with the page |
 | *al-Tadhkirah* | Ṭāhir ibn Ghalbūn (399) | Ayman Rushdī Suwayd | series *Uṣūl al-Nashr*, 1 | none given on the first or last pages |
 | *al-Muntahá*, on fifteen readings | al-Khuzāʿī (408) | Muḥammad Shafāʿat Rabbānī | King Fahd Complex, Madinah | 1434 |
 | *al-Hādī* | Ibn Sufyān (415 in *al-Nashr* 1/66; 413 on the title page) | Khālid Ḥasan Abū al-Jūd | Dār ʿIbād al-Raḥmān, Cairo | 1st, 1432/2011 |
@@ -50,6 +50,7 @@ section 2), so no status rests on them. *Al-Bayān* is cited for the verse ends 
 | *Jāmiʿ al-Bayān* | al-Dānī (444) | Ṭalḥah ibn Muḥammad Tawfīq | thesis, Umm al-Qurā University | 1415; word differences to the end of al-Anʿām only |
 | *Jāmiʿ al-Bayān* | al-Dānī (444) | four theses, by ʿAbd al-Muhaymin al-Ṭaḥḥān, Ṭalḥah Muḥammad Tawfīq, Sāmī ʿUmar Ibrāhīm and Khālid ʿAlī al-Ghāmidī | University of Sharjah | 1428/2007; whole book |
 | *Mufradat Yaʿqūb* | al-Dānī (444) | Ḥātim Ṣāliḥ al-Ḍāmin | Dār Ibn al-Jawzī | 1st, 1429 |
+| *Mufradat Nāfiʿ* and *Mufradat Ibn Kathīr*, two volumes of one series | al-Dānī (444) | Ḥātim Ṣāliḥ al-Ḍāmin | Dār al-Bashāʾir, Damascus | 1st, 1428/2008 |
 | *al-Muqniʿ*, with *al-Naqṭ* | al-Dānī (444) | Muḥammad al-Ṣādiq Qamḥāwī | Maktabat al-Kulliyyāt al-Azhariyyah, Cairo | no edition given; deposit number of 1978 |
 | *al-Bayān fī ʿAdd Āy al-Qurʾān* | al-Dānī (444) | Ghānim Qaddūrī al-Ḥamad | Markaz al-Makhṭūṭāt wal-Turāth, Kuwait | 1st, 1414/1994 |
 | *al-Wajīz* | al-Ahwāzī (446) | Durayd Ḥasan Aḥmad | Dār al-Gharb al-Islāmī, Beirut | 1st, 2002 |
@@ -70,14 +71,15 @@ section 2), so no status rests on them. *Al-Bayān* is cited for the verse ends 
 | *Ghāyat al-Ikhtiṣār* | Abū al-ʿAlāʾ al-ʿAṭṭār (569) | Ashraf Ṭalʿat | al-Jamāʿah al-Khayriyyah, Jeddah | 1st, 1414/1994 |
 | *al-Iʿlān* | al-Ṣafrāwī (636) | Aḥmad al-Ruwaythī | Muʾassasat al-Ḍuḥā, Beirut | 1st, 1442/2020 |
 | *Jamāl al-Qurrāʾ* | al-Sakhāwī (643) | Marwān al-ʿAṭiyyah, Muḥsin Kharābah | Dār al-Maʾmūn | 1st, 1418/1997 |
-| *Bustān al-Hudāh fī Ikhtilāf al-Aʾimmah wal-Ruwāh* | Ibn al-Jundī (769) | Ḥusayn ibn Muḥammad al-ʿAwājī | master's thesis, Islamic University of Madinah | 1416, two volumes; its list of corrections at the end must be used with it |
+| *Bustān al-Hudāh fī Ikhtilāf al-Aʾimmah wal-Ruwāh* | Ibn al-Jundī (769) | Ḥusayn ibn Muḥammad al-ʿAwājī | master's thesis, Islamic University of Madinah | 1416, two volumes; pp. 806-807, the end of al-Raḥmān, are missing; its list of corrections at the end must be used with it |
 | *Maʿrifat al-Qurrāʾ al-Kibār* | al-Dhahabī (748) | Ṭayyār Āltī Qūlāj | Istanbul | 1416/1995 |
 | *Maʿrifat al-Qurrāʾ al-Kibār* | al-Dhahabī (748) | Bashshār Maʿrūf, Shuʿayb al-Arnāʾūṭ, Ṣāliḥ ʿAbbās | Muʾassasat al-Risālah, Beirut | 2nd, 1408/1988 |
 | *al-Shāṭibiyyah* | al-Shāṭibī (590) | Muḥammad Tamīm al-Zuʿbī | Dār al-Ghawthānī | 5th, 1431/2010 |
 | *Itḥāf Fuḍalāʾ al-Bashar* | al-Bannāʾ (1117) | Shaʿbān Muḥammad Ismāʿīl | ʿĀlam al-Kutub, Beirut, and Maktabat al-Kulliyyāt al-Azhariyyah, Cairo | 1st, 1407/1987 |
 | *al-Maṣāḥif* | Ibn Abī Dāwūd (316) | Muḥibb al-Dīn Wāʿiẓ | Dār al-Bashāʾir al-Islāmiyyah, Beirut | 2nd, 1423/2002 |
 
-*Al-Rawḍah* of al-Muʿaddil and *Jamʿ al-Uṣūl* of al-Dīwānī are in hand as manuscripts, not as printed editions.
+*Al-Rawḍah* of al-Muʿaddil and *Jamʿ al-Uṣūl* of al-Dīwānī (two manuscripts) are in hand as manuscripts, not as printed editions. So is the
+book of Abū al-ʿAlāʾ al-ʿAṭṭār on what the transmitters of Yaʿqūb differ in; our copy stops at al-Falaq.
 
 ## Books that already compare the readings
 
@@ -99,7 +101,7 @@ sources.
 ## Books to find
 
 The first list comes from *al-Nashr* 1/58-98, where Ibn al-Jazarī names the books he transmits from: 57 headings. The titles are
-as our copy gives them, and different books share a title, so the author is given. 32 are in hand, 4 only in part or as a manuscript,
+as our copy gives them, and different books share a title, so the author is given. 31 are in hand, 5 only in part or as a manuscript,
 and 21 are still to be found. Some may survive only in manuscript, or not at all.
 
 | Title in *al-Nashr* | Author | Page | State |
@@ -158,7 +160,7 @@ and 21 are still to be found. Some may survive only in manuscript, or not at all
 | القصيدة الحصرية | al-Ḥuṣrī | 1/96 | in hand |
 | الشرعة في القراءات السبعة | al-Bārizī | 1/96 | to be found |
 | التكملة المفيدة لحافظ القصيدة | al-Qayjāṭī | 1/97 | to be found |
-| البستان في القراءات الثلاث عشر | Ibn al-Jundī | 1/97 | in hand |
+| البستان في القراءات الثلاث عشر | Ibn al-Jundī | 1/97 | part (pp. 806-807 missing) |
 | جمال القراء وكمال الإقراء | al-Sakhāwī | 1/97 | in hand |
 | مفردة يعقوب | Ibn ʿAbd al-Bārī al-Ṣaʿīdī | 1/98 | to be found |
 
