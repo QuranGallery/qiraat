@@ -71,6 +71,7 @@ section 2), so no status rests on them. *Al-Bayān* is cited for the verse ends 
 | *Ghāyat al-Ikhtiṣār* | Abū al-ʿAlāʾ al-ʿAṭṭār (569) | Ashraf Ṭalʿat | al-Jamāʿah al-Khayriyyah, Jeddah | 1st, 1414/1994 |
 | *al-Iʿlān* | al-Ṣafrāwī (636) | Aḥmad al-Ruwaythī | Muʾassasat al-Ḍuḥā, Beirut | 1st, 1442/2020 |
 | *Jamāl al-Qurrāʾ* | al-Sakhāwī (643) | Marwān al-ʿAṭiyyah, Muḥsin Kharābah | Dār al-Maʾmūn | 1st, 1418/1997 |
+| *al-Surʿah fī Qirāʾāt al-Sabʿah* (*al-Shirʿah* in *al-Nashr*) | Hibat Allah ibn al-Bārizī (738) | ʿAbd al-Hādī ibn Muḥammad al-Ruwaytiʿī | master's thesis, Umm al-Qurā University | 1434-1435; the author's preface (p. 102) and both manuscripts name it *al-Surʿah* |
 | *Bustān al-Hudāh fī Ikhtilāf al-Aʾimmah wal-Ruwāh* | Ibn al-Jundī (769) | Ḥusayn ibn Muḥammad al-ʿAwājī | master's thesis, Islamic University of Madinah | 1416, two volumes; pp. 806-807, the end of al-Raḥmān, are missing; its list of corrections at the end must be used with it |
 | *Maʿrifat al-Qurrāʾ al-Kibār* | al-Dhahabī (748) | Ṭayyār Āltī Qūlāj | Istanbul | 1416/1995 |
 | *Maʿrifat al-Qurrāʾ al-Kibār* | al-Dhahabī (748) | Bashshār Maʿrūf, Shuʿayb al-Arnāʾūṭ, Ṣāliḥ ʿAbbās | Muʾassasat al-Risālah, Beirut | 2nd, 1408/1988 |
@@ -101,8 +102,8 @@ sources.
 ## Books to find
 
 The first list comes from *al-Nashr* 1/58-98, where Ibn al-Jazarī names the books he transmits from: 57 headings. The titles are
-as our copy gives them, and different books share a title, so the author is given. 31 are in hand, 5 only in part or as a manuscript,
-1 is printed but not in hand, and 20 are still to be found. Some may survive only in manuscript, or not at all.
+as our copy gives them, and different books share a title, so the author is given. 32 are in hand, 5 only in part or as a manuscript,
+1 is printed but not in hand, and 19 are still to be found. Some may survive only in manuscript, or not at all.
 
 | Title in *al-Nashr* | Author | Page | State |
 |---|---|---|---|
@@ -158,7 +159,7 @@ as our copy gives them, and different books share a title, so the author is give
 | روضة القرير في الخلف بين الإرشاد والتيسير | al-Dīwānī | 1/95 | small part, with a commentary |
 | عقد اللآلي في القراءات السبع العوالي | Abū Ḥayyān | 1/95 | to be found |
 | القصيدة الحصرية | al-Ḥuṣrī | 1/96 | in hand |
-| الشرعة في القراءات السبعة | al-Bārizī | 1/96 | to be found |
+| الشرعة في القراءات السبعة | al-Bārizī | 1/96 | in hand |
 | التكملة المفيدة لحافظ القصيدة | al-Qayjāṭī | 1/97 | to be found |
 | البستان في القراءات الثلاث عشر | Ibn al-Jundī | 1/97 | part (pp. 806-807 missing) |
 | جمال القراء وكمال الإقراء | al-Sakhāwī | 1/97 | in hand |
