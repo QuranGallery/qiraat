@@ -125,6 +125,7 @@ leaves; of the others only the first and last leaves and the title leaves, unles
 | King Saud University, Riyadh, 7240, 12 leaves | *Bayān al-Khilāf wal-Tashhīr wal-Istiḥsān* of ʿAbd al-Raḥmān ibn al-Qāḍī (1082), copied by Yaḥyá ibn Muḥammad ibn Ibrāhīm; then a work without title or author on the number of the ways of stopping | 13th century in the library's card |
 | al-Azhar library, Cairo, by the card that came with the pictures; no number known | *Shawādhdh al-Qirāʾah wa-Ikhtilāf al-Maṣāḥif* of al-Kirmānī; pp. 210-211 (al-Zumar to Ghāfir) are missing in our pictures and leaves stand out of order | no date found |
 | King Saud University, Riyadh, number on the card read as 3469, six openings | the introduction of Riḍwān ibn Muḥammad al-Mukhallalātī (1311) to a muṣḥaf: how the Quran was gathered, its spelling and its signs; the text stops without a close | no date found |
+| library not named in the pictures, 80 pictures | *Tuḥfat al-Manāfiʿ fī Maqraʾ al-Asná al-Imām Nāfiʿ*, a poem of Maymūn ibn Musāʿid al-Maṣmūdī al-Fakhkhār (816) in lines counted to 1532, with notes in the margins, closing on p. 78; the first two leaves are modern; only the first and last leaves were looked at | the year not read with certainty |
 
 ## Books on spelling, stops, verse counts, chains and reasons
 
@@ -226,6 +227,8 @@ fortieth page, not on every page.
 | *Fatḥ al-Mannān al-Marwī bi-Mawrid al-Ẓamʾān* | ʿAbd al-Wāḥid ibn ʿĀshir (1040) | ʿAbd al-Karīm Būghazālah | Dār Ibn al-Ḥafṣī | 1st, 1436/2016, two volumes |
 | *Fatḥ al-Mannān*, the same book: the study and the first section of part one | ʿAbd al-Wāḥid ibn ʿĀshir (1040) | ʿAbd al-Salām al-Habṭī al-Idrīsī | thesis, Mohammed V University, Rabat | 1995-1996 |
 | *Mawrid al-Ẓamʾān*, with *al-Dhayl* on vowel signs, and *al-Iʿlān* of Ibn ʿĀshir, another edition, with a list of the readings of the copies | al-Kharrāz | Ashraf Muḥammad Fuʾād Ṭalʿat | Maktabat al-Imām al-Bukhārī, Cairo | 2nd, 1434/2013 |
+| *Ḥullat al-Aʿyān ʿalá ʿUmdat al-Bayān*, on the poem of al-Kharrāz on the vowel signs | al-Shūshāwī (899) | Būbakr al-Ṣiddīq Dhahabī | doctoral thesis, University of El Oued | 1444-1445/2023-2024 |
+| *Dhayl Mawrid al-Ẓamʾān*, the part on the vowel signs | al-Kharrāz (718) | Muṣṭafá al-Baḥyāwī | Muʾassasat Muḥammad al-Sādis li-Nashr al-Muṣḥaf al-Sharīf, Mohammedia | 1st, 1435/2013 |
 
 ### Stops
 
@@ -257,6 +260,7 @@ fortieth page, not on every page.
 | *al-Ibānah fī al-Waqf wal-Ibtidāʾ* | Abū al-Faḍl Muḥammad ibn Jaʿfar al-Khuzāʿī (408) | Samāḥ bint Muḥammad al-Qurashī | doctoral thesis, Umm al-Qurā University | 1440/2019 |
 | *Marwiyyāt Aḥmad ibn Mūsá al-Luʾluʾī*, on readings and stops, a study | Aḥmad ibn Ṣābir ʿAbd al-Hādī ʿAbd al-Rāziq | none | doctoral thesis, Islamic University of Madinah | 1439-1440 |
 | *Kitāb al-Waqf wal-Ibtidāʾ*, the edition as a book | al-Hudhalī (465) | ʿAmmār al-Dadū | Nādī al-Qaṣīm al-Adabī, Buraydah | 1st, 1431/2010 |
+| *Taqyīd Waqf al-Qurʾān al-Karīm*, as collected by Aḥmad Raḥmānī, compared with other copies | al-Habṭī (930) | Shaymāʾ Raḥmānī | master's thesis, University of El Oued | 1439-1440/2018-2019 |
 
 ### Verse counts
 
@@ -687,6 +691,11 @@ fortieth page, not on every page.
 | *Riwāyat Abī ʿAmr ibn al-ʿAlāʾ al-Baṣrī* | Aḥmad ibn Jaʿfar al-Ghāfiqī, known as Ibn al-Abzārī | ʿAbd al-Raḥmān Ibrāhīm Badr | Dār al-Ṣaḥābah, Ṭanṭā | 1427/2006 |
 | *Badhl al-Jahd fī Sharḥ Tafṣīl al-ʿIqd*, on the ten ways of Nāfiʿ, with *Itḥāf al-Maṭāliʿ* on additions to *al-Durar al-Lawāmiʿ* | Aḥmad ibn Muḥammad Fāl ibn Idūm | none | Dār al-Isrāʾ, Nouakchott | 1st, 1443/2021 |
 | *Abḥāth fī Qirāʾāt al-Qurʾān al-Karīm* | ʿAbd al-Fattāḥ al-Qāḍī (1403) | supervised by ʿAbd al-ʿAzīz al-Qāriʾ | in *al-Aʿmāl al-Kāmilah*, vol. 5, pp. 353-407, Maʿhad al-Imām al-Shāṭibī, Jeddah | 1st, 1435/2014 |
+| *Tashīl al-ʿAsīr fī Qirāʾat Ibn Kathīr* | Aḥmad ibn Muḥammad al-Būzaydī (1084) | Kamāl Manṣar | master's thesis, University of El Oued | 1439-1440/2018-2019 |
+| *Tadhkirat al-Muqriʾ fī Qirāʾat al-Imām Abī ʿAmr al-Baṣrī*, poem of 285 lines | Muḥammad ibn Muḥammad al-Raḥmānī al-Marrākushī (alive 1070) | Ismāʿīl ibn ʿAmmār | *Majallat al-Manhal*, vol. 8, no. 2, pp. 11-52 | 1444/2022 |
+| *Tabṣirat al-Ikhwān fī Maqraʾ al-Imām al-Aṣbahān*, poem of 52 lines, finished in 1045 | Muḥammad ibn Muḥammad al-Raḥmānī al-Marrākushī (alive 1070) | Ayyūb ibn al-ʿArabī Aʿrūshī | Madrasat Ibn al-Qāḍī lil-Qirāʾāt, Salé | foreword dated 1439/2018; our copy ends at p. 49, in the list of sources |
+| *Naẓm Tawḍīḥ al-Maqām fī al-Waqf ʿalá al-Hamz li-Ḥamzah wa-Hishām*, with the poem on the stop of Ḥamzah | al-Mutawallī (1313) | Muḥammad Abū al-Khayr | Dār al-Ṣaḥābah lil-Turāth, Tanta | 1st, 1430/2009 |
+| *Safīnat al-Qurrāʾ fī Mujmal al-Qaṣīdah al-Gharrāʾ*, poem of 462 lines | ʿUthmān Sulaymān Murād (1382) | Muḥammad ibn ʿAbd al-Raḥmān al-Azharī and ʿAbd al-Ḥamīd ibn Muḥammad ibn Muḥammad ibn ʿAbd al-Laṭīf | none; given out free | 1st, 1443/2021; the commentary named on the title page is not in our copy |
 
 ## Printed muṣḥafs in hand
 
@@ -842,3 +851,5 @@ them commentaries on *al-Taysīr* and *al-Shāṭibiyyah* that he received throu
   al-Furqān, London, 1432/2011; that of ʿUmar ibn ʿAlī al-Ṭabarī (4th century), ed. Hārūn Kaḥīl, Islamic University of Madinah, 1434; that of Ibn ʿAlwān, ed. Khālid al-Maghribī,
   Dār al-Kutub al-ʿIlmiyyah, 1435/2014, whose manuscript in the author's hand is listed above;
   and *Rayy al-Ẓamʾān* of al-Mintūrī (834) on the same subject, ed. ʿAbd al-Majīd Bū Shabkah, El Jadida, 1439/2018. These details come from catalogues and lists, not from the books.
+- two more reported in the same way: *Wajh al-Tahānī ilá Manẓūmāt al-Dīwānī*, four poems of al-Dīwānī, ed. Yāsir al-Mazrūʿī, Ministry of Awqāf, Kuwait, 2008;
+  and *al-Hadiyyah al-Marḍiyyah li-Ṭālib al-Qirāʾah al-Makkiyyah* of Muḥammad al-Raḥmānī (alive 1070), ed. al-Muṣṭafá Būhlāl, Marrakesh, 2016.
