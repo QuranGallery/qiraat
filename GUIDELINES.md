@@ -106,8 +106,9 @@ comes first.
      of a hamzah, vowels, tanwīn, shaddah, maddah and pause signs belong to their letter and have no place of their own; a difference in
      them is recorded on that letter. A letter that only some have is empty for the others. A letter with shaddah is one place, unless
      another reading has two letters there; then it covers both.
-  6. **Which letter stands against which.** Where the letters of two readings differ, they are matched so that as few as possible are left
-     without a partner; where two matches are equally good, the one nearest the start of the word is taken. A script does it the same way
+  6. **Which letter stands against which.** Where the letters of two readings differ, first as many identical letters as possible are matched, in
+     their order; then as few letters as possible are left without a partner; where two matches are still equally good, the one nearest the
+     start of the word is taken. In 2:116, `قَالُوا` against `وَقَالُوا`, only the `و` is left without a partner. A script does it the same way
      for every word, and a person checks the result. Letters in another order are treated as words are in
      rule 3.
   7. **Verses.** The end of a verse changes no common number. Words that stand in no verse of a counting system, as the basmalah where it
@@ -116,7 +117,8 @@ comes first.
   8. **Permanent.** A word's common number is its surah and a number in that surah; a letter's adds a number within the word. It does not
      contain the verse, is never changed, and is never given to something else; one given by mistake is
      withdrawn and stays withdrawn. The order is written separately, so that a place found later moves nothing.
-     When one place turns out to be two, its number stays with the first part and the second gets a new one.
+     When one place turns out to be two, its number stays with the first part and the second gets a new one. The letters
+     of the second part get new numbers under the new word, and their old numbers are withdrawn.
   9. **Cases not settled here** stay listed as open, with the readings concerned, and get no number until a rule for them is written here.
 - **The number of words is not fixed.** A reading may have a word that another does not, or join two words into one. The format must
   allow a reading to have no word at a place, or one word that covers several places, and a place to lie between two words. In 9:100 Ibn Kathīr reads `من تحتها`
