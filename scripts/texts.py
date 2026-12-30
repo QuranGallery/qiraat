@@ -210,7 +210,7 @@ def build(folder=ROOT / "data"):
         both += ["## Where the counts end a verse differently",
                  "\n".join(f"- After {d['after']} ({surahs.ruler_words(doc)[d['after']]}): counted by the {', '.join(COUNTS[c] for c in d['counted_by'])}; not by the "
                            f"{', '.join(COUNTS[c] for c in COUNTS if c not in d['counted_by'])}." for d in ends["differences"]) or "In no place.",
-                 "\n".join(f"{cite(c, books)}\n<br><span dir=\"rtl\" lang=\"ar\">{c['quote']}</span>" for c in ends["evidence"]),
+                 "\n".join(f"{cite(c, books)}\n<br><span dir=\"rtl\" lang=\"ar\">{c['quote']}</span>" + (f"\n\n{c['note']}" if "note" in c else "") for c in ends["evidence"]),
                  "## Not entered yet", "\n".join(f"- {x}" for x in doc["left"])]
         files[f"{number}/compare.md"] = "\n\n".join(both) + "\n"
 

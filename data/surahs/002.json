@@ -8515,6 +8515,91 @@
    "why": []
   },
   {
+   "id": "2.israil",
+   "places": {
+    "2:40:2": "إِسْرَٰٓءِيلَ",
+    "2:47:2": "إِسْرَٰٓءِيلَ",
+    "2:83:5": "إِسْرَٰٓءِيلَ",
+    "2:122:2": "إِسْرَٰٓءِيلَ",
+    "2:211:3": "إِسْرَٰٓءِيلَ",
+    "2:246:7": "إِسْرَٰٓءِيلَ"
+   },
+   "title": "The hamzah of إسرائيل",
+   "ways": [
+    {
+     "id": "hamzah",
+     "description": "With a full hamzah: isrāʾīl",
+     "edits": []
+    },
+    {
+     "id": "tashil",
+     "description": "With the hamzah eased",
+     "edits": [],
+     "sign": "تسهيل"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "223",
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "quote": "وسهل [الهمزة بين بين من] (إسرائيل) حيث وقع",
+     "gives": [
+      {
+       "way": "tashil",
+       "readers": [
+        "abu-jafar"
+       ]
+      }
+     ],
+     "note": "Among the words added for Abū Jaʿfar, in the chapter on the single hamzah."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "17",
+     "verse": "33-34",
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "quote": "وسهلا أريت وإسرائيل كائن ومد أد",
+     "gives": [
+      {
+       "way": "tashil",
+       "readers": [
+        "abu-jafar"
+       ]
+      }
+     ],
+     "note": "The sign of Abū Jaʿfar comes at the end of the words listed."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/400",
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "quote": "وأما (اسرايل وكاين) حيث وقعا فسهل الهمزة فيهما أبو جعفر وحققها الباقون",
+     "gives": [
+      {
+       "way": "tashil",
+       "readers": [
+        "abu-jafar"
+       ]
+      },
+      {
+       "way": "hamzah",
+       "rest_of": "ten"
+      }
+     ]
+    }
+   ],
+   "why": [],
+   "note": "The same wherever the word comes. Al-Mabsūṭ, p. 105, says only that Abū Jaʿfar leaves the hamzah of this word, and not what stands in its place."
+  },
+  {
    "id": "2.yuqbal",
    "places": {
     "2:48:10": "يُقْبَلُ"
@@ -21634,6 +21719,24 @@
        "rest_of": "ten"
       }
      ]
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "21",
+     "verse": "63",
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "quote": "ويرجع كيف جا إذا كان للأخرى فسم حلى حلا",
+     "gives": [
+      {
+       "way": "active",
+       "readers": [
+        "yaqub"
+       ]
+      }
+     ],
+     "note": "The sign of Yaʿqūb. The verse says it of the word wherever it is about the return in the next life. The other books that have Yaʿqūb count these two words with it."
     },
     {
      "book": "nashr-dabba",

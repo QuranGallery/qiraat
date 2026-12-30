@@ -256,6 +256,41 @@ class Checks(unittest.TestCase):
                     self.assertEqual({t for t, c in read[entry][path].items() if way in c["ways"]}, readers)
             self.assertTrue(all(c["ways"] for e in read.values() for c in e[path].values()))
 
+    def test_al_imran(self):
+        """The same for Āl ʿImrān: every count has 200 verses, though they do not end them at the same words."""
+        doc = json.loads((DATA / "surahs" / "003.json").read_text(encoding="utf-8"))
+        size = {c: 200 + sum((c in d["counted_by"]) - ("kufi" in d["counted_by"]) for d in doc["verse_ends"]["differences"]) for c in surahs.COUNTS}
+        self.assertEqual(set(size.values()), {200})
+        read = json.loads(texts.build()["003/readings.json"])["readings"]
+        of = lambda *imams: {t for i in imams for t in surahs.expand(i, READINGS)}
+        known = {
+            "3.tughlabuna-tuhsharuna": ("ya", of("hamzah", "kisai", "khalaf")),
+            "3.yarawnahum": ("ta", of("nafi", "abu-jafar", "yaqub")),
+            "3.ridwan": ("damm", of("asim.shubah")),
+            "3.inna-al-din": ("fath", of("kisai")),
+            "3.wadaat": ("damm", of("ibn-amir", "asim.shubah", "yaqub")),
+            "3.kaffalaha": ("shaddah", of("asim", "hamzah", "kisai", "khalaf")),
+            "3.tayran": ("ifrad", of("nafi", "abu-jafar", "yaqub")),
+            "3.lama": ("kasr", of("hamzah")),
+            "3.hijj": ("kasr", of("asim.hafs", "hamzah", "kisai", "abu-jafar", "khalaf")),
+            "3.wa-sariu": ("hadhf", of("nafi", "abu-jafar", "ibn-amir")),
+            "3.kullahu": ("raf", of("abu-amr", "yaqub")),
+            "3.khawf": ("fathah", of("yaqub")),
+            "3.yaghulla": ("active", of("ibn-kathir", "abu-amr", "asim")),
+            "3.sanaktubu": ("ya", of("hamzah")),
+            "3.wa-al-zubur": ("ba", of("ibn-amir")),
+        }
+        for path in surahs.PATHS:
+            for entry, (way, readers) in known.items():
+                with self.subTest(path=path, entry=entry):
+                    self.assertEqual({t for t, c in read[entry][path].items() if way in c["ways"]}, readers)
+            self.assertTrue(all(c["ways"] for e in read.values() for c in e[path].values()))
+
+        # Abū ʿAmr by the path of al-Shāṭibiyyah: both leave the vowel out, and al-Dūrī also says it quickly
+        for entry in ("3.yamurukum", "3.yamurukum-ayamurukum"):
+            for t, ways in (("abu-amr.duri", {"sukun", "ikhtilas"}), ("abu-amr.susi", {"sukun"})):
+                self.assertEqual(set(read[entry]["shatibiyyah-durrah"][t]["ways"]), ways)
+
     def test_readers_table(self):
         """A way that is held and also called wrong shows both, and the pair of an imam is then not merged."""
         way = {"yes": {"ways": {"a": {"status": "disputed", "agrees": [1]}}, "elsewhere": {}, "rejected": {"a": [2]}},

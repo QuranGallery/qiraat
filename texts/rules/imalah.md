@@ -2136,13 +2136,13 @@ Where: When the last rāʾ has a kasrah and another rāʾ comes before the alif,
   <br><span dir="rtl" lang="ar">فقرأت في رواية الأصبهاني كل ذلك بالفتح وفي رواية البخاري بالكسر</span>
 - *al-Sabʿah* p. 147 (its own route). between: Nāfiʿ. On Nāfiʿ. دار البوار is among the examples.
   <br><span dir="rtl" lang="ar">بل كان فى ذلك كله بين الفتح والكسر وهو إلى الفتح أقرب</span>
-- *al-Sabʿah* p. 148 (its own route). open: Ibn Kathīr, ʿĀṣim, Ibn ʿĀmir.
+- *al-Sabʿah* p. 148 (its own route). open: Ibn Kathīr, ʿĀṣim, Ibn ʿĀmir. Page 201 also says of Ibn ʿĀmir that he gives the first rāʾ of الأبرار a touch of the kasrah.
   <br><span dir="rtl" lang="ar">وكان ابن كثير وعاصم وابن عامر يفتحون ذلك كله</span>
 - *al-Sabʿah* p. 148 (its own route). tilted: Abū al-Ḥārith from al-Kisāʾī. On al-Kisāʾī by Abū al-Ḥārith, who has him tilt nothing else.
   <br><span dir="rtl" lang="ar">إذا تكررت الراء فى موضع الخفض مثل</span>
 - *al-Sabʿah* p. 148 (its own route). tilted: al-Dūrī from al-Kisāʾī. On al-Kisāʾī by al-Dūrī.
   <br><span dir="rtl" lang="ar">يروى عنه أنه كان يميل كل ألف بعدها راء مكسورة</span>
-- *al-Sabʿah* p. 148 (its own route). between: Khalaf from Ḥamzah. On Ḥamzah. The page has this from Khalaf and Abū Hishām, by Sulaym. The words القهار and البوار are named. Where the rāʾ comes twice it names الأشرار and القرار for him, and not الأبرار.
+- *al-Sabʿah* p. 148 (its own route). between: Khalaf from Ḥamzah. On Ḥamzah. The page has this from Khalaf and Abū Hishām, by Sulaym. The words القهار and البوار are named. Where the rāʾ comes twice it names الأشرار and القرار for him, and not الأبرار. Page 201 names الأبرار for him too, between the fatḥah and the kasrah.
   <br><span dir="rtl" lang="ar">كل ذلك بين الكسر والتفخيم</span>
 - *al-Sabʿah* p. 148 (its own route). tilted: Abū ʿAmr. The page goes on: when it has a kasrah and the word is in the genitive, but for a few words.
   <br><span dir="rtl" lang="ar">وكان أبو عمرو يميل كل ألف بعدها راء فى موضع اللام من الفعل</span>
