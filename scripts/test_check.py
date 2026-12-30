@@ -1182,6 +1182,47 @@ class Checks(unittest.TestCase):
         ):
             self.assertEqual(written(entry, way), [surahs.unicodedata.normalize("NFC", w) for w in expected])
 
+    def test_rad(self):
+        """The same for al-Raʿd: 43 verses, and five verse ends where the counts differ."""
+        doc = json.loads((DATA / "surahs" / "013.json").read_text(encoding="utf-8"))
+        ends = {d["after"]: set(d["counted_by"]) for d in doc["verse_ends"]["differences"]}
+        verses = lambda count: len(doc["ruler"]["verses"]) + sum((count in c) - ("kufi" in c) for c in ends.values())
+        self.assertEqual({c: verses(c) for c in ("kufi", "basri", "shami", "madani-first", "madani-last", "makki")},
+                         {"kufi": 43, "basri": 45, "shami": 47, "madani-first": 44, "madani-last": 44, "makki": 44})
+        read = json.loads(texts.build()["013/readings.json"])["readings"]
+        of = lambda *imams: {t for i in imams for t in surahs.expand(i, READINGS)}
+        kufans = ("asim", "hamzah", "kisai", "khalaf")
+        known = {
+            ("13.wa-huwa", "sukun"): of("nafi.qalun", "abu-amr", "kisai", "abu-jafar"),
+            ("13.yughshi", "shaddah"): of("asim.shubah", "hamzah", "kisai", "yaqub", "khalaf"),
+            ("13.zar", "raf"): of("ibn-kathir", "abu-amr", "asim.hafs", "yaqub"),
+            ("13.yusqa", "ya"): of("ibn-amir", "asim", "yaqub"),
+            ("13.nufaddil", "ya"): of("hamzah", "kisai", "khalaf"),
+            ("13.al-ukul", "sukun"): of("nafi", "ibn-kathir"),
+            ("13.ukuluha", "sukun"): of("nafi", "ibn-kathir", "abu-amr"),
+            ("13.a-idha", "khabar"): of("ibn-amir", "abu-jafar"),
+            ("13.a-inna", "khabar"): of("nafi", "kisai", "yaqub"),
+            ("13.tastawi", "ya"): of("asim.shubah", "hamzah", "kisai", "khalaf"),
+            ("13.yuqidun", "ya"): of("asim.hafs", "hamzah", "kisai", "khalaf"),
+            ("13.quranan", "naql"): of("ibn-kathir"),
+            ("13.istuhzi", "kasr"): of("abu-amr", "asim", "hamzah", "yaqub"),
+            ("13.suddu", "damm"): of(*kufans, "yaqub"),
+            ("13.yuthbit", "light"): of("ibn-kathir", "abu-amr", "asim", "yaqub"),
+            ("13.al-kuffar", "singular"): of("nafi", "ibn-kathir", "abu-amr", "abu-jafar"),
+        }
+        self.assertEqual({e for e, _ in known} | {"13.yayasi", "13.raa-opening"}, set(read))
+        ways = {e["id"]: {w["id"] for w in e["ways"]} for e in doc["entries"]}
+        for path in surahs.PATHS:
+            readers = lambda entry, way: {t for t, c in read[entry][path].items() if way in c["ways"]}
+            for (entry, way), expected in known.items():
+                with self.subTest(path=path, entry=entry, way=way):
+                    self.assertEqual(readers(entry, way), expected)
+                    other, = ways[entry] - {way}
+                    self.assertEqual(readers(entry, other), of(*READINGS) - expected)
+            # al-Bazzī has two ways on both paths
+            self.assertEqual(readers("13.yayasi", "alif"), of("ibn-kathir.bazzi"))
+            self.assertEqual(readers("13.yayasi", "hamzah"), of(*READINGS))
+
     def test_words_the_rules_leave(self):
         """Words that the general rules leave to their surahs, read from the books by hand: each reader has these ways and no other."""
         of = lambda *imams: {t for i in imams for t in surahs.expand(i, READINGS)}
@@ -1218,6 +1259,7 @@ class Checks(unittest.TestCase):
             "10.raa-opening": (opening, opening_2),
             "11.raa-opening": (opening, opening_2),
             "12.raa-opening": (opening, opening_2),
+            "13.raa-opening": (opening, opening_2),
             "10.adrakum": (adra, {**adra, "fath": adra["fath"] | of("nafi.warsh")}),
             "12.bushra-imalah": (bushra, {**bushra, "fath": bushra["fath"] | of("nafi.warsh"), "imalah": bushra["imalah"] | of("asim.shubah", "ibn-amir.ibn-dhakwan")}),
             "12.a-innaka": (innaka, innaka),
