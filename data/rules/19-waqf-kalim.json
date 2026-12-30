@@ -1,0 +1,1965 @@
+{
+ "format": 1,
+ "rule": "waqf-kalim",
+ "title": "Stopping on the last letter of a word",
+ "agreed": [
+  {
+   "scope": "A word that ends with a fatḥah without tanwīn, as in العالمين (1:2) and لا ريب (2:2)",
+   "book": "nashr-dabba",
+   "page": "2/122",
+   "quote": "لايوقف عليه عند أئمة القراءة الا بالسكون ولا يجوز فيه روم ولا اشمام",
+   "says": "Only sukūn, for all. The page names five kinds; this is the second."
+  },
+  {
+   "scope": "A word that ends with a fatḥah without tanwīn, as in العالمين (1:2) and لا ريب (2:2)",
+   "book": "taysir-shaghdali-1436",
+   "page": "247",
+   "quote": "ولا يستعملونه في النصب والفتح لخفتهما",
+   "says": "No rawm with a fatḥah, because it is light. Ishmām is for the ḍammah only."
+  },
+  {
+   "scope": "A word that ends with a fatḥah without tanwīn, as in العالمين (1:2) and لا ريب (2:2)",
+   "book": "tahbir-qudah-1421",
+   "page": "261",
+   "quote": "ولا يستعملونه في النصب والفتح لخفتهما",
+   "says": "No rawm with a fatḥah. Ishmām is for the ḍammah only."
+  },
+  {
+   "scope": "A word that ends with a fatḥah without tanwīn, as in العالمين (1:2) and لا ريب (2:2)",
+   "book": "shatibiyyah-zubi-1431",
+   "page": "30",
+   "verse": "371",
+   "quote": "ولم يره فى الفتح والنصب قارئ",
+   "says": "No reader has rawm with a fatḥah."
+  },
+  {
+   "scope": "A word whose last letter has no vowel when going on, as in فلا تنهر (93:10)",
+   "book": "nashr-dabba",
+   "page": "2/122",
+   "quote": "ماكان ساكنا فى الوصل",
+   "says": "Only sukūn, for all. This is the first of the five kinds."
+  },
+  {
+   "scope": "The hāʾ of the feminine, as in الجنة (2:35), when one stops on it with a hāʾ",
+   "book": "nashr-dabba",
+   "page": "2/122",
+   "quote": "الهاء التى تلحق الأسماء فى الوقف بدلا من تاء التأنيث",
+   "says": "Only sukūn, for all. This is the third of the five kinds."
+  },
+  {
+   "scope": "The hāʾ of the feminine, as in الجنة (2:35), when one stops on it with a hāʾ",
+   "book": "taysir-shaghdali-1436",
+   "page": "248",
+   "quote": "وكذلك هاء التأنيث لا ترام ولا تشم لكونها ساكنة",
+   "says": "Neither rawm nor ishmām."
+  },
+  {
+   "scope": "The hāʾ of the feminine, as in الجنة (2:35), when one stops on it with a hāʾ",
+   "book": "tahbir-qudah-1421",
+   "page": "262",
+   "quote": "وكذلك هاء التأنيث لا ترام ولا تُشم لكونها ساكنة",
+   "says": "Neither rawm nor ishmām."
+  },
+  {
+   "scope": "The mīm of the plural, as in عليهم (1:7), and a passing vowel, as in قم الليل (73:2), لم يكن الذين (98:1) and يومئذ (3:167)",
+   "book": "taysir-shaghdali-1436",
+   "page": "247-248",
+   "quote": "فأما الحركة العارضة، وحركة ميم الجمع في مذهب من ضمها على الأصل فلا يجوز الإشارة إليها بروم ولا بإشمام لذهابهما عند الوقف أصلا",
+   "says": "Only sukūn. The examples are from al-Nashr 2/122 and 123. Makkī alone differs on the mīm: see the notes."
+  },
+  {
+   "scope": "The mīm of the plural, as in عليهم (1:7), and a passing vowel, as in قم الليل (73:2), لم يكن الذين (98:1) and يومئذ (3:167)",
+   "book": "tahbir-qudah-1421",
+   "page": "262",
+   "quote": "فأما الحركة العارضة وحركة ميم الجمع في مذهب من ضمها [على الأصل] فلا تجوز الإشارة إليهما بروم ولا إشمام لذهابهما عند الوقف أصلاً",
+   "says": "Only sukūn."
+  },
+  {
+   "scope": "The mīm of the plural, as in عليهم (1:7), and a passing vowel, as in قم الليل (73:2), لم يكن الذين (98:1) and يومئذ (3:167)",
+   "book": "shatibiyyah-zubi-1431",
+   "page": "30",
+   "verse": "373",
+   "quote": "وفى هاء تأنيث وميم الجميع قل وعارض شكل لم يكونا ليدخلا",
+   "says": "Neither rawm nor ishmām enters there, nor on the hāʾ of the feminine."
+  },
+  {
+   "scope": "A word that ends with tanwīn of a fatḥah and is not a feminine with hāʾ, as in أن يضرب مثلا (2:26)",
+   "book": "nashr-dabba",
+   "page": "2/133",
+   "quote": "غير المؤنث يبدل فى الوقف ألفاً مطلقاً",
+   "says": "One stops on it with an alif, for all."
+  }
+ ],
+ "entries": [
+  {
+   "id": "waqf-kalim.dammah",
+   "title": "A word that ends with a ḍammah",
+   "scope": "When one stops on a word whose last letter has a ḍammah, with or without tanwīn, as in نستعين (1:5) and عذاب عظيم (2:7)",
+   "note": "The feminine hāʾ, the mīm of the plural, a passing vowel and the hāʾ of the pronoun have rules of their own, below. On a word that ends with a hamzah, Ḥamzah and Hishām stop in ways of their own: see the chapter on that stop.",
+   "ways": [
+    {
+     "id": "sukun",
+     "description": "The last letter is said without a vowel (sukūn)"
+    },
+    {
+     "id": "rawm",
+     "description": "A part of the vowel is said, in a low voice (rawm)"
+    },
+    {
+     "id": "ishmam",
+     "description": "The letter has no vowel, and the lips are then rounded without a sound (ishmām)"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "246",
+     "quote": "اعلم: أن من عادة القراء أن يقفوا على أواخر الكلم المتحركات في الوصل بالسكون لا غير؛ لأنه الأصل",
+     "gives": [
+      {
+       "way": "sukun",
+       "readers": [
+        "nafi",
+        "ibn-kathir",
+        "abu-amr",
+        "ibn-amir",
+        "asim",
+        "hamzah",
+        "kisai"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "This is the usual way of all. The pointing to the vowel is told next."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "246",
+     "quote": "ووردت الرواية عن الكوفيين وأبي عمرو بالوقف على ذلك بالإشارة إلى الحركة",
+     "gives": [
+      {
+       "way": "rawm",
+       "readers": [
+        "abu-amr",
+        "asim",
+        "hamzah",
+        "kisai"
+       ]
+      },
+      {
+       "way": "ishmam",
+       "readers": [
+        "abu-amr",
+        "asim",
+        "hamzah",
+        "kisai"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "Pointing to the vowel is by rawm and ishmām. For these readers it was handed down."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "246",
+     "quote": "والباقون لم يأت عنهم في ذلك شيء، واستحباب أكثر شيوخنا من أهل الأداء أن يوقف في مذاهبهم بالإشارة لما في ذلك من البيان",
+     "gives": [
+      {
+       "way": "rawm",
+       "readers": [
+        "nafi",
+        "ibn-kathir",
+        "ibn-amir"
+       ]
+      },
+      {
+       "way": "ishmam",
+       "readers": [
+        "nafi",
+        "ibn-kathir",
+        "ibn-amir"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "For these readers nothing was handed down. It is the choice of most of al-Dānī's teachers, because it makes the vowel clear."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "261",
+     "quote": "اعلم أن من عادة القراء أن يقفوا على أواخر الكلم المتحركة في الوصل بالسكون لا غير",
+     "gives": [
+      {
+       "way": "sukun",
+       "readers": [
+        "nafi",
+        "ibn-kathir",
+        "abu-amr",
+        "ibn-amir",
+        "asim",
+        "hamzah",
+        "kisai",
+        "abu-jafar",
+        "yaqub",
+        "khalaf"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "This is the usual way of all. The pointing to the vowel is told next."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "261",
+     "quote": "ووردت الرواية عن أبي عمرو والكوفيين بالوقف على ذلك بالإشارة إلى الحركة",
+     "gives": [
+      {
+       "way": "rawm",
+       "readers": [
+        "abu-amr",
+        "asim",
+        "hamzah",
+        "kisai"
+       ]
+      },
+      {
+       "way": "ishmam",
+       "readers": [
+        "abu-amr",
+        "asim",
+        "hamzah",
+        "kisai"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "Pointing to the vowel is by rawm and ishmām. For these readers it was handed down. The page does not say whether it counts Khalaf among the Kufans here; he has it either way."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "261",
+     "quote": "والباقون لم يأت عنهم في ذلك شىء [واستحب] أكثر شيوخنا من أهل القرآن أن يوقف في مذاهبهم كلهم بالإشارة لما في ذلك من البيان",
+     "gives": [
+      {
+       "way": "rawm",
+       "readers": [
+        "nafi",
+        "ibn-kathir",
+        "ibn-amir",
+        "abu-jafar",
+        "yaqub",
+        "khalaf"
+       ]
+      },
+      {
+       "way": "ishmam",
+       "readers": [
+        "nafi",
+        "ibn-kathir",
+        "ibn-amir",
+        "abu-jafar",
+        "yaqub",
+        "khalaf"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "For these readers nothing was handed down. It is the choice of most of the teachers. The page does not say whether Khalaf belongs to these or to the Kufans. In al-Nashr 2/122 the same author says that it was handed down from Khalaf, and by one way from Abū Jaʿfar."
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "30",
+     "verse": "365",
+     "quote": "والإسكان أصل الوقف وهو اشتقاقه من الوقف عن تحريك حرف تعزلا",
+     "gives": [
+      {
+       "way": "sukun",
+       "readers": [
+        "nafi",
+        "ibn-kathir",
+        "abu-amr",
+        "ibn-amir",
+        "asim",
+        "hamzah",
+        "kisai"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "Sukūn is the root of stopping."
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "30",
+     "verse": "366",
+     "quote": "وعند أبى عمرو وكوفيهم به من الروم والإشمام سمت تجملا",
+     "gives": [
+      {
+       "way": "rawm",
+       "readers": [
+        "abu-amr",
+        "asim",
+        "hamzah",
+        "kisai"
+       ]
+      },
+      {
+       "way": "ishmam",
+       "readers": [
+        "abu-amr",
+        "asim",
+        "hamzah",
+        "kisai"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On Abū ʿAmr and the Kufans."
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "30",
+     "verse": "367",
+     "quote": "وأكثر أعلام القران يراهما لسائرهم أولى العلائق مطولا",
+     "gives": [
+      {
+       "way": "rawm",
+       "readers": [
+        "nafi",
+        "ibn-kathir",
+        "ibn-amir"
+       ]
+      },
+      {
+       "way": "ishmam",
+       "readers": [
+        "nafi",
+        "ibn-kathir",
+        "ibn-amir"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "\"Most of the leading ones\" choose both for the other readers too."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/122",
+     "quote": "وقد ورد النص فى الوقف إشارتى الروم والاشمام عن أبى عمرو وحمزة والكسائى وخلف بإجماع أهل النقل",
+     "gives": [
+      {
+       "way": "rawm",
+       "readers": [
+        "abu-amr",
+        "hamzah",
+        "kisai",
+        "khalaf"
+       ]
+      },
+      {
+       "way": "ishmam",
+       "readers": [
+        "abu-amr",
+        "hamzah",
+        "kisai",
+        "khalaf"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "For these readers it was handed down without any difference."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/122",
+     "quote": "وأما غير هؤلاء فلم يأت عنهم فى ذلك نص إلا أن أئمة أهل الأداء ومشايخ الاقراء اختاروا الأخذ بذلك لجميع الائمة",
+     "gives": [
+      {
+       "way": "rawm",
+       "readers": [
+        "nafi",
+        "ibn-kathir",
+        "ibn-amir",
+        "yaqub",
+        "asim",
+        "abu-jafar"
+       ]
+      },
+      {
+       "way": "ishmam",
+       "readers": [
+        "nafi",
+        "ibn-kathir",
+        "ibn-amir",
+        "yaqub",
+        "asim",
+        "abu-jafar"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "The page goes on: so it became allowed for all the readers by the agreement of these teachers. For Nāfiʿ, Ibn Kathīr, Ibn ʿĀmir and Yaʿqūb nothing was handed down, and it is chosen. For ʿĀṣim the page says that the books differ, and that it is sound that it was handed down from him. For Abū Jaʿfar al-Shaṭawī handed it down."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/123",
+     "quote": "مايجوز الوقف عليه بالسكون وبالروم وبالاشمام. وهو ماكان فى الوصل متحركا بالضم",
+     "gives": [
+      {
+       "way": "sukun",
+       "readers": [
+        "nafi",
+        "ibn-kathir",
+        "abu-amr",
+        "ibn-amir",
+        "asim",
+        "hamzah",
+        "kisai",
+        "abu-jafar",
+        "yaqub",
+        "khalaf"
+       ]
+      },
+      {
+       "way": "rawm",
+       "readers": [
+        "nafi",
+        "ibn-kathir",
+        "abu-amr",
+        "ibn-amir",
+        "asim",
+        "hamzah",
+        "kisai",
+        "abu-jafar",
+        "yaqub",
+        "khalaf"
+       ]
+      },
+      {
+       "way": "ishmam",
+       "readers": [
+        "nafi",
+        "ibn-kathir",
+        "abu-amr",
+        "ibn-amir",
+        "asim",
+        "hamzah",
+        "kisai",
+        "abu-jafar",
+        "yaqub",
+        "khalaf"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "The page adds: unless the ḍammah was moved there from another word, or came only because two letters without a vowel met. From what the page says next of من قبل ومن بعد (30:4), where both letters are in one word, this means two letters in two words."
+    }
+   ],
+   "why": [
+    {
+     "way": "sukun",
+     "book": "nashr-dabba",
+     "page": "2/121",
+     "quote": "وذلك لغة أكثر العرب",
+     "says": "Most Arabs stop in this way."
+    },
+    {
+     "way": "rawm",
+     "book": "nashr-dabba",
+     "page": "2/125",
+     "quote": "قالوا: فائدة الاشارة فى الوقف بالروم والاشمام هى بيان الحركة التى تثبت فى الوصل",
+     "says": "So that the one who listens or looks knows the vowel. The author adds that it is therefore less needed when nobody is there."
+    },
+    {
+     "way": "ishmam",
+     "book": "nashr-dabba",
+     "page": "2/125",
+     "quote": "قالوا: فائدة الاشارة فى الوقف بالروم والاشمام هى بيان الحركة التى تثبت فى الوصل",
+     "says": "So that the one who listens or looks knows the vowel. The author adds that it is therefore less needed when nobody is there."
+    }
+   ]
+  },
+  {
+   "id": "waqf-kalim.kasrah",
+   "title": "A word that ends with a kasrah",
+   "scope": "When one stops on a word whose last letter has a kasrah, with or without tanwīn, as in الرحيم (1:1) and هؤلاء (2:31)",
+   "note": "The feminine hāʾ, the mīm of the plural, a passing vowel and the hāʾ of the pronoun have rules of their own, below. On a word that ends with a hamzah, Ḥamzah and Hishām stop in ways of their own: see the chapter on that stop.",
+   "ways": [
+    {
+     "id": "sukun",
+     "description": "The last letter is said without a vowel (sukūn)"
+    },
+    {
+     "id": "rawm",
+     "description": "A part of the vowel is said, in a low voice (rawm)"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "246",
+     "quote": "اعلم: أن من عادة القراء أن يقفوا على أواخر الكلم المتحركات في الوصل بالسكون لا غير؛ لأنه الأصل",
+     "gives": [
+      {
+       "way": "sukun",
+       "readers": [
+        "nafi",
+        "ibn-kathir",
+        "abu-amr",
+        "ibn-amir",
+        "asim",
+        "hamzah",
+        "kisai"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "This is the usual way of all. The pointing to the vowel is told next."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "246",
+     "quote": "ووردت الرواية عن الكوفيين وأبي عمرو بالوقف على ذلك بالإشارة إلى الحركة",
+     "gives": [
+      {
+       "way": "rawm",
+       "readers": [
+        "abu-amr",
+        "asim",
+        "hamzah",
+        "kisai"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "Pointing to the vowel is by rawm and ishmām. For these readers it was handed down. Of the two pointings only rawm is used with a kasrah (page 247)."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "246",
+     "quote": "والباقون لم يأت عنهم في ذلك شيء، واستحباب أكثر شيوخنا من أهل الأداء أن يوقف في مذاهبهم بالإشارة لما في ذلك من البيان",
+     "gives": [
+      {
+       "way": "rawm",
+       "readers": [
+        "nafi",
+        "ibn-kathir",
+        "ibn-amir"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "For these readers nothing was handed down. It is the choice of most of al-Dānī's teachers, because it makes the vowel clear. Of the two pointings only rawm is used with a kasrah (page 247)."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "261",
+     "quote": "اعلم أن من عادة القراء أن يقفوا على أواخر الكلم المتحركة في الوصل بالسكون لا غير",
+     "gives": [
+      {
+       "way": "sukun",
+       "readers": [
+        "nafi",
+        "ibn-kathir",
+        "abu-amr",
+        "ibn-amir",
+        "asim",
+        "hamzah",
+        "kisai",
+        "abu-jafar",
+        "yaqub",
+        "khalaf"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "This is the usual way of all. The pointing to the vowel is told next."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "261",
+     "quote": "ووردت الرواية عن أبي عمرو والكوفيين بالوقف على ذلك بالإشارة إلى الحركة",
+     "gives": [
+      {
+       "way": "rawm",
+       "readers": [
+        "abu-amr",
+        "asim",
+        "hamzah",
+        "kisai"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "Pointing to the vowel is by rawm and ishmām. For these readers it was handed down. The page does not say whether it counts Khalaf among the Kufans here; he has it either way. Of the two pointings only rawm is used with a kasrah (just after)."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "261",
+     "quote": "والباقون لم يأت عنهم في ذلك شىء [واستحب] أكثر شيوخنا من أهل القرآن أن يوقف في مذاهبهم كلهم بالإشارة لما في ذلك من البيان",
+     "gives": [
+      {
+       "way": "rawm",
+       "readers": [
+        "nafi",
+        "ibn-kathir",
+        "ibn-amir",
+        "abu-jafar",
+        "yaqub",
+        "khalaf"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "For these readers nothing was handed down. It is the choice of most of the teachers. The page does not say whether Khalaf belongs to these or to the Kufans. In al-Nashr 2/122 the same author says that it was handed down from Khalaf, and by one way from Abū Jaʿfar. Of the two pointings only rawm is used with a kasrah (just after)."
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "30",
+     "verse": "365",
+     "quote": "والإسكان أصل الوقف وهو اشتقاقه من الوقف عن تحريك حرف تعزلا",
+     "gives": [
+      {
+       "way": "sukun",
+       "readers": [
+        "nafi",
+        "ibn-kathir",
+        "abu-amr",
+        "ibn-amir",
+        "asim",
+        "hamzah",
+        "kisai"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "Sukūn is the root of stopping."
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "30",
+     "verse": "366",
+     "quote": "وعند أبى عمرو وكوفيهم به من الروم والإشمام سمت تجملا",
+     "gives": [
+      {
+       "way": "rawm",
+       "readers": [
+        "abu-amr",
+        "asim",
+        "hamzah",
+        "kisai"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On Abū ʿAmr and the Kufans. Of the two pointings only rawm is used with a kasrah (verse 370)."
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "30",
+     "verse": "367",
+     "quote": "وأكثر أعلام القران يراهما لسائرهم أولى العلائق مطولا",
+     "gives": [
+      {
+       "way": "rawm",
+       "readers": [
+        "nafi",
+        "ibn-kathir",
+        "ibn-amir"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "\"Most of the leading ones\" choose both for the other readers too. Of the two pointings only rawm is used with a kasrah (verse 370)."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/122",
+     "quote": "وقد ورد النص فى الوقف إشارتى الروم والاشمام عن أبى عمرو وحمزة والكسائى وخلف بإجماع أهل النقل",
+     "gives": [
+      {
+       "way": "rawm",
+       "readers": [
+        "abu-amr",
+        "hamzah",
+        "kisai",
+        "khalaf"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "For these readers it was handed down without any difference. Of the two only rawm is used with a kasrah (page 123)."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/122",
+     "quote": "وأما غير هؤلاء فلم يأت عنهم فى ذلك نص إلا أن أئمة أهل الأداء ومشايخ الاقراء اختاروا الأخذ بذلك لجميع الائمة",
+     "gives": [
+      {
+       "way": "rawm",
+       "readers": [
+        "nafi",
+        "ibn-kathir",
+        "ibn-amir",
+        "yaqub",
+        "asim",
+        "abu-jafar"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "The page goes on: so it became allowed for all the readers by the agreement of these teachers. For Nāfiʿ, Ibn Kathīr, Ibn ʿĀmir and Yaʿqūb nothing was handed down, and it is chosen. For ʿĀṣim the page says that the books differ, and that it is sound that it was handed down from him. For Abū Jaʿfar al-Shaṭawī handed it down. Of the two only rawm is used with a kasrah (page 123)."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/123",
+     "quote": "مايجوز فيه الوقف بالسكون وبالروم ولا يجوز بالاشمام وهو ماكان فى الوصل متحركا بالكسر",
+     "gives": [
+      {
+       "way": "sukun",
+       "readers": [
+        "nafi",
+        "ibn-kathir",
+        "abu-amr",
+        "ibn-amir",
+        "asim",
+        "hamzah",
+        "kisai",
+        "abu-jafar",
+        "yaqub",
+        "khalaf"
+       ]
+      },
+      {
+       "way": "rawm",
+       "readers": [
+        "nafi",
+        "ibn-kathir",
+        "abu-amr",
+        "ibn-amir",
+        "asim",
+        "hamzah",
+        "kisai",
+        "abu-jafar",
+        "yaqub",
+        "khalaf"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "The page adds: unless the kasrah was moved there from another word, or came only because a letter without a vowel begins the next word, or because of a passing tanwīn, as in حينئذ (56:84). In هؤلاء the two letters are in one word, so rawm stays."
+    }
+   ],
+   "why": [
+    {
+     "way": "sukun",
+     "book": "nashr-dabba",
+     "page": "2/121",
+     "quote": "وذلك لغة أكثر العرب",
+     "says": "Most Arabs stop in this way."
+    },
+    {
+     "way": "rawm",
+     "book": "nashr-dabba",
+     "page": "2/125",
+     "quote": "قالوا: فائدة الاشارة فى الوقف بالروم والاشمام هى بيان الحركة التى تثبت فى الوصل",
+     "says": "So that the one who listens or looks knows the vowel. The author adds that it is therefore less needed when nobody is there."
+    }
+   ]
+  },
+  {
+   "id": "waqf-kalim.ha-dammah",
+   "title": "The hāʾ of the pronoun after a ḍammah or a wāw",
+   "scope": "When one stops on the hāʾ of \"him\" or \"it\" after a ḍammah or a wāw without a vowel, as in يعلمه (2:197) and خذوه (44:47)",
+   "ways": [
+    {
+     "id": "sukun",
+     "description": "The last letter is said without a vowel (sukūn)"
+    },
+    {
+     "id": "rawm",
+     "description": "A part of the vowel is said, in a low voice (rawm)"
+    },
+    {
+     "id": "ishmam",
+     "description": "The letter has no vowel, and the lips are then rounded without a sound (ishmām)"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "246",
+     "quote": "اعلم: أن من عادة القراء أن يقفوا على أواخر الكلم المتحركات في الوصل بالسكون لا غير؛ لأنه الأصل",
+     "gives": [
+      {
+       "way": "sukun",
+       "readers": [
+        "nafi",
+        "ibn-kathir",
+        "abu-amr",
+        "ibn-amir",
+        "asim",
+        "hamzah",
+        "kisai"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "This is the usual way of all. The pointing to the vowel is told next."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "246",
+     "quote": "ووردت الرواية عن الكوفيين وأبي عمرو بالوقف على ذلك بالإشارة إلى الحركة",
+     "gives": [
+      {
+       "way": "rawm",
+       "readers": [
+        "abu-amr",
+        "asim",
+        "hamzah",
+        "kisai"
+       ]
+      },
+      {
+       "way": "ishmam",
+       "readers": [
+        "abu-amr",
+        "asim",
+        "hamzah",
+        "kisai"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "Pointing to the vowel is by rawm and ishmām. For these readers it was handed down. The hāʾ of the pronoun is not among the exceptions on pages 247 and 248, and al-Nashr 2/124 reads al-Taysīr so."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "246",
+     "quote": "والباقون لم يأت عنهم في ذلك شيء، واستحباب أكثر شيوخنا من أهل الأداء أن يوقف في مذاهبهم بالإشارة لما في ذلك من البيان",
+     "gives": [
+      {
+       "way": "rawm",
+       "readers": [
+        "nafi",
+        "ibn-kathir",
+        "ibn-amir"
+       ]
+      },
+      {
+       "way": "ishmam",
+       "readers": [
+        "nafi",
+        "ibn-kathir",
+        "ibn-amir"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "For these readers nothing was handed down. It is the choice of most of al-Dānī's teachers, because it makes the vowel clear. The hāʾ of the pronoun is not among the exceptions on pages 247 and 248, and al-Nashr 2/124 reads al-Taysīr so."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "261",
+     "quote": "اعلم أن من عادة القراء أن يقفوا على أواخر الكلم المتحركة في الوصل بالسكون لا غير",
+     "gives": [
+      {
+       "way": "sukun",
+       "readers": [
+        "nafi",
+        "ibn-kathir",
+        "abu-amr",
+        "ibn-amir",
+        "asim",
+        "hamzah",
+        "kisai",
+        "abu-jafar",
+        "yaqub",
+        "khalaf"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "This is the usual way of all. The pointing to the vowel is told next."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "261",
+     "quote": "ووردت الرواية عن أبي عمرو والكوفيين بالوقف على ذلك بالإشارة إلى الحركة",
+     "gives": [
+      {
+       "way": "rawm",
+       "readers": [
+        "abu-amr",
+        "asim",
+        "hamzah",
+        "kisai"
+       ]
+      },
+      {
+       "way": "ishmam",
+       "readers": [
+        "abu-amr",
+        "asim",
+        "hamzah",
+        "kisai"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "Pointing to the vowel is by rawm and ishmām. For these readers it was handed down. The page does not say whether it counts Khalaf among the Kufans here; he has it either way. The hāʾ of the pronoun is not among the exceptions on page 262."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "261",
+     "quote": "والباقون لم يأت عنهم في ذلك شىء [واستحب] أكثر شيوخنا من أهل القرآن أن يوقف في مذاهبهم كلهم بالإشارة لما في ذلك من البيان",
+     "gives": [
+      {
+       "way": "rawm",
+       "readers": [
+        "nafi",
+        "ibn-kathir",
+        "ibn-amir",
+        "abu-jafar",
+        "yaqub",
+        "khalaf"
+       ]
+      },
+      {
+       "way": "ishmam",
+       "readers": [
+        "nafi",
+        "ibn-kathir",
+        "ibn-amir",
+        "abu-jafar",
+        "yaqub",
+        "khalaf"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "For these readers nothing was handed down. It is the choice of most of the teachers. The page does not say whether Khalaf belongs to these or to the Kufans. In al-Nashr 2/122 the same author says that it was handed down from Khalaf, and by one way from Abū Jaʿfar. The hāʾ of the pronoun is not among the exceptions on page 262."
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "30",
+     "verse": "365",
+     "quote": "والإسكان أصل الوقف وهو اشتقاقه من الوقف عن تحريك حرف تعزلا",
+     "gives": [
+      {
+       "way": "sukun",
+       "readers": [
+        "nafi",
+        "ibn-kathir",
+        "abu-amr",
+        "ibn-amir",
+        "asim",
+        "hamzah",
+        "kisai"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "Sukūn is the root of stopping."
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "30",
+     "verse": "374",
+     "quote": "وفى الهاء للإضمار قوم أبوهما ومن قبله ضم أو الكسر مثلا",
+     "gives": [
+      {
+       "way": "sukun",
+       "readers": [
+        "nafi",
+        "ibn-kathir",
+        "abu-amr",
+        "ibn-amir",
+        "asim",
+        "hamzah",
+        "kisai"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "\"Some\" refuse both rawm and ishmām here. The next verse adds the wāw and the yāʾ."
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "31",
+     "verse": "375",
+     "quote": "أو اما هما واو وياء وبعضهم يرى لهما فى كل حال محللا",
+     "gives": [
+      {
+       "way": "rawm",
+       "readers": [
+        "nafi",
+        "ibn-kathir",
+        "abu-amr",
+        "ibn-amir",
+        "asim",
+        "hamzah",
+        "kisai"
+       ]
+      },
+      {
+       "way": "ishmam",
+       "readers": [
+        "nafi",
+        "ibn-kathir",
+        "abu-amr",
+        "ibn-amir",
+        "asim",
+        "hamzah",
+        "kisai"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The second half: \"some\" allow both in every case."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/124",
+     "quote": "فذهب كثير من أهل الأداء إلى الإشارة فيها مطلقا وهو الذى فى التيسير",
+     "gives": [
+      {
+       "way": "rawm",
+       "readers": [
+        "nafi",
+        "ibn-kathir",
+        "abu-amr",
+        "ibn-amir",
+        "asim",
+        "hamzah",
+        "kisai",
+        "abu-jafar",
+        "yaqub",
+        "khalaf"
+       ]
+      },
+      {
+       "way": "ishmam",
+       "readers": [
+        "nafi",
+        "ibn-kathir",
+        "abu-amr",
+        "ibn-amir",
+        "asim",
+        "hamzah",
+        "kisai",
+        "abu-jafar",
+        "yaqub",
+        "khalaf"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "The page speaks of all the readers. \"Many\" point to the vowel of this hāʾ always."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/124",
+     "quote": "وذهب آخرون إلى منع الإشارة فيها مطلقا من حيث إن حركتها عارضة وهو ظاهر كلام الشاطبى",
+     "gives": [
+      {
+       "way": "sukun",
+       "readers": [
+        "nafi",
+        "ibn-kathir",
+        "abu-amr",
+        "ibn-amir",
+        "asim",
+        "hamzah",
+        "kisai",
+        "abu-jafar",
+        "yaqub",
+        "khalaf"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "\"Others\" never point to it: only sukūn is left. The page adds that al-Dānī told both ways outside al-Taysīr and called both good, and that al-Shāṭibī also points to the third opinion."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/124",
+     "quote": "وذهب جماعة من المحققين إلى التفصيل فمنعوا الإشارة بالروم والاشمام فيها إذا كان قبلها ضم أو واو ساكنة أو كسرة أو ياء ساكنة",
+     "gives": [
+      {
+       "way": "sukun",
+       "readers": [
+        "nafi",
+        "ibn-kathir",
+        "abu-amr",
+        "ibn-amir",
+        "asim",
+        "hamzah",
+        "kisai",
+        "abu-jafar",
+        "yaqub",
+        "khalaf"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "The third opinion. The author calls it the most balanced one."
+    }
+   ],
+   "why": [
+    {
+     "way": "sukun",
+     "book": "nashr-dabba",
+     "page": "2/124",
+     "quote": "طلبا للخفة",
+     "says": "Those who go by the letter before it: so as not to go from a ḍammah or a wāw to a ḍammah, or from a kasrah or a yāʾ to a kasrah."
+    }
+   ]
+  },
+  {
+   "id": "waqf-kalim.ha-kasrah",
+   "title": "The hāʾ of the pronoun after a kasrah or a yāʾ",
+   "scope": "When one stops on the hāʾ of \"him\" or \"it\" after a kasrah or a yāʾ without a vowel, as in به (2:22) and فيه (2:2)",
+   "note": "This is for a hāʾ that itself has a kasrah. A few readers have a ḍammah on it in some places, as in عليه (48:10); this chapter says nothing of them.",
+   "ways": [
+    {
+     "id": "sukun",
+     "description": "The last letter is said without a vowel (sukūn)"
+    },
+    {
+     "id": "rawm",
+     "description": "A part of the vowel is said, in a low voice (rawm)"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "246",
+     "quote": "اعلم: أن من عادة القراء أن يقفوا على أواخر الكلم المتحركات في الوصل بالسكون لا غير؛ لأنه الأصل",
+     "gives": [
+      {
+       "way": "sukun",
+       "readers": [
+        "nafi",
+        "ibn-kathir",
+        "abu-amr",
+        "ibn-amir",
+        "asim",
+        "hamzah",
+        "kisai"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "This is the usual way of all. The pointing to the vowel is told next."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "246",
+     "quote": "ووردت الرواية عن الكوفيين وأبي عمرو بالوقف على ذلك بالإشارة إلى الحركة",
+     "gives": [
+      {
+       "way": "rawm",
+       "readers": [
+        "abu-amr",
+        "asim",
+        "hamzah",
+        "kisai"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "Pointing to the vowel is by rawm and ishmām. For these readers it was handed down. Of the two pointings only rawm is used with a kasrah (page 247). The hāʾ of the pronoun is not among the exceptions on pages 247 and 248, and al-Nashr 2/124 reads al-Taysīr so."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "246",
+     "quote": "والباقون لم يأت عنهم في ذلك شيء، واستحباب أكثر شيوخنا من أهل الأداء أن يوقف في مذاهبهم بالإشارة لما في ذلك من البيان",
+     "gives": [
+      {
+       "way": "rawm",
+       "readers": [
+        "nafi",
+        "ibn-kathir",
+        "ibn-amir"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "For these readers nothing was handed down. It is the choice of most of al-Dānī's teachers, because it makes the vowel clear. Of the two pointings only rawm is used with a kasrah (page 247). The hāʾ of the pronoun is not among the exceptions on pages 247 and 248, and al-Nashr 2/124 reads al-Taysīr so."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "261",
+     "quote": "اعلم أن من عادة القراء أن يقفوا على أواخر الكلم المتحركة في الوصل بالسكون لا غير",
+     "gives": [
+      {
+       "way": "sukun",
+       "readers": [
+        "nafi",
+        "ibn-kathir",
+        "abu-amr",
+        "ibn-amir",
+        "asim",
+        "hamzah",
+        "kisai",
+        "abu-jafar",
+        "yaqub",
+        "khalaf"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "This is the usual way of all. The pointing to the vowel is told next."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "261",
+     "quote": "ووردت الرواية عن أبي عمرو والكوفيين بالوقف على ذلك بالإشارة إلى الحركة",
+     "gives": [
+      {
+       "way": "rawm",
+       "readers": [
+        "abu-amr",
+        "asim",
+        "hamzah",
+        "kisai"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "Pointing to the vowel is by rawm and ishmām. For these readers it was handed down. The page does not say whether it counts Khalaf among the Kufans here; he has it either way. Of the two pointings only rawm is used with a kasrah (just after). The hāʾ of the pronoun is not among the exceptions on page 262."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "261",
+     "quote": "والباقون لم يأت عنهم في ذلك شىء [واستحب] أكثر شيوخنا من أهل القرآن أن يوقف في مذاهبهم كلهم بالإشارة لما في ذلك من البيان",
+     "gives": [
+      {
+       "way": "rawm",
+       "readers": [
+        "nafi",
+        "ibn-kathir",
+        "ibn-amir",
+        "abu-jafar",
+        "yaqub",
+        "khalaf"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "For these readers nothing was handed down. It is the choice of most of the teachers. The page does not say whether Khalaf belongs to these or to the Kufans. In al-Nashr 2/122 the same author says that it was handed down from Khalaf, and by one way from Abū Jaʿfar. Of the two pointings only rawm is used with a kasrah (just after). The hāʾ of the pronoun is not among the exceptions on page 262."
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "30",
+     "verse": "365",
+     "quote": "والإسكان أصل الوقف وهو اشتقاقه من الوقف عن تحريك حرف تعزلا",
+     "gives": [
+      {
+       "way": "sukun",
+       "readers": [
+        "nafi",
+        "ibn-kathir",
+        "abu-amr",
+        "ibn-amir",
+        "asim",
+        "hamzah",
+        "kisai"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "Sukūn is the root of stopping."
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "30",
+     "verse": "374",
+     "quote": "وفى الهاء للإضمار قوم أبوهما ومن قبله ضم أو الكسر مثلا",
+     "gives": [
+      {
+       "way": "sukun",
+       "readers": [
+        "nafi",
+        "ibn-kathir",
+        "abu-amr",
+        "ibn-amir",
+        "asim",
+        "hamzah",
+        "kisai"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "\"Some\" refuse both rawm and ishmām here. The next verse adds the wāw and the yāʾ."
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "31",
+     "verse": "375",
+     "quote": "أو اما هما واو وياء وبعضهم يرى لهما فى كل حال محللا",
+     "gives": [
+      {
+       "way": "rawm",
+       "readers": [
+        "nafi",
+        "ibn-kathir",
+        "abu-amr",
+        "ibn-amir",
+        "asim",
+        "hamzah",
+        "kisai"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The second half: \"some\" allow both in every case. With a kasrah that means rawm only."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/124",
+     "quote": "فذهب كثير من أهل الأداء إلى الإشارة فيها مطلقا وهو الذى فى التيسير",
+     "gives": [
+      {
+       "way": "rawm",
+       "readers": [
+        "nafi",
+        "ibn-kathir",
+        "abu-amr",
+        "ibn-amir",
+        "asim",
+        "hamzah",
+        "kisai",
+        "abu-jafar",
+        "yaqub",
+        "khalaf"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "The page speaks of all the readers. \"Many\" point to the vowel of this hāʾ always. With a kasrah that means rawm only."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/124",
+     "quote": "وذهب آخرون إلى منع الإشارة فيها مطلقا من حيث إن حركتها عارضة وهو ظاهر كلام الشاطبى",
+     "gives": [
+      {
+       "way": "sukun",
+       "readers": [
+        "nafi",
+        "ibn-kathir",
+        "abu-amr",
+        "ibn-amir",
+        "asim",
+        "hamzah",
+        "kisai",
+        "abu-jafar",
+        "yaqub",
+        "khalaf"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "\"Others\" never point to it: only sukūn is left. The page adds that al-Dānī told both ways outside al-Taysīr and called both good, and that al-Shāṭibī also points to the third opinion."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/124",
+     "quote": "وذهب جماعة من المحققين إلى التفصيل فمنعوا الإشارة بالروم والاشمام فيها إذا كان قبلها ضم أو واو ساكنة أو كسرة أو ياء ساكنة",
+     "gives": [
+      {
+       "way": "sukun",
+       "readers": [
+        "nafi",
+        "ibn-kathir",
+        "abu-amr",
+        "ibn-amir",
+        "asim",
+        "hamzah",
+        "kisai",
+        "abu-jafar",
+        "yaqub",
+        "khalaf"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "The third opinion. The author calls it the most balanced one."
+    }
+   ],
+   "why": [
+    {
+     "way": "sukun",
+     "book": "nashr-dabba",
+     "page": "2/124",
+     "quote": "طلبا للخفة",
+     "says": "Those who go by the letter before it: so as not to go from a ḍammah or a wāw to a ḍammah, or from a kasrah or a yāʾ to a kasrah."
+    }
+   ]
+  },
+  {
+   "id": "waqf-kalim.ha-other",
+   "title": "The hāʾ of the pronoun after any other letter",
+   "scope": "When one stops on the hāʾ of \"him\" or \"it\" after a fatḥah, an alif, or a letter without a vowel other than wāw and yāʾ, as in منه (2:60), اجتباه (16:121) and لن تخلفه (20:97)",
+   "note": "This is for a hāʾ that itself has a ḍammah. A few readers have a kasrah on it in some places, as Ḥafṣ in ويتقه (24:52), which the page names. There only sukūn and rawm are possible, as ishmām is for a ḍammah only (al-Taysīr 247).",
+   "ways": [
+    {
+     "id": "sukun",
+     "description": "The last letter is said without a vowel (sukūn)"
+    },
+    {
+     "id": "rawm",
+     "description": "A part of the vowel is said, in a low voice (rawm)"
+    },
+    {
+     "id": "ishmam",
+     "description": "The letter has no vowel, and the lips are then rounded without a sound (ishmām)"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "246",
+     "quote": "اعلم: أن من عادة القراء أن يقفوا على أواخر الكلم المتحركات في الوصل بالسكون لا غير؛ لأنه الأصل",
+     "gives": [
+      {
+       "way": "sukun",
+       "readers": [
+        "nafi",
+        "ibn-kathir",
+        "abu-amr",
+        "ibn-amir",
+        "asim",
+        "hamzah",
+        "kisai"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "This is the usual way of all. The pointing to the vowel is told next."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "246",
+     "quote": "ووردت الرواية عن الكوفيين وأبي عمرو بالوقف على ذلك بالإشارة إلى الحركة",
+     "gives": [
+      {
+       "way": "rawm",
+       "readers": [
+        "abu-amr",
+        "asim",
+        "hamzah",
+        "kisai"
+       ]
+      },
+      {
+       "way": "ishmam",
+       "readers": [
+        "abu-amr",
+        "asim",
+        "hamzah",
+        "kisai"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "Pointing to the vowel is by rawm and ishmām. For these readers it was handed down. The hāʾ of the pronoun is not among the exceptions on pages 247 and 248, and al-Nashr 2/124 reads al-Taysīr so."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "246",
+     "quote": "والباقون لم يأت عنهم في ذلك شيء، واستحباب أكثر شيوخنا من أهل الأداء أن يوقف في مذاهبهم بالإشارة لما في ذلك من البيان",
+     "gives": [
+      {
+       "way": "rawm",
+       "readers": [
+        "nafi",
+        "ibn-kathir",
+        "ibn-amir"
+       ]
+      },
+      {
+       "way": "ishmam",
+       "readers": [
+        "nafi",
+        "ibn-kathir",
+        "ibn-amir"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "For these readers nothing was handed down. It is the choice of most of al-Dānī's teachers, because it makes the vowel clear. The hāʾ of the pronoun is not among the exceptions on pages 247 and 248, and al-Nashr 2/124 reads al-Taysīr so."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "261",
+     "quote": "اعلم أن من عادة القراء أن يقفوا على أواخر الكلم المتحركة في الوصل بالسكون لا غير",
+     "gives": [
+      {
+       "way": "sukun",
+       "readers": [
+        "nafi",
+        "ibn-kathir",
+        "abu-amr",
+        "ibn-amir",
+        "asim",
+        "hamzah",
+        "kisai",
+        "abu-jafar",
+        "yaqub",
+        "khalaf"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "This is the usual way of all. The pointing to the vowel is told next."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "261",
+     "quote": "ووردت الرواية عن أبي عمرو والكوفيين بالوقف على ذلك بالإشارة إلى الحركة",
+     "gives": [
+      {
+       "way": "rawm",
+       "readers": [
+        "abu-amr",
+        "asim",
+        "hamzah",
+        "kisai"
+       ]
+      },
+      {
+       "way": "ishmam",
+       "readers": [
+        "abu-amr",
+        "asim",
+        "hamzah",
+        "kisai"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "Pointing to the vowel is by rawm and ishmām. For these readers it was handed down. The page does not say whether it counts Khalaf among the Kufans here; he has it either way. The hāʾ of the pronoun is not among the exceptions on page 262."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "261",
+     "quote": "والباقون لم يأت عنهم في ذلك شىء [واستحب] أكثر شيوخنا من أهل القرآن أن يوقف في مذاهبهم كلهم بالإشارة لما في ذلك من البيان",
+     "gives": [
+      {
+       "way": "rawm",
+       "readers": [
+        "nafi",
+        "ibn-kathir",
+        "ibn-amir",
+        "abu-jafar",
+        "yaqub",
+        "khalaf"
+       ]
+      },
+      {
+       "way": "ishmam",
+       "readers": [
+        "nafi",
+        "ibn-kathir",
+        "ibn-amir",
+        "abu-jafar",
+        "yaqub",
+        "khalaf"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "For these readers nothing was handed down. It is the choice of most of the teachers. The page does not say whether Khalaf belongs to these or to the Kufans. In al-Nashr 2/122 the same author says that it was handed down from Khalaf, and by one way from Abū Jaʿfar. The hāʾ of the pronoun is not among the exceptions on page 262."
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "30",
+     "verse": "365",
+     "quote": "والإسكان أصل الوقف وهو اشتقاقه من الوقف عن تحريك حرف تعزلا",
+     "gives": [
+      {
+       "way": "sukun",
+       "readers": [
+        "nafi",
+        "ibn-kathir",
+        "abu-amr",
+        "ibn-amir",
+        "asim",
+        "hamzah",
+        "kisai"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "Sukūn is the root of stopping."
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "31",
+     "verse": "375",
+     "quote": "أو اما هما واو وياء وبعضهم يرى لهما فى كل حال محللا",
+     "gives": [
+      {
+       "way": "rawm",
+       "readers": [
+        "nafi",
+        "ibn-kathir",
+        "abu-amr",
+        "ibn-amir",
+        "asim",
+        "hamzah",
+        "kisai"
+       ]
+      },
+      {
+       "way": "ishmam",
+       "readers": [
+        "nafi",
+        "ibn-kathir",
+        "abu-amr",
+        "ibn-amir",
+        "asim",
+        "hamzah",
+        "kisai"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The second half: \"some\" allow both in every case."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/124",
+     "quote": "فذهب كثير من أهل الأداء إلى الإشارة فيها مطلقا وهو الذى فى التيسير",
+     "gives": [
+      {
+       "way": "rawm",
+       "readers": [
+        "nafi",
+        "ibn-kathir",
+        "abu-amr",
+        "ibn-amir",
+        "asim",
+        "hamzah",
+        "kisai",
+        "abu-jafar",
+        "yaqub",
+        "khalaf"
+       ]
+      },
+      {
+       "way": "ishmam",
+       "readers": [
+        "nafi",
+        "ibn-kathir",
+        "abu-amr",
+        "ibn-amir",
+        "asim",
+        "hamzah",
+        "kisai",
+        "abu-jafar",
+        "yaqub",
+        "khalaf"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "The page speaks of all the readers. \"Many\" point to the vowel of this hāʾ always."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/124",
+     "quote": "وذهب آخرون إلى منع الإشارة فيها مطلقا من حيث إن حركتها عارضة وهو ظاهر كلام الشاطبى",
+     "gives": [
+      {
+       "way": "sukun",
+       "readers": [
+        "nafi",
+        "ibn-kathir",
+        "abu-amr",
+        "ibn-amir",
+        "asim",
+        "hamzah",
+        "kisai",
+        "abu-jafar",
+        "yaqub",
+        "khalaf"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "\"Others\" never point to it: only sukūn is left. The page adds that al-Dānī told both ways outside al-Taysīr and called both good, and that al-Shāṭibī also points to the third opinion."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/124",
+     "quote": "وأجازوا الإشارة إذا لم يكن قبلها ذلك",
+     "gives": [
+      {
+       "way": "rawm",
+       "readers": [
+        "nafi",
+        "ibn-kathir",
+        "abu-amr",
+        "ibn-amir",
+        "asim",
+        "hamzah",
+        "kisai",
+        "abu-jafar",
+        "yaqub",
+        "khalaf"
+       ]
+      },
+      {
+       "way": "ishmam",
+       "readers": [
+        "nafi",
+        "ibn-kathir",
+        "abu-amr",
+        "ibn-amir",
+        "asim",
+        "hamzah",
+        "kisai",
+        "abu-jafar",
+        "yaqub",
+        "khalaf"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "The third opinion, which the author calls the most balanced one. \"They\" are those who go by the letter before the hāʾ."
+    }
+   ],
+   "why": [
+    {
+     "way": "rawm",
+     "book": "nashr-dabba",
+     "page": "2/124",
+     "quote": "محافظة على بيان الحركة حيث لم يكن ثقل",
+     "says": "To keep the vowel clear where it is not heavy."
+    },
+    {
+     "way": "ishmam",
+     "book": "nashr-dabba",
+     "page": "2/124",
+     "quote": "محافظة على بيان الحركة حيث لم يكن ثقل",
+     "says": "To keep the vowel clear where it is not heavy."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  {
+   "scope": "What rawm is",
+   "book": "nashr-dabba",
+   "page": "2/121",
+   "quote": "فهو عند القراء عبارة عن النطق ببعض الحركة",
+   "says": "Saying a part of the vowel. Others put it as making the sound of the vowel weak until most of it is gone, which the author calls the same."
+  },
+  {
+   "scope": "What ishmām is",
+   "book": "nashr-dabba",
+   "page": "2/121",
+   "quote": "أن تجعل شفتيك على صورتها إذا لفظت بالضمة",
+   "says": "Putting the lips as for a ḍammah, without any sound, and only after the letter has lost its vowel."
+  },
+  {
+   "scope": "The names in the usage of Kufa",
+   "book": "nashr-dabba",
+   "page": "2/121",
+   "quote": "حكى عن الكوفيين أنهم يسمون الاشمام روماً والروم اشماما",
+   "says": "The Kufans are said to use the two names the other way round. This matters when an old book says one of them of a Kufan reader."
+  },
+  {
+   "scope": "Rawm in the grammar of the Arabs",
+   "book": "nashr-dabba",
+   "page": "2/126",
+   "quote": "وعلى قول النحاة يدخل على حركة الفتح كما يدخل على الضم والكسر",
+   "says": "For the grammarians rawm is said of all three vowels, since they mean by it the hidden vowel (ikhtilās). For the readers the two are not the same."
+  },
+  {
+   "scope": "Makkī alone on the mīm of the plural",
+   "book": "nashr-dabba",
+   "page": "2/122",
+   "quote": "وشذ مكى فأجاز الروم والاشمام فى ميم الجمع لمن وصلها",
+   "says": "He allows it for those who join this mīm with a wāw. The author does not accept it."
+  },
+  {
+   "scope": "Sibṭ al-Khayyāṭ alone on the hāʾ of the pronoun",
+   "book": "nashr-dabba",
+   "page": "2/124",
+   "quote": "اتفق الكل على روم الحركة فى هاء ضمير المفرد الساكن ما قبلها",
+   "says": "He says that all have rawm on it after a letter without a vowel, and only sukūn after a letter with one. The next page says that he is alone in this."
+  },
+  {
+   "scope": "A word of the feminine on which one stops with a tāʾ, as it is written",
+   "book": "nashr-dabba",
+   "page": "2/126",
+   "quote": "فانه يجوز الوقف عليه بالروم والاشمام بلا نظر",
+   "says": "Rawm and ishmām are allowed there, as the vowel belongs to that letter."
+  },
+  {
+   "scope": "The tanwīn in كل (2:116) and غواش (7:41)",
+   "book": "nashr-dabba",
+   "page": "2/125",
+   "quote": "والاشارة فى (يومئذ) ممتنعة. وفى (كل وغواش) جائزة",
+   "says": "The vowel before this tanwīn is a true one, and so one may point to it: rawm, and with a ḍammah ishmām too. In يومئذ one may not."
+  },
+  {
+   "scope": "A doubled last letter with a fatḥah, as in صواف (22:36) and عليهن (2:228)",
+   "book": "nashr-dabba",
+   "page": "2/127",
+   "quote": "فكثير ممن لايعرف يقف بالفتح من أجل الساكنين وهو خطأ لايجوز",
+   "says": "A warning: one stops on it doubled and without a vowel."
+  },
+  {
+   "scope": "A doubled last letter after a wāw or a yāʾ without a vowel, as in تبشرون (15:54) in the reading of Ibn Kathīr",
+   "book": "nashr-dabba",
+   "page": "2/127",
+   "quote": "والوقف على قراءة ابن كثير غير ممكن إلا بتخفيف النون",
+   "says": "The words of al-Dānī, who would have one stop on a nūn that is not doubled. After an alif, as in صواف (22:36), he keeps it doubled. The author says that he is alone in making this difference, and that one stops with the doubled letter and with rawm."
+  }
+ ],
+ "left": [
+  "Where the hāʾ of silence is added, and where a stop goes against what is written: see the chapter on stopping by the written form.",
+  "We did not look for this chapter in al-Mabsūṭ and al-Sabʿah.",
+  "The words of Ṭayyibat al-Nashr itself. For its path, al-Nashr is cited."
+ ]
+}

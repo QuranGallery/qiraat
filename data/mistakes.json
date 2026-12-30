@@ -200,6 +200,26 @@
    "correction": "وانفرد بتفخيم حذرهم",
    "state": "confirmed",
    "evidence": "The print names the same word twice. The King Fahd edition of al-Nashr (1435), p. 1359, has حذرهم (4:102), and its note 2 names the misprint."
+  },
+  {
+   "id": "m0021",
+   "kind": "print",
+   "book": "nashr-dabba",
+   "page": "2/157",
+   "as_it_stands": "على سبيل الاضطرار والاختيار",
+   "correction": "على سبيل الاضطرار والاختبار",
+   "state": "confirmed",
+   "evidence": "The page says that one may not stop at these places by choice, so والاختيار, \"and by choice\", goes against its own words. The King Fahd edition of al-Nashr (1435), p. 1486, has والاختبار, \"and to be tested\", and its note 1 names the misprint."
+  },
+  {
+   "id": "m0022",
+   "kind": "print",
+   "book": "nashr-dabba",
+   "page": "2/130",
+   "as_it_stands": "وفى الفرقان (آمنون)",
+   "correction": "وفي الغرفات آمنون",
+   "state": "confirmed",
+   "evidence": "The word is from 34:37, not from the surah al-Furqān. The King Fahd edition of al-Nashr (1435), p. 1424, has الغرفات آمنون, and its note 4 names the misprint."
   }
  ]
 }

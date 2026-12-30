@@ -1,0 +1,4023 @@
+{
+ "format": 1,
+ "rule": "waqf-rasm",
+ "title": "Stopping by the written form",
+ "agreed": [
+  {
+   "scope": "How one stops in general",
+   "book": "nashr-dabba",
+   "page": "2/128",
+   "quote": "وقد أجمع أهل الأداء وأئمة الاقراء على لزوم مرسوم المصاحف",
+   "says": "One stops on a word by the way it is written in the muṣḥafs. The parts below are the places in which a reader goes against it, or in which the readers differ."
+  },
+  {
+   "scope": "How one stops in general",
+   "book": "taysir-shaghdali-1436",
+   "page": "248",
+   "quote": "أنهم كانوا يقفون على المرسوم",
+   "says": "Handed down from Nāfiʿ, Abū ʿAmr and the Kufans. For Ibn Kathīr and Ibn ʿĀmir nothing was handed down to al-Dānī, and the same is chosen."
+  },
+  {
+   "scope": "How one stops in general",
+   "book": "shatibiyyah-zubi-1431",
+   "page": "31",
+   "verse": "376",
+   "quote": "وكوفيهم والمازنى ونافع عنوا باتباع الخط فى وقف الابتلا",
+   "says": "The Kufans, Abū ʿAmr and Nāfiʿ. The next verse has the same as good for Ibn Kathīr and Ibn ʿĀmir."
+  },
+  {
+   "scope": "A feminine hāʾ that is written as a hāʾ, as الجنة (2:35)",
+   "book": "nashr-dabba",
+   "page": "2/133",
+   "quote": "تبدل تاؤه وصلاهاء وقفا",
+   "says": "A tāʾ when going on, a hāʾ when stopping, for all."
+  },
+  {
+   "scope": "مناة (53:20)",
+   "book": "nashr-dabba",
+   "page": "2/133",
+   "quote": "فالصواب الوقف عليه عن كل القراء بالهاء على وفق الرسم",
+   "says": "A hāʾ for all. Some books give the hāʾ to al-Kisāʾī only, and the page calls this a mistake."
+  },
+  {
+   "scope": "The four verbs whose wāw is not written: ويدع (17:11), ويمح (42:24), يدع (54:6) and سندع (96:18)",
+   "book": "nashr-dabba",
+   "page": "2/141",
+   "quote": "فإن الوقف عليها للجميع على الرسم",
+   "says": "Without the wāw, for all. Al-Dānī alone has the wāw for Yaʿqūb, and Ibn Fāris alone has it for Qunbul, by Ibn Shanabūdh."
+  },
+  {
+   "scope": "بهادي in al-Naml (27:81)",
+   "book": "nashr-dabba",
+   "page": "2/140",
+   "quote": "فلا خلاف فى الوقف عليه بالياء فى القراءتين من أجل رسمه كذلك",
+   "says": "With the yāʾ, for all."
+  },
+  {
+   "scope": "A yāʾ, wāw or alif that is written but not said before a letter without a vowel, as in يؤتي الحكمة (2:269)",
+   "book": "nashr-dabba",
+   "page": "2/143",
+   "quote": "جميع ذلك وما أشبهه بالاثبات لثبوتها رسما وحكما",
+   "says": "It comes back when one stops, for all."
+  },
+  {
+   "scope": "أنا, \"I\", as in أنا نذير (29:50)",
+   "book": "nashr-dabba",
+   "page": "2/143",
+   "quote": "أجمعوا على حذف ألفه وصلا وعلى إثباتها وقفا",
+   "says": "Without the alif when going on, and with it when stopping. Before a hamzah the readers differ when going on."
+  },
+  {
+   "scope": "The seven words with a hāʾ of silence, from يتسنه (2:259) to ماهيه (101:10), when stopping",
+   "book": "nashr-dabba",
+   "page": "2/142",
+   "quote": "وأثبتها الباقون فى الحالين",
+   "says": "All stop on the hāʾ. Those who drop it do so when going on."
+  },
+  {
+   "scope": "Two words written apart",
+   "book": "nashr-dabba",
+   "page": "2/147",
+   "quote": "جميع ما كتب مفصولا سواء كان اسما أو غيره فانه يجوز الوقف فيه على الكلمة الأولى والثانية عن جميع القراء",
+   "says": "One may stop on either. مال and أيا ما have parts of their own."
+  },
+  {
+   "scope": "Two words written as one",
+   "book": "nashr-dabba",
+   "page": "2/152",
+   "quote": "جميع ما كتب موصولا سواء كان اسما أو غيره كلمتين أو أكثر فإنه إنما يجوز الوقف على الكلمة الأخيرة منه",
+   "says": "One may stop on the last only, unless a sound report has it otherwise. ويكأن (28:82) has such a report, and a part of its own."
+  }
+ ],
+ "entries": [
+  {
+   "id": "waqf-rasm.ta",
+   "title": "A feminine hāʾ that is written with a tāʾ",
+   "scope": "When one stops on رحمت (2:218, 7:56, 11:73, 19:2, 30:50, 43:32), نعمت (2:231, 3:103, 5:11, 14:28, 14:34, 16:72, 16:83, 16:114, 31:31, 35:3, 52:29), امرأت (3:35, 12:30, 12:51, 28:9, 66:10, 66:11), سنت (8:38, 35:43, 40:85), لعنت (3:61, 24:7), معصيت (58:8, 58:9), كلمت (7:137), بقيت (11:86), قرت (28:9), فطرت (30:30), شجرت (44:43), جنت (56:89) and ابنت (66:12)",
+   "ways": [
+    {
+     "id": "ha",
+     "description": "One stops with a hāʾ"
+    },
+    {
+     "id": "ta",
+     "description": "One stops with a tāʾ, as it is written"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "249-250",
+     "quote": "فكان الكسائي وأبو عمرو يقفان على ذلك بالهاء، وهو قياس مذهب ابن كثير",
+     "gives": [
+      {
+       "way": "ha",
+       "readers": [
+        "kisai",
+        "abu-amr",
+        "ibn-kathir"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "For Ibn Kathīr it is what his way calls for."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "251",
+     "quote": "ووقف الباقون على هذه المواضع كلها بالتاء إتباعا لخط المصحف",
+     "gives": [
+      {
+       "way": "ta",
+       "rest_of": "seven",
+       "except": [
+        "kisai",
+        "abu-amr",
+        "ibn-kathir"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "263",
+     "quote": "فكان الكسائي وأبو عمرو ويعقوب يقفون على ذلك بالهاءِ وهو قياس مذهب ابن كثير",
+     "gives": [
+      {
+       "way": "ha",
+       "readers": [
+        "kisai",
+        "abu-amr",
+        "yaqub",
+        "ibn-kathir"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "For Ibn Kathīr it is what his way calls for."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "264",
+     "quote": "ووقف الباقون على هذه المواضع كلها بالتاء اتباعاً لخط المصحف",
+     "gives": [
+      {
+       "way": "ta",
+       "rest_of": "ten",
+       "except": [
+        "kisai",
+        "abu-amr",
+        "yaqub",
+        "ibn-kathir"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "31",
+     "verse": "378",
+     "quote": "إذا كتبت بالتاء هاء مؤنث فبالهاء قف حقا رضى ومعولا",
+     "gives": [
+      {
+       "way": "ha",
+       "readers": [
+        "ibn-kathir",
+        "abu-amr",
+        "kisai"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The signs of Ibn Kathīr, Abū ʿAmr and al-Kisāʾī."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/130",
+     "quote": "فوقف على هذه المواضع بالهاء خلافا للرسم ابن كثير وأبو عمرو والكسائى ويعقوب",
+     "gives": [
+      {
+       "way": "ha",
+       "readers": [
+        "ibn-kathir",
+        "abu-amr",
+        "kisai",
+        "yaqub"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "The page adds that some books name fewer of the four, and that one who is silent is no proof against one who knows."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/128",
+     "quote": "وهو المختار عندنا وعند من تقدمنا للجميع وهو الذى لايوجد نص بخلافه وبه نأخذ لجميعهم",
+     "gives": [
+      {
+       "way": "ta",
+       "rest_of": "ten",
+       "except": [
+        "ibn-kathir",
+        "abu-amr",
+        "kisai",
+        "yaqub"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "The general rule: every reader stops by what is written, unless something else is told of him. The page tells nothing else here of these readers."
+    }
+   ],
+   "why": []
+  },
+  {
+   "id": "waqf-rasm.ya-abat",
+   "title": "يا أبت",
+   "scope": "When one stops on يا أبت (12:4, 12:100, 19:42, 19:43, 19:44, 19:45, 28:26, 37:102)",
+   "ways": [
+    {
+     "id": "ha",
+     "description": "One stops with a hāʾ"
+    },
+    {
+     "id": "ta",
+     "description": "One stops with a tāʾ, as it is written"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "251",
+     "quote": "ووقف ابن كثير وابن عامر على﴿يا أبت﴾ بالهاء حيث وقع",
+     "gives": [
+      {
+       "way": "ha",
+       "readers": [
+        "ibn-kathir",
+        "ibn-amir"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "251",
+     "quote": "ووقف الباقون على هذه المواضع كلها بالتاء إتباعا لخط المصحف",
+     "gives": [
+      {
+       "way": "ta",
+       "rest_of": "seven",
+       "except": [
+        "ibn-kathir",
+        "ibn-amir"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "264",
+     "quote": "ووقف ابن كثير وابن عامر [ويعقوب وأبو جعفر] على [يا أبت] بالهاءِ حيث وقع",
+     "gives": [
+      {
+       "way": "ha",
+       "readers": [
+        "ibn-kathir",
+        "ibn-amir",
+        "yaqub",
+        "abu-jafar"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "Page 263 of the same book names يا أبت among the words on which al-Kisāʾī, Abū ʿAmr and Yaʿqūb stop with a hāʾ. This page leaves al-Kisāʾī and Abū ʿAmr with the tāʾ, as the other books have it."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "264",
+     "quote": "ووقف الباقون على هذه المواضع كلها بالتاء اتباعاً لخط المصحف",
+     "gives": [
+      {
+       "way": "ta",
+       "rest_of": "ten",
+       "except": [
+        "ibn-kathir",
+        "ibn-amir",
+        "yaqub",
+        "abu-jafar"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "31",
+     "verse": "380",
+     "quote": "وقف يا أبه كفؤا دنا",
+     "gives": [
+      {
+       "way": "ha",
+       "readers": [
+        "ibn-amir",
+        "ibn-kathir"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The signs of Ibn ʿĀmir and Ibn Kathīr."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "18",
+     "verse": "46",
+     "quote": "وقف يا أبه بالها ألا حم",
+     "gives": [
+      {
+       "way": "ha",
+       "readers": [
+        "abu-jafar",
+        "yaqub"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The signs of Abū Jaʿfar and Yaʿqūb."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/131",
+     "quote": "فوقف عليها بالهاء خلافا للرسم:ابن كثير وابن عامر وأبو جعفر ويعقوب",
+     "gives": [
+      {
+       "way": "ha",
+       "readers": [
+        "ibn-kathir",
+        "ibn-amir",
+        "abu-jafar",
+        "yaqub"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ]
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/131",
+     "quote": "ووقف الباقون بالتاء على الرسم",
+     "gives": [
+      {
+       "way": "ta",
+       "rest_of": "ten",
+       "except": [
+        "ibn-kathir",
+        "ibn-amir",
+        "abu-jafar",
+        "yaqub"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ]
+    }
+   ],
+   "why": []
+  },
+  {
+   "id": "waqf-rasm.hayhat",
+   "title": "هيهات",
+   "scope": "When one stops on either هيهات (23:36)",
+   "note": "Al-Nashr 2/132 adds that one book has Abū al-Ḥārith from al-Kisāʾī with a tāʾ on the second word, and is alone in it.",
+   "ways": [
+    {
+     "id": "ha",
+     "description": "One stops with a hāʾ"
+    },
+    {
+     "id": "ta",
+     "description": "One stops with a tāʾ, as it is written"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "250",
+     "quote": "ووقف الكسائي على: ﴿مرضات﴾ حيث وقعت ، وعلى ﴿اللات والعزى﴾، و﴿ذات بهجة﴾، و﴿ولات حين﴾، و﴿هيهات هيهات﴾ بالهاء",
+     "gives": [
+      {
+       "way": "ha",
+       "readers": [
+        "kisai"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "250",
+     "quote": "وتابعه البزي على ﴿هيهات هيهات﴾فقط، فوقف عليها جميعا بالهاء",
+     "gives": [
+      {
+       "way": "ha",
+       "readers": [
+        "ibn-kathir.bazzi"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "251",
+     "quote": "ووقف الباقون على هذه المواضع كلها بالتاء إتباعا لخط المصحف",
+     "gives": [
+      {
+       "way": "ta",
+       "rest_of": "seven",
+       "except": [
+        "kisai",
+        "ibn-kathir.bazzi"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "263",
+     "quote": "ووقف الكسائي على قوله تعالى: (مرضات) حيث وقعت وعلى (اللات والعزى وذات بهجة ولات حين مناص وهيهات هيهات) بالهاءِ",
+     "gives": [
+      {
+       "way": "ha",
+       "readers": [
+        "kisai"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "263-264",
+     "quote": "وتابعه البزي على (هيهات هيهات) فقط فوقف عليها معاً بالهاءِ",
+     "gives": [
+      {
+       "way": "ha",
+       "readers": [
+        "ibn-kathir.bazzi"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "264",
+     "quote": "ووقف الباقون على هذه المواضع كلها بالتاء اتباعاً لخط المصحف",
+     "gives": [
+      {
+       "way": "ta",
+       "rest_of": "ten",
+       "except": [
+        "kisai",
+        "ibn-kathir.bazzi"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "31",
+     "verse": "379",
+     "quote": "وفى اللات مع مرضات مع ذات بهجة ولات رضى هيهات هاديه رفلا",
+     "gives": [
+      {
+       "way": "ha",
+       "readers": [
+        "ibn-kathir.bazzi",
+        "kisai"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The end of the verse: the signs of al-Bazzī and al-Kisāʾī."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/131",
+     "quote": "فوقف عليها بالهاء. الكسائى والبزى",
+     "gives": [
+      {
+       "way": "ha",
+       "readers": [
+        "kisai",
+        "ibn-kathir.bazzi"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ]
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/132",
+     "quote": "فروى عنه العراقيون قاطبة الهاء كالبزى",
+     "gives": [
+      {
+       "way": "ha",
+       "readers": [
+        "ibn-kathir.qunbul"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "On Qunbul."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/132",
+     "quote": "وقطع له بالتاء فيهما صاحب التبصرة والتيسير والشاطبية",
+     "gives": [
+      {
+       "way": "ta",
+       "readers": [
+        "ibn-kathir.qunbul"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "On Qunbul."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/132",
+     "quote": "وبذلك قرأ الباقون",
+     "gives": [
+      {
+       "way": "ta",
+       "rest_of": "ten",
+       "except": [
+        "kisai",
+        "ibn-kathir"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "\"So\": with a tāʾ."
+    }
+   ],
+   "why": []
+  },
+  {
+   "id": "waqf-rasm.mardat",
+   "title": "مرضات, ولات, اللات and ذات بهجة",
+   "scope": "When one stops on مرضات (2:207, 2:265, 4:114, 66:1), ولات (38:3), اللات (53:19) or ذات (27:60)",
+   "note": "The other places of ذات, as ذات الصدور (3:119), are written with a tāʾ and stopped on with a tāʾ by all. Al-Nashr 2/132 and 133 tells of some who have a hāʾ there, and calls it weak.",
+   "ways": [
+    {
+     "id": "ha",
+     "description": "One stops with a hāʾ"
+    },
+    {
+     "id": "ta",
+     "description": "One stops with a tāʾ, as it is written"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "250",
+     "quote": "ووقف الكسائي على: ﴿مرضات﴾ حيث وقعت ، وعلى ﴿اللات والعزى﴾، و﴿ذات بهجة﴾، و﴿ولات حين﴾، و﴿هيهات هيهات﴾ بالهاء",
+     "gives": [
+      {
+       "way": "ha",
+       "readers": [
+        "kisai"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "251",
+     "quote": "ووقف الباقون على هذه المواضع كلها بالتاء إتباعا لخط المصحف",
+     "gives": [
+      {
+       "way": "ta",
+       "rest_of": "seven",
+       "except": [
+        "kisai"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "263",
+     "quote": "ووقف الكسائي على قوله تعالى: (مرضات) حيث وقعت وعلى (اللات والعزى وذات بهجة ولات حين مناص وهيهات هيهات) بالهاءِ",
+     "gives": [
+      {
+       "way": "ha",
+       "readers": [
+        "kisai"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "264",
+     "quote": "ووقف الباقون على هذه المواضع كلها بالتاء اتباعاً لخط المصحف",
+     "gives": [
+      {
+       "way": "ta",
+       "rest_of": "ten",
+       "except": [
+        "kisai"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "31",
+     "verse": "379",
+     "quote": "وفى اللات مع مرضات مع ذات بهجة ولات رضى هيهات هاديه رفلا",
+     "gives": [
+      {
+       "way": "ha",
+       "readers": [
+        "kisai"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The sign of al-Kisāʾī follows the four words."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/132",
+     "quote": "فوقف الكسائى على الأربعة بالهاء. هذا هو الصحيح عنه",
+     "gives": [
+      {
+       "way": "ha",
+       "readers": [
+        "kisai"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "The page adds that some books leave out one or another of the four. One book calls the tāʾ the better known way from him in the words other than مرضات, and another gives the hāʾ on ولات to al-Dūrī only."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/132",
+     "quote": "وقد ورد الخلاف عنه والصواب التاء",
+     "gives": [
+      {
+       "way": "ta",
+       "readers": [
+        "hamzah"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "On Ḥamzah and مرضات: some tell a hāʾ from him."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/128",
+     "quote": "وهو المختار عندنا وعند من تقدمنا للجميع وهو الذى لايوجد نص بخلافه وبه نأخذ لجميعهم",
+     "gives": [
+      {
+       "way": "ta",
+       "rest_of": "ten",
+       "except": [
+        "kisai",
+        "hamzah"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "The general rule: every reader stops by what is written, unless something else is told of him. The page tells nothing else here of these readers."
+    }
+   ],
+   "why": []
+  },
+  {
+   "id": "waqf-rasm.ma",
+   "title": "The question ما after a preposition",
+   "scope": "When one stops on the question ما after a preposition, as in فيم (79:43), مم (86:5), عم (78:1), لم (61:2) and بم (27:35), and with a letter before it, as فلم (2:91) and فبم (15:54)",
+   "note": "Al-Nashr 2/134 adds that one book has the hāʾ on عم and لم from the whole of Ibn Kathīr, and is alone in it. When going on, nobody adds it.",
+   "ways": [
+    {
+     "id": "ha",
+     "description": "A hāʾ of silence is added (hāʾ al-sakt)"
+    },
+    {
+     "id": "none",
+     "description": "Nothing is added"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "254",
+     "quote": "وتفرد البزي بزيادة هاء السكت عند الوقف على ﴿ما﴾ إذا كانت استفهاما ووليها حرف جر",
+     "gives": [
+      {
+       "way": "ha",
+       "readers": [
+        "ibn-kathir.bazzi"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "254",
+     "quote": "ووقف الباقون على الميم ساكنة",
+     "gives": [
+      {
+       "way": "none",
+       "rest_of": "seven",
+       "except": [
+        "ibn-kathir.bazzi"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "266",
+     "quote": "وتفرد البزي ويعقوب بزيادة هاءِ السكت عند الوقف على ما إذا كانت استفهاماً ووليها حرف جر",
+     "gives": [
+      {
+       "way": "ha",
+       "readers": [
+        "ibn-kathir.bazzi",
+        "yaqub"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "266",
+     "quote": "ووقف الباقون على الميم ساكنة",
+     "gives": [
+      {
+       "way": "none",
+       "rest_of": "ten",
+       "except": [
+        "ibn-kathir.bazzi",
+        "yaqub"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "32",
+     "verse": "386",
+     "quote": "وفيمه وممه قف وعمه لمه بمه بخلف عن البزى",
+     "gives": [
+      {
+       "way": "ha",
+       "readers": [
+        "ibn-kathir.bazzi"
+       ]
+      },
+      {
+       "way": "none",
+       "readers": [
+        "ibn-kathir.bazzi"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On al-Bazzī, both ways."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "18",
+     "verse": "46",
+     "quote": "ولم حلا",
+     "gives": [
+      {
+       "way": "ha",
+       "readers": [
+        "yaqub"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On Yaʿqūb and لم. The next verse adds the other four."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "18",
+     "verse": "47",
+     "quote": "وسائرها كالبز مع هو وهي وعنه نحو عليهنه إليه روى الملا",
+     "gives": [
+      {
+       "way": "ha",
+       "readers": [
+        "yaqub"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "\"And the rest of them as al-Bazzī.\""
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/134",
+     "quote": "وبالوجهين آخذ ليعقوب فى الأحرف الخمسة لثبوتها عندى عنه من روايتيه",
+     "gives": [
+      {
+       "way": "ha",
+       "readers": [
+        "yaqub"
+       ]
+      },
+      {
+       "way": "none",
+       "readers": [
+        "yaqub"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "The page tells which book has the hāʾ in which of the five words. Two books have the hāʾ for Ruways only: one in all five words, one in the last three."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/134",
+     "quote": "وأما البزى فقطع له بالهاء فى الأحرف الخمسة صاحب التيسير والتبصرة",
+     "gives": [
+      {
+       "way": "ha",
+       "readers": [
+        "ibn-kathir.bazzi"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "The author adds that al-Taysīr left its own way here: its author read without the hāʾ with the teacher of its chain for al-Bazzī, and with it only with Ibn Ghalbūn."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/134",
+     "quote": "ولم يذكره أكثر المؤلفين وهو الذى عليه العراقيون",
+     "gives": [
+      {
+       "way": "none",
+       "readers": [
+        "ibn-kathir.bazzi"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "On al-Bazzī: \"it\" is the hāʾ."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/134",
+     "quote": "وأطلق للبزى الخلاف فى الخمسة أبو القاسم الشاطبى والدانى فى غير التيسير",
+     "gives": [
+      {
+       "way": "ha",
+       "readers": [
+        "ibn-kathir.bazzi"
+       ]
+      },
+      {
+       "way": "none",
+       "readers": [
+        "ibn-kathir.bazzi"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/128",
+     "quote": "وهو المختار عندنا وعند من تقدمنا للجميع وهو الذى لايوجد نص بخلافه وبه نأخذ لجميعهم",
+     "gives": [
+      {
+       "way": "none",
+       "rest_of": "ten",
+       "except": [
+        "ibn-kathir.bazzi",
+        "yaqub"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "The general rule: every reader stops by what is written, unless something else is told of him. The page tells nothing else here of these readers."
+    }
+   ],
+   "why": [
+    {
+     "way": "ha",
+     "book": "nashr-dabba",
+     "page": "2/135",
+     "quote": "عوضاً عن الألف المحذوفة",
+     "says": "In place of the alif that was dropped from ما."
+    }
+   ]
+  },
+  {
+   "id": "waqf-rasm.huwa",
+   "title": "هو and هي",
+   "scope": "When one stops on هو (2:29) or هي (2:68), in every place and also with a letter before it, as وهو (2:29)",
+   "ways": [
+    {
+     "id": "ha",
+     "description": "A hāʾ of silence is added (hāʾ al-sakt)"
+    },
+    {
+     "id": "none",
+     "description": "Nothing is added"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "266",
+     "quote": "وتفرد يعقوب وحده في الوقف بهاءِ السكت أيضاً على قوله (هو وهي) كيف وقعا",
+     "gives": [
+      {
+       "way": "ha",
+       "readers": [
+        "yaqub"
+       ]
+      },
+      {
+       "way": "none",
+       "rest_of": "ten",
+       "except": [
+        "yaqub"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "\"He alone.\""
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "18",
+     "verse": "47",
+     "quote": "وسائرها كالبز مع هو وهي وعنه نحو عليهنه إليه روى الملا",
+     "gives": [
+      {
+       "way": "ha",
+       "readers": [
+        "yaqub"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/135",
+     "quote": "فوقف على ذلك بالهاء يعقوب من غير خلاف عنه",
+     "gives": [
+      {
+       "way": "ha",
+       "readers": [
+        "yaqub"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ]
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/128",
+     "quote": "وهو المختار عندنا وعند من تقدمنا للجميع وهو الذى لايوجد نص بخلافه وبه نأخذ لجميعهم",
+     "gives": [
+      {
+       "way": "none",
+       "rest_of": "ten",
+       "except": [
+        "yaqub"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "The general rule: every reader stops by what is written, unless something else is told of him. The page tells nothing else here of these readers."
+    }
+   ],
+   "why": []
+  },
+  {
+   "id": "waqf-rasm.hunna",
+   "title": "The doubled nūn of the feminine plural",
+   "scope": "When one stops on a doubled nūn that stands for women, as in هن (11:78) and عليهن (2:228)",
+   "note": "Some books have this hāʾ for one transmitter only: two for Ruways, and one for Rawḥ (al-Nashr 2/135). Al-Nashr 2/135 thinks that this is right only where a hāʾ comes before the nūn, as in عليهن. Taḥbīr al-Taysīr 266 names كيدكن (12:28) among its examples.",
+   "ways": [
+    {
+     "id": "ha",
+     "description": "A hāʾ of silence is added (hāʾ al-sakt)"
+    },
+    {
+     "id": "none",
+     "description": "Nothing is added"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "266",
+     "quote": "وكذلك على كل اسم مشدد",
+     "gives": [
+      {
+       "way": "ha",
+       "readers": [
+        "yaqub"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On Yaʿqūb. The examples are علي, إلي, لدي, عليهن, منهن and كيدكن, and the page adds: by the word of most."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "266",
+     "quote": "وتفرد يعقوب وحده في الوقف بهاءِ السكت أيضاً",
+     "gives": [
+      {
+       "way": "none",
+       "rest_of": "ten",
+       "except": [
+        "yaqub"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "\"He alone.\""
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "18",
+     "verse": "47",
+     "quote": "وسائرها كالبز مع هو وهي وعنه نحو عليهنه إليه روى الملا",
+     "gives": [
+      {
+       "way": "ha",
+       "readers": [
+        "yaqub"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "\"From him\" with a hāʾ on the like of عليهن and إلي."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/135",
+     "quote": "والوجهان ثابتان عن يعقوب بهما قرأت وبهما آخذ",
+     "gives": [
+      {
+       "way": "ha",
+       "readers": [
+        "yaqub"
+       ]
+      },
+      {
+       "way": "none",
+       "readers": [
+        "yaqub"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ]
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/128",
+     "quote": "وهو المختار عندنا وعند من تقدمنا للجميع وهو الذى لايوجد نص بخلافه وبه نأخذ لجميعهم",
+     "gives": [
+      {
+       "way": "none",
+       "rest_of": "ten",
+       "except": [
+        "yaqub"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "The general rule: every reader stops by what is written, unless something else is told of him. The page tells nothing else here of these readers."
+    }
+   ],
+   "why": []
+  },
+  {
+   "id": "waqf-rasm.alayya",
+   "title": "A doubled last yāʾ",
+   "scope": "When one stops on a doubled yāʾ with a fatḥah, as in علي (27:31), إلي (3:55), لدي (50:29) and بيدي (38:75)",
+   "note": "Al-Nashr 2/135 adds that one book has this hāʾ for Rawḥ only. Al-Nashr 2/136 tells of single reports for Yaʿqūb in other words: a hāʾ on لكن, إن and هلم, and on إياي and أبي and their like.",
+   "ways": [
+    {
+     "id": "ha",
+     "description": "A hāʾ of silence is added (hāʾ al-sakt)"
+    },
+    {
+     "id": "none",
+     "description": "Nothing is added"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "266",
+     "quote": "وكذلك على كل اسم مشدد",
+     "gives": [
+      {
+       "way": "ha",
+       "readers": [
+        "yaqub"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On Yaʿqūb. The examples are علي, إلي, لدي, عليهن, منهن and كيدكن, and the page adds: by the word of most."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "266",
+     "quote": "وتفرد يعقوب وحده في الوقف بهاءِ السكت أيضاً",
+     "gives": [
+      {
+       "way": "none",
+       "rest_of": "ten",
+       "except": [
+        "yaqub"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "\"He alone.\""
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "18",
+     "verse": "47",
+     "quote": "وسائرها كالبز مع هو وهي وعنه نحو عليهنه إليه روى الملا",
+     "gives": [
+      {
+       "way": "ha",
+       "readers": [
+        "yaqub"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "\"From him\" with a hāʾ on the like of عليهن and إلي."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/135",
+     "quote": "والأكثرون على حذف الهاء وقفا وكلاهما ثابت عن يعقوب",
+     "gives": [
+      {
+       "way": "ha",
+       "readers": [
+        "yaqub"
+       ]
+      },
+      {
+       "way": "none",
+       "readers": [
+        "yaqub"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "\"Most\" drop the hāʾ, and both are sound."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/128",
+     "quote": "وهو المختار عندنا وعند من تقدمنا للجميع وهو الذى لايوجد نص بخلافه وبه نأخذ لجميعهم",
+     "gives": [
+      {
+       "way": "none",
+       "rest_of": "ten",
+       "except": [
+        "yaqub"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "The general rule: every reader stops by what is written, unless something else is told of him. The page tells nothing else here of these readers."
+    }
+   ],
+   "why": []
+  },
+  {
+   "id": "waqf-rasm.nun",
+   "title": "A last nūn with a fatḥah",
+   "scope": "When one stops on a nūn with a fatḥah, as in العالمين (1:2), الذين (1:7) and المفلحون (2:5)",
+   "ways": [
+    {
+     "id": "ha",
+     "description": "A hāʾ of silence is added (hāʾ al-sakt)"
+    },
+    {
+     "id": "none",
+     "description": "Nothing is added"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "2/136",
+     "quote": "فروى بعضهم عن يعقوب الوقف على ذلك كله بالهاء",
+     "gives": [
+      {
+       "way": "ha",
+       "readers": [
+        "yaqub"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "The page tells of limits: some have it on nouns only, and one, from Ruways, only where it cannot be taken for the pronoun hāʾ."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/136",
+     "quote": "والجمهور على عدم إثبات الهاء عن يعقوب فى هذا الفصل وعليه العمل",
+     "gives": [
+      {
+       "way": "none",
+       "readers": [
+        "yaqub"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "\"And this is what is done.\""
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/128",
+     "quote": "وهو المختار عندنا وعند من تقدمنا للجميع وهو الذى لايوجد نص بخلافه وبه نأخذ لجميعهم",
+     "gives": [
+      {
+       "way": "none",
+       "rest_of": "ten",
+       "except": [
+        "yaqub"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "The general rule: every reader stops by what is written, unless something else is told of him. The page tells nothing else here of these readers."
+    }
+   ],
+   "why": []
+  },
+  {
+   "id": "waqf-rasm.wayl",
+   "title": "يا ويلتى, يا أسفى and يا حسرتى",
+   "scope": "When one stops on يا ويلتى (5:31, 11:72, 25:28), يا أسفى (12:84) or يا حسرتى (39:56)",
+   "ways": [
+    {
+     "id": "ha",
+     "description": "A hāʾ of silence is added (hāʾ al-sakt)"
+    },
+    {
+     "id": "none",
+     "description": "Nothing is added"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "266",
+     "quote": "واختص رويس عنه بالوقف [بالهاء] على (يا ويلتى ويا أسفى ويا حسرتى)",
+     "gives": [
+      {
+       "way": "ha",
+       "readers": [
+        "yaqub.ruways"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "\"From him\": from Yaʿqūb."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "266",
+     "quote": "وتفرد يعقوب وحده في الوقف بهاءِ السكت أيضاً",
+     "gives": [
+      {
+       "way": "none",
+       "rest_of": "ten",
+       "except": [
+        "yaqub"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "\"He alone.\" Within his reading this hāʾ is of Ruways only."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "19",
+     "verse": "48",
+     "quote": "وذو ندبة مع ثم طب ولها احذفن بسلطانيه مالي وما هي موصلا",
+     "gives": [
+      {
+       "way": "ha",
+       "readers": [
+        "yaqub.ruways"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "\"A word of lament\", by the sign of Ruways."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/136",
+     "quote": "فاختلف فيها عن رويس فقطع ابن مهران له بالهاء",
+     "gives": [
+      {
+       "way": "ha",
+       "readers": [
+        "yaqub.ruways"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ]
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/136",
+     "quote": "ورواه الآخرون عنه بغير هاء كالباقين والوجهان صحيحان عن رويس قرأت بهما وبهما آخذ",
+     "gives": [
+      {
+       "way": "none",
+       "readers": [
+        "yaqub.ruways"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ]
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/136",
+     "quote": "بغير هاء كالباقين",
+     "gives": [
+      {
+       "way": "none",
+       "rest_of": "ten",
+       "except": [
+        "yaqub.ruways"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "\"As the others\": they have no hāʾ."
+    }
+   ],
+   "why": []
+  },
+  {
+   "id": "waqf-rasm.thamma",
+   "title": "ثم, \"there\"",
+   "scope": "When one stops on ثم with a fatḥah on the first letter (2:115, 26:64, 76:20, 81:21)",
+   "ways": [
+    {
+     "id": "ha",
+     "description": "A hāʾ of silence is added (hāʾ al-sakt)"
+    },
+    {
+     "id": "none",
+     "description": "Nothing is added"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "266",
+     "quote": "وثم نحو (وإذا رأيت ثم)",
+     "gives": [
+      {
+       "way": "ha",
+       "readers": [
+        "yaqub.ruways"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The end of the sentence on what Ruways alone has from Yaʿqūb."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "266",
+     "quote": "وتفرد يعقوب وحده في الوقف بهاءِ السكت أيضاً",
+     "gives": [
+      {
+       "way": "none",
+       "rest_of": "ten",
+       "except": [
+        "yaqub"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "\"He alone.\" Within his reading this hāʾ is of Ruways only."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "19",
+     "verse": "48",
+     "quote": "وذو ندبة مع ثم طب ولها احذفن بسلطانيه مالي وما هي موصلا",
+     "gives": [
+      {
+       "way": "ha",
+       "readers": [
+        "yaqub.ruways"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/136",
+     "quote": "فاختلف فيها عن رويس فقطع ابن مهران له بالهاء",
+     "gives": [
+      {
+       "way": "ha",
+       "readers": [
+        "yaqub.ruways"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ]
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/136",
+     "quote": "ونص الدانى على ثم ليعقوب بكماله",
+     "gives": [
+      {
+       "way": "ha",
+       "readers": [
+        "yaqub"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "Al-Dānī alone is named for it. With him Rawḥ has the hāʾ too. When the page calls both ways sound, it speaks of Ruways only."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/136",
+     "quote": "ورواه الآخرون عنه بغير هاء كالباقين والوجهان صحيحان عن رويس قرأت بهما وبهما آخذ",
+     "gives": [
+      {
+       "way": "none",
+       "readers": [
+        "yaqub.ruways"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ]
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/136",
+     "quote": "بغير هاء كالباقين",
+     "gives": [
+      {
+       "way": "none",
+       "rest_of": "ten",
+       "except": [
+        "yaqub.ruways"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "\"As the others\": they have no hāʾ."
+    }
+   ],
+   "why": []
+  },
+  {
+   "id": "waqf-rasm.had",
+   "title": "هاد, واق, وال and باق",
+   "scope": "When one stops on هاد (13:7, 13:33, 39:23, 39:36, 40:33), واق (13:34, 13:37, 40:21), وال (13:11) or باق (16:96)",
+   "note": "Al-Nashr 2/137 and 138 tells of single reports that add other words of this kind, as فان (55:26) and راق (75:27) for Qunbul, and does not accept them. One book alone has the yāʾ in all such words for Yaʿqūb, and one alone has it for Warsh in قاض (20:72) and, as a choice, in باغ (2:173).",
+   "ways": [
+    {
+     "id": "ya",
+     "description": "One stops with a yāʾ"
+    },
+    {
+     "id": "none",
+     "description": "One stops without a yāʾ, as it is written"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "2/137",
+     "quote": "فأثبت ابن كثير الياء فى أربعة أحرف فى عشرة مواضع",
+     "gives": [
+      {
+       "way": "ya",
+       "readers": [
+        "ibn-kathir"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "The page adds that this is what is sound from him. The print has the fourth word wrong; the King Fahd edition, p. 1440, has باق."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/128",
+     "quote": "وهو المختار عندنا وعند من تقدمنا للجميع وهو الذى لايوجد نص بخلافه وبه نأخذ لجميعهم",
+     "gives": [
+      {
+       "way": "none",
+       "rest_of": "ten",
+       "except": [
+        "ibn-kathir"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "The general rule: every reader stops by what is written, unless something else is told of him. The page tells nothing else here of these readers."
+    }
+   ],
+   "why": []
+  },
+  {
+   "id": "waqf-rasm.yuti",
+   "title": "A yāʾ that is not written before a letter without a vowel",
+   "scope": "When one stops on يؤت (2:269 in the reading of Yaʿqūb, and 4:146), واخشون (5:3), يقض (6:57, for those who read it so), ننج (10:103), لهاد (22:54), صال (37:163), تغن (54:5) or الجوار (55:24, 81:16)",
+   "note": "These are ten of the seventeen places in al-Nashr 2/138. Six more have parts of their own below. يردن (36:23) belongs to the chapter on the added yāʾs. One book alone has the yāʾ on صال for al-Azraq from Warsh (2/141). The page of Taḥbīr al-Taysīr does not name 2:269 or صال. In 2:269 the others read the word with an alif at its end in speech.",
+   "ways": [
+    {
+     "id": "ya",
+     "description": "One stops with a yāʾ"
+    },
+    {
+     "id": "none",
+     "description": "One stops without a yāʾ, as it is written"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "265",
+     "quote": "وكذلك وقف يعقوب على ما كان أصله الياء وحذفت رسماً لالتقاء الساكنين",
+     "gives": [
+      {
+       "way": "ya",
+       "readers": [
+        "yaqub"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The page then names examples."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "19",
+     "verse": "50",
+     "quote": "وأيا بأيا ما طوى وبما فدا وبالياء إن تحذف لساكنه حلا",
+     "gives": [
+      {
+       "way": "ya",
+       "readers": [
+        "yaqub"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The second half: with a yāʾ, when it is dropped for a letter without a vowel."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/138",
+     "quote": "فوقف يعقوب فى المواضع السبعة عشر بالياء هذا هو الصحيح من نصوص أئمتنا فى الجميع",
+     "gives": [
+      {
+       "way": "ya",
+       "readers": [
+        "yaqub"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "The seventeen places are named on this page."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "265",
+     "quote": "ووقف الباقون بغير ياءٍ",
+     "gives": [
+      {
+       "way": "none",
+       "rest_of": "ten",
+       "except": [
+        "yaqub"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/128",
+     "quote": "وهو المختار عندنا وعند من تقدمنا للجميع وهو الذى لايوجد نص بخلافه وبه نأخذ لجميعهم",
+     "gives": [
+      {
+       "way": "none",
+       "rest_of": "ten",
+       "except": [
+        "yaqub"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "The general rule: every reader stops by what is written, unless something else is told of him. The page tells nothing else here of these readers."
+    }
+   ],
+   "why": []
+  },
+  {
+   "id": "waqf-rasm.naml",
+   "title": "واد النمل",
+   "scope": "When one stops on واد (27:18)",
+   "ways": [
+    {
+     "id": "ya",
+     "description": "One stops with a yāʾ"
+    },
+    {
+     "id": "none",
+     "description": "One stops without a yāʾ, as it is written"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "265",
+     "quote": "وكذلك وقف يعقوب على ما كان أصله الياء وحذفت رسماً لالتقاء الساكنين",
+     "gives": [
+      {
+       "way": "ya",
+       "readers": [
+        "yaqub"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The page then names examples."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "19",
+     "verse": "50",
+     "quote": "وأيا بأيا ما طوى وبما فدا وبالياء إن تحذف لساكنه حلا",
+     "gives": [
+      {
+       "way": "ya",
+       "readers": [
+        "yaqub"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The second half: with a yāʾ, when it is dropped for a letter without a vowel."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/138",
+     "quote": "فوقف يعقوب فى المواضع السبعة عشر بالياء هذا هو الصحيح من نصوص أئمتنا فى الجميع",
+     "gives": [
+      {
+       "way": "ya",
+       "readers": [
+        "yaqub"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "The seventeen places are named on this page."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "253",
+     "quote": "ووقف الكسائي على﴿واد النمل﴾ خاصة بالياء",
+     "gives": [
+      {
+       "way": "ya",
+       "readers": [
+        "kisai"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "253",
+     "quote": "ووقف الباقون بغير ياء",
+     "gives": [
+      {
+       "way": "none",
+       "rest_of": "seven",
+       "except": [
+        "kisai"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "265",
+     "quote": "ووقف الكسائي على (واد النمل) خاصة بالياءِ",
+     "gives": [
+      {
+       "way": "ya",
+       "readers": [
+        "kisai"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "265",
+     "quote": "ووقف الباقون بغير ياءٍ",
+     "gives": [
+      {
+       "way": "none",
+       "rest_of": "ten",
+       "except": [
+        "yaqub",
+        "kisai"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "31",
+     "verse": "385",
+     "quote": "وبوادى النمل باليا سنا تلا",
+     "gives": [
+      {
+       "way": "ya",
+       "readers": [
+        "kisai"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The signs of his two transmitters."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/139",
+     "quote": "ووافقه على (وادى النمل) الكسائى فيما رواه الجمهور عنه",
+     "gives": [
+      {
+       "way": "ya",
+       "readers": [
+        "kisai"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "\"He agreed with him\": with Yaʿqūb."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/139-140",
+     "quote": "وإن كان الوقف عليه بالحذف صح عنه أيضاً",
+     "gives": [
+      {
+       "way": "none",
+       "readers": [
+        "kisai"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "On al-Kisāʾī. The yāʾ is called the sounder one."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/128",
+     "quote": "وهو المختار عندنا وعند من تقدمنا للجميع وهو الذى لايوجد نص بخلافه وبه نأخذ لجميعهم",
+     "gives": [
+      {
+       "way": "none",
+       "rest_of": "ten",
+       "except": [
+        "yaqub",
+        "kisai"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "The general rule: every reader stops by what is written, unless something else is told of him. The page tells nothing else here of these readers."
+    }
+   ],
+   "why": [
+    {
+     "way": "ya",
+     "book": "nashr-dabba",
+     "page": "2/140",
+     "quote": "ولم أسمع أحداً من العرب يتكلم بهذا المضاف إلا بالياء",
+     "says": "The words of al-Kisāʾī."
+    }
+   ]
+  },
+  {
+   "id": "waqf-rasm.wad",
+   "title": "الواد المقدس and الواد الأيمن",
+   "scope": "When one stops on الواد (20:12, 79:16, 28:30)",
+   "ways": [
+    {
+     "id": "ya",
+     "description": "One stops with a yāʾ"
+    },
+    {
+     "id": "none",
+     "description": "One stops without a yāʾ, as it is written"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "265",
+     "quote": "وكذلك وقف يعقوب على ما كان أصله الياء وحذفت رسماً لالتقاء الساكنين",
+     "gives": [
+      {
+       "way": "ya",
+       "readers": [
+        "yaqub"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The page then names examples."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "19",
+     "verse": "50",
+     "quote": "وأيا بأيا ما طوى وبما فدا وبالياء إن تحذف لساكنه حلا",
+     "gives": [
+      {
+       "way": "ya",
+       "readers": [
+        "yaqub"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The second half: with a yāʾ, when it is dropped for a letter without a vowel."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/138",
+     "quote": "فوقف يعقوب فى المواضع السبعة عشر بالياء هذا هو الصحيح من نصوص أئمتنا فى الجميع",
+     "gives": [
+      {
+       "way": "ya",
+       "readers": [
+        "yaqub"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "The seventeen places are named on this page."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "253",
+     "quote": "ووقف الكسائي على﴿واد النمل﴾ خاصة بالياء",
+     "gives": [
+      {
+       "way": "none",
+       "readers": [
+        "kisai"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "\"Only\" on that word (27:18), so not here."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "265",
+     "quote": "ووقف الباقون بغير ياءٍ",
+     "gives": [
+      {
+       "way": "none",
+       "rest_of": "ten",
+       "except": [
+        "yaqub"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/139",
+     "quote": "والأصح عنه هو الوقف بالياء على وادى النمل دون الثلاثة الباقية",
+     "gives": [
+      {
+       "way": "none",
+       "readers": [
+        "kisai"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "On al-Kisāʾī. \"The other three\" are these."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/139",
+     "quote": "وزاد ابن غلبون وابن شريح وابن بليمة عن الكسائى أيضا الواد المقدس فى الموضعين",
+     "gives": [
+      {
+       "way": "ya",
+       "readers": [
+        "kisai"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "Two of the three have it so in 28:30 too. Page 139 and 140 add that one more book names all three but calls the stop without a yāʾ the known one, and that a text from him has no yāʾ on المقدس."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/128",
+     "quote": "وهو المختار عندنا وعند من تقدمنا للجميع وهو الذى لايوجد نص بخلافه وبه نأخذ لجميعهم",
+     "gives": [
+      {
+       "way": "none",
+       "rest_of": "ten",
+       "except": [
+        "yaqub",
+        "kisai"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "The general rule: every reader stops by what is written, unless something else is told of him. The page tells nothing else here of these readers."
+    }
+   ],
+   "why": []
+  },
+  {
+   "id": "waqf-rasm.bihad",
+   "title": "بهاد العمي in al-Rūm",
+   "scope": "When one stops on بهاد (30:53)",
+   "note": "Ḥamzah reads this word as a verb, تهدي. Al-Taysīr 253 and Taḥbīr al-Taysīr 265 say of al-Kisāʾī's yāʾ on واد النمل \"only\". That is said of واد: Taḥbīr al-Taysīr does not name بهاد on that page, and al-Nashr says that al-Taysīr has the yāʾ for him in بهاد.",
+   "ways": [
+    {
+     "id": "ya",
+     "description": "One stops with a yāʾ"
+    },
+    {
+     "id": "none",
+     "description": "One stops without a yāʾ, as it is written"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "265",
+     "quote": "وكذلك وقف يعقوب على ما كان أصله الياء وحذفت رسماً لالتقاء الساكنين",
+     "gives": [
+      {
+       "way": "ya",
+       "readers": [
+        "yaqub"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The page then names examples."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "19",
+     "verse": "50",
+     "quote": "وأيا بأيا ما طوى وبما فدا وبالياء إن تحذف لساكنه حلا",
+     "gives": [
+      {
+       "way": "ya",
+       "readers": [
+        "yaqub"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The second half: with a yāʾ, when it is dropped for a letter without a vowel."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/138",
+     "quote": "فوقف يعقوب فى المواضع السبعة عشر بالياء هذا هو الصحيح من نصوص أئمتنا فى الجميع",
+     "gives": [
+      {
+       "way": "ya",
+       "readers": [
+        "yaqub"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "The seventeen places are named on this page."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/140",
+     "quote": "فقطع له بالياء أبو الحسن بن غلبون وأبو عمرو الدانى فى التيسير",
+     "gives": [
+      {
+       "way": "ya",
+       "readers": [
+        "kisai"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "On al-Kisāʾī. The page has it so for al-Shāṭibiyyah too, and calls both ways sound. In another book al-Dānī has a text without a yāʾ and calls it the sound one from al-Kisāʾī."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/140",
+     "quote": "وقطع له بالحذف أبو محمد مكى وابن الفحام",
+     "gives": [
+      {
+       "way": "none",
+       "readers": [
+        "kisai"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "On al-Kisāʾī."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/140",
+     "quote": "فبالياء قطع له أبو الحسن فى التذكرة والدانى فى جميع كتبه",
+     "gives": [
+      {
+       "way": "ya",
+       "readers": [
+        "hamzah"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "On Ḥamzah."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/140",
+     "quote": "وقطع له بالحذف المهدوى وابن سفيان وابن سوار",
+     "gives": [
+      {
+       "way": "none",
+       "readers": [
+        "hamzah"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "On Ḥamzah."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/128",
+     "quote": "وهو المختار عندنا وعند من تقدمنا للجميع وهو الذى لايوجد نص بخلافه وبه نأخذ لجميعهم",
+     "gives": [
+      {
+       "way": "none",
+       "rest_of": "ten",
+       "except": [
+        "yaqub",
+        "kisai",
+        "hamzah"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "The general rule: every reader stops by what is written, unless something else is told of him. The page tells nothing else here of these readers."
+    }
+   ],
+   "why": []
+  },
+  {
+   "id": "waqf-rasm.yunad",
+   "title": "يناد المناد",
+   "scope": "When one stops on يناد (50:41)",
+   "ways": [
+    {
+     "id": "ya",
+     "description": "One stops with a yāʾ"
+    },
+    {
+     "id": "none",
+     "description": "One stops without a yāʾ, as it is written"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "265",
+     "quote": "وكذلك وقف يعقوب على ما كان أصله الياء وحذفت رسماً لالتقاء الساكنين",
+     "gives": [
+      {
+       "way": "ya",
+       "readers": [
+        "yaqub"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The page then names examples."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "19",
+     "verse": "50",
+     "quote": "وأيا بأيا ما طوى وبما فدا وبالياء إن تحذف لساكنه حلا",
+     "gives": [
+      {
+       "way": "ya",
+       "readers": [
+        "yaqub"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The second half: with a yāʾ, when it is dropped for a letter without a vowel."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/138",
+     "quote": "فوقف يعقوب فى المواضع السبعة عشر بالياء هذا هو الصحيح من نصوص أئمتنا فى الجميع",
+     "gives": [
+      {
+       "way": "ya",
+       "readers": [
+        "yaqub"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "The seventeen places are named on this page."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/140",
+     "quote": "فوقف بالياء على قول الجمهور",
+     "gives": [
+      {
+       "way": "ya",
+       "readers": [
+        "ibn-kathir"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "On Ibn Kathīr. The page has it so for al-Taysīr, both ways for al-Shāṭibiyyah, and calls the yāʾ the sounder one."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/140",
+     "quote": "وروى عنه آخرون الحذف",
+     "gives": [
+      {
+       "way": "none",
+       "readers": [
+        "ibn-kathir"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "On Ibn Kathīr. The page has both ways for al-Shāṭibiyyah."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "265",
+     "quote": "ووقف الباقون بغير ياءٍ",
+     "gives": [
+      {
+       "way": "none",
+       "rest_of": "ten",
+       "except": [
+        "yaqub",
+        "ibn-kathir"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "This place is not named on the page, and Ibn Kathīr is left out here because of what al-Nashr tells of him."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/128",
+     "quote": "وهو المختار عندنا وعند من تقدمنا للجميع وهو الذى لايوجد نص بخلافه وبه نأخذ لجميعهم",
+     "gives": [
+      {
+       "way": "none",
+       "rest_of": "ten",
+       "except": [
+        "yaqub",
+        "ibn-kathir"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "The general rule: every reader stops by what is written, unless something else is told of him. The page tells nothing else here of these readers."
+    }
+   ],
+   "why": []
+  },
+  {
+   "id": "waqf-rasm.ayyuh",
+   "title": "أيه",
+   "scope": "When one stops on أيه (24:31, 43:49, 55:31)",
+   "note": "When going on, Ibn ʿĀmir has a ḍammah on the hāʾ in these three places (al-Nashr 2/142, al-Shāṭibiyyah verse 383).",
+   "ways": [
+    {
+     "id": "alif",
+     "description": "One stops with an alif"
+    },
+    {
+     "id": "none",
+     "description": "One stops on the hāʾ, as it is written"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "253",
+     "quote": "ووقف أبو عمرو والكسائي على قوله تعالى: ﴿أيه المؤمنون﴾ في (النور)",
+     "gives": [
+      {
+       "way": "alif",
+       "readers": [
+        "abu-amr",
+        "kisai"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The sentence goes on with the other two places, \"the alif in the three\"."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "253",
+     "quote": "ووقف الباقون بغير ألف",
+     "gives": [
+      {
+       "way": "none",
+       "rest_of": "seven",
+       "except": [
+        "abu-amr",
+        "kisai"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "265",
+     "quote": "ووقف أبو عمرو والكسائي ويعقوب على قوله: (أيها المؤمنون) في النور و(يا أيها الساحر) في الزخرف و(أيها الثقلان) في الرحمن بالألف في الثلاثة",
+     "gives": [
+      {
+       "way": "alif",
+       "readers": [
+        "abu-amr",
+        "kisai",
+        "yaqub"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "265",
+     "quote": "ووقف الباقون بغير ألف",
+     "gives": [
+      {
+       "way": "none",
+       "rest_of": "ten",
+       "except": [
+        "abu-amr",
+        "kisai",
+        "yaqub"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "31",
+     "verse": "382",
+     "quote": "ويا أيها فوق الدخان وأيها لدى النور والرحمن رافقن حملا",
+     "gives": [
+      {
+       "way": "alif",
+       "readers": [
+        "kisai",
+        "abu-amr"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The signs of al-Kisāʾī and Abū ʿAmr."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/142",
+     "quote": "فوقف عليه بالألف فى المواضع الثلاث على الأصل خلافا للرسم أبو عمرو والكسائى ويعقوب",
+     "gives": [
+      {
+       "way": "alif",
+       "readers": [
+        "abu-amr",
+        "kisai",
+        "yaqub"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ]
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/142",
+     "quote": "ووقف عليها الباقون بالحذف اتباعا للرسم",
+     "gives": [
+      {
+       "way": "none",
+       "rest_of": "ten",
+       "except": [
+        "abu-amr",
+        "kisai",
+        "yaqub"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ]
+    }
+   ],
+   "why": []
+  },
+  {
+   "id": "waqf-rasm.yatasannah",
+   "title": "يتسنه, when going on",
+   "scope": "In يتسنه (2:259), when going on",
+   "ways": [
+    {
+     "id": "dropped",
+     "description": "The hāʾ is dropped"
+    },
+    {
+     "id": "kept",
+     "description": "The hāʾ is kept, without a vowel"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "2/142",
+     "quote": "فحذف الهاء منهما لفظا فى الوصل وأثبتهما فى الوقف للرسم حمزة والكسائى ويعقوب وخلف",
+     "gives": [
+      {
+       "way": "dropped",
+       "readers": [
+        "hamzah",
+        "kisai",
+        "yaqub",
+        "khalaf"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "\"Both\": يتسنه and اقتده."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/142",
+     "quote": "وأثبتها الباقون فى الحالين",
+     "gives": [
+      {
+       "way": "kept",
+       "rest_of": "ten",
+       "except": [
+        "hamzah",
+        "kisai",
+        "yaqub",
+        "khalaf"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ]
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "19",
+     "verse": "49",
+     "quote": "حماه وأثبت فز كذا احذف كتابيه حسابي تسن اقتد لدى الوصل حفلا",
+     "gives": [
+      {
+       "way": "dropped",
+       "readers": [
+        "yaqub"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    }
+   ],
+   "why": []
+  },
+  {
+   "id": "waqf-rasm.iqtadih",
+   "title": "اقتده, when going on",
+   "scope": "In اقتده (6:90), when going on",
+   "ways": [
+    {
+     "id": "dropped",
+     "description": "The hāʾ is dropped"
+    },
+    {
+     "id": "sukun",
+     "description": "The hāʾ is kept, without a vowel"
+    },
+    {
+     "id": "short",
+     "description": "The hāʾ has a kasrah, not made long"
+    },
+    {
+     "id": "long",
+     "description": "The hāʾ has a kasrah, made long"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "2/142",
+     "quote": "فحذف الهاء منهما لفظا فى الوصل وأثبتهما فى الوقف للرسم حمزة والكسائى ويعقوب وخلف",
+     "gives": [
+      {
+       "way": "dropped",
+       "readers": [
+        "hamzah",
+        "kisai",
+        "yaqub",
+        "khalaf"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "\"Both\": يتسنه and اقتده."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/142",
+     "quote": "وأثبتها الباقون فى الحالين",
+     "gives": [
+      {
+       "way": "sukun",
+       "rest_of": "ten",
+       "except": [
+        "hamzah",
+        "kisai",
+        "yaqub",
+        "khalaf",
+        "ibn-amir"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ]
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "19",
+     "verse": "49",
+     "quote": "حماه وأثبت فز كذا احذف كتابيه حسابي تسن اقتد لدى الوصل حفلا",
+     "gives": [
+      {
+       "way": "dropped",
+       "readers": [
+        "yaqub"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/142",
+     "quote": "فروى الجمهور عنه الاشباع وهو الذى فى التيسير",
+     "gives": [
+      {
+       "way": "long",
+       "readers": [
+        "ibn-amir.ibn-dhakwan"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "On Ibn Dhakwān."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/142",
+     "quote": "وروى بعضهم عنه الكسر من غير إشباع كرواية هشام",
+     "gives": [
+      {
+       "way": "short",
+       "readers": [
+        "ibn-amir.ibn-dhakwan",
+        "ibn-amir.hisham"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "On Ibn Dhakwān, \"as Hishām has it\". The page says that al-Shāṭibī has this from Ibn Dhakwān too, that the author does not know it from al-Shāṭibī's own way, and that it is sound but rare."
+    }
+   ],
+   "why": []
+  },
+  {
+   "id": "waqf-rasm.kitabiyah",
+   "title": "كتابيه and حسابيه, when going on",
+   "scope": "In كتابيه (69:19, 69:25) and حسابيه (69:20, 69:26), when going on",
+   "ways": [
+    {
+     "id": "dropped",
+     "description": "The hāʾ is dropped"
+    },
+    {
+     "id": "kept",
+     "description": "The hāʾ is kept, without a vowel"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "durrah-zubi-1414",
+     "page": "19",
+     "verse": "49",
+     "quote": "حماه وأثبت فز كذا احذف كتابيه حسابي تسن اقتد لدى الوصل حفلا",
+     "gives": [
+      {
+       "way": "dropped",
+       "readers": [
+        "yaqub"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/142",
+     "quote": "فحذف الهاء منهما وصلا وأثبتها وقفا يعقوب",
+     "gives": [
+      {
+       "way": "dropped",
+       "readers": [
+        "yaqub"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ]
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/142",
+     "quote": "والباقون بإثباتها فى الحالين",
+     "gives": [
+      {
+       "way": "kept",
+       "rest_of": "ten",
+       "except": [
+        "yaqub"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ]
+    }
+   ],
+   "why": []
+  },
+  {
+   "id": "waqf-rasm.maliyah",
+   "title": "ماليه, سلطانيه and ماهيه, when going on",
+   "scope": "In ماليه (69:28), سلطانيه (69:29) and ماهيه (101:10), when going on",
+   "ways": [
+    {
+     "id": "dropped",
+     "description": "The hāʾ is dropped"
+    },
+    {
+     "id": "kept",
+     "description": "The hāʾ is kept, without a vowel"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "durrah-zubi-1414",
+     "page": "19",
+     "verse": "48-49",
+     "quote": "ولها احذفن بسلطانيه مالي وما هي موصلا حماه وأثبت فز",
+     "gives": [
+      {
+       "way": "dropped",
+       "readers": [
+        "yaqub"
+       ]
+      },
+      {
+       "way": "kept",
+       "readers": [
+        "khalaf"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The signs of Yaʿqūb and Khalaf."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/142",
+     "quote": "فحذف الهاء من الثلاثة فى الوصل حمزة ويعقوب",
+     "gives": [
+      {
+       "way": "dropped",
+       "readers": [
+        "hamzah",
+        "yaqub"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ]
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/142",
+     "quote": "وأثبتها الباقون فى الحالين",
+     "gives": [
+      {
+       "way": "kept",
+       "rest_of": "ten",
+       "except": [
+        "hamzah",
+        "yaqub"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ]
+    }
+   ],
+   "why": []
+  },
+  {
+   "id": "waqf-rasm.kaayyin",
+   "title": "وكأين",
+   "scope": "When one stops on وكأين (3:146, 12:105, 22:45, 22:48, 29:60, 47:13, 65:8)",
+   "ways": [
+    {
+     "id": "ya",
+     "description": "One stops on the yāʾ"
+    },
+    {
+     "id": "nun",
+     "description": "One stops on the nūn, as it is written"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "251",
+     "quote": "ووقف أبو عمرو من رواية ابن اليزيدي عن أبيه عنه على قوله: ﴿وكأين﴾ في جميع القرآن على الياء",
+     "gives": [
+      {
+       "way": "ya",
+       "readers": [
+        "abu-amr"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "By Ibn al-Yazīdī from his father."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "251",
+     "quote": "ووقف الباقون على النون",
+     "gives": [
+      {
+       "way": "nun",
+       "rest_of": "seven",
+       "except": [
+        "abu-amr"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "264",
+     "quote": "ووقف أبو عمرو من رواية ابن اليزيدي عن أبيه عنه ويعقوب على قوله: (وكأين) في جميع القرآن على الياءِ",
+     "gives": [
+      {
+       "way": "ya",
+       "readers": [
+        "abu-amr",
+        "yaqub"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "For Abū ʿAmr by Ibn al-Yazīdī from his father."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "264",
+     "quote": "ووقف الباقون على النون",
+     "gives": [
+      {
+       "way": "nun",
+       "rest_of": "ten",
+       "except": [
+        "abu-amr",
+        "yaqub"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "31",
+     "verse": "380",
+     "quote": "وكأين الوقوف بنون وهو بالياء حصلا",
+     "gives": [
+      {
+       "way": "ya",
+       "readers": [
+        "abu-amr"
+       ]
+      },
+      {
+       "way": "nun",
+       "rest_of": "seven",
+       "except": [
+        "abu-amr"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The sign of Abū ʿAmr is on the yāʾ."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/143",
+     "quote": "فحذف النون منها ووقف على الياء أبو عمرو ويعقوب",
+     "gives": [
+      {
+       "way": "ya",
+       "readers": [
+        "abu-amr",
+        "yaqub"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ]
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/143",
+     "quote": "ووقف الباقون بالنون",
+     "gives": [
+      {
+       "way": "nun",
+       "rest_of": "ten",
+       "except": [
+        "abu-amr",
+        "yaqub"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ]
+    }
+   ],
+   "why": [
+    {
+     "way": "nun",
+     "book": "nashr-dabba",
+     "page": "2/143",
+     "quote": "وهو تنوين ثبت رسما من أجل احتمال قراءة ابن كثير وأبى جعفر",
+     "says": "The nūn is a tanwīn that was written out, so that the word can also be read as Ibn Kathīr and Abū Jaʿfar have it."
+    }
+   ]
+  },
+  {
+   "id": "waqf-rasm.ayyan-ma",
+   "title": "أيا ما",
+   "scope": "When one stops within أيا ما تدعوا (17:110)",
+   "note": "Al-Nashr 2/144 adds that one book has a difference from Ḥamzah and al-Kisāʾī, and that another points to one from Ruways.",
+   "ways": [
+    {
+     "id": "ayya",
+     "description": "One stops on أيا, with an alif"
+    },
+    {
+     "id": "ma",
+     "description": "One stops on ما"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "253",
+     "quote": "ووقف حمزة والكسائي على قوله﴿أيا ما تدعوا﴾على ﴿أي﴾ دون﴿ما﴾وعوضا من التنوين ألفا",
+     "gives": [
+      {
+       "way": "ayya",
+       "readers": [
+        "hamzah",
+        "kisai"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "253",
+     "quote": "ووقف الباقون على﴿ما﴾",
+     "gives": [
+      {
+       "way": "ma",
+       "rest_of": "seven",
+       "except": [
+        "hamzah",
+        "kisai"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "264-265",
+     "quote": "ووقف حمزة والكسائي ورويس على قوله (أيا ما تدعوا) على [أي] دون ما [وعوضوا] من التنوين ألفاً",
+     "gives": [
+      {
+       "way": "ayya",
+       "readers": [
+        "hamzah",
+        "kisai",
+        "yaqub.ruways"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "265",
+     "quote": "ووقف الباقون على (ما)",
+     "gives": [
+      {
+       "way": "ma",
+       "rest_of": "ten",
+       "except": [
+        "hamzah",
+        "kisai",
+        "yaqub.ruways"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "31",
+     "verse": "385",
+     "quote": "وأيا بأيا ما شفا وسواهما بما",
+     "gives": [
+      {
+       "way": "ayya",
+       "readers": [
+        "hamzah",
+        "kisai"
+       ]
+      },
+      {
+       "way": "ma",
+       "rest_of": "seven",
+       "except": [
+        "hamzah",
+        "kisai"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "19",
+     "verse": "50",
+     "quote": "وأيا بأيا ما طوى وبما فدا وبالياء إن تحذف لساكنه حلا",
+     "gives": [
+      {
+       "way": "ayya",
+       "readers": [
+        "yaqub.ruways"
+       ]
+      },
+      {
+       "way": "ma",
+       "readers": [
+        "khalaf"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The first half: the signs of Ruways and Khalaf."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/144",
+     "quote": "الوقف على أيا دون ما عن حمزة والكسائى ورويس",
+     "gives": [
+      {
+       "way": "ayya",
+       "readers": [
+        "hamzah",
+        "kisai",
+        "yaqub.ruways"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "So al-Taysīr and others. Most books do not speak of this word."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/144",
+     "quote": "ونص هؤلاء عن الباقين بالوقف على مادون أيا",
+     "gives": [
+      {
+       "way": "ma",
+       "rest_of": "ten",
+       "except": [
+        "hamzah",
+        "kisai",
+        "yaqub.ruways"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ]
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/145",
+     "quote": "فظهر أن الوقف جائز لجميعهم على كل من كلمتى (أيا؛وما)",
+     "gives": [
+      {
+       "way": "ayya",
+       "readers": [
+        "nafi",
+        "ibn-kathir",
+        "abu-amr",
+        "ibn-amir",
+        "asim",
+        "hamzah",
+        "kisai",
+        "abu-jafar",
+        "yaqub",
+        "khalaf"
+       ]
+      },
+      {
+       "way": "ma",
+       "readers": [
+        "nafi",
+        "ibn-kathir",
+        "abu-amr",
+        "ibn-amir",
+        "asim",
+        "hamzah",
+        "kisai",
+        "abu-jafar",
+        "yaqub",
+        "khalaf"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "The author's own finding, since the two words are written apart. Al-Dānī says that no text came from the others, and that ما is his choice for them."
+    }
+   ],
+   "why": []
+  },
+  {
+   "id": "waqf-rasm.mal",
+   "title": "مال",
+   "scope": "When one stops within مال هؤلاء (4:78), مال هذا (18:49, 25:7) and مال الذين (70:36)",
+   "note": "Al-Nashr 2/146 and 147 tells more of some readers. One book alone has ما for Yaʿqūb and Warsh, and another alone has it for Ruways. Of Warsh both ways are told in words: the lām by al-Azraq, and ما by ʿAbd al-Ṣamad.",
+   "ways": [
+    {
+     "id": "ma",
+     "description": "One stops on ما"
+    },
+    {
+     "id": "lam",
+     "description": "One stops on the lām, as it is written"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "252",
+     "quote": "على﴿ما﴾دون اللام في الأربعة",
+     "gives": [
+      {
+       "way": "ma",
+       "readers": [
+        "abu-amr"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On Abū ʿAmr, by Abū ʿAbd al-Raḥmān from his father."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "252",
+     "quote": "فمروي عنه الوقف على ﴿ما﴾ وعلى اللام",
+     "gives": [
+      {
+       "way": "ma",
+       "readers": [
+        "kisai"
+       ]
+      },
+      {
+       "way": "lam",
+       "readers": [
+        "kisai"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On al-Kisāʾī."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "252",
+     "quote": "ووقف الباقون على اللام منفصلة",
+     "gives": [
+      {
+       "way": "lam",
+       "rest_of": "seven",
+       "except": [
+        "abu-amr",
+        "kisai"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "264",
+     "quote": "على ما دون اللام في الأربعة",
+     "gives": [
+      {
+       "way": "ma",
+       "readers": [
+        "abu-amr"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On Abū ʿAmr, by Abū ʿAbd al-Raḥmān from his father."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "264",
+     "quote": "واختلف في ذلك عن الكسائي فروي عنه الوقف على ما وعلى اللام",
+     "gives": [
+      {
+       "way": "ma",
+       "readers": [
+        "kisai"
+       ]
+      },
+      {
+       "way": "lam",
+       "readers": [
+        "kisai"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "264",
+     "quote": "ووقف الباقون على اللام منفصلة",
+     "gives": [
+      {
+       "way": "lam",
+       "rest_of": "ten",
+       "except": [
+        "abu-amr",
+        "kisai"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "31",
+     "verse": "381",
+     "quote": "ومال لدى الفرقان والكهف والنسا وسال على ما حج والخلف رتلا",
+     "gives": [
+      {
+       "way": "ma",
+       "readers": [
+        "abu-amr",
+        "kisai"
+       ]
+      },
+      {
+       "way": "lam",
+       "readers": [
+        "kisai"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The signs of Abū ʿAmr and al-Kisāʾī, of whom both are told."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "19",
+     "verse": "51",
+     "quote": "ولام مال مع ويكأنه ويكأن كذا تلا",
+     "gives": [
+      {
+       "way": "lam",
+       "readers": [
+        "yaqub"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The verse goes on from the sign of Yaʿqūb at the end of verse 50."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/146",
+     "quote": "فاتفق كلهم عن أبى عمرو على الوقف على (ما)",
+     "gives": [
+      {
+       "way": "ma",
+       "readers": [
+        "abu-amr"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ]
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/146",
+     "quote": "أما الكسائى فقد ثبت عنه الوقف على (ما) وعلى اللام من طريقين صحيحين",
+     "gives": [
+      {
+       "way": "ma",
+       "readers": [
+        "kisai"
+       ]
+      },
+      {
+       "way": "lam",
+       "readers": [
+        "kisai"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ]
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/146",
+     "quote": "على أن الباقين يقفون على اللام",
+     "gives": [
+      {
+       "way": "lam",
+       "rest_of": "ten",
+       "except": [
+        "abu-amr",
+        "kisai"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ]
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/146",
+     "quote": "فيحتمل عند هؤلاء الوقف عليها كما كتبت لجميع القراء اتباعا للرسم",
+     "gives": [
+      {
+       "way": "lam",
+       "readers": [
+        "nafi",
+        "ibn-kathir",
+        "abu-amr",
+        "ibn-amir",
+        "asim",
+        "hamzah",
+        "kisai",
+        "abu-jafar",
+        "yaqub",
+        "khalaf"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "\"These\" are the many books that tell of no difference here; \"it\" is the lām. The author calls this the clearer way by comparison. Of Abū ʿAmr the page says that the stop on ما told of him does not rule out the lām, and that no words came from al-Dūrī or al-Sūsī."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/146",
+     "quote": "وأما الوقف على (ما) عند هؤلاء فيجوز بلا نظر عندهم على الجميع",
+     "gives": [
+      {
+       "way": "ma",
+       "readers": [
+        "nafi",
+        "ibn-kathir",
+        "abu-amr",
+        "ibn-amir",
+        "asim",
+        "hamzah",
+        "kisai",
+        "abu-jafar",
+        "yaqub",
+        "khalaf"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "\"These\" are the many books that tell of no difference here. The author adds that this is his own choice."
+    }
+   ],
+   "why": []
+  },
+  {
+   "id": "waqf-rasm.wayka",
+   "title": "ويكأن and ويكأنه",
+   "scope": "When one stops within ويكأن or ويكأنه (28:82)",
+   "note": "Al-Nashr 2/151 and 152 tells other reports of Abū ʿAmr too: a stop on the yāʾ, and a stop on the whole word.",
+   "ways": [
+    {
+     "id": "ya",
+     "description": "One stops on the yāʾ"
+    },
+    {
+     "id": "kaf",
+     "description": "One stops on the kāf"
+    },
+    {
+     "id": "whole",
+     "description": "One stops on the end of the word, as it is written"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "252",
+     "quote": "و﴿ويكأنه﴾ على الياء منفصلة",
+     "gives": [
+      {
+       "way": "ya",
+       "readers": [
+        "kisai"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On al-Kisāʾī, by al-Dūrī and others. The sentence begins on page 251 with ويكأن."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "252",
+     "quote": "وروي عن أبي عمرو أنه وقف على الكاف",
+     "gives": [
+      {
+       "way": "kaf",
+       "readers": [
+        "abu-amr"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "\"It is told\": the page does not say it firmly."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "252",
+     "quote": "ووقف الباقون على الكلمة بأسرها",
+     "gives": [
+      {
+       "way": "whole",
+       "rest_of": "seven",
+       "except": [
+        "kisai",
+        "abu-amr"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "264",
+     "quote": "ووقف الكسائي من رواية الدوري وغيره على قوله تعالى: (ويكأن الله وويكأنه) على الياء منفصلة",
+     "gives": [
+      {
+       "way": "ya",
+       "readers": [
+        "kisai"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "By al-Dūrī and others."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "264",
+     "quote": "وروى عن أبي عمرو أنه وقف على الكاف",
+     "gives": [
+      {
+       "way": "kaf",
+       "readers": [
+        "abu-amr"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "\"It is told\": the page does not say it firmly."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "264",
+     "quote": "ووقف [الباقون] على الكلمة بأسرها",
+     "gives": [
+      {
+       "way": "whole",
+       "rest_of": "ten",
+       "except": [
+        "kisai",
+        "abu-amr"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "31",
+     "verse": "384",
+     "quote": "وقف ويكأنه ويكأن برسمه وبالياء قف رفقا وبالكاف حللا",
+     "gives": [
+      {
+       "way": "ya",
+       "readers": [
+        "kisai"
+       ]
+      },
+      {
+       "way": "kaf",
+       "readers": [
+        "abu-amr"
+       ]
+      },
+      {
+       "way": "whole",
+       "rest_of": "seven",
+       "except": [
+        "kisai",
+        "abu-amr"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "19",
+     "verse": "51",
+     "quote": "ولام مال مع ويكأنه ويكأن كذا تلا",
+     "gives": [
+      {
+       "way": "whole",
+       "readers": [
+        "yaqub"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The verse goes on from the sign of Yaʿqūb at the end of verse 50."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/151",
+     "quote": "فروى جماعة عن الكسائى أنه يقف على الياء مقطوعة من الكاف",
+     "gives": [
+      {
+       "way": "ya",
+       "readers": [
+        "kisai"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ]
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/151",
+     "quote": "وعن أبى عمرو أنه يقف على الكاف مقطوعة من الهمزة",
+     "gives": [
+      {
+       "way": "kaf",
+       "readers": [
+        "abu-amr"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "Most books that have it tell it as weak. The page says this of al-Kisāʾī's way too, and that al-Dānī did not rely on the kāf in any of his books."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/152",
+     "quote": "فالوقف عندهم على الكلمة بأسرها وهذا هو الأولى والمختار فى مذاهب الجميع",
+     "gives": [
+      {
+       "way": "whole",
+       "readers": [
+        "kisai",
+        "abu-amr"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "Those who tell nothing special of al-Kisāʾī and Abū ʿAmr."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/152",
+     "quote": "فالوقف عندهم على الكلمة بأسرها وهذا هو الأولى والمختار فى مذاهب الجميع",
+     "gives": [
+      {
+       "way": "whole",
+       "rest_of": "ten",
+       "except": [
+        "kisai",
+        "abu-amr"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ]
+    }
+   ],
+   "why": []
+  }
+ ],
+ "notes": [
+  {
+   "scope": "When these stops are used",
+   "book": "nashr-dabba",
+   "page": "2/157",
+   "quote": "وإنما القصد بتعريف الوقف هنا على سبيل الاضطرار",
+   "says": "The page says of all that this chapter names that one may not stop there on purpose. The rules are for one who has to stop, or who is tested by a teacher."
+  },
+  {
+   "scope": "Words that some read as one thing and some as many: كلمت (6:115, 10:33, 10:96, 40:6), آيات (12:7, 29:50), غيابت (12:10, 12:15), الغرفات (34:37), بينت (35:40), ثمرات (41:47) and جمالت (77:33)",
+   "book": "nashr-dabba",
+   "page": "2/131",
+   "quote": "ومن قرأه بالجمع وقف عليه بالتاء كسائر الجموع",
+   "says": "One who reads the word as one thing follows his own rule above, with a hāʾ or a tāʾ. Who reads which belongs to those verses. In 10:96 and 40:6 the muṣḥafs differ in the writing."
+  },
+  {
+   "scope": "حصرت (4:90) in the reading of Yaʿqūb",
+   "book": "nashr-dabba",
+   "page": "2/131",
+   "quote": "قرأ يعقوب بالتنوين والنصب على أنه اسم مؤنث",
+   "says": "Some books have a hāʾ for him when stopping, by his own rule. Others have a tāʾ for all. One book allows both for him."
+  },
+  {
+   "scope": "آل ياسين (37:130)",
+   "book": "nashr-dabba",
+   "page": "2/147",
+   "quote": "فيجوز قطعهما وقفا",
+   "says": "For those who read آل as a word of its own. For those who read the whole as one word, one may not stop within it, although it is written apart."
+  },
+  {
+   "scope": "Where the muṣḥafs differ from each other",
+   "book": "nashr-dabba",
+   "page": "2/158",
+   "quote": "فينبغى أن تتبع فى تلك المصاحف مذاهب أئمة أمصار تلك المصاحف",
+   "says": "Each reader is followed by the muṣḥaf of his own city: Nāfiʿ and Abū Jaʿfar by that of Medina, and so on."
+  },
+  {
+   "scope": "ياعباد الذين آمنوا (39:10)",
+   "book": "nashr-dabba",
+   "page": "2/138",
+   "quote": "فلا خلاف فى حذفهمافى الحالين",
+   "says": "Without a yāʾ in stopping and in going on. Abū al-ʿAlāʾ alone has a yāʾ for Ruways when stopping (2/140 and 141)."
+  }
+ ],
+ "left": [
+  "لكنا (18:38), الظنونا (33:10), الرسولا (33:66), السبيلا (33:67), سلاسلا (76:4), قواريرا (76:15, 76:16), ثمود (11:68) and ألا يسجدوا (27:25): al-Nashr leaves them to their surahs.",
+  "يردن (36:23), آتان (27:36), عباد (39:17) and the other yāʾs that are not written: these belong to the chapter on the added yāʾs.",
+  "What al-Taysīr, Taḥbīr al-Taysīr and al-Shāṭibiyyah say of هاد, يناد, بهاد, يتسنه, اقتده and the words of al-Ḥāqqah in their own surahs.",
+  "Which words are written joined and which apart (al-Nashr 2/147 to 157).",
+  "We did not look for this chapter in al-Mabsūṭ and al-Sabʿah.",
+  "The words of Ṭayyibat al-Nashr itself. For its path, al-Nashr is cited."
+ ]
+}

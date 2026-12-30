@@ -7,12 +7,13 @@ qirāʾāt.
 > **Status: just started.** The first data is the chain from the Prophet ﷺ to the ten imams and their twenty transmitters. Every link has
 > its page. A link is `verified` when two independent books state it in the same way; the rest are `unverified` or `disputed`. The
 > first surah, *al-Fātiḥah*, is entered with its word differences, as a draft: read it [side by side](texts/001/compare.md) or in each transmitter's
-> own text. The general rules are being entered chapter by chapter; eighteen are here as drafts, [the words said before reciting](texts/rules/istiadhah.md),
+> own text. The general rules are being entered chapter by chapter; twenty are here as drafts, [the words said before reciting](texts/rules/istiadhah.md),
 > [the basmalah](texts/rules/basmalah.md), [merging a letter that has a vowel](texts/rules/idgham-kabir.md), [the hāʾ of the pronoun](texts/rules/ha-al-kinayah.md), [lengthening a long vowel](texts/rules/madd.md), [two hamzahs in one word](texts/rules/hamzatan-kalimah.md), [two hamzahs in two words](texts/rules/hamzatan-kalimatayn.md),
 > [a hamzah on its own](texts/rules/hamz-mufrad.md), [moving the vowel of the hamzah](texts/rules/naql.md), [the short pause before a hamzah](texts/rules/sakt.md), [stopping on a word with a hamzah](texts/rules/waqf-hamz.md),
 > [merging a letter that has no vowel](texts/rules/idgham-saghir.md), [the nūn that has no vowel, and the tanwīn](texts/rules/nun-sakinah.md),
-> [tilting an alif](texts/rules/imalah.md), [single words with a tilt](texts/rules/imalah-words.md), [stopping on the hāʾ of the feminine](texts/rules/ha-tanith.md), [the thick and the light rāʾ](texts/rules/ra.md)
-> and [the thick and the light lām](texts/rules/lam.md). Nothing in this repository should be used for recitation, teaching or printing until a qualified scholar of
+> [tilting an alif](texts/rules/imalah.md), [single words with a tilt](texts/rules/imalah-words.md), [stopping on the hāʾ of the feminine](texts/rules/ha-tanith.md), [the thick and the light rāʾ](texts/rules/ra.md),
+> [the thick and the light lām](texts/rules/lam.md), [stopping at the end of a word](texts/rules/waqf-kalim.md)
+> and [stopping by the written form](texts/rules/waqf-rasm.md). Nothing in this repository should be used for recitation, teaching or printing until a qualified scholar of
 > qirāʾāt has reviewed it and the release says so.
 
 ## Why
