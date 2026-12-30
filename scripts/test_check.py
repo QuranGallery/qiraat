@@ -6,7 +6,9 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
-from check import check, link_status, open_ends, same_page, stated_type  # noqa: E402
+import surahs  # noqa: E402
+import texts  # noqa: E402
+from check import READINGS, check, independent, link_status, open_ends, same_page, stated_type  # noqa: E402
 
 DATA = Path(__file__).parent.parent / "data"
 
@@ -76,12 +78,106 @@ class Checks(unittest.TestCase):
             ("links", lambda d: d[0].update(evidence=[]), "but the evidence gives 'unknown'"),
             ("books", lambda d: d[0].update(built_on=[{}]), "wrong type"),
             ("books", lambda d: d[0].update(built_on=["no-such-book"]), "built on unknown"),
+            ("books", lambda d: d[0].update(paths=["warsh"]), "unknown path"),
             ("readings", lambda d: d.clear(), "'asim.hafs' is missing"),
             ("links", lambda d: evidence(d).update(book="nashr-dabba", page="1/86-87", quote="سنة تسع وعشرين وخمسمائة"), "confirmed mistake m0001"),
         ]
         for name, change, expected in cases:
             with self.subTest(expected):
                 self.assertIn(expected, self.broken(name, change))
+
+    def broken_surah(self, change):
+        with tempfile.TemporaryDirectory() as folder:
+            for path in DATA.glob("*.json"):
+                (Path(folder) / path.name).write_text(path.read_text(encoding="utf-8"), encoding="utf-8")
+            (Path(folder) / "surahs").mkdir()
+            doc = json.loads((DATA / "surahs/001.json").read_text(encoding="utf-8"))
+            change(doc)
+            (Path(folder) / "surahs/001.json").write_text(json.dumps(doc), encoding="utf-8")
+            return "\n".join(check(folder))
+
+    def test_each_break_in_a_surah_is_noticed(self):
+        entry = lambda d: d["entries"][0]
+        evidence = lambda d: entry(d)["evidence"][0]
+        gives = lambda d: evidence(d)["gives"]
+        cases = [
+            (lambda d: d.update(extra=1), "unknown field"),
+            (lambda d: d.update(surah=2), "wrong format number or surah"),
+            (lambda d: d["ruler"]["verses"][3].pop(0), "the word at 1:4:1 is"),
+            (lambda d: entry(d)["ways"][1]["edits"][0].update({"from": "\u0632"}), "is not found exactly once"),
+            (lambda d: d["ruler"]["verses"][3].__setitem__(0, "malik"), "not a word of the Quran"),
+            (lambda d: entry(d)["places"].update({"1:9:1": "x"}), "unknown place '1:9:1'"),
+            (lambda d: entry(d)["places"].update({"1:4:1": "\u064a\u064e\u0648\u0652\u0645\u0650"}), "the word at 1:4:1 is"),
+            (lambda d: d["agreed"][0].update(places={}), "no place"),
+            (lambda d: d["entries"][3]["ways"][1]["edits"].pop(), "does not reach every place"),
+            (lambda d: next(e for e in entry(d)["evidence"] if e["book"] == "mabsut-hakimi-1401").update(paths=["tayyibah"]), "does not speak for this path"),
+            (lambda d: gives(d)[0].update(readers=[{}]), "unknown or empty"),
+            (lambda d: gives(d)[1].update({"except": [["asim"]]}), "unknown or empty"),
+            (lambda d: entry(d).update(id="2.malik"), "not a valid identifier"),
+            (lambda d: d["entries"].append(entry(d)), "used twice"),
+            (lambda d: entry(d)["ways"].pop(), "fewer than two ways"),
+            (lambda d: entry(d)["ways"][1]["edits"][0].update(place="1:4:2"), "wrong edit"),
+            (lambda d: evidence(d).update(page="1/104"), "wrong volume"),
+            (lambda d: evidence(d).update(book="no-such-book"), "unknown book"),
+            (lambda d: evidence(d).update(quote="malik"), "not a quotation in Arabic"),
+            (lambda d: evidence(d).update(paths=["warsh"]), "unknown or empty 'warsh'"),
+            (lambda d: evidence(d).update(gives=[]), "does not say why"),
+            (lambda d: evidence(d).update(status="verified"), "unknown field"),
+            (lambda d: gives(d)[0].update(way="both"), "unknown way"),
+            (lambda d: gives(d)[0].update(way={}), "unknown way"),
+            (lambda d: d["entries"][1]["ways"][2].pop("sign"), "two ways look the same"),
+            (lambda d: entry(d).update(together="yes"), "wrong type"),
+            (lambda d: gives(d)[0].update(readers=["ibn-muhaysin"]), "unknown or empty 'ibn-muhaysin'"),
+            (lambda d: gives(d)[0].update(readers=["asim", "asim.hafs"]), "his imam are both named"),
+            (lambda d: gives(d).append(gives(d)[1]), "'the rest' twice"),
+            (lambda d: gives(d)[1].update(rest_of="all"), "the rest of what"),
+            (lambda d: entry(d)["evidence"].append(evidence(d)), "same evidence twice"),
+            (lambda d: entry(d)["why"][0].update(way="both"), "unknown way"),
+            (lambda d: d["verse_ends"]["differences"][0].update(counted_by=["makki"]), "does not fit the ruler"),
+        ]
+        for i, (change, expected) in enumerate(cases):
+            with self.subTest(i=i, expected=expected):
+                self.assertIn(expected, self.broken_surah(change))
+
+    def test_reading_status(self):
+        book = lambda author, built_on=(): {"author": author, "built_on": list(built_on), "examined": True, "confirmed": "title page"}
+        books = {"a": book("x"), "b": book("y"), "c": book("z", ["a"])}
+        path = "tayyibah"
+        e = lambda name, *g, paths=(path,): {"book": name, "gives": list(g), **({"paths": list(paths)} if paths else {})}
+        g = lambda way, *readers, **k: {"way": way, "readers": list(readers), **k}
+
+        def cell(*evidence, reader="asim.hafs"):
+            entry = {"ways": [{"id": "one"}, {"id": "two"}], "evidence": list(evidence)}
+            return {w: c["status"] for w, c in surahs.readings_of(entry, books, independent, list(READINGS))[path][reader]["ways"].items()}
+        self.assertEqual(cell(), {})
+        self.assertEqual(cell(e("a", g("one", "asim"))), {"one": "unverified"})
+        self.assertEqual(cell(e("a", g("one", "asim")), e("b", g("one", "asim"))), {"one": "verified"})
+        self.assertEqual(cell(e("a", g("one", "asim")), e("c", g("one", "asim"))), {"one": "unverified"})
+        self.assertEqual(cell(e("a", g("one", "asim")), e("b", g("one", "asim"), paths=())), {"one": "unverified"})
+        self.assertEqual(cell(e("a", g("one", "asim")), e("b", g("two", "asim"))), {"one": "disputed", "two": "disputed"})
+        self.assertEqual(cell(e("a", g("one", "asim")), e("b", g("one", "asim"), g("two", "asim"))), {"one": "verified", "two": "unverified"})
+        self.assertEqual(cell(e("a", g("one", "asim")), e("b", g("one", "asim", rejects=True))), {"one": "disputed"})
+        both = {"ways": [{"id": "one"}, {"id": "two"}], "evidence": [e("a", g("one", "asim")), e("b", g("two", "asim"), paths=()), e("b", g("one", "asim", rejects=True), paths=())]}
+        got = surahs.readings_of(both, books, independent, list(READINGS))[path]["asim.hafs"]
+        self.assertEqual((list(got["ways"]), got["elsewhere"], got["rejected"]), (["one"], {"two": [1]}, {"one": [2]}))
+        mistaken = surahs.readings_of(both, books, independent, list(READINGS), lambda x: x["book"] == "a")[path]["asim.hafs"]
+        self.assertEqual(mistaken["ways"]["one"]["status"], "disputed")
+        rest = {"way": "two", "rest_of": "seven"}
+        self.assertEqual(cell(e("a", g("one", "asim.shubah"), rest)), {"two": "unverified"})
+        self.assertEqual(cell(e("a", g("one", "asim.shubah"), rest), reader="yaqub.rawh"), {})
+        self.assertEqual(cell(e("a", {**rest, "except": ["asim"]})), {})
+
+    def test_fatihah(self):
+        """The readings of al-Fatihah that every student knows. They guard the scripts; they are not evidence."""
+        read = json.loads(texts.build()["001/readings.json"])["readings"]
+        for path in surahs.PATHS:
+            have = lambda entry, way: {t for t, c in read[entry][path].items() if way in c["ways"]}
+            of = lambda *imams: {t for i in imams for t in surahs.expand(i, READINGS)}
+            self.assertEqual(have("1.malik", "alif"), of("asim", "kisai", "yaqub", "khalaf"))
+            self.assertEqual(have("1.alayhim-ha", "dammah"), of("hamzah", "yaqub"))
+            self.assertEqual(have("1.alayhim-mim", "silah"), of("ibn-kathir", "abu-jafar", "nafi.qalun"))
+            self.assertEqual(have("1.al-sirat", "sin"), of("ibn-kathir.qunbul", "yaqub.ruways"))
+            self.assertTrue(all(c["ways"] for e in read.values() for c in e[path].values()))
 
     def test_pages(self):
         for a, b, same in (("1/133", "1/133-134", True), ("70", "70", True), ("1/70", "2/70", False), ("1/133-134", "1/135", False), ("70", "1/70", False)):

@@ -1,0 +1,2088 @@
+{
+ "format": 1,
+ "surah": 1,
+ "ruler": {
+  "source": "Read by eye from the Madinah muṣḥaf (King Fahd Complex, Ḥafṣ from ʿĀṣim) and typed here. The signs for stopping and for tajwīd are left out.",
+  "verses": [
+   [
+    "بِسْمِ",
+    "ٱللَّهِ",
+    "ٱلرَّحْمَٰنِ",
+    "ٱلرَّحِيمِ"
+   ],
+   [
+    "ٱلْحَمْدُ",
+    "لِلَّهِ",
+    "رَبِّ",
+    "ٱلْعَٰلَمِينَ"
+   ],
+   [
+    "ٱلرَّحْمَٰنِ",
+    "ٱلرَّحِيمِ"
+   ],
+   [
+    "مَٰلِكِ",
+    "يَوْمِ",
+    "ٱلدِّينِ"
+   ],
+   [
+    "إِيَّاكَ",
+    "نَعْبُدُ",
+    "وَإِيَّاكَ",
+    "نَسْتَعِينُ"
+   ],
+   [
+    "ٱهْدِنَا",
+    "ٱلصِّرَٰطَ",
+    "ٱلْمُسْتَقِيمَ"
+   ],
+   [
+    "صِرَٰطَ",
+    "ٱلَّذِينَ",
+    "أَنْعَمْتَ",
+    "عَلَيْهِمْ",
+    "غَيْرِ",
+    "ٱلْمَغْضُوبِ",
+    "عَلَيْهِمْ",
+    "وَلَا",
+    "ٱلضَّآلِّينَ"
+   ]
+  ]
+ },
+ "verse_ends": {
+  "evidence": [
+   {
+    "book": "bayan-hamad-1414",
+    "page": "139",
+    "quote": "وهي سبع آيات في جميع العدد. اختلافها آيتان: ﴿بسم الله الرحمٰن الرحيم﴾ عدّها المكي والكوفي، ولم يعدّها الباقون ﴿أَنْعَمْتَ عليهم﴾ لم يعدّها المكي والكوفي، وعدّها الباقون"
+   }
+  ],
+  "differences": [
+   {
+    "after": "1:1:4",
+    "counted_by": [
+     "makki",
+     "kufi"
+    ],
+    "word": "ٱلرَّحِيمِ"
+   },
+   {
+    "after": "1:7:4",
+    "counted_by": [
+     "madani-first",
+     "madani-last",
+     "basri",
+     "shami"
+    ],
+    "word": "عَلَيْهِمْ"
+   }
+  ]
+ },
+ "agreed": [
+  {
+   "places": {
+    "1:1:1": "بِسْمِ",
+    "1:1:4": "ٱلرَّحِيمِ"
+   },
+   "book": "taysir-shaghdali-1436",
+   "page": "128",
+   "quote": "ولا خلاف في التسمية في أول فاتحة الكتاب",
+   "says": "There is no difference among the seven over saying the basmalah at the start of this surah."
+  },
+  {
+   "places": {
+    "1:1:1": "بِسْمِ",
+    "1:1:4": "ٱلرَّحِيمِ"
+   },
+   "book": "nashr-dabba",
+   "page": "1/271",
+   "quote": "واتفق القراء عليها فى أول الفاتحة",
+   "says": "The readers agree on the basmalah at the start of this surah. Ibn al-Jazarī quotes this from al-Sakhāwī."
+  },
+  {
+   "places": {
+    "1:4:1": "مَٰلِكِ"
+   },
+   "book": "mabsut-hakimi-1401",
+   "page": "86",
+   "quote": "ولم يختلفوا في كسر الكاف واللام",
+   "says": "They did not differ over the kasrah of the kāf and the lām."
+  }
+ ],
+ "entries": [
+  {
+   "id": "1.malik",
+   "places": {
+    "1:4:1": "مَٰلِكِ"
+   },
+   "title": "With or without alif",
+   "ways": [
+    {
+     "id": "alif",
+     "description": "With an alif after the mīm: mālik",
+     "edits": []
+    },
+    {
+     "id": "no-alif",
+     "description": "Without the alif: malik",
+     "edits": [
+      {
+       "place": "1:4:1",
+       "from": "مَٰ",
+       "to": "مَ"
+      }
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "book": "sabah-dayf-1972",
+     "page": "104",
+     "quote": "فقرأ عاصم والكسائى: (مَٰلِكِ يَوْمِ الدِّين) بأَلف، وقرأ الباقون: (مَلِكِ) بغير أَلف",
+     "gives": [
+      {
+       "way": "alif",
+       "readers": [
+        "asim",
+        "kisai"
+       ]
+      },
+      {
+       "way": "no-alif",
+       "rest_of": "seven"
+      }
+     ]
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "129",
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "quote": "قرأ عاصم والكسائي: ﴿مَٰلِكِ يَوْمِ ٱلدِّينِ﴾ بالألف، والباقون بغير ألف",
+     "gives": [
+      {
+       "way": "alif",
+       "readers": [
+        "asim",
+        "kisai"
+       ]
+      },
+      {
+       "way": "no-alif",
+       "rest_of": "seven"
+      }
+     ]
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "9",
+     "verse": "108",
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "quote": "ومالك يوم الدين راويه ناصر",
+     "gives": [
+      {
+       "way": "alif",
+       "readers": [
+        "asim",
+        "kisai"
+       ]
+      }
+     ],
+     "note": "The letter rāʾ stands for al-Kisāʾī and nūn for ʿĀṣim."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "186",
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "quote": "قرأ عاصم والكسائي ويعقوب وخلف: (ومالك يوم الدين) بالألف والباقون بغير ألف",
+     "gives": [
+      {
+       "way": "alif",
+       "readers": [
+        "asim",
+        "kisai",
+        "yaqub",
+        "khalaf"
+       ]
+      },
+      {
+       "way": "no-alif",
+       "rest_of": "ten"
+      }
+     ],
+     "note": "The wāw before the word is in the print."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "14",
+     "verse": "10",
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "quote": "ومالك حز فز",
+     "gives": [
+      {
+       "way": "alif",
+       "readers": [
+        "yaqub",
+        "khalaf"
+       ]
+      }
+     ],
+     "note": "The letter ḥāʾ stands for Yaʿqūb and fāʾ for Khalaf, one of the ten."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/271",
+     "paths": [
+      "tayyibah"
+     ],
+     "quote": "اختلفوا فى (مالك يوم الدين) فقرأ عاصم والكسائى ويعقوب وخلف بالألف مداً. وقرأ الباقون بغير الف قصراً",
+     "gives": [
+      {
+       "way": "alif",
+       "readers": [
+        "asim",
+        "kisai",
+        "yaqub",
+        "khalaf"
+       ]
+      },
+      {
+       "way": "no-alif",
+       "rest_of": "ten"
+      }
+     ]
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "86",
+     "quote": "قرأ أبو جعفر ونافع وابن كثير وأبو عمرو وابن عامر وحمزة: (مَلِكِ) بغير ألف. وقرأ عاصم والكسائي ويعقوب وأبو حاتم وخلف (مَالِكِ يَوْمِ الدِّينِ) بالألف",
+     "gives": [
+      {
+       "way": "no-alif",
+       "readers": [
+        "abu-jafar",
+        "nafi",
+        "ibn-kathir",
+        "abu-amr",
+        "ibn-amir",
+        "hamzah"
+       ]
+      },
+      {
+       "way": "alif",
+       "readers": [
+        "asim",
+        "kisai",
+        "yaqub",
+        "khalaf"
+       ]
+      }
+     ]
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "86",
+     "quote": "قرأت على أبي عمر الدوري قال: قال الكسائي: اقرأ (مَلِكِ يَوْمِ الدِّينِ) و(مَالِكِ يَوْمِ الدِّينِ)، يعني أنه كان يقرأ بالوجهين بالألف وغير الألف",
+     "gives": [
+      {
+       "way": "no-alif",
+       "readers": [
+        "kisai.duri"
+       ]
+      },
+      {
+       "way": "alif",
+       "readers": [
+        "kisai.duri"
+       ]
+      }
+     ],
+     "note": "A report beside the reading above. The speaker is Abū ʿAlī al-Ṣawwāf, from whom Ibn Mihrān has it through Bakkār."
+    }
+   ],
+   "why": [
+    {
+     "way": "alif",
+     "book": "sabah-dayf-1972",
+     "page": "104",
+     "quote": "وحجة مَنْ قرأ: (مَٰلِكِ) قوله: (مَٰلِكَ ٱلْمُلْكِ) ولم يقل: مَلِكَ الْمُلْكِ",
+     "says": "Those who read mālik point to mālik al-mulk (3:26), where the Quran does not say malik."
+    },
+    {
+     "way": "no-alif",
+     "book": "sabah-dayf-1972",
+     "page": "104",
+     "quote": "وحجة من قرأ: (مَلِكِ) قوله: (مَلِكِ النَّاس) وقوله: (المَلِكُ القُدُّوسُ)",
+     "says": "Those who read malik point to malik al-nās (114:2) and al-malik al-quddūs (59:23)."
+    },
+    {
+     "way": "alif",
+     "book": "sabah-dayf-1972",
+     "page": "104",
+     "quote": "وقد رُويا جميعاً عن النبى صلى الله عليه وسلم",
+     "says": "Ibn Mujāhid says that both are transmitted from the Prophet ﷺ."
+    },
+    {
+     "way": "no-alif",
+     "book": "sabah-dayf-1972",
+     "page": "104",
+     "quote": "وقد رُويا جميعاً عن النبى صلى الله عليه وسلم",
+     "says": "Ibn Mujāhid says that both are transmitted from the Prophet ﷺ."
+    }
+   ]
+  },
+  {
+   "id": "1.al-sirat",
+   "places": {
+    "1:6:2": "ٱلصِّرَٰطَ"
+   },
+   "title": "Ṣād, sīn or ishmām",
+   "ways": [
+    {
+     "id": "sad",
+     "description": "With a pure ṣād",
+     "edits": []
+    },
+    {
+     "id": "sin",
+     "description": "With sīn",
+     "edits": [
+      {
+       "place": "1:6:2",
+       "from": "ص",
+       "to": "س"
+      }
+     ]
+    },
+    {
+     "id": "ishmam",
+     "description": "With ishmām: a sound between ṣād and zāy",
+     "edits": [],
+     "sign": "إشمام"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "sabah-dayf-1972",
+     "page": "105",
+     "quote": "فقرأ ابن كثير: (السِّرَٰط) بالسين فى كل القرآن فى رواية القوَّاس وعُبَيْد بن عَقِيل، عن شبل",
+     "gives": [],
+     "note": "Al-Qawwās is the teacher of Qunbul. The page does not name Qunbul, so it is not given to him here."
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "105",
+     "quote": "وروى البَزِّى وعبد الوهاب بن فُلَيْح، عن أصحابهما، عن ابن كثير: بالصاد فى كل القرآن",
+     "gives": [
+      {
+       "way": "sad",
+       "readers": [
+        "ibn-kathir.bazzi"
+       ]
+      }
+     ]
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "106",
+     "quote": "الباقون: (الصِّرَٰط) بالصاد، غير أن حمزة كان يسمِّن الصاد، فيلفظ بها بين الصاد والزاى، ولا يضبطها الكتاب",
+     "gives": [
+      {
+       "way": "ishmam",
+       "readers": [
+        "hamzah"
+       ]
+      },
+      {
+       "way": "sad",
+       "rest_of": "seven",
+       "except": [
+        "ibn-kathir"
+       ]
+      }
+     ],
+     "note": "Abū ʿAmr is counted among the rest. The other reports from him on p. 105 are listed under the reports."
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "106",
+     "quote": "حدثنا خلاد، قال: لم يقرأ سليم: (الصِّرٰط) إلا بالصاد، إلا أن سُلَيْماً كان يقرأ فى الصلاة بشبه الزاى، فى هذه وحدها",
+     "gives": [],
+     "note": "Khallād says this of his teacher Sulaym. It is not entered as the reading of Khallād himself."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "129-130",
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "quote": "خلف: ﴿ٱلصِّرَٰطَ﴾، و﴿صِرَٰطَ﴾ حيث وقعا بإشمام الصاد الزاي، وخلّاد بإشمامها الزاي في قوله ﷿: ﴿ٱلصِّرَٰطَ ٱلْمُسْتَقِيمَ﴾ هنا خاصة، وقنبل بالسين حيث وقع. والباقون بالصاد",
+     "gives": [
+      {
+       "way": "ishmam",
+       "readers": [
+        "hamzah.khalaf"
+       ]
+      },
+      {
+       "way": "ishmam",
+       "readers": [
+        "hamzah.khallad"
+       ]
+      },
+      {
+       "way": "sin",
+       "readers": [
+        "ibn-kathir.qunbul"
+       ]
+      },
+      {
+       "way": "sad",
+       "rest_of": "seven"
+      }
+     ]
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "9",
+     "verse": "108-109",
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "quote": "وعند سراط والسراط ل قنبلا بحيث أتى والصاد زايا أشمها لدى خلف واشمم لخلاد الاولا",
+     "gives": [
+      {
+       "way": "sin",
+       "readers": [
+        "ibn-kathir.qunbul"
+       ]
+      },
+      {
+       "way": "ishmam",
+       "readers": [
+        "hamzah.khalaf"
+       ]
+      },
+      {
+       "way": "ishmam",
+       "readers": [
+        "hamzah.khallad"
+       ]
+      }
+     ]
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "186",
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "quote": "[وخلف عن حمزة]: الصراط وصراط حيث وقعا بإشمام الصاد [الزاي]، وخلاد بإشمامها الزاي في قوله تعالى: (الصراط المستقيم) [هنا] خاصة، وقنبل ورويس بالسين حيث وقعا، والباقون بالصاد",
+     "gives": [
+      {
+       "way": "ishmam",
+       "readers": [
+        "hamzah.khalaf"
+       ]
+      },
+      {
+       "way": "ishmam",
+       "readers": [
+        "hamzah.khallad"
+       ]
+      },
+      {
+       "way": "sin",
+       "readers": [
+        "ibn-kathir.qunbul",
+        "yaqub.ruways"
+       ]
+      },
+      {
+       "way": "sad",
+       "rest_of": "ten"
+      }
+     ]
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "14",
+     "verse": "10-11",
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "quote": "والصراط فه اسجلا وبالسين طب",
+     "gives": [
+      {
+       "way": "sad",
+       "readers": [
+        "khalaf"
+       ]
+      },
+      {
+       "way": "sin",
+       "readers": [
+        "yaqub.ruways"
+       ]
+      }
+     ],
+     "note": "The letter fāʾ stands for Khalaf, one of the ten, and ṭāʾ for Ruways."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/271",
+     "paths": [
+      "tayyibah"
+     ],
+     "quote": "فرواه رويس حيث وقع وكيف أتى بالسين. واختلف عن قنبل فرواه عنه بالسين كذلك ابن مجاهد",
+     "gives": [
+      {
+       "way": "sin",
+       "readers": [
+        "yaqub.ruways",
+        "ibn-kathir.qunbul"
+       ]
+      }
+     ],
+     "note": "For Qunbul this is the way of Ibn Mujāhid."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/272",
+     "paths": [
+      "tayyibah"
+     ],
+     "quote": "ورواه عنه ابن شنبوذ بالصاد؛ وكذلك سائر الرواة عن قنبل وبذلك قرأ الباقون إلا حمزة فروى عنه خلف بإشمام الصاد الزاى فى جميع القرآن",
+     "gives": [
+      {
+       "way": "sad",
+       "readers": [
+        "ibn-kathir.qunbul"
+       ]
+      },
+      {
+       "way": "ishmam",
+       "readers": [
+        "hamzah.khalaf"
+       ]
+      },
+      {
+       "way": "sad",
+       "rest_of": "ten",
+       "except": [
+        "yaqub.ruways",
+        "hamzah.khallad"
+       ]
+      }
+     ],
+     "note": "For Qunbul this is the way of Ibn Shanabūdh and of the others who transmit from him. Khallād is treated in the next sentence of the page."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/272",
+     "paths": [
+      "tayyibah"
+     ],
+     "quote": "واختلف عن خلاد فى اشمام الأول فقط أو حرفى الفاتحة خاصة أو المعروف باللام فى جميع القرآن أو لا إشمام فى شىء",
+     "gives": [
+      {
+       "way": "ishmam",
+       "readers": [
+        "hamzah.khallad"
+       ]
+      },
+      {
+       "way": "sad",
+       "readers": [
+        "hamzah.khallad"
+       ]
+      }
+     ],
+     "note": "The print has المعروف; the same page later has المعرف, \"with the article\". Of the four ways, the first three give ishmām here and the fourth gives ṣād."
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "86",
+     "quote": "قرأ حمزة وحده (الصِّرَاط) بإشمام الزاي كل القرآن في جميع الروايات عنه إلا رواية عبد الله بن صالح العجلي",
+     "gives": [
+      {
+       "way": "ishmam",
+       "readers": [
+        "hamzah.khalaf"
+       ]
+      }
+     ],
+     "note": "The page names Ḥamzah in all the transmissions but one. Khallād is treated separately on p. 87."
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "87",
+     "quote": "ورواية خلاد وابن سعدان جميعاً عن سليم فإنه يشم الصاد الزاي في أم الكتاب فقط",
+     "gives": [
+      {
+       "way": "ishmam",
+       "readers": [
+        "hamzah.khallad"
+       ]
+      }
+     ],
+     "note": "Some words before this are lost in the manuscript, as the editor says."
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "87",
+     "quote": "وقرأت على أبي الحسن النقاش المقرىء برواية خلاد فأخذ علي كل ما فيه الألف واللام بالاشمام وما سواه بالصاد",
+     "gives": [
+      {
+       "way": "ishmam",
+       "readers": [
+        "hamzah.khallad"
+       ]
+      }
+     ]
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "87",
+     "quote": "وقرأ يعقوب برواية رويس بالسين كل القرآن وذكر نحوه عن ابن كثير وهو غلط كما قيل، وقال الآخرون بالصاد في جميع القرآن",
+     "gives": [
+      {
+       "way": "sin",
+       "readers": [
+        "yaqub.ruways"
+       ]
+      },
+      {
+       "way": "sin",
+       "readers": [
+        "ibn-kathir"
+       ],
+       "rejects": true
+      },
+      {
+       "way": "sad",
+       "rest_of": "ten",
+       "except": [
+        "hamzah"
+       ]
+      }
+     ],
+     "note": "Ibn Mihrān calls sīn from Ibn Kathīr a mistake, as it is said. Al-Taysīr and al-Nashr give it to Qunbul."
+    }
+   ],
+   "why": [
+    {
+     "way": "sin",
+     "book": "sabah-dayf-1972",
+     "page": "107",
+     "quote": "والسِّين الأَصل",
+     "says": "Sīn is the original letter of the word."
+    },
+    {
+     "way": "sad",
+     "book": "sabah-dayf-1972",
+     "page": "107",
+     "quote": "وإنما كُتِبَتْ بالصاد ليقرِّبوها من الطاء، لأَن الطاءَ لها تصعد فى الحنك، وهى مطبقة، والسين مهموسة، وهى من حروف الصفير",
+     "says": "It was written with ṣād to bring it nearer to the ṭāʾ, which is a raised and covered letter, while sīn is a voiceless one."
+    },
+    {
+     "way": "ishmam",
+     "book": "sabah-dayf-1972",
+     "page": "107",
+     "quote": "وأَما إمالة الصاد إلى الزاى فلأَن الصاد، وإن كانت من حروف الإِطباق فهى مهموسة، والطاء مجهورة، فقلبت الصاد إلى حرف مجهور مثلها",
+     "says": "Ṣād is voiceless and ṭāʾ is voiced, so ṣād is turned towards a voiced letter like it."
+    }
+   ]
+  },
+  {
+   "id": "1.sirat",
+   "places": {
+    "1:7:1": "صِرَٰطَ"
+   },
+   "title": "Ṣād, sīn or ishmām",
+   "ways": [
+    {
+     "id": "sad",
+     "description": "With a pure ṣād",
+     "edits": []
+    },
+    {
+     "id": "sin",
+     "description": "With sīn",
+     "edits": [
+      {
+       "place": "1:7:1",
+       "from": "ص",
+       "to": "س"
+      }
+     ]
+    },
+    {
+     "id": "ishmam",
+     "description": "With ishmām: a sound between ṣād and zāy",
+     "edits": [],
+     "sign": "إشمام"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "sabah-dayf-1972",
+     "page": "105",
+     "quote": "فقرأ ابن كثير: (السِّرَٰط) بالسين فى كل القرآن فى رواية القوَّاس وعُبَيْد بن عَقِيل، عن شبل",
+     "gives": [],
+     "note": "Al-Qawwās is the teacher of Qunbul. The page does not name Qunbul, so it is not given to him here."
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "105",
+     "quote": "وروى البَزِّى وعبد الوهاب بن فُلَيْح، عن أصحابهما، عن ابن كثير: بالصاد فى كل القرآن",
+     "gives": [
+      {
+       "way": "sad",
+       "readers": [
+        "ibn-kathir.bazzi"
+       ]
+      }
+     ]
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "106",
+     "quote": "الباقون: (الصِّرَٰط) بالصاد، غير أن حمزة كان يسمِّن الصاد، فيلفظ بها بين الصاد والزاى، ولا يضبطها الكتاب",
+     "gives": [
+      {
+       "way": "ishmam",
+       "readers": [
+        "hamzah"
+       ]
+      },
+      {
+       "way": "sad",
+       "rest_of": "seven",
+       "except": [
+        "ibn-kathir"
+       ]
+      }
+     ],
+     "note": "Abū ʿAmr is counted among the rest. The other reports from him on p. 105 are listed under the reports."
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "106",
+     "quote": "حدثنا خلاد، قال: لم يقرأ سليم: (الصِّرٰط) إلا بالصاد، إلا أن سُلَيْماً كان يقرأ فى الصلاة بشبه الزاى، فى هذه وحدها",
+     "gives": [],
+     "note": "Khallād says this of his teacher Sulaym. It is not entered as the reading of Khallād himself."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "129-130",
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "quote": "خلف: ﴿ٱلصِّرَٰطَ﴾، و﴿صِرَٰطَ﴾ حيث وقعا بإشمام الصاد الزاي، وخلّاد بإشمامها الزاي في قوله ﷿: ﴿ٱلصِّرَٰطَ ٱلْمُسْتَقِيمَ﴾ هنا خاصة، وقنبل بالسين حيث وقع. والباقون بالصاد",
+     "gives": [
+      {
+       "way": "ishmam",
+       "readers": [
+        "hamzah.khalaf"
+       ]
+      },
+      {
+       "way": "sin",
+       "readers": [
+        "ibn-kathir.qunbul"
+       ]
+      },
+      {
+       "way": "sad",
+       "rest_of": "seven"
+      }
+     ],
+     "note": "Khallād has ishmām only in the first word, so here he is among the rest."
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "9",
+     "verse": "108-109",
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "quote": "وعند سراط والسراط ل قنبلا بحيث أتى والصاد زايا أشمها لدى خلف واشمم لخلاد الاولا",
+     "gives": [
+      {
+       "way": "sin",
+       "readers": [
+        "ibn-kathir.qunbul"
+       ]
+      },
+      {
+       "way": "ishmam",
+       "readers": [
+        "hamzah.khalaf"
+       ]
+      }
+     ],
+     "note": "For Khallād the verse gives ishmām to the first word only."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "186",
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "quote": "[وخلف عن حمزة]: الصراط وصراط حيث وقعا بإشمام الصاد [الزاي]، وخلاد بإشمامها الزاي في قوله تعالى: (الصراط المستقيم) [هنا] خاصة، وقنبل ورويس بالسين حيث وقعا، والباقون بالصاد",
+     "gives": [
+      {
+       "way": "ishmam",
+       "readers": [
+        "hamzah.khalaf"
+       ]
+      },
+      {
+       "way": "sin",
+       "readers": [
+        "ibn-kathir.qunbul",
+        "yaqub.ruways"
+       ]
+      },
+      {
+       "way": "sad",
+       "rest_of": "ten"
+      }
+     ],
+     "note": "Khallād has ishmām only in the first word, so here he is among the rest."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "14",
+     "verse": "10-11",
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "quote": "والصراط فه اسجلا وبالسين طب",
+     "gives": [
+      {
+       "way": "sad",
+       "readers": [
+        "khalaf"
+       ]
+      },
+      {
+       "way": "sin",
+       "readers": [
+        "yaqub.ruways"
+       ]
+      }
+     ],
+     "note": "The letter fāʾ stands for Khalaf, one of the ten, and ṭāʾ for Ruways."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/271",
+     "paths": [
+      "tayyibah"
+     ],
+     "quote": "فرواه رويس حيث وقع وكيف أتى بالسين. واختلف عن قنبل فرواه عنه بالسين كذلك ابن مجاهد",
+     "gives": [
+      {
+       "way": "sin",
+       "readers": [
+        "yaqub.ruways",
+        "ibn-kathir.qunbul"
+       ]
+      }
+     ],
+     "note": "For Qunbul this is the way of Ibn Mujāhid."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/272",
+     "paths": [
+      "tayyibah"
+     ],
+     "quote": "ورواه عنه ابن شنبوذ بالصاد؛ وكذلك سائر الرواة عن قنبل وبذلك قرأ الباقون إلا حمزة فروى عنه خلف بإشمام الصاد الزاى فى جميع القرآن",
+     "gives": [
+      {
+       "way": "sad",
+       "readers": [
+        "ibn-kathir.qunbul"
+       ]
+      },
+      {
+       "way": "ishmam",
+       "readers": [
+        "hamzah.khalaf"
+       ]
+      },
+      {
+       "way": "sad",
+       "rest_of": "ten",
+       "except": [
+        "yaqub.ruways",
+        "hamzah.khallad"
+       ]
+      }
+     ],
+     "note": "For Qunbul this is the way of Ibn Shanabūdh and of the others who transmit from him. Khallād is treated in the next sentence of the page."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/272",
+     "paths": [
+      "tayyibah"
+     ],
+     "quote": "واختلف عن خلاد فى اشمام الأول فقط أو حرفى الفاتحة خاصة أو المعروف باللام فى جميع القرآن أو لا إشمام فى شىء",
+     "gives": [
+      {
+       "way": "ishmam",
+       "readers": [
+        "hamzah.khallad"
+       ]
+      },
+      {
+       "way": "sad",
+       "readers": [
+        "hamzah.khallad"
+       ]
+      }
+     ],
+     "note": "The print has المعروف; the same page later has المعرف, \"with the article\". Of the four ways, only the second gives ishmām here. The first, third and fourth give ṣād."
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "86",
+     "quote": "قرأ حمزة وحده (الصِّرَاط) بإشمام الزاي كل القرآن في جميع الروايات عنه إلا رواية عبد الله بن صالح العجلي",
+     "gives": [
+      {
+       "way": "ishmam",
+       "readers": [
+        "hamzah.khalaf"
+       ]
+      }
+     ],
+     "note": "The page names Ḥamzah in all the transmissions but one. Khallād is treated separately on p. 87."
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "87",
+     "quote": "ورواية خلاد وابن سعدان جميعاً عن سليم فإنه يشم الصاد الزاي في أم الكتاب فقط",
+     "gives": [
+      {
+       "way": "ishmam",
+       "readers": [
+        "hamzah.khallad"
+       ]
+      }
+     ],
+     "note": "Some words before this are lost in the manuscript, as the editor says."
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "87",
+     "quote": "وقرأت على أبي الحسن النقاش المقرىء برواية خلاد فأخذ علي كل ما فيه الألف واللام بالاشمام وما سواه بالصاد",
+     "gives": [
+      {
+       "way": "sad",
+       "readers": [
+        "hamzah.khallad"
+       ]
+      }
+     ]
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "87",
+     "quote": "وقرأ يعقوب برواية رويس بالسين كل القرآن وذكر نحوه عن ابن كثير وهو غلط كما قيل، وقال الآخرون بالصاد في جميع القرآن",
+     "gives": [
+      {
+       "way": "sin",
+       "readers": [
+        "yaqub.ruways"
+       ]
+      },
+      {
+       "way": "sin",
+       "readers": [
+        "ibn-kathir"
+       ],
+       "rejects": true
+      },
+      {
+       "way": "sad",
+       "rest_of": "ten",
+       "except": [
+        "hamzah"
+       ]
+      }
+     ],
+     "note": "Ibn Mihrān calls sīn from Ibn Kathīr a mistake, as it is said. Al-Taysīr and al-Nashr give it to Qunbul."
+    }
+   ],
+   "why": [
+    {
+     "way": "sin",
+     "book": "sabah-dayf-1972",
+     "page": "107",
+     "quote": "والسِّين الأَصل",
+     "says": "Sīn is the original letter of the word."
+    },
+    {
+     "way": "sad",
+     "book": "sabah-dayf-1972",
+     "page": "107",
+     "quote": "وإنما كُتِبَتْ بالصاد ليقرِّبوها من الطاء، لأَن الطاءَ لها تصعد فى الحنك، وهى مطبقة، والسين مهموسة، وهى من حروف الصفير",
+     "says": "It was written with ṣād to bring it nearer to the ṭāʾ, which is a raised and covered letter, while sīn is a voiceless one."
+    },
+    {
+     "way": "ishmam",
+     "book": "sabah-dayf-1972",
+     "page": "107",
+     "quote": "وأَما إمالة الصاد إلى الزاى فلأَن الصاد، وإن كانت من حروف الإِطباق فهى مهموسة، والطاء مجهورة، فقلبت الصاد إلى حرف مجهور مثلها",
+     "says": "Ṣād is voiceless and ṭāʾ is voiced, so ṣād is turned towards a voiced letter like it."
+    }
+   ]
+  },
+  {
+   "id": "1.alayhim-ha",
+   "places": {
+    "1:7:4": "عَلَيْهِمْ",
+    "1:7:7": "عَلَيْهِمْ"
+   },
+   "title": "The vowel of the hāʾ",
+   "ways": [
+    {
+     "id": "kasrah",
+     "description": "Hāʾ with kasrah: ʿalayhim",
+     "edits": []
+    },
+    {
+     "id": "dammah",
+     "description": "Hāʾ with ḍammah: ʿalayhum",
+     "edits": [
+      {
+       "place": "1:7:4",
+       "from": "هِ",
+       "to": "هُ"
+      },
+      {
+       "place": "1:7:7",
+       "from": "هِ",
+       "to": "هُ"
+      }
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "book": "sabah-dayf-1972",
+     "page": "108",
+     "quote": "فقرأَ: (عَلَيْهُمْ) بضم الهاء حمزة وكذلك (إِلَيْهُمْ) و(لَدَيْهُمْ). هذه الثلاثة الأَحرف بالضم وإسكان الميم. وقرأَ الباقون: (عَلَيْهِمُ) وأَخواتها بكسر الهاء",
+     "gives": [
+      {
+       "way": "dammah",
+       "readers": [
+        "hamzah"
+       ]
+      },
+      {
+       "way": "kasrah",
+       "rest_of": "seven"
+      }
+     ]
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "130",
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "quote": "حمزة: ﴿عَلَيْهُم﴾، و﴿إِلَيْهُم﴾، و﴿لَدَيهُم﴾ بضم الهاء، والباقون بكسرها",
+     "gives": [
+      {
+       "way": "dammah",
+       "readers": [
+        "hamzah"
+       ]
+      },
+      {
+       "way": "kasrah",
+       "rest_of": "seven"
+      }
+     ]
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "9",
+     "verse": "110",
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "quote": "عليهم إليهم حمزة ولديهمُۥ جميعا بضم الهاء وقفا وموصلا",
+     "gives": [
+      {
+       "way": "dammah",
+       "readers": [
+        "hamzah"
+       ]
+      }
+     ]
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "186",
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "quote": "حمزة: عليهم وإليهم ولديهم بضم الهاء قلت: وافقه يعقوب في ذلك",
+     "gives": [
+      {
+       "way": "dammah",
+       "readers": [
+        "hamzah",
+        "yaqub"
+       ]
+      }
+     ]
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "187",
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "quote": "والباقون بكسرها مطلقاً",
+     "gives": [
+      {
+       "way": "kasrah",
+       "rest_of": "ten",
+       "except": [
+        "hamzah",
+        "yaqub"
+       ]
+      }
+     ],
+     "note": "The rest are those other than Ḥamzah and Yaʿqūb, named on p. 186."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "14",
+     "verse": "11-12",
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "quote": "واكسر عليهم إليهم لديهم فتى والضم في الهاء حللا عن الياء إن تسكن",
+     "gives": [
+      {
+       "way": "kasrah",
+       "readers": [
+        "khalaf"
+       ]
+      },
+      {
+       "way": "dammah",
+       "readers": [
+        "yaqub"
+       ]
+      }
+     ],
+     "note": "The letter fāʾ stands for Khalaf, one of the ten, and ḥāʾ for Yaʿqūb."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/272",
+     "paths": [
+      "tayyibah"
+     ],
+     "quote": "وقرأ يعقوب جميع ذلك بضم الهاء، وافقه حمزة فى: عليهم وإليهم ولديهم فقط",
+     "gives": [
+      {
+       "way": "dammah",
+       "readers": [
+        "yaqub",
+        "hamzah"
+       ]
+      }
+     ]
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/273",
+     "paths": [
+      "tayyibah"
+     ],
+     "quote": "وبذلك قرأ الباقون فى جميع الباب",
+     "gives": [
+      {
+       "way": "kasrah",
+       "rest_of": "ten",
+       "except": [
+        "yaqub",
+        "hamzah"
+       ]
+      }
+     ],
+     "note": "The words follow a mention of the kasrah of the hāʾ. The rest are those other than Yaʿqūb and Ḥamzah, named on 1/272."
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "87",
+     "quote": "قرأ حمزة (عَلَيهُمْ) و(إِليهُمْ) و(لَدَيْهُم) بضم الهاء في هذه الأحرف الثلاثة كل القرآن",
+     "gives": [
+      {
+       "way": "dammah",
+       "readers": [
+        "hamzah"
+       ]
+      }
+     ]
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "87",
+     "quote": "وكل ما أشبه ذلك من هاء قبلها ياء ساكنة في جميع القرآن بضم الهاء",
+     "gives": [
+      {
+       "way": "dammah",
+       "readers": [
+        "yaqub"
+       ]
+      }
+     ],
+     "note": "The sentence begins with Yaʿqūb and names ʿalayhum first."
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "88",
+     "quote": "وروي عن روح أيضاً جميع ذلك بكسر الهاء",
+     "gives": [],
+     "note": "A report. Ibn Mihrān adds that what he himself read for Rawḥ is ḍammah."
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "88",
+     "quote": "والباقون يكسرون الهاء ويسكنون الميم",
+     "gives": [
+      {
+       "way": "kasrah",
+       "rest_of": "ten",
+       "except": [
+        "hamzah",
+        "yaqub"
+       ]
+      }
+     ]
+    }
+   ],
+   "why": [
+    {
+     "way": "kasrah",
+     "book": "sabah-dayf-1972",
+     "page": "109",
+     "quote": "فإِنه استثقل ضمة الهاء بعد الياء",
+     "says": "Ḍammah on the hāʾ was felt to be heavy after the yāʾ."
+    },
+    {
+     "way": "dammah",
+     "book": "sabah-dayf-1972",
+     "page": "110",
+     "quote": "وأَما الضمة فى الهاء من (عَلَيْهُمْ) وهو قول حمزة، فهى أَصل الهاء، لأَنها إذا ابتدأَت كانت مضمومة",
+     "says": "Ḍammah is the original vowel of the hāʾ, since it has it when the pronoun begins the speech."
+    }
+   ]
+  },
+  {
+   "id": "1.alayhim-mim",
+   "places": {
+    "1:7:4": "عَلَيْهِمْ",
+    "1:7:7": "عَلَيْهِمْ"
+   },
+   "title": "The mīm of the plural",
+   "ways": [
+    {
+     "id": "sukun",
+     "description": "Mīm without a vowel",
+     "edits": []
+    },
+    {
+     "id": "silah",
+     "description": "Mīm with ḍammah, joined to a wāw, when reading on",
+     "edits": [
+      {
+       "place": "1:7:4",
+       "from": "مْ",
+       "to": "مُۥ"
+      },
+      {
+       "place": "1:7:7",
+       "from": "مْ",
+       "to": "مُۥ"
+      }
+     ]
+    }
+   ],
+   "note": "The joining is heard only when reading on. All agree that the mīm has no vowel when one stops on it (al-Nashr, ed. al-Ḍabbāʿ, 1/274).",
+   "evidence": [
+    {
+     "book": "sabah-dayf-1972",
+     "page": "108",
+     "quote": "هذه الثلاثة الأَحرف بالضم وإسكان الميم",
+     "gives": [
+      {
+       "way": "sukun",
+       "readers": [
+        "hamzah"
+       ]
+      }
+     ],
+     "note": "The sentence is about Ḥamzah."
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "108",
+     "quote": "فكان ابن كثير يصل الميم بواو انضمَّت الهاء قبلها أَو انكسرت",
+     "gives": [
+      {
+       "way": "silah",
+       "readers": [
+        "ibn-kathir"
+       ]
+      }
+     ]
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "108",
+     "quote": "فقال إسماعيل بن جعفر وابن جَمَّاز وقالون والمسيِّبى: الهاء مكسورة والميم مرفوعة أَو منجزمة، أَنت فيها مخيَّر",
+     "gives": [
+      {
+       "way": "silah",
+       "readers": [
+        "nafi.qalun"
+       ]
+      },
+      {
+       "way": "sukun",
+       "readers": [
+        "nafi.qalun"
+       ]
+      }
+     ],
+     "note": "The page goes on with a report through the son of Qālūn, from which Ibn Mujāhid concludes that Nāfiʿ himself read without a vowel. Ibn Mujāhid says that this is how he read too."
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "108-109",
+     "quote": "وقال وَرْش: الهاء مكسورة والميم موقوفة إلا أَن تلقاها أَلف أَصلية",
+     "gives": [
+      {
+       "way": "sukun",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "note": "Warsh joins the mīm only before a hamzah of the word itself, and neither place here is followed by one."
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "109",
+     "quote": "وكان أَبو عمرو وعاصم وابن عامر والكسائى يكسرون الهاءَ ويسكِّنون الميم",
+     "gives": [
+      {
+       "way": "sukun",
+       "readers": [
+        "abu-amr",
+        "asim",
+        "ibn-amir",
+        "kisai"
+       ]
+      }
+     ]
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "130",
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "quote": "ابن كثير وقالون بخلاف عنه يضمان الميم التي للجمع، ويصلانها بواو مع الهمز وغيرها",
+     "gives": [
+      {
+       "way": "silah",
+       "readers": [
+        "ibn-kathir",
+        "nafi.qalun"
+       ]
+      },
+      {
+       "way": "sukun",
+       "readers": [
+        "nafi.qalun"
+       ]
+      }
+     ],
+     "note": "\"With a difference from him\" means that Qālūn also has the other way."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "130",
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "quote": "وورش يضمها ويصلها مع الهمزة فقط، والباقون يسكنونها",
+     "gives": [
+      {
+       "way": "sukun",
+       "readers": [
+        "nafi.warsh"
+       ]
+      },
+      {
+       "way": "sukun",
+       "rest_of": "seven",
+       "except": [
+        "ibn-kathir",
+        "nafi.qalun"
+       ]
+      }
+     ],
+     "note": "Warsh joins the mīm only before a hamzah, and neither place here is followed by one."
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "9",
+     "verse": "111",
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "quote": "وصل ضم ميم الجمع قبل محرك دراكا وقالون بتخييره جلا",
+     "gives": [
+      {
+       "way": "silah",
+       "readers": [
+        "ibn-kathir",
+        "nafi.qalun"
+       ]
+      },
+      {
+       "way": "sukun",
+       "readers": [
+        "nafi.qalun"
+       ]
+      }
+     ],
+     "note": "The letter dāl stands for Ibn Kathīr."
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "10",
+     "verse": "112",
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "quote": "ومن قبل همز القطع صلها لورشهم وأسكنها الباقون بعد لتكملا",
+     "gives": [
+      {
+       "way": "sukun",
+       "readers": [
+        "nafi.warsh"
+       ]
+      },
+      {
+       "way": "sukun",
+       "rest_of": "seven",
+       "except": [
+        "ibn-kathir",
+        "nafi.qalun"
+       ]
+      }
+     ],
+     "note": "Warsh joins the mīm only before a hamzah, and neither place here is followed by one."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "187",
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "quote": "ابن كثير وأبو جعفر وقالون بخلاف عنه يضمون [الميم] التي للجمع [ويصلونها] بواو مع الهمزة وغيرها",
+     "gives": [
+      {
+       "way": "silah",
+       "readers": [
+        "ibn-kathir",
+        "abu-jafar",
+        "nafi.qalun"
+       ]
+      },
+      {
+       "way": "sukun",
+       "readers": [
+        "nafi.qalun"
+       ]
+      }
+     ]
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "187",
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "quote": "وورش يضمها [ويصلها] مع الهمزة فقط، والباقون يسكنونها",
+     "gives": [
+      {
+       "way": "sukun",
+       "readers": [
+        "nafi.warsh"
+       ]
+      },
+      {
+       "way": "sukun",
+       "rest_of": "ten",
+       "except": [
+        "ibn-kathir",
+        "abu-jafar",
+        "nafi.qalun"
+       ]
+      }
+     ],
+     "note": "Warsh joins the mīm only before a hamzah, and neither place here is followed by one."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "14",
+     "verse": "13",
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "quote": "وصل ضم ميم الجمع أصل",
+     "gives": [
+      {
+       "way": "silah",
+       "readers": [
+        "abu-jafar"
+       ]
+      }
+     ],
+     "note": "The letter alif stands for Abū Jaʿfar."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/273",
+     "paths": [
+      "tayyibah"
+     ],
+     "quote": "فضم الميم من جميع ذلك، ووصلها بواو فى اللفظ وصلا ابن كثير وأبو جعفر واختلف عن قالون",
+     "gives": [
+      {
+       "way": "silah",
+       "readers": [
+        "ibn-kathir",
+        "abu-jafar",
+        "nafi.qalun"
+       ]
+      },
+      {
+       "way": "sukun",
+       "readers": [
+        "nafi.qalun"
+       ]
+      }
+     ],
+     "note": "The page then lists the books that give each way for Qālūn."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/274",
+     "paths": [
+      "tayyibah"
+     ],
+     "quote": "ووافق ورش على الصلة إذا وقع بعد ميم الجمع همزة قطع",
+     "gives": [
+      {
+       "way": "sukun",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "note": "Neither place here is followed by such a hamzah, so Warsh is with the rest, whom the page gives next."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/274",
+     "paths": [
+      "tayyibah"
+     ],
+     "quote": "والباقون بإسكان الميم فى جميع القرآن وأجمعوا على إسكانها وقفاً",
+     "gives": [
+      {
+       "way": "sukun",
+       "rest_of": "ten",
+       "except": [
+        "ibn-kathir",
+        "abu-jafar",
+        "nafi.qalun",
+        "nafi.warsh"
+       ]
+      }
+     ]
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/274",
+     "paths": [
+      "tayyibah"
+     ],
+     "quote": "وانفرد الهذلى عن الهاشمى عن ابن جماز بعدم الصلة مطلقا كيف وقعت إلا أنه مقيد بما لم يكن قبل همز قطع",
+     "gives": [],
+     "note": "Al-Hudhalī is alone in this report for Ibn Jammāz. It is recorded and not entered as his reading."
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "88",
+     "quote": "والباقون يكسرون الهاء ويسكنون الميم",
+     "gives": [
+      {
+       "way": "sukun",
+       "rest_of": "ten",
+       "except": [
+        "hamzah",
+        "yaqub",
+        "abu-jafar",
+        "ibn-kathir",
+        "nafi"
+       ]
+      }
+     ],
+     "note": "Abū Jaʿfar, Ibn Kathīr and Nāfiʿ are given separately below on the same page."
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "88",
+     "quote": "وأبو جعفر وابن كثير يضمان كل ميم جمع في جميع القرآن",
+     "gives": [
+      {
+       "way": "silah",
+       "readers": [
+        "abu-jafar",
+        "ibn-kathir"
+       ]
+      }
+     ]
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "88",
+     "quote": "ونافع يخير في ذلك برواية اسماعيل وقالون",
+     "gives": [
+      {
+       "way": "silah",
+       "readers": [
+        "nafi.qalun"
+       ]
+      },
+      {
+       "way": "sukun",
+       "readers": [
+        "nafi.qalun"
+       ]
+      }
+     ]
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "89",
+     "quote": "وأما رواية ورش فإنه يضم الميم عند ألف القطع ويسكن ما سوى ذلك",
+     "gives": [
+      {
+       "way": "sukun",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ]
+    }
+   ],
+   "why": [
+    {
+     "way": "silah",
+     "book": "sabah-dayf-1972",
+     "page": "110",
+     "quote": "وأَتوا بالميم موصولة بواو الجمع، لأَنه أَصل الكلمة",
+     "says": "The wāw of the plural belongs to the original form of the word."
+    },
+    {
+     "way": "sukun",
+     "book": "sabah-dayf-1972",
+     "page": "110",
+     "quote": "فلما لزمت الميم الجمع حذفوا الواو وأَسكنوا الميم طلباً للتخفيف إذ كان لا يُشْكل",
+     "says": "Since the mīm is enough to show the plural, the wāw was dropped and the mīm left without a vowel, for lightness."
+    }
+   ]
+  },
+  {
+   "id": "1.al-rahim-maliki",
+   "together": true,
+   "places": {
+    "1:3:2": "ٱلرَّحِيمِ",
+    "1:4:1": "مَٰلِكِ"
+   },
+   "title": "Merging the mīm of al-raḥīm into the next mīm (al-idghām al-kabīr)",
+   "ways": [
+    {
+     "id": "separate",
+     "description": "The two mīms kept apart",
+     "edits": []
+    },
+    {
+     "id": "merged",
+     "description": "The first mīm loses its vowel and is merged into the second, when reading on",
+     "edits": [
+      {
+       "place": "1:3:2",
+       "from": "مِ",
+       "to": "م"
+      },
+      {
+       "place": "1:4:1",
+       "from": "مَ",
+       "to": "مَّ"
+      }
+     ]
+    }
+   ],
+   "note": "The merging is heard only when the two verses are read without a stop between them. It follows from a general rule, which will be entered in full with the general rules.",
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/282",
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "quote": "«والميم» نحو (الرحيم ملك، آدم من ربه) وجملته مائة وتسعة وثلاثون حرفا",
+     "gives": [],
+     "note": "This names the place among those that the rule covers."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/275",
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "quote": "فالمشهور به والمنسوب اليه والمختص به من الأئمة العشرة هو أبو عمرو بن العلاء وليس بمنفرد به",
+     "gives": [
+      {
+       "way": "separate",
+       "rest_of": "ten",
+       "except": [
+        "abu-amr",
+        "yaqub"
+       ]
+      }
+     ],
+     "note": "The page calls the rule special to Abū ʿAmr among the ten. It adds that he is not alone in it, and names others from whom it is reported. Of these only Yaʿqūb is one of the ten, so he is treated separately. That the other eight keep the letters apart is worked out from this."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/300",
+     "paths": [
+      "tayyibah"
+     ],
+     "quote": "ووافقه يعقوب على إدغام الباء فى موضع واحد وهو والصاحب بالجنب",
+     "gives": [
+      {
+       "way": "separate",
+       "readers": [
+        "yaqub"
+       ]
+      }
+     ],
+     "note": "The page and the next two list the words in which Yaʿqūb or Ruways merges. This place is not among them, apart from the general report of al-Miṣbāḥ at the end of 1/302, which is given separately below. That he keeps the letters apart here is worked out from that."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "14",
+     "verse": "14",
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "quote": "وبا الصاحب ادغم حط",
+     "gives": [
+      {
+       "way": "separate",
+       "readers": [
+        "yaqub"
+       ]
+      }
+     ],
+     "note": "The letter ḥāʾ stands for Yaʿqūb. Verses 14-16 list the words in which he or Ruways merges, and this place is not among them. That he keeps the letters apart here is worked out from that."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "132",
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "quote": "فأما المثلان إذا كانا من كلمتين فإنه كان يدغم الأول في الثاني منهما سواء سكن ما قبله أو تحرّك في جميع القرآن",
+     "gives": [
+      {
+       "way": "merged",
+       "readers": [
+        "abu-amr.susi"
+       ]
+      }
+     ],
+     "note": "The page speaks of Abū ʿAmr. It is given to al-Sūsī only because al-Nashr 1/276 says that this book keeps the rule to him, and Taḥbīr al-Taysīr p. 189 says the same. Al-Nashr also finds a second way for al-Sūsī in this book, without merging."
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "10",
+     "verse": "118",
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "quote": "وما كان من مثلين فى كلمتيهما فلا بد من إدغام ما كان أولا",
+     "gives": [
+      {
+       "way": "merged",
+       "readers": [
+        "abu-amr.susi"
+       ]
+      }
+     ],
+     "note": "The poem speaks of Abū ʿAmr (verse 116). It is given to al-Sūsī only because al-Nashr 1/276 says that al-Shāṭibī kept the rule to him."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "189",
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "quote": "فلهذا [آخذ] بالإدغام من رواية السوسي لأنه لم يذكر فيما تقدم من [إسناد] قراءة أبي عمرو أنه أخذ عليه بالإدغام إلا في رواية السوسي",
+     "gives": [
+      {
+       "way": "merged",
+       "readers": [
+        "abu-amr.susi"
+       ]
+      }
+     ]
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/276",
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "quote": "ومنهم من خص به السوسى وحده كصاحب التيسير وشيخه أبى الحسن طاهر بن غلبون والشاطبى ومن تبعهم",
+     "gives": [
+      {
+       "way": "merged",
+       "readers": [
+        "abu-amr.susi"
+       ]
+      },
+      {
+       "way": "separate",
+       "readers": [
+        "abu-amr.duri"
+       ]
+      }
+     ]
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/276",
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "quote": "وأحد الوجهين فى التيسير المصرح به فى أسانيده من قراءته على فارس بن أحمد",
+     "gives": [
+      {
+       "way": "separate",
+       "readers": [
+        "abu-amr.susi"
+       ]
+      }
+     ],
+     "note": "The page is speaking of keeping the letters apart, for al-Sūsī. It adds that merging is what is practised by this path."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/276",
+     "paths": [
+      "tayyibah"
+     ],
+     "quote": "وهو أحد الأوجه الثلاثة عند جمهور العراقيين عن أبى عمرو بكماله",
+     "gives": [
+      {
+       "way": "separate",
+       "readers": [
+        "abu-amr"
+       ]
+      }
+     ],
+     "note": "The page is speaking of keeping the letters apart."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/276",
+     "paths": [
+      "tayyibah"
+     ],
+     "quote": "وهو الذى فى جميع كتب أصحاب الإدغام من روايتى الدورى والسوسى جميعاً",
+     "gives": [
+      {
+       "way": "merged",
+       "readers": [
+        "abu-amr.duri",
+        "abu-amr.susi"
+       ]
+      }
+     ],
+     "note": "The page is speaking of merging."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/302",
+     "paths": [
+      "tayyibah"
+     ],
+     "quote": "وذكر صاحب المصباح عن رويس وروح وغيرهما وجميع رواة يعقوب إدغام كل ما ادغمه أبو عمرو من حروف المعجم",
+     "gives": [
+      {
+       "way": "merged",
+       "readers": [
+        "yaqub.ruways",
+        "yaqub.rawh"
+       ]
+      }
+     ],
+     "note": "Reported from al-Miṣbāḥ. The page goes on that Abū Ḥayyān has it too, and 1/303 adds \"and so we read to his students from him, and sometimes we took it from him\", and that it is what al-Zubayrī transmits from Rawḥ, Ruways and the other companions of Yaʿqūb."
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "91",
+     "quote": "وأما المتحركة فربما أدغم وربما أظهر",
+     "gives": [
+      {
+       "way": "merged",
+       "readers": [
+        "abu-amr"
+       ]
+      },
+      {
+       "way": "separate",
+       "readers": [
+        "abu-amr"
+       ]
+      }
+     ],
+     "note": "The sentence is about Abū ʿAmr and two like or near letters that meet when the first has a vowel. The place itself is not named."
+    }
+   ],
+   "why": [
+    {
+     "way": "merged",
+     "book": "nashr-dabba",
+     "page": "1/275",
+     "quote": "ووجهه طلب التخفيف",
+     "says": "Merging is for lightness."
+    }
+   ]
+  }
+ ],
+ "reports": [
+  {
+   "places": {
+    "1:4:1": "مَٰلِكِ"
+   },
+   "book": "sabah-dayf-1972",
+   "page": "105",
+   "quote": "عن عبد الوارث، عن أَبى عمرو: أَنه قرأَ: (مَلْكِ) ساكنة اللام",
+   "says": "The lām without a vowel, from Abū ʿAmr through ʿAbd al-Wārith. Others transmit from him the lām both with kasrah and without a vowel. Ibn Mujāhid explains it as the shortening (ikhtilās) that Abū ʿAmr is said to have often used."
+  },
+  {
+   "places": {
+    "1:6:2": "ٱلصِّرَٰطَ"
+   },
+   "book": "sabah-dayf-1972",
+   "page": "105",
+   "quote": "وروى عُبَيْد بن عَقِيل، عن أَبى عمرو: أَنه كان يقرأ: (السِّرَٰط) بالسين",
+   "says": "Sīn, from Abū ʿAmr through ʿUbayd ibn ʿAqīl."
+  },
+  {
+   "places": {
+    "1:6:2": "ٱلصِّرَٰطَ"
+   },
+   "book": "sabah-dayf-1972",
+   "page": "105",
+   "quote": "وروى هرون الأَعور عن أَبى عمرو: أَنه كان ربما قرأَ بالسين، وربما قرأَ بالصاد",
+   "says": "Sometimes sīn and sometimes ṣād, from Abū ʿAmr through Hārūn al-Aʿwar."
+  },
+  {
+   "places": {
+    "1:6:2": "ٱلصِّرَٰطَ"
+   },
+   "book": "sabah-dayf-1972",
+   "page": "105",
+   "quote": "وروى الأَصمعى، عن أَبى عمرو: أَنه قرأَ: (الزرَٰط) بالزاى خالصةً",
+   "says": "A pure zāy, from Abū ʿAmr through al-Aṣmaʿī."
+  },
+  {
+   "places": {
+    "1:6:2": "ٱلصِّرَٰطَ"
+   },
+   "book": "sabah-dayf-1972",
+   "page": "105-106",
+   "quote": "وروى عريان بن أَبى سفيان، عن أَبى عمرو: أَنه كان يقرأ بين الصاد والزاى مثل حمزة",
+   "says": "Between ṣād and zāy, from Abū ʿAmr through ʿUryān ibn Abī Sufyān."
+  },
+  {
+   "places": {
+    "1:6:2": "ٱلصِّرَٰطَ"
+   },
+   "book": "sabah-dayf-1972",
+   "page": "106",
+   "quote": "وكان الفراء يحكى عن حمزة: (الزِّرَٰط) بالزاى خالصة، ويحكى ذلك فى الصاد الساكنة فقط، فإِذا تحرَّكتْ لم يقلبها زاياً",
+   "says": "A pure zāy, from Ḥamzah through al-Farrāʾ. The page goes on that he tells this only of a ṣād without a vowel, though the ṣād of this word has one."
+  },
+  {
+   "places": {
+    "1:6:2": "ٱلصِّرَٰطَ"
+   },
+   "book": "mabsut-hakimi-1401",
+   "page": "87",
+   "quote": "وروى أبو حمدون عن الكسائي باشمام السين كل القرآن",
+   "says": "\"With ishmām of the sīn\", from al-Kisāʾī through Abū Ḥamdūn."
+  },
+  {
+   "places": {
+    "1:7:5": "غَيْرِ"
+   },
+   "book": "sabah-dayf-1972",
+   "page": "112",
+   "quote": "خَبَّرنا بكَّار بن عبد الله بن كثير المكى، عن أَبيه: أَنه كان يقرأ: (غَيْرَ ٱلْمَغْضُوبِ عَلَيْهِمُۥ)",
+   "says": "Ghayra, with fatḥah, from Ibn Kathīr through his son Bakkār. The same page says that others transmit kasrah from him, like the reading of everyone."
+  }
+ ],
+ "left": [
+  "The words said before the recitation (al-istiʿādhah), and joining this surah to the one after it.",
+  "The length of the madd, in al-ḍāllīn, at the ends of the verses, and where the mīm is merged.",
+  "How each reader stops on the last word of a verse.",
+  "The words of Ṭayyibat al-Nashr itself. For its path, al-Nashr is cited.",
+  "A comparison of each text with a printed muṣḥaf of its reading.",
+  "Whether a reader who has two ways of joining the mīm may use one in the first place and the other in the second."
+ ]
+}

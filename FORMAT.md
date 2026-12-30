@@ -1,9 +1,9 @@
 # Format of the data
 
-How the rules in [GUIDELINES.md](GUIDELINES.md) are written down. This is format 1. It covers the chain of transmission. The format for
-word differences and general rules is added here, with its checks, before the first such entry.
+How the rules in [GUIDELINES.md](GUIDELINES.md) are written down. This is format 1. It covers the chain of transmission and the
+word differences. The format for the general rules is added here, with its checks, before the first such entry.
 
-Every file is `data/<name>.json` and holds `format` and one list called `<name>`. Every field is required unless it says otherwise. A
+Except for the surahs, every file is `data/<name>.json` and holds `format` and one list called `<name>`. Every field is required unless it says otherwise. A
 field that is not named here is an error.
 
 **`books.json`**: one record per edition we cite.
@@ -17,6 +17,7 @@ field that is not named here is an error.
 | `examined` | `true` once we have looked for what the book was built on (GUIDELINES.md, section 2) |
 | `built_on` | Identifiers of the books it was built on |
 | `volumes` | How many volumes it has. When there is more than one, every page carries its volume |
+| `paths` | The paths it speaks for (see below). Empty when it has only its own routes, or gives no readings |
 
 **`people.json`**: `id`, the Arabic name `ar` and the transliterated name `en`. Dates are added when they have a page.
 
@@ -50,12 +51,57 @@ A link with an empty list is one that is needed and that no page read so far giv
 **`mistakes.json`**: `id`, `kind` (`digital`, `print`, `copyist`, `author`, `ours`), `book`, `page`, `as_it_stands`, `correction`,
 `state` (`suspected`, `confirmed`, `rejected`) and `evidence`, in words.
 
+## The surahs
+
+**`surahs/001.json`** and so on: one file per surah, with these fields.
+
+| Field | Meaning |
+|---|---|
+| `ruler` | `source`, and `verses`: the words of each verse, on which places are counted. A place is `surah:verse:word`, such as `1:4:1` |
+| `verse_ends` | `differences`: the place `after` which some counts end a verse and others do not, the `word` there, with the counts it is `counted_by` (`madani-first`, `madani-last`, `makki`, `basri`, `shami`, `kufi`), and the `evidence` |
+| `agreed` | What a book says the readers do not differ about |
+| `entries` | The word differences |
+| `reports` | Readings a book reports from someone outside the twenty, or by a route outside theirs |
+| `left` | What is known to be missing from this file |
+
+Places are always written with their word, `{"1:4:1": "مَٰلِكِ"}`, and the check compares it with the ruler.
+
+An entry has an `id`, its `places`, a `title`, sometimes a `note`, `together: true` when one way is a single sound that runs over all its
+places, and:
+
+- `ways`: each way of reading, with a `description` and the `edits` that turn the words of the ruler into it: at this `place`, `from`
+  these letters `to` those. A way with no edits is written like the ruler. When the
+  letters cannot show the sound, the way has a `sign`, a word such as إشمام that the texts put beside it. Two ways may never look the same.
+- `evidence`: `book`, `page`, `quote`, for a poem the `verse`, sometimes a `note`, and `gives`: which way the page gives to which
+  `readers`. An empty `gives` is a page that is recorded and not counted, and its `note` says why.
+- `why`: the reasons the scholars give for each way, kept apart from the evidence.
+
+How `gives` is read:
+
+- The name of an imam stands for both of his transmitters, unless the page says otherwise.
+- `rest_of: "seven"` or `"ten"` is the book's own "and the rest". It means everyone not named in the same record. `except` lists those the
+  page has named elsewhere. The names are worked out by the scripts and marked as such.
+- `rejects: true` means that the page says this way is not right for these readers.
+- `paths` says for which path the page speaks: `shatibiyyah-durrah` or `tayyibah`. A book that has routes of its own, such as *al-Sabʿah*
+  and *al-Mabsūṭ*, has no `paths`. It is shown beside the reading, whether it agrees, gives another way or
+  calls a way wrong, and does not change the status (GUIDELINES.md, open question 2).
+
+Who reads what, and its status, are not in the file. The scripts work them out from `gives` by GUIDELINES.md, section 6.
+
+## The texts
+
+`texts/` is made by `scripts/texts.py` and never edited by hand: for each surah `compare.md`, with all twenty side by side and the
+evidence, `readings.json`, the same as data, and one text for each transmitter by each path. In `readings.json` the numbers under
+`evidence`, `agrees`, `elsewhere` and `rejected` count the evidence of that entry from 0. `elsewhere` holds ways that only a book of another
+route gives to this reader, and `rejected` ways that such a book mentions and calls wrong.
+
 ## Checking
 
 ```
-python3 scripts/check.py        # checks the data, and that every reading reaches the Prophet ﷺ;
+python3 scripts/texts.py        # makes texts/ again after a change in the data
+python3 scripts/check.py        # checks the data, that texts/ is what the data gives, and that every reading reaches the Prophet ﷺ;
                                 # then lists people whose own chain is not complete yet
 python3 scripts/test_check.py   # checks the checker
 ```
 
-Both need only Python 3.9 or later.
+They need only Python 3.9 or later.

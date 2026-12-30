@@ -12,7 +12,7 @@ If the two disagree, GOAL.md wins and this file is corrected.
 | Sources | Each book: author, edition, editor, publisher, year, and the books it was built on | Hand |
 | Evidence | What a page says: source, volume, page, short Arabic quotation, and which reading it gives to whom | Hand, from the page |
 | Research | Mistakes found in books and copies, and open questions about them (section 8) | Hand |
-| Entries | What we conclude: this place, these readings, these transmitters; or this link between two people. Each rests on that evidence | Hand |
+| Entries | What we conclude: this place, these readings; or this link between two people. Each rests on that evidence. Which transmitter has which reading is worked out from the evidence | Hand, except what is worked out |
 | Outputs | The full texts, comparisons, the graph, tables and other formats | Generated, never edited by hand |
 
 What a book says and what we conclude from it are never mixed. If a conclusion turns out wrong, the evidence still stands.
@@ -86,7 +86,7 @@ comes first.
   allow a reading to match no word, one word or several, and a place to lie between two words. In 9:100 Ibn Kathīr reads `من تحتها`
   where the rest of the seven read `تحتها` (*al-Taysīr*, ed. Pretzl, edition not yet confirmed, p. 119).
   A place between two words is checked by the words on either side of it.
-- **The ruler.** Positions are counted on the text of Ḥafṣ in the Madinah muṣḥaf, with the Kufan verse count. The exact file, its version and its checksum are fixed when it is added.
+- **The ruler.** Positions are counted on the text of Ḥafṣ in the Madinah muṣḥaf, with the Kufan verse count. For *al-Fātiḥah* the words were read from the printed page and typed by us. If a file is used for the other surahs, its version and its checksum are fixed when it is added.
 - **No reading is the "normal" one.** The ruler only measures. The other readings are not described as departures from it.
 - **Two different counts.** The counting system a reader is associated with, and the one a printed muṣḥaf of his reading uses, are
   recorded separately. One is never worked out from the other.
@@ -215,7 +215,7 @@ A mistake can enter at five points, and they are not the same:
   different paths are never joined into one text. Where a book says which ways go together, or may not be joined, that is recorded and
   shown. Where no page read so far says so, the text says that this is not known.
 - **Nothing is filled in quietly.** Every place whose reading is not `verified` is marked in the text with its status. A surah is offered as a text
-  only when its rules and word differences have been entered.
+  only when its rules and word differences have been entered. Until then its texts are drafts, and each of them says so and what is missing.
 - **Each text is compared with a printed muṣḥaf of that riwāyah,** where there is one, and every difference is explained.
 - **Comparing works by place.** Every text uses the places of section 4, so any two, or all twenty, can be set side by side even
   where the words or the verse numbers differ. From any difference one can reach its evidence and the chain of its reader.
@@ -258,21 +258,21 @@ It may show where to look. Datasets often copy each other, so many of them agree
 ## 12. Automatic checks
 
 The checks are written before the first data is added. We run them before every commit, and nothing that fails is committed.
-The chain of transmission is checked now. The checks marked *later* are written before the first entry that needs them. They confirm that:
+The chain of transmission and the word differences are checked now. The checks marked *later* are written before the first entry that needs them. They confirm that:
 
 - every file matches the published format, and an unknown field is an error;
 - every identifier exists and is unique, and (*later*) none has disappeared since the last release;
 - every citation has a source, edition, page and quotation. Where we have a digital copy, the quotation is also searched for on that
   page of it. The copies are not published, so this part is run by us, and every difference is settled from the scan;
-- *later:* every place in the Quran matches its word, or the words on either side of it;
-- *later:* every word difference accounts for all twenty transmitters;
+- every place in the Quran matches its word, or the words on either side of it;
+- every word difference accounts for all twenty transmitters;
 - every link joins two points that exist, has its own evidence, and no one is his own teacher through any
   chain of `recited to`, `heard from` and `took from` links, unless a book says that two people took from each other. `disputed` links are
   left out of this last test;
 - no evidence still carries a `confirmed` mistake that section 8 says must be corrected;
-- each status is the one that sections 2 and 7 give, and for word differences (*later*) section 6;
+- each status is the one that sections 2 and 7 give, and for word differences section 6;
 - the four readings beyond the ten do not appear among the ten;
-- *later:* the outputs are exactly what the data generates.
+- the outputs are exactly what the data generates.
 
 A check is never loosened to let an entry through. Passing the checks shows that the data is consistent. It does not show that it is
 correct: only the books and the scholars can show that.

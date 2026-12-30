@@ -11,7 +11,8 @@
    "confirmed": "title page",
    "examined": true,
    "built_on": [],
-   "volumes": 1
+   "volumes": 1,
+   "paths": []
   },
   {
    "id": "taysir-shaghdali-1436",
@@ -25,7 +26,10 @@
    "built_on": [
     "sabah-dayf-1972"
    ],
-   "volumes": 1
+   "volumes": 1,
+   "paths": [
+    "shatibiyyah-durrah"
+   ]
   },
   {
    "id": "nashr-dabba",
@@ -41,7 +45,11 @@
     "taysir-shaghdali-1436",
     "mabsut-hakimi-1401"
    ],
-   "volumes": 2
+   "volumes": 2,
+   "paths": [
+    "shatibiyyah-durrah",
+    "tayyibah"
+   ]
   },
   {
    "id": "ghayah-sharaf-1429",
@@ -56,7 +64,8 @@
     "nashr-dabba",
     "taysir-shaghdali-1436"
    ],
-   "volumes": 3
+   "volumes": 3,
+   "paths": []
   },
   {
    "id": "mabsut-hakimi-1401",
@@ -68,7 +77,72 @@
    "confirmed": "title page",
    "examined": true,
    "built_on": [],
-   "volumes": 1
+   "volumes": 1,
+   "paths": []
+  },
+  {
+   "id": "tahbir-qudah-1421",
+   "title": "Taḥbīr al-Taysīr",
+   "author": "ibn-al-jazari",
+   "editor": "Aḥmad Mufliḥ al-Quḍāh",
+   "publisher": "Dār al-Furqān, Amman",
+   "edition": "1st, 1421/2000",
+   "confirmed": "title page",
+   "examined": true,
+   "built_on": [
+    "taysir-shaghdali-1436"
+   ],
+   "volumes": 1,
+   "paths": [
+    "shatibiyyah-durrah"
+   ]
+  },
+  {
+   "id": "durrah-zubi-1414",
+   "title": "al-Durrah",
+   "author": "ibn-al-jazari",
+   "editor": "Muḥammad Tamīm al-Zuʿbī",
+   "publisher": "Maktabat Dār al-Hudā, Medina",
+   "edition": "2nd, 1414/1993",
+   "confirmed": "title page",
+   "examined": true,
+   "built_on": [
+    "tahbir-qudah-1421"
+   ],
+   "volumes": 1,
+   "paths": [
+    "shatibiyyah-durrah"
+   ]
+  },
+  {
+   "id": "shatibiyyah-zubi-1431",
+   "title": "al-Shāṭibiyyah",
+   "author": "al-shatibi",
+   "editor": "Muḥammad Tamīm al-Zuʿbī",
+   "publisher": "Dār al-Ghawthānī",
+   "edition": "5th, 1431/2010",
+   "confirmed": "title page",
+   "examined": true,
+   "built_on": [
+    "taysir-shaghdali-1436"
+   ],
+   "volumes": 1,
+   "paths": [
+    "shatibiyyah-durrah"
+   ]
+  },
+  {
+   "id": "bayan-hamad-1414",
+   "title": "al-Bayān fī ʿAdd Āy al-Qurʾān",
+   "author": "al-dani",
+   "editor": "Ghānim Qaddūrī al-Ḥamad",
+   "publisher": "Markaz al-Makhṭūṭāt wal-Turāth, Kuwait",
+   "edition": "1st, 1414/1994",
+   "confirmed": "title page",
+   "examined": false,
+   "built_on": [],
+   "volumes": 1,
+   "paths": []
   }
  ]
 }

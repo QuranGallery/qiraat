@@ -5,8 +5,9 @@ to the texts read today, such as Ḥafṣ, Warsh and Qālūn. It is open data, a
 qirāʾāt.
 
 > **Status: just started.** The first data is the chain from the Prophet ﷺ to the ten imams and their twenty transmitters. Every link has
-> its page. A link is `verified` when two independent books state it in the same way; the rest are `unverified` or `disputed`. No reading of
-> any word is entered yet. Nothing in this repository should be used for recitation, teaching or printing until a qualified scholar of
+> its page. A link is `verified` when two independent books state it in the same way; the rest are `unverified` or `disputed`. The
+> first surah, *al-Fātiḥah*, is entered with its word differences, as a draft without the general rules: read it [side by side](texts/001/compare.md) or in each transmitter's
+> own text. Nothing in this repository should be used for recitation, teaching or printing until a qualified scholar of
 > qirāʾāt has reviewed it and the release says so.
 
 ## Why
@@ -39,7 +40,7 @@ gather as many books as possible, and to count nothing as checked just because i
 
 [GOAL.md](GOAL.md) has the full goal, the order of work and the rules every entry must meet.
 [GUIDELINES.md](GUIDELINES.md) says how the work is done, [SOURCES.md](SOURCES.md) lists the books and editions, and
-[FORMAT.md](FORMAT.md) explains the files in `data/`.
+[FORMAT.md](FORMAT.md) explains the files in `data/` and `texts/`.
 
 ## The terms
 

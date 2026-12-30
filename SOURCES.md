@@ -33,7 +33,8 @@ catalogues and title pages and are to be checked when the chain is built.
 
 ## Other editions in hand
 
-Scans whose title page has been read. A book here has not been examined yet (GUIDELINES.md, section 2), so nothing rests on it so far.
+Scans whose title page has been read. Except for the 5th edition of *al-Shāṭibiyyah*, they have not been examined yet (GUIDELINES.md,
+section 2), so no status rests on them. *Al-Bayān* is cited for the verse ends of *al-Fātiḥah*.
 
 | Book | Author (d. AH) | Editor | Publisher | Edition |
 |---|---|---|---|---|

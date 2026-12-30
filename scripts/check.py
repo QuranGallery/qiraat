@@ -8,6 +8,8 @@ import sys
 import unicodedata
 from pathlib import Path
 
+import surahs
+
 FORMAT = 1
 ID = re.compile(r"[a-z0-9]+(-[a-z0-9]+)*(\.[a-z0-9]+(-[a-z0-9]+)*)*")
 PERSON_LINKS = ("recited to", "heard from", "took from")  # the most exact first
@@ -26,7 +28,7 @@ READINGS = {  # the ten and their twenty transmitters: identifier -> person
 }
 STATUSES = {"unknown", "disputed", "verified", "unverified"}
 FIELDS = {  # file: (required, optional)
-    "books": ({"id", "title", "author", "editor", "publisher", "edition", "confirmed", "examined", "built_on", "volumes"}, set()),
+    "books": ({"id", "title", "author", "editor", "publisher", "edition", "confirmed", "examined", "built_on", "volumes", "paths"}, set()),
     "people": ({"id", "ar", "en"}, set()),
     "readings": ({"id", "person"}, set()),
     "links": ({"from", "to", "type", "evidence", "status"}, set()),
@@ -35,8 +37,8 @@ FIELDS = {  # file: (required, optional)
 EVIDENCE = ({"book", "page", "quote", "says"}, {"note", "denies", "reported"})
 PAGE = re.compile(r"([1-9][0-9]?/)?[1-9][0-9]{0,3}(-[1-9][0-9]{0,3})?")
 MARKS = re.compile(r"[\u064b-\u065f\u0670\u0640]")
-# Arabic letters and vowel marks, a plain space, the punctuation of our books, and the two signs for blessings
-QUOTE = re.compile(r"[\u0621-\u063a\u0641-\u0652\u0670 ().:\u060c\u061b\u061f\ufd41\ufdfa]+")
+# Arabic letters and vowel marks, a plain space, the punctuation and brackets of our books, and their three signs for praise and blessings
+QUOTE = re.compile(r"[\u0621-\u063a\u0641-\u0652\u0670\u0671\u06e5\u06e6 ().:\[\]\u00ab\u00bb\u060c\u061b\u061f\ufd3e\ufd3f\ufd41\ufdfa\ufdff]+")
 WORD = re.compile(r"[\u0621-\u063a\u0641-\u064a]{2,}")
 
 
@@ -72,7 +74,8 @@ def page_error(text, book):
 
 
 def text_error(text):
-    if any(unicodedata.category(c) in ("Cc", "Cf", "Co", "Cn") for c in text):
+    # the two signs are newer than the tables of Python 3.9, which would call them unassigned
+    if any(unicodedata.category(c) in ("Cc", "Cf", "Co", "Cn") and c not in "\ufd41\ufdff" for c in text):
         return "has a hidden character"
     return None if text == text.strip() else "begins or ends with a space"
 
@@ -180,16 +183,24 @@ def check(folder):
         for f in sorted(item.keys() - required - optional):
             errors.append(f"{where}: unknown field '{f}'")
         for f, v in item.items():
-            kind = int if f == "volumes" else list if f in ("evidence", "built_on") and not where.startswith("mistakes") else bool if f in ("examined", "denies", "reported") else str
-            if type(v) is not kind or (kind is str and not v.strip()) or (f == "built_on" and not all(isinstance(x, str) for x in v)):
+            kind = int if f == "volumes" else list if f in ("evidence", "built_on", "paths") and not where.startswith("mistakes") else bool if f in ("examined", "denies", "reported") else str
+            if type(v) is not kind or (kind is str and not v.strip()) or (f in ("built_on", "paths") and not all(isinstance(x, str) for x in v)):
                 errors.append(f"{where}: '{f}' is empty or of the wrong type")
             elif kind is str and text_error(v):
                 errors.append(f"{where}: '{f}' {text_error(v)}")
         return required <= item.keys()
 
     for path in sorted(Path(folder).glob("*")):
-        if path.suffix != ".json" or path.stem not in FIELDS:
+        if path.name != "surahs" and (path.suffix != ".json" or path.stem not in FIELDS):
             errors.append(f"{path.name}: unexpected file")
+    for path in sorted((Path(folder) / "surahs").glob("*")):
+        if not re.fullmatch(r"[0-9]{3}\.json", path.name):
+            errors.append(f"surahs/{path.name}: unexpected file")
+            continue
+        try:
+            data.setdefault("surahs", {})[path.name] = json.loads(path.read_text(encoding="utf-8"), object_pairs_hook=no_repeated_keys)
+        except (OSError, ValueError, RecursionError) as e:
+            errors.append(f"surahs/{path.name}: {e}")
     for name, (required, optional) in FIELDS.items():
         path = Path(folder) / f"{name}.json"
         try:
@@ -296,12 +307,19 @@ def check(folder):
     cycle = find_cycle(data["links"])
     if cycle:
         errors.append("a person is his own teacher: " + " -> ".join(cycle))
+    for b in data["books"]:
+        errors.extend(f"book '{b['id']}': unknown path '{x}'" for x in b["paths"] if x not in surahs.PATHS)
+    for name, doc in data.get("surahs", {}).items():
+        errors += surahs.check_surah(name, doc, books, list(READINGS), data["mistakes"], sys.modules[__name__])
     return errors
 
 
 if __name__ == "__main__":
     folder = sys.argv[1] if len(sys.argv) > 1 else Path(__file__).parent.parent / "data"
     problems = check(folder)
+    if not problems and len(sys.argv) == 1:
+        import texts
+        problems = texts.differences()
     print("\n".join(problems) if problems else "All checks passed.")
     if not problems:
         links = json.loads((Path(folder) / "links.json").read_text(encoding="utf-8"))
