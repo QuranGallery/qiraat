@@ -169,6 +169,22 @@ leaves; of the others only the first and last leaves and the title leaves, unles
 | Royal Palace Library, Rabat, 10180, 52 pages | *Irshād al-Qāriʾ wal-Sāmiʿ li-Kitāb al-Durar al-Lawāmiʿ* of Aḥmad ibn al-Ṭālib Maḥmūd al-Idawʿīshī (1257); the first lines are cut off on pp. 28-31 and 38-39 of our copy | the work was finished on 13 Muḥarram 1230; a second date in the margin beside the end, 1301 or 1305, cannot be read with certainty |
 | Makkah Library, tafsīr 66, 19 leaves | three treatises of al-Mutawallī (1313): *al-Burhān al-Aṣdaq* and *al-Shihāb al-Thāqib*, both against the *ghunnah* at *lām* and *rāʾ* for al-Azraq, and one on the *takbīr*; copied by Muḥammad ibn ʿAbd al-Raḥmān al-Bannā | Rabīʿ I to Jumādá II 1287 |
 | library not named in the pictures, one opening numbered 150 | *al-Takmīl*, a poem of Idrīs al-Manjarah on the stops of the three readings after the seven, and the start of a poem on their spelling | no date |
+| Michigan University Library, 173 | muṣḥaf written by Nūrī ʿUthmān Qāyish Zādah of Burdur, his 102nd; in the margins all the variants of *al-Nashr*, the spelling by *al-ʿAqīlah* and al-Jaʿbarī's commentary, and the verse counts by al-Sakhāwī's *Jamāl al-Qurrāʾ*, as its closing pages say | muṣḥaf end of Dhū al-Ḥijjah 1309; closing pages by Muḥammad Khulūṣī, Muḥarram 1310 |
+| National Library, Sofia, OP 2711, 301 leaves by the library's card | muṣḥaf with the seven readings in coloured signs and margin notes, followed by a treatise on its spelling, verse counts and stops that names *al-ʿAqīlah* and *al-Muqniʿ* | no date seen; 14th century CE, Tabriz, by the library |
+| Staatsbibliothek, Berlin, Landberg 822 | the last part of a muṣḥaf, al-Mulk 28 to al-Nās, with a commentary, verse counts and readings; leaves are torn, with loss of text; copied by al-Faḍl ibn ʿUmar al-Rāʾiḍ | 3 Ramaḍān 600 |
+| Bayerische Staatsbibliothek, Munich, Cod. arab. 1 | muṣḥaf on parchment in a Maghribi hand, written in Seville | first ten days of Muḥarram 624 |
+| Bibliothèque nationale de France, Paris, Arabe 6716 | muṣḥaf signed Yāqūt al-Mustaʿṣimī; whether it is in Yāqūt's own hand is not proved | first ten days of Muḥarram 688 |
+| Bibliothèque nationale de France, Paris, Arabe 6997 | muṣḥaf written by ʿAbd al-Qādir al-Shukrī | Rajab 1204 |
+| Bibliothèque nationale de France, Paris, Smith-Lesouëf 223 | muṣḥaf, no riwāyah named | no date in it; the library says 1669-1670 CE, a pencil note in it 1008 |
+| Michigan University Library, 167 | muṣḥaf written by Muṣṭafá ibn ʿAbd Allāh, who names himself as belonging to the late grand vizier Naṣūḥ Pasha | Jumādá II 1032 |
+| Michigan University Library, 168 | muṣḥaf written by Ḥāfiẓ Muḥammad ibn Qāsim, known as al-Imām, in Constantinople | Rabīʿ I 1037 |
+| Michigan University Library, 172 | muṣḥaf written by Nūrī ʿUthmān Qāyish Zādah of Burdur | 1305 |
+| Staatsbibliothek, Berlin, Hamilton 378 | muṣḥaf written by Muḥammad ʿIṣmat Allāh Khān | Dhū al-Ḥijjah of the 4th year of ʿĀlamgīr II, 1171 |
+| Bayerische Staatsbibliothek, Munich, Cod. arab. 2647 | muṣḥaf written by a copyist named Yūsuf, whose second name is not read with certainty | Rabīʿ I, year not read with certainty |
+| Walters Art Museum, Baltimore, W.569 | muṣḥaf, no riwāyah named | no date seen; 17th century CE, Iran, by the museum |
+| British Library, London, Or 15227 | muṣḥaf, no riwāyah named; a leaf of al-Kahf is bound before al-Fātiḥah | no date |
+| SOAS, London, number not seen | muṣḥaf in a West African hand with many notes between the lines and in the margins; the last surahs stand twice, in two hands, and leaves are torn | no date seen |
+| Ragıp Paşa Library, Istanbul, number not seen | muṣḥaf with a Persian translation between the lines | no date seen |
 
 ## Books on spelling, stops, verse counts, chains and reasons
 
@@ -1008,7 +1024,7 @@ Their closing pages, which name the sources of the text, are still to be read in
 | Riwāyah | Muṣḥaf | Closing pages |
 |---|---|---|
 | Warsh from Nāfiʿ | King Fahd Complex, Madinah, 1428 | yes |
-| Warsh from Nāfiʿ | al-Maṭbaʿah al-Thaʿālibiyyah, Algiers; title page of 1350/1931, closing page of 1356 | yes; it counts the verses in the Kufan way |
+| Warsh from Nāfiʿ | al-Maṭbaʿah al-Thaʿālibiyyah, Algiers; title page of 1350/1931, closing page of 1356 | yes; spelling by *Mawrid al-Ẓamʾān*, verses counted in the Kufan way, 6236 |
 | Qālūn from Nāfiʿ | King Fahd Complex, Madinah, 1431 | yes |
 | Qālūn from Nāfiʿ | Muṣḥaf al-Jamāhīriyyah, Tripoli, 2nd, 1989 | yes |
 | al-Dūrī from Abū ʿAmr | King Fahd Complex, Madinah, 1436 | yes |
@@ -1041,6 +1057,14 @@ Their closing pages, which name the sources of the text, are still to be read in
 | Qunbul from Ibn Kathīr, with al-Bazzī in the margin | no publisher named in our copy, 604 pages | none in our copy |
 | Warsh from Nāfiʿ, by the way of al-Aṣbahānī | supervised by Tawfīq Ibrāhīm Ḍamrah, Dār al-Fikr, Amman, 1st, 1435/2014 | yes, not yet read |
 | al-Dūrī from Abū ʿAmr, with al-Sūsī in the margin | supervised by Tawfīq Ibrāhīm Ḍamrah, Muʾassasat al-Rayyān, Beirut, and al-Maktab al-Islāmī, Amman, 1st, 1434/2013 | yes; it calls the first Madinan count that of Basra, two different counts |
+| Warsh from Nāfiʿ, by the way of al-Azraq | al-Quds lil-Nashr wal-Tawzīʿ, Cairo, written by Muḥammad ibn Saʿīd Sharīfī; Azhar permit of 16 June 2010, no year of printing | yes; first Madinan count, 6217 |
+| Warsh from Nāfiʿ, by the way of al-Azraq | *al-Muṣḥaf al-Muḥammadī*, Muḥammad VI foundation, Morocco, legal deposit 2010, written by Muḥammad al-Muʿallimīn | yes; last Madinan count, 6214 |
+| Warsh from Nāfiʿ, with al-Azraq and al-Aṣbahānī named in the margin where they differ | Kuwait, the public authority for printing the Quran, 1443/2022 | none in our copy |
+| Abū ʿAmr, with Yaʿqūb in the margin | Kuwait, the public authority for printing the Quran, 1443/2022 | none in our copy |
+| Ḥamzah | Kuwait, the public authority for printing the Quran, 1443/2022 | none in our copy |
+| Ibn ʿĀmir, ʿĀṣim, al-Kisāʾī and Khalaf, in the margin of a text that agrees with Ḥafṣ on the pages looked at | Kuwait, the public authority for printing the Quran, 1443/2022 | none in our copy |
+| the ten readings beside a text that names no riwāyah on the pages looked at | *Muṣḥaf al-Jamāhīriyyah lil-Qirāʾāt al-ʿAshr*, World Islamic Call Society, Tripoli, and the public authority for printing the Quran, Kuwait, 1st issue, no year | none in our copy |
+| no riwāyah named | reproduction of a muṣḥaf of Ḥāfiẓ ʿUthmān, written in Rabīʿ I 1094 after the muṣḥaf of ʿAlī al-Qārī | a key in Persian to the stops and to the verses that Kufa and Basra count differently |
 
 ## Books that already compare the readings
 
