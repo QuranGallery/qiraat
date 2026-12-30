@@ -291,6 +291,61 @@ class Checks(unittest.TestCase):
             for t, ways in (("abu-amr.duri", {"sukun", "ikhtilas"}), ("abu-amr.susi", {"sukun"})):
                 self.assertEqual(set(read[entry]["shatibiyyah-durrah"][t]["ways"]), ways)
 
+    def test_al_nisa(self):
+        """The same for al-Nisāʾ, whose counts differ: 176 verses in Kufah, 177 in Syria and 175 elsewhere."""
+        doc = json.loads((DATA / "surahs" / "004.json").read_text(encoding="utf-8"))
+        size = {c: 176 + sum((c in d["counted_by"]) - ("kufi" in d["counted_by"]) for d in doc["verse_ends"]["differences"]) for c in surahs.COUNTS}
+        self.assertEqual(size, {"madani-first": 175, "madani-last": 175, "makki": 175, "basri": 175, "shami": 177, "kufi": 176})
+        built = texts.build()
+        read = json.loads(built["004/readings.json"])["readings"]
+        of = lambda *imams: {t for i in imams for t in surahs.expand(i, READINGS)}
+        kufah = ("asim", "hamzah", "kisai", "khalaf")
+        known = {
+            "4.tasaaluna": ("light", of(*kufah)),
+            "4.wal-arham": ("khafd", of("hamzah")),
+            "4.fa-wahidah": ("raf", of("abu-jafar")),
+            "4.qiyaman": ("short", of("nafi", "ibn-amir")),
+            "4.sa-yaslawna": ("damm", of("ibn-amir", "asim.shubah")),
+            "4.kanat-wahidah": ("raf", of("nafi", "abu-jafar")),
+            "4.fa-li-ummihi": ("kasr", of("hamzah", "kisai")),
+            "4.yudkhilhu": ("nun", of("nafi", "abu-jafar", "ibn-amir")),
+            "4.walladhani": ("shaddah", of("ibn-kathir")),
+            "4.wa-uhilla": ("passive", of("asim.hafs", "hamzah", "kisai", "abu-jafar", "khalaf")),
+            "4.uhsinna": ("active", of("asim.shubah", "hamzah", "kisai", "khalaf")),
+            "4.hafiza-allah": ("nasb", of("abu-jafar")),
+            "4.al-bukhl": ("fath", of("hamzah", "kisai", "khalaf")),
+            "4.hasanah": ("raf", of("nafi", "ibn-kathir", "abu-jafar")),
+            "4.tusawwa": ("fath-shaddah", of("nafi", "abu-jafar", "ibn-amir")),
+            "4.qalil": ("nasb", of("ibn-amir")),
+            "4.takun": ("ta", of("ibn-kathir", "asim.hafs", "yaqub.ruways")),
+            "4.hasirat": ("nasb", of("yaqub")),
+            "4.fa-tabayyanu": ("tathabbatu", of("hamzah", "kisai", "khalaf")),
+            "4.as-salam": ("short", of("nafi", "abu-jafar", "ibn-amir", "hamzah", "khalaf")),
+            "4.ghayr": ("nasb", of("nafi", "abu-jafar", "ibn-amir", "kisai", "khalaf")),
+            "4.nutihi": ("ya", of("abu-amr", "hamzah", "khalaf")),
+            "4.yusliha": ("yusliha", of(*kufah)),
+            "4.talwu": ("one", of("ibn-amir", "hamzah")),
+            "4.nazzala": ("active", of("asim", "yaqub")),
+            "4.ad-dark": ("sukun", of(*kufah)),
+            "4.yutihim": ("ya", of("asim.hafs")),
+            "4.zabur": ("damm", of("hamzah", "khalaf")),
+            "4.lialla": ("ya", {"nafi.warsh"}),
+        }
+        for path in surahs.PATHS:
+            for entry, (way, readers) in known.items():
+                with self.subTest(path=path, entry=entry):
+                    self.assertEqual({t for t, c in read[entry][path].items() if way in c["ways"]}, readers)
+            self.assertTrue(all(c["ways"] for e in read.values() for c in e[path].values()))
+
+        # two letters that meet between two words: Yaʿqūb merges 4:36, and Ruways alone has words of al-Baqarah, in both ways
+        ways = lambda r, entry, t: set(r[entry]["shatibiyyah-durrah"][t]["ways"])
+        for t in ("yaqub.ruways", "yaqub.rawh"):
+            self.assertEqual(ways(read, "4.as-sahib-bil-janb", t), {"merged"})
+        baqarah = json.loads(built["002/readings.json"])["readings"]
+        for entry in ("2.la-dhahaba-bi-samihim", "2.al-kitab-bi-aydihim", "2.al-kitab-bil-haqq"):
+            self.assertEqual(ways(baqarah, entry, "yaqub.ruways"), {"merged", "separate"})
+            self.assertEqual(ways(baqarah, entry, "yaqub.rawh"), {"separate"})
+
     def test_readers_table(self):
         """A way that is held and also called wrong shows both, and the pair of an imam is then not merged."""
         way = {"yes": {"ways": {"a": {"status": "disputed", "agrees": [1]}}, "elsewhere": {}, "rejected": {"a": [2]}},
