@@ -126,6 +126,12 @@ leaves; of the others only the first and last leaves and the title leaves, unles
 | al-Azhar library, Cairo, by the card that came with the pictures; no number known | *Shawādhdh al-Qirāʾah wa-Ikhtilāf al-Maṣāḥif* of al-Kirmānī; pp. 210-211 (al-Zumar to Ghāfir) are missing in our pictures and leaves stand out of order | no date found |
 | King Saud University, Riyadh, number on the card read as 3469, six openings | the introduction of Riḍwān ibn Muḥammad al-Mukhallalātī (1311) to a muṣḥaf: how the Quran was gathered, its spelling and its signs; the text stops without a close | no date found |
 | library not named in the pictures, 80 pictures | *Tuḥfat al-Manāfiʿ fī Maqraʾ al-Asná al-Imām Nāfiʿ*, a poem of Maymūn ibn Musāʿid al-Maṣmūdī al-Fakhkhār (816) in lines counted to 1532, with notes in the margins, closing on p. 78; the first two leaves are modern; only the first and last leaves were looked at | the year not read with certainty |
+| Chester Beatty Library, Dublin, 4708 on the flyleaf (3708 in the printed catalogue entry), 45 leaves | *Takmilat al-Shāṭibiyyah*, a poem of Aḥmad ibn ʿUmar al-Tibrīzī (9th century), with a licence of 850 | 844 |
+| al-Azhar Library, Cairo, 327611, 64 leaves | *Ḥall Mujmalāt al-Ṭayyibah*, a poem of ʿAlī al-Manṣūrī (1134); the numbers go from 34 to 36, so an opening may be missing in the pictures | Rajab 1235 |
+| King Saud University, Riyadh, 2544, 100 leaves | *al-Mawāhib al-Rabbāniyyah fīmā Yataʿallaqu bil-Maṣāḥif al-ʿUthmāniyyah* of al-Ḥaddād (1357), copied by Muḥammad Idrīs al-Shāfiʿī; leaves 45v-46r are missing in our copy | 1337 |
+| King Saud University, Riyadh, 2812, 81 leaves | *Mawārid al-Bararah ʿalá al-Fawāʾid al-Muʿtabarah* of al-Mutawallī (1313), the four readings beyond the ten | 14th century in the library's card |
+| King Abdulaziz University on the card, 23 alif/211, 216 leaves | *Fatḥ al-Muqfalāt* of Riḍwān al-Mukhallalātī (1311), whole, in the hand of ʿAlī Muḥammad al-Ḍabbāʿ | mid-Shaʿbān 1324 |
+| Asiatic Society of Bengal, number not read with certainty | *Nihāyat al-Itqān fī Tajwīd Tilāwat al-Qurʾān* of Shurayḥ al-Ruʿaynī (539), only the preface and the end; between and after them, out of order, leaves of another work: on stopping at the *hāʾ* of the feminine, on the *hāʾ* of stopping, and Ibn al-Anbārī (328) on the alifs at the start of words | not seen; the text speaks of a hearing at Seville in 519 |
 
 ## Books on spelling, stops, verse counts, chains and reasons
 
@@ -229,6 +235,16 @@ fortieth page, not on every page.
 | *Mawrid al-Ẓamʾān*, with *al-Dhayl* on vowel signs, and *al-Iʿlān* of Ibn ʿĀshir, another edition, with a list of the readings of the copies | al-Kharrāz | Ashraf Muḥammad Fuʾād Ṭalʿat | Maktabat al-Imām al-Bukhārī, Cairo | 2nd, 1434/2013 |
 | *Ḥullat al-Aʿyān ʿalá ʿUmdat al-Bayān*, on the poem of al-Kharrāz on the vowel signs | al-Shūshāwī (899) | Būbakr al-Ṣiddīq Dhahabī | doctoral thesis, University of El Oued | 1444-1445/2023-2024 |
 | *Dhayl Mawrid al-Ẓamʾān*, the part on the vowel signs | al-Kharrāz (718) | Muṣṭafá al-Baḥyāwī | Muʾassasat Muḥammad al-Sādis li-Nashr al-Muṣḥaf al-Sharīf, Mohammedia | 1st, 1435/2013 |
+| *Urjūzah fī Rasm al-Qurrāʾ*, a poem of 158 lines | al-Baynūnī (795) | Mukhtār ibn Ḥusayn Qadīrī | *al-Shihāb*, vol. 9, no. 1, pp. 61-90 | Shaʿbān 1444/March 2023 |
+| *al-Raḥīq al-Makhtūm bi-Nathr al-Luʾluʾ al-Manẓūm*, on a poem of al-Mutawallī; with *Irshād al-Ḥayrān ilá Maʿrifat mā Yajibu Ittibāʿuhu fī Rasm al-Qurʾān* of al-Ḥaddād | Ḥasan ibn Khalaf al-Ḥusaynī; al-Ḥaddād (1357) | al-Sādāt al-Sayyid Manṣūr Aḥmad | al-Maktabah al-Azhariyyah lil-Turāth, Cairo | not printed; deposit number of 2003 |
+| *al-Jāmiʿ al-Muqaddam fī Sharḥ al-Jawhar al-Munaẓẓam*, from the start to the alif left out after mīm | Aḥmad ibn Muḥammad al-Ḥājī al-Shinqīṭī (1251) | Muḥammad Maḥmūd Walad al-Dāh | master's research, Islamic University of Madinah | 1432-1433 |
+| *al-Basṭ wal-Bayān fīmā Aghfalahu Mawrid al-Ẓamʾān* | Ibn ʿUmar al-Bayūrī | Sakīnah al-Dhahabī | typescript, no publisher | dated Meknes, 1 Dhū al-Qaʿdah 1441/22 June 2020 |
+| *Tuḥfat al-Qurrāʾ fī Bayān Rasm al-Qurʾān ʿalá Riwāyat Warsh*, a poem | Muḥammad al-ʿArabī ibn al-Bahlūl al-Raḥḥālī al-Sarghīnī (1407) | Jumʿah ibn ʿAbd Allāh al-Kaʿbī | typescript, no publisher | dated 21 Shawwāl 1435 |
+| Answers on questions of spelling and vowel signs | Muḥammad ibn Yūsuf al-Timlī (1049) | Sawsan bint Ḥasan al-Dūbī | *Majallat al-Jāmiʿah al-ʿIrāqiyyah*, no. 47, part 1, from p. 191 | not printed |
+| *al-Lumʿah al-Dhahabiyyah fī Maʿrifat Shayʾ min Qawānīn al-Qurʾān al-Khaṭṭiyyah* | Ibrāhīm ibn Muḥammad al-Muʾayyadī (1083) | Jamāl Nuʿmān ʿAbd Allāh Yāsīn | *Majallat al-Qalam*, year 5, no. 9 | 2018 |
+| *al-Raqūm fī ʿIlm al-Rusūm*, a poem | ʿAbd al-Wadūd ibn Ḥammayyih | not printed | not printed | not printed; our copy seems to break off at p. 58 |
+| *Īqāẓ al-Aʿlām li-Wujūb Ittibāʿ Rasm al-Muṣḥaf al-Imām*, an earlier printing | Muḥammad Ḥabīb Allāh al-Shinqīṭī | none | Maṭbaʿat al-Maʿāhid, Cairo | 1345 |
+| *al-Hibāt al-Saniyyah al-ʿAliyyah*, on the *Rāʾiyyah* of al-Shāṭibī, the printed edition | ʿAlī al-Qārī al-Harawī (1014) | ʿAbd al-Raḥmān ibn ʿAbd al-ʿAzīz al-Sudays | Dār Ṭaybah al-Khaḍrāʾ, Makkah | 1st, 1439/2018 |
 
 ### Stops
 
@@ -261,6 +277,9 @@ fortieth page, not on every page.
 | *Marwiyyāt Aḥmad ibn Mūsá al-Luʾluʾī*, on readings and stops, a study | Aḥmad ibn Ṣābir ʿAbd al-Hādī ʿAbd al-Rāziq | none | doctoral thesis, Islamic University of Madinah | 1439-1440 |
 | *Kitāb al-Waqf wal-Ibtidāʾ*, the edition as a book | al-Hudhalī (465) | ʿAmmār al-Dadū | Nādī al-Qaṣīm al-Adabī, Buraydah | 1st, 1431/2010 |
 | *Taqyīd Waqf al-Qurʾān al-Karīm*, as collected by Aḥmad Raḥmānī, compared with other copies | al-Habṭī (930) | Shaymāʾ Raḥmānī | master's thesis, University of El Oued | 1439-1440/2018-2019 |
+| The sayings of Muḥammad ibn ʿĪsá on stops, collected from other books, al-Fātiḥah to the end of al-Kahf | Muḥammad ibn ʿĪsá (253) | collected by Nūrah bint Sulaymān al-Jabr | master's thesis, King Saud University | 1442 |
+| *Bulūgh al-Ghāyāt fī Taḥqīq Naẓm Safīnat al-Najāh*, a poem on the stops of al-Habṭī; the title page speaks of a commentary, but our file has the poem alone | Muḥammad Aḥyad ibn Sīd ʿAbd al-Raḥmān al-Masūmī (1334) | Jumʿah ibn ʿAbd Allāh al-Kaʿbī | typescript, no publisher | dated 21 Rajab 1436; the text stops in al-Ḥajj |
+| *Maʿālim al-Ihtidāʾ ilá Maʿrifat al-Wuqūf wal-Ibtidāʾ* | Maḥmūd Khalīl al-Ḥuṣarī | Markaz al-Sunnah lil-Baḥth al-ʿIlmī | Maktabat al-Sunnah, Cairo | 1st there, 1423/2002 |
 
 ### Verse counts
 
@@ -314,6 +333,7 @@ fortieth page, not on every page.
 | *Hidāyat al-Ṣamad ilá Maʿānī Dhāt al-Rashad*, with the poem *Dhāt al-Rashad* | Shuʿlah al-Mawṣilī (656) | Bashīr ibn Ḥasan al-Ḥimyarī, who also wrote the commentary | Dār al-Bashāʾir al-Islāmiyyah, Beirut | 1st, 1440/2018 |
 | *ʿAlāqat al-Farsh wal-Ijmāl fī Ijmālī ʿAdad Āyāt al-Qurʾān al-Karīm fī al-ʿAdad al-Makkī*, a study of the total of the Meccan count | Bashīr ibn Ḥasan al-Ḥimyarī | none | journal of Ṭaybah University, Madinah, no. 44, part 1, pp. 67-100 | 1447/2025 |
 | *Manāhij al-Muʾallifīn fī ʿIlm ʿAdd al-Āy*, a study of how the authors give their chains to the scholars of the counts | Ḥusām al-Dīn ʿAbd Allāh Aḥmad Maḥmūd | none | African Journal of Advanced Studies in Humanities and Social Sciences, vol. 1, no. 4, pp. 182-196 | 2022 |
+| *Kitāb Jāmiʿ li-Dhikr Suwar al-Qurʾān wa-ʿAdad al-Āy wal-Nāsikh wal-Mansūkh* | Muḥammad ibn Aḥmad al-ʿAwfī (after 1054 in this edition) | Ḥātim ibn ʿĀbid al-Qurashī | *Majallat Kulliyyat al-Dirāsāt al-Islāmiyyah wal-ʿArabiyyah lil-Banāt*, Damanhūr, no. 4, part 1, from p. 345 | 2019 |
 
 ### Chains and reciters
 
@@ -357,6 +377,7 @@ fortieth page, not on every page.
 | A list of misreadings in that edition of *Fahrasat al-Mintūrī* | Nūr al-Dīn al-Ḥumaydī al-Idrīsī | none | *Turāthiyyāt*, no. 20, pp. 217-250, Dār al-Kutub wal-Wathāʾiq al-Qawmiyyah, Cairo | July 2016; printed 1440/2019 |
 | *Tanbīhāt al-Imām Ibn al-Jazarī ʿalá Awhām al-Qurrāʾ*, his remarks on the slips of the reciters, collected and studied | Aḥmad ibn Ḥamūd al-Ruwaythī | none | doctoral thesis, Islamic University of Madinah | 1430-1431; the indexes and the list of sources are missing in our copy |
 | *Madrasat al-Qirāʾāt fī al-Gharb al-Islāmī*, on its chains, its features and its spread; papers of a conference | several authors | none named | Dār al-Almaʿiyyah, Constantine | 1st, 2023 |
+| *al-Fatḥ al-Mawāhibī fī Tarjamat al-Imām al-Shāṭibī* | al-Qasṭallānī (923) | Ibrāhīm ibn Muḥammad al-Jarmī | Dār al-Fatḥ, Amman | 1st, 1421/2000 |
 
 ### Reasons, rare readings and the art of reading
 
@@ -465,6 +486,28 @@ fortieth page, not on every page.
 | *Kitāb al-Badīʿ*, on the eight readings | Ibn Khālawayh (370) | Nūrah bint Muḥammad al-Musallam | master's thesis, King Saud University, Riyadh | 1435-1436 |
 | *al-Qirāʾāt al-Shādhdhah al-Mukhālifah li-Rasm al-Muṣḥaf*, the rare readings against the spelling of the muṣḥaf in *al-Mughnī* of al-Nawzāwāzī | Muḥammad ibn Saʿīd al-Ghāmidī | none | journal of the Islamic University of Madinah, no. 204, part 1, pp. 9-40 | 1444/2023 |
 | *Risālatān fī Tajwīd al-Qurʾān*: *al-Tanbīh ʿalá al-Laḥn al-Jalī wal-Laḥn al-Khafī* and *Ikhtilāf al-Qurrāʾ fī al-Lām wal-Nūn*, the edition as a book | ʿAlī ibn Jaʿfar al-Saʿīdī al-Rāzī (about 400) | Ghānim Qaddūrī al-Ḥamad | Dār ʿAmmār, Amman | 1st, 1421/2000 |
+| *Maʿānī al-Qurʾān* | al-Akhfash (215) | Hudá Maḥmūd Qurrāʿah | Maktabat al-Khānjī, Cairo | 1st, 1411/1990, two parts |
+| *al-Kitāb al-Farīd fī Iʿrāb al-Qurʾān al-Majīd*, first of six volumes, to the end of al-Baqarah | al-Muntajab al-Hamadhānī (643) | Muḥammad Niẓām al-Dīn al-Futayyiḥ | Dār al-Zamān, Madinah | 1st, 1427/2006 |
+| *al-Farīd fī Iʿrāb al-Qurʾān al-Majīd*, first volume, to the end of al-Nisāʾ | al-Muntajab al-Hamadhānī (643) | Fahmī Ḥasan al-Nimr and Fuʾād ʿAlī Mukhaymar | Dār al-Thaqāfah, Doha | 1st, 1411/1991 |
+| *al-Intiṣār lil-Qurʾān*, first volume | al-Bāqillānī (403) | Muḥammad ʿIṣām al-Quḍāh | Dār al-Fatḥ, Amman, and Dār Ibn Ḥazm, Beirut | 1st, 1422/2001 |
+| *Nukat al-Intiṣār li-Naql al-Qurʾān* | al-Bāqillānī (403) | Muḥammad Zaghlūl Salām | Munshaʾat al-Maʿārif, Alexandria | not printed; deposit number of 1971 |
+| *Risālah fī In Hādhān la-Sāḥirān*, on 20:63 | Ibn Taymiyyah | Muḥammad Ḥasan Muḥammad Yūsuf | Maṭbaʿat Dār al-Bayān, Egypt | 1406/1986 |
+| *al-Qirāʾāt al-ʿAsharah hal hiya Mutawātirah* | Qāsim ibn Quṭlūbughā (879) | ʿAbd al-Ḥamīd Muḥammad al-Darwīsh | Dār al-Muqtabas, Beirut | 1st, 1435/2014 |
+| *al-Qawl al-Jādhdh li-man Qaraʾa bil-Shādhdh* | Abū al-Qāsim al-Nuwayrī (857) | ʿAbd Allāh ibn ʿAbd al-ʿAzīz al-Dughaythir | *Tibyān*, no. 28, pp. 271-351 | 1438/2017 |
+| *al-Farq bayna al-Ḍād wal-Ẓāʾ fī Kitāb Allāh wa-fī al-Mashhūr min al-Kalām* | al-Dānī (444) | Ghānim Qaddūrī al-Ḥamad | Dār ʿAmmār, Amman | 1st, 1428/2007 |
+| *Ẓāʾāt al-Qurʾān* | al-Saraqūsī | Ḥātim Ṣāliḥ al-Ḍāmin | journal article, from p. 255; the journal is not named in our copy | not printed |
+| *Maʿrifat al-Farq bayna al-Ḍād wal-Ẓāʾ* | Ibn al-Ṣābūnī al-Ṣadafī (634) | Ḥātim Ṣāliḥ al-Ḍāmin | Dār Nīnawá, Damascus | 1st, 1426/2005 |
+| *al-Irṣād fī Sharḥ al-Mirṣād al-Fāriq bayna al-Ẓāʾ wal-Ḍād* | al-Jaʿbarī (732) | Ṭāhā Muḥsin | Dār al-Ghawthānī, Damascus | 1st, 1429/2008 |
+| *Zallat al-Qāriʾ* | Abū al-Yusr al-Bazdawī (493) | Necattin Hanay | journal of the theology faculty of Ankara University, 57:1, pp. 1-56 | 2016 |
+| *Thalāth Rasāʾil fī ʿIlm al-Tajwīd*: *al-Durr al-Marṣūf*, a book on the places of the letters, and *Nuzhat al-Mushtaghilīn* | Abū al-Maʿālī al-Mawṣilī; Ibn Wathīq; Ibn al-Qāṣiḥ | Ghānim Qaddūrī al-Ḥamad | Dār ʿAmmār, Amman | 1st, 1430/2009 |
+| *Tuḥfat al-Ikhwān fīmā Taṣiḥḥu bihi Tilāwat al-Qurʾān* | Ibn al-Mushabbab (801) | ʿAbd al-ʿAzīz ibn al-Ḥusayn al-Shinqīṭī | journal of the Islamic University of Madinah, no. 201, part 1 | 2022 |
+| *al-Ḥawāshī al-Mufhimah*, on *al-Muqaddimah al-Jazariyyah* | Ibn al-Nāẓim, the son of Ibn al-Jazarī | Farghalī Sayyid ʿArabāwī | Maktabat Awlād al-Shaykh lil-Turāth, Giza | 1st, 2006 |
+| *Manẓūmat al-Muqaddimah*, the text of *al-Jazariyyah* | Ibn al-Jazarī (833) | Ayman Rushdī Suwayd | Jamʿiyyat al-Muḥāfaẓah ʿalá al-Qurʾān al-Karīm, Amman | 2nd, 1436/2014 |
+| *ʿUmdat al-ʿIrfān fī Waṣf Ḥurūf al-Qurʾān*, a poem | Ḥamd Allāh ibn Khayr al-Dīn al-Rūmī (983) | Yūsuf ibn Muṣliḥ al-Raddādī | *Majallat al-Buḥūth wal-Dirāsāt al-Qurʾāniyyah*, no. 21, pp. 109-180 | not printed |
+| *Tanbīh al-Ghāfilīn wa-Irshād al-Jāhilīn* | ʿAlī al-Nūrī al-Ṣafāqusī (1118; the title page prints 1053, his year of birth, and 1118 as if they were one year in two calendars) | a group of scholars | Maktabat al-Thaqāfah al-Dīniyyah, Cairo | 1st, 1406/1986 |
+| *Fatḥ al-Malik al-Mutaʿāl*, on *Tuḥfat al-Aṭfāl* | Muḥammad al-Mīhī al-Aḥmadī | Jamāl ibn al-Sayyid Rifāʿī | Maktabat Awlād al-Shaykh lil-Turāth | not printed; pp. 1-2 and the indexes are missing in our copy |
+| *Tuḥfat Ulī al-Albāb*, on the poem *ʿInāyat al-Ṭullāb* | Muḥammad ibn Muḥammad Hilālī al-Abyārī (1343) | ʿAbd Allāh ibn Muḥammad al-Ghunaymī | master's thesis, Umm al-Qurā University | 1438-1439 |
+| *Aqrab al-Aqwāl ʿalá Fatḥ al-Aqfāl*, on *Tuḥfat al-Aṭfāl* | ʿAlī Muḥammad al-Ḍabbāʿ | ʿAlī Muḥammad Tawfīq al-Naḥḥās | Dār al-Māhir bil-Qurʾān, Cairo | 2nd, 1436/2015 |
 
 ### More works on the readings
 
@@ -696,6 +739,41 @@ fortieth page, not on every page.
 | *Tabṣirat al-Ikhwān fī Maqraʾ al-Imām al-Aṣbahān*, poem of 52 lines, finished in 1045 | Muḥammad ibn Muḥammad al-Raḥmānī al-Marrākushī (alive 1070) | Ayyūb ibn al-ʿArabī Aʿrūshī | Madrasat Ibn al-Qāḍī lil-Qirāʾāt, Salé | foreword dated 1439/2018; our copy ends at p. 49, in the list of sources |
 | *Naẓm Tawḍīḥ al-Maqām fī al-Waqf ʿalá al-Hamz li-Ḥamzah wa-Hishām*, with the poem on the stop of Ḥamzah | al-Mutawallī (1313) | Muḥammad Abū al-Khayr | Dār al-Ṣaḥābah lil-Turāth, Tanta | 1st, 1430/2009 |
 | *Safīnat al-Qurrāʾ fī Mujmal al-Qaṣīdah al-Gharrāʾ*, poem of 462 lines | ʿUthmān Sulaymān Murād (1382) | Muḥammad ibn ʿAbd al-Raḥmān al-Azharī and ʿAbd al-Ḥamīd ibn Muḥammad ibn Muḥammad ibn ʿAbd al-Laṭīf | none; given out free | 1st, 1443/2021; the commentary named on the title page is not in our copy |
+| The choices of Abū Ḥātim al-Sijistānī among the readings, collected from other books | Abū Ḥātim al-Sijistānī (255) | collected by Saʿūd ibn ʿAbd al-ʿAzīz al-Ghunaym | master's thesis, Imam Muhammad ibn Saud Islamic University | 1433/1434 |
+| *Jāmiʿ al-Fawāʾid fī Sharḥ Asná al-Qaṣāʾid*, on *al-Shāṭibiyyah* | Ibn al-Daqūqī (735) | ʿAlī ibn ʿAbd al-Qādir Sīt | doctoral thesis, Umm al-Qurā University | 1436/2015 |
+| *al-Maymūnah*, a poem, in *Itḥāf Samāʾ al-Qudsī* | Muḥammad ibn Sulaymān al-Qaysī (810) | Jumʿah ibn ʿAbd Allāh al-Kaʿbī | typescript, no publisher | dated 1435 |
+| *Tuḥfat al-Manāfiʿ fī Qirāʾat al-Imām Nāfiʿ*, a poem; the cover names another poem of the author, *al-Durrah al-Jaliyyah*, but the text is this one | Maymūn al-Fakhkhār (816) | Jumʿah ibn ʿAbd Allāh al-Kaʿbī | typescript, no publisher | dated 26 Rabīʿ II 1435 |
+| *al-Īḍāḥ*, on *al-Durrah* | ʿUthmān ibn ʿUmar al-Nāshirī (848) | ʿAbd al-Rāziq ʿAlī Mūsá | Dār al-Ḍiyāʾ, Tanta | 3rd, 1423/2003 |
+| *Majmaʿ al-Surūr wa-Maṭlaʿ al-Shumūs wal-Budūr*, a poem on the fourteen readings | al-Qabāqibī (849) | Ḥasan ibn ʿAbbās ibn Quṭb | Muʾassasat Qurṭubah | 1st, not dated; deposit number of 2005; pp. 6 and 10 are missing in our copy |
+| *Urjūzat al-Hamzah fī Waqf Ḥamzah* | Aḥmad ibn Muḥammad ibn al-Jazarī (850 in this edition) | Ḥasan ibn Muḥammad al-Juhanī | journal of the Islamic University of Madinah, no. 201, part 1 | 2022 |
+| *al-Ifhām fī Sharḥ Bāb Waqf Ḥamzah wa-Hishām*, the printed edition | Muḥammad ibn Aḥmad ibn al-Najjār (870) | Aḥmad Miyān Thānawī | Qism al-Qirāʾāt, Lahore | not printed |
+| *al-Mukhtār min al-Jawāmiʿ fī Muḥādhāt al-Durar al-Lawāmiʿ*, on the reading of Nāfiʿ | ʿAbd al-Raḥmān al-Thaʿālibī | none | al-Maṭbaʿah al-Thaʿālibiyyah, Algiers | 1324 |
+| *al-ʿIqd al-Jawharī fī Ḥall Alghāz al-Jazarī* | ʿUmar ibn Qāsim al-Nashshār (938 in this edition) | Samīrah ʿAbd al-Raḥmān Āl Zāhib | *al-Ādāb*, no. 20, from p. 229 | September 2021 |
+| *Badhl al-ʿIlm wal-Wudd fī Sharḥ Tafṣīl al-ʿIqd* | ʿAbd al-Raḥmān al-Qaṣrī al-Khabbāz (964) | al-Hāshimī Barʿaddī al-Ḥawwāt | Dār al-Kalimah, Cairo, and al-Dār al-Maghribiyyah | 1st, 1442/2021 |
+| Glosses on *al-Durrah* | Ibrāhīm ibn Muḥammad al-ʿImādī, known as Ibn Kisbāy (1008) | Nawwāf ibn Raḥīl al-ʿAnazī | *Tibyān*, no. 58, from p. 211 | 1448 |
+| *al-Ḍābiṭiyyah lil-Shāṭibiyyah al-Lāmiyyah* | ʿAlī al-Qārī (1014) | ʿAbd al-Ḥakīm al-Anīs | Islamic Affairs and Charitable Activities Department, Dubai | 1st, 1434/2013 |
+| *al-Jawāhir al-Mukallalah li-man Rāma al-Ṭuruq al-Mukammalah*, part one, to the basmalah | Muḥammad ibn Aḥmad al-ʿAwfī (1050 in this edition) | ʿAbd al-Raḥmān Fatḥ Allāh Ibrāhīm Nāfiʿ | Maktabat al-Rushd, Riyadh | 1st, 1435/2014 |
+| *Takmīl al-Manāfiʿ fī Qirāʾat al-Ṭuruq al-ʿAsharah al-Marwiyyah ʿan Nāfiʿ* | Muḥammad ibn Muḥammad al-Raḥāminī, elsewhere printed al-Raḥmānī (alive 1070) | Ayyūb Aʿrūshī and Ayyūb ibn ʿĀʾishah | Madrasat Ibn al-Qāḍī lil-Qirāʾāt, Salé | 1st, 1438/2017 |
+| Treatise on joining the surahs for the ten readers from al-Ḍuḥá to the end, by *al-Ṭayyibah* | Sulṭān ibn Aḥmad al-Mazzāḥī (1075) | Kāmil Saʿūd al-ʿAnazī | *Majallat al-ʿUlūm al-Sharʿiyyah*, no. 55 | Rabīʿ al-Ākhir 1441 |
+| *Bayān al-Khilāf wal-Tashhīr wa-mā Waqaʿa fī al-Ḥirz min al-Ziyādāt ʿalá al-Taysīr* | ʿAbd al-Raḥmān ibn al-Qāḍī (1082) | Muḥammad Būṭarbūsh | Imprimerie Bucephale | 1st, 1437/2016 |
+| *al-Minḥah wal-Taqrīb*, on the stop of al-Kisāʾī on the feminine *hāʾ* | ʿAbd al-Raḥmān ibn al-Qāḍī (1082) | Kāmil ibn Saʿūd al-ʿAnazī | *Tibyān*, papers published online | 1438 |
+| *Taḥrīr al-Ṭuruq wal-Riwāyāt* | ʿAlī ibn Sulaymān al-Manṣūrī (1134) | Khālid Ḥasan Abū al-Jūd | Maktabat Awlād al-Shaykh lil-Turāth, Giza | 1st, 2011 |
+| *Takmīl al-Manāfiʿ*, a poem on the ten ways from Nāfiʿ | ʿAbd al-Salām ibn Muḥammad al-Madgharī (alive about 1145) | Jumʿah ibn ʿAbd Allāh al-Kaʿbī | typescript, no publisher | dated 15 Jumādá I 1436 |
+| *Itḥāf Ḥamalat al-Qurʾān*, on Warsh by *al-Shāṭibiyyah*, from the word differences of al-Baqarah to the end | Muḥammad ibn Ḥasan al-Samannūdī (1199) | Muḥammad ibn Aḥmad al-Fāḍil | master's thesis, Islamic University of Madinah | 1427-1428; pp. 34-39 are missing in our copy and the words of the Quran come out as wrong signs |
+| *Ibrāz al-Ḍamīr min Asrār al-Taṣdīr*, with *Itmām Ibrāz al-Ḍamīr* | Muḥammad ibn ʿAbd al-Salām al-Fāsī (1214) | Yūsuf al-Shahb | al-Maktabah al-Khayriyyah, Cairo, and Markaz Iḥkām | 1st, 1442/2021 |
+| *al-Akhdh lil-Qurrāʾ al-Sabʿah*, a poem | Aḥmad ibn al-Ṭālib Maḥmūdā al-Idawʿīshī (1257) | Muḥammad Maḥmūd Muḥammad Mawlūd | journal of the Islamic University of Madinah, no. 201, part 1 | 2022 |
+| *al-Taḥārīr al-Muntakhabah ʿalá Matn al-Ṭayyibah* | Ibrāhīm al-ʿUbaydī (13th century) | Jamāl al-Dīn Muḥammad Sharaf | Dār al-Ṣaḥābah lil-Turāth, Tanta | not printed; the editor's introduction (pp. 2-24) and pp. 221-228 are missing in our copy |
+| *Mawārid al-Bararah ʿalá al-Fawāʾid al-Muʿtabarah*, the four readings beyond the ten | al-Mutawallī (1313) | Jamāl ibn al-Sayyid Rifāʿī al-Shāyib | Maktabat Awlād al-Shāyib, Minūfiyyah | 1st, 1430/2009 |
+| *Mawārid al-Bararah*, another edition | al-Mutawallī (1313) | Muḥammad Sayyid ʿAbd Allāh Fatḥ Allāh | Dār Ibn Kathīr, Cairo | 1st, 1443/2022 |
+| *al-Tabṣirah fī Qirāʾat al-ʿAsharah* | Muḥammad ibn Abī al-Qāsim al-Būjalīlī (1314) | Ḥusayn Waʿlīlī | Dār Ibn Ḥazm, Beirut | 1st, 1434/2013 |
+| *Ghunyat al-Ṭalabah bi-Sharḥ al-Ṭayyibah* | Muḥammad Maḥfūẓ al-Tarmasī (1338) | ʿAbd Allāh ibn Muḥammad al-Jār Allāh | Dār al-Tadmuriyyah | 2nd, 1440/2019, five volumes |
+| *al-Mutūn al-ʿAsharah fī Fann al-Qurʾān*, ten poems; our copy holds the first | Muḥammad Muḥammad Hilālī al-Abyārī | Jamāl al-Dīn Muḥammad Sharaf | Dār al-Ṣaḥābah lil-Turāth, Tanta | 1422/2002 |
+| *Anwār al-Taʿrīf li-Dhawī al-Tafṣīl wal-Taʿrīf*, on the reading of Nāfiʿ | Muḥammad ibn Aḥmad ibn Ghāzī al-Jazūlī | ʿAbd al-Ḥafīẓ Qaṭṭāsh | Dār al-Kutub al-ʿIlmiyyah, Beirut | 1st, 1425/2004 |
+| *al-Farāʾid al-Murattabah ʿalá al-Fawāʾid al-Muhadhdhabah*, on Ḥafṣ by *al-Ṭayyibah* | ʿAlī Muḥammad al-Ḍabbāʿ | none | Maṭbaʿat Muṣṭafá al-Bābī al-Ḥalabī, Cairo | Rabīʿ II 1347 |
+| *al-Bahjah al-Marḍiyyah*, on *al-Durrah* | ʿAlī Muḥammad al-Ḍabbāʿ | Jamāl Muḥammad Sharaf and ʿAbd Allāh ʿAlwān | Dār al-Ṣaḥābah lil-Turāth, Tanta | 1422/2002 |
+| *al-Imtāʿ bi-Jamʿ Muʾallafāt al-Ḍabbāʿ*, his collected works, parts two and three | ʿAlī Muḥammad al-Ḍabbāʿ | Yāsir Ibrāhīm al-Mazrūʿī | Ministry of Awqāf, Kuwait | 1429/2008 |
+| *al-Īḍāḥ li-Matn al-Durrah* | ʿAbd al-Fattāḥ al-Qāḍī (1403) | none | Dār al-Salām, Cairo | 1st there, 1433/2012 |
+| *Sharḥ Minḥat Mūlī al-Birr*, what *al-Nashr* adds to *al-Shāṭibiyyah* and *al-Durrah* | ʿAbd al-Fattāḥ al-Qāḍī (1403) | none | Dār al-Salām | not printed; deposit number of 2008; pp. 1-2 are missing in our copy |
 
 ## Printed muṣḥafs in hand
 
