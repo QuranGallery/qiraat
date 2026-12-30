@@ -83,6 +83,11 @@ comes first.
 - **A verse number always names its counting system.** The systems differ, so the same words can have different numbers.
 - **A place is a position and the word itself.** If the word at that position is not the word recorded, the check fails. This catches
   numbers that have slipped.
+- **One written word, one number.** Words written apart in the muṣḥaf are counted apart, however closely they belong together, and are
+  never put under one number. Words written joined are one word, as `يَٰٓأَيُّهَا` is. Where the muṣḥafs or the books differ on joining, the
+  difference is recorded. Pause marks and verse numbers are not words. The boundaries come from the printed page, never from a dataset.
+- **Every riwāyah has its own numbers.** Its surahs, verses and words are counted on its own text, and each word also keeps its place on
+  the ruler below, so that a riwāyah can be read alone or compared.
 - **The number of words is not fixed.** A reading may have a word that another does not, or join two words into one. The format must
   allow a reading to match no word, one word or several, and a place to lie between two words. In 9:100 Ibn Kathīr reads `من تحتها`
   where the rest of the seven read `تحتها` (*al-Taysīr*, ed. Pretzl, edition not yet confirmed, p. 119).
