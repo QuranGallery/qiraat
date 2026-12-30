@@ -1,0 +1,1409 @@
+{
+ "format": 1,
+ "rule": "sakt",
+ "title": "A short pause without a breath (sakt)",
+ "agreed": [],
+ "entries": [
+  {
+   "id": "sakt.lam",
+   "scope": "On the lām of the article before a hamzah, as in الأرض (2:11), and on the yāʾ of شيء and شيئا, when reading on",
+   "title": "The article before a hamzah, and the word شيء",
+   "note": "In the table, \"there is no pause\" also covers a reader who moves the vowel of the hamzah, such as Warsh. A question mark means that al-Nashr names those who pause and gives no general statement for this reader. Some who pause on the article for Ḥamzah lengthen شيء instead of pausing on it (al-Nashr 1/420-421). See the chapter on madd.",
+   "ways": [
+    {
+     "id": "pause",
+     "description": "The voice stops for a moment on the letter before the hamzah, without taking a breath"
+    },
+    {
+     "id": "none",
+     "description": "There is no pause"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "255",
+     "quote": "أن حمزة من رواية خلف كان يسكت على الساكن",
+     "gives": [
+      {
+       "way": "pause",
+       "readers": [
+        "hamzah.khalaf"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "When it ends a word, is not a long vowel, and a hamzah follows. The page then names words with the article, and page 256 the word شيء."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "256",
+     "quote": "وقرأت على أبي الحسن في الروايتين بالسكوت على لام المعرفة",
+     "gives": [
+      {
+       "way": "pause",
+       "readers": [
+        "hamzah.khalaf",
+        "hamzah.khallad"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "It goes on: and on شيء and شيئا. \"The two reports\" are those of Khalaf and Khallād."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "267",
+     "quote": "أن حمزة من رواية خلف كان يسكت على الساكن إذا كان آخر كلمة",
+     "gives": [
+      {
+       "way": "pause",
+       "readers": [
+        "hamzah.khalaf"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The page then names words with the article, and the word شيء. It says that this is how al-Dānī read with Abū al-Fatḥ."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "267",
+     "quote": "وقرأت على أبي الحسن في الروايتين بالسكوت على لام المعرفة وعلى شيء وشيئاً",
+     "gives": [
+      {
+       "way": "pause",
+       "readers": [
+        "hamzah.khalaf",
+        "hamzah.khallad"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "19",
+     "verse": "228",
+     "quote": "وبعضهم لدى اللام للتعريف عن حمزة تلا",
+     "gives": [
+      {
+       "way": "pause",
+       "readers": [
+        "hamzah.khalaf",
+        "hamzah.khallad"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "Verse 229 adds the word شيء. Verses 227-228 give the pause from Khalaf in these words as well."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/420",
+     "quote": "فروى جماعة من أهل الأداء السكت عنه ومن روايتى خلف وخلاد فى لام التعريف حيث أتت و(شىء) كيف وقعت",
+     "gives": [
+      {
+       "way": "pause",
+       "readers": [
+        "hamzah.khalaf",
+        "hamzah.khallad"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "On Ḥamzah. Al-Nashr 1/420 names this among the two ways in al-Taysīr and al-Shāṭibiyyah."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/422",
+     "quote": "وأما ابن ذكوان فروى عنه السكت وعدمه صاحب المبهج من جميع طرقه",
+     "gives": [
+      {
+       "way": "pause",
+       "readers": [
+        "ibn-amir.ibn-dhakwan"
+       ]
+      },
+      {
+       "way": "none",
+       "readers": [
+        "ibn-amir.ibn-dhakwan"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "The page goes on: on a letter in the same word or in two words, as long as it is not a long vowel. Page 423 has narrower reports, with the pause only between two words, or there and on the article and شيء."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/423",
+     "quote": "وأما حفص فاختلف أصحاب الاشنانى فى السكت عن عبيد بن الصباح عنه",
+     "gives": [
+      {
+       "way": "pause",
+       "readers": [
+        "asim.hafs"
+       ]
+      },
+      {
+       "way": "none",
+       "readers": [
+        "asim.hafs"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ]
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/424",
+     "quote": "فروى الشطى وابن بويان السكت عنه فى المنفصل وما كان فى حكمه و(شىء) خصوصا",
+     "gives": [
+      {
+       "way": "pause",
+       "readers": [
+        "khalaf.idris"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "On Idrīs from Khalaf, the tenth imam. The page then gives another report, with the pause inside a word too. It gives none without any pause."
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "110",
+     "quote": "يسكتون على الحرف الساكن قبل الهمزة",
+     "gives": [
+      {
+       "way": "pause",
+       "readers": [
+        "hamzah"
+       ]
+      }
+     ],
+     "note": "On Ḥamzah and others. The page also names Khalaf, but then says that he pauses between two words. It does not say whether the article counts as a word for him, so we do not count him here."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "256",
+     "quote": "وقرأ الباقون بوصل الساكن مع الهمزة من غير سكت",
+     "gives": [
+      {
+       "way": "none",
+       "rest_of": "seven",
+       "except": [
+        "hamzah"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The page adds that the way of Warsh came before. He moves the vowel, and does not pause."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "267",
+     "quote": "وقرأ الباقون بوصل الساكن مع الهمزة من غير سكت",
+     "gives": [
+      {
+       "way": "none",
+       "rest_of": "ten",
+       "except": [
+        "hamzah"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The page adds that the way of Warsh came before. He moves the vowel, and does not pause."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "17",
+     "verse": "37",
+     "quote": "والسكت أهملا",
+     "gives": [
+      {
+       "way": "none",
+       "readers": [
+        "khalaf"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The poem starts from Ḥamzah for Khalaf, the tenth imam, and says that he does not pause."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/422",
+     "quote": "وذهب جماعة إلى ترك السكت عن خلاد مطلقاً",
+     "gives": [
+      {
+       "way": "none",
+       "readers": [
+        "hamzah.khallad"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "The page says that al-Dānī mentions this in al-Taysīr from his reading with Abū al-Fatḥ, and that al-Shāṭibī followed him."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/422",
+     "quote": "وذهب آخرون إلى عدم السكت مطلقاً عن حمزة من روايتيه",
+     "gives": [
+      {
+       "way": "none",
+       "readers": [
+        "hamzah.khalaf",
+        "hamzah.khallad"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ]
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/423",
+     "quote": "والجمهور عن ابن ذكوان من سائر الطرق على عدم السكت وهو المشهور عنه وعليه العمل",
+     "gives": [
+      {
+       "way": "none",
+       "readers": [
+        "ibn-amir.ibn-dhakwan"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ]
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/424",
+     "quote": "أن الإدراج وهو عدم السكت عن الأشنانى أشهر وأكثر وعليه الجمهور",
+     "gives": [
+      {
+       "way": "none",
+       "readers": [
+        "asim.hafs"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "Al-Ushnānī is on one of the two routes from Ḥafṣ. Page 427 says that al-Fīl's way from ʿAmr, on the other route, has no such pause."
+    }
+   ],
+   "why": [
+    {
+     "way": "pause",
+     "book": "nashr-dabba",
+     "page": "1/419",
+     "quote": "فيسكت عليه لبيان الهمز وتحقيقه",
+     "says": "One pauses to bring the hamzah out clearly and say it in full."
+    }
+   ]
+  },
+  {
+   "id": "sakt.two-words",
+   "scope": "On any other letter without a vowel that ends a word, is not a long vowel, and has a hamzah after it, as in قد أفلح (23:1), when reading on",
+   "title": "The end of a word before a hamzah",
+   "note": "In the table, \"there is no pause\" also covers a reader who moves the vowel of the hamzah, such as Warsh. A question mark means that al-Nashr names those who pause and gives no general statement for this reader.",
+   "ways": [
+    {
+     "id": "pause",
+     "description": "The voice stops for a moment on the letter before the hamzah, without taking a breath"
+    },
+    {
+     "id": "none",
+     "description": "There is no pause"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "255",
+     "quote": "أن حمزة من رواية خلف كان يسكت على الساكن",
+     "gives": [
+      {
+       "way": "pause",
+       "readers": [
+        "hamzah.khalaf"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "When it ends a word, is not a long vowel, and a hamzah follows."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "256",
+     "quote": "حيث وقعا لا غير",
+     "gives": [
+      {
+       "way": "none",
+       "readers": [
+        "hamzah.khalaf",
+        "hamzah.khallad"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On al-Dānī's reading with Abū al-Ḥasan: both reporters pause on the article and on شيء, \"and nowhere else\"."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "267",
+     "quote": "أن حمزة من رواية خلف كان يسكت على الساكن إذا كان آخر كلمة",
+     "gives": [
+      {
+       "way": "pause",
+       "readers": [
+        "hamzah.khalaf"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "267",
+     "quote": "حيث وقعا لا غير",
+     "gives": [
+      {
+       "way": "none",
+       "readers": [
+        "hamzah.khalaf",
+        "hamzah.khallad"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "As in al-Taysīr: on the article and on شيء, \"and nowhere else\"."
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "19",
+     "verse": "227",
+     "quote": "روى خلف في الوصل سكتا مقللا",
+     "gives": [
+      {
+       "way": "pause",
+       "readers": [
+        "hamzah.khalaf"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On the letter that the verse before speaks of, one that ends a word and is not a long vowel."
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "19",
+     "verse": "229",
+     "quote": "وشيء وشيئا لم يزد",
+     "gives": [
+      {
+       "way": "none",
+       "readers": [
+        "hamzah.khalaf",
+        "hamzah.khallad"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On the other way: the article and شيء, and no more."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/421",
+     "quote": "وروى آخرون عن حمزة من روايتيه مع السكت على لام التعريف و(شىء) السكت على الساكن المنفصل مطلقا غير حرف المد",
+     "gives": [
+      {
+       "way": "pause",
+       "readers": [
+        "hamzah.khalaf",
+        "hamzah.khallad"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ]
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/421",
+     "quote": "وروى بعضهم هذا المذهب عن حمزة من رواية خلف حسب",
+     "gives": [
+      {
+       "way": "pause",
+       "readers": [
+        "hamzah.khalaf"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "The page says that this is the way in al-Shāṭibiyyah and al-Taysīr that comes through Abū al-Fatḥ."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/422",
+     "quote": "وأما ابن ذكوان فروى عنه السكت وعدمه صاحب المبهج من جميع طرقه",
+     "gives": [
+      {
+       "way": "pause",
+       "readers": [
+        "ibn-amir.ibn-dhakwan"
+       ]
+      },
+      {
+       "way": "none",
+       "readers": [
+        "ibn-amir.ibn-dhakwan"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "The page goes on: on a letter in the same word or in two words, as long as it is not a long vowel. Page 423 has narrower reports, with the pause only between two words, or there and on the article and شيء."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/423",
+     "quote": "وأما حفص فاختلف أصحاب الاشنانى فى السكت عن عبيد بن الصباح عنه",
+     "gives": [
+      {
+       "way": "pause",
+       "readers": [
+        "asim.hafs"
+       ]
+      },
+      {
+       "way": "none",
+       "readers": [
+        "asim.hafs"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ]
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/424",
+     "quote": "فروى الشطى وابن بويان السكت عنه فى المنفصل وما كان فى حكمه و(شىء) خصوصا",
+     "gives": [
+      {
+       "way": "pause",
+       "readers": [
+        "khalaf.idris"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "On Idrīs from Khalaf, the tenth imam. The page then gives another report, with the pause inside a word too. It gives none without any pause."
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "110",
+     "quote": "وخلف يسكتون على الحرف الساكن قبل الهمزة",
+     "gives": [
+      {
+       "way": "pause",
+       "readers": [
+        "hamzah",
+        "khalaf"
+       ]
+      }
+     ],
+     "note": "The sentence begins with Ḥamzah, then names ʿĀṣim by way of al-Aʿshā and al-Kisāʾī by way of Qutaybah and Ḥamdūn. Those are not among the routes counted here. The page adds that Khalaf pauses lightly, between two words. It does not say what the others do."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "256",
+     "quote": "وقرأ الباقون بوصل الساكن مع الهمزة من غير سكت",
+     "gives": [
+      {
+       "way": "none",
+       "rest_of": "seven",
+       "except": [
+        "hamzah"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The page adds that the way of Warsh came before. He moves the vowel, and does not pause."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "267",
+     "quote": "وقرأ الباقون بوصل الساكن مع الهمزة من غير سكت",
+     "gives": [
+      {
+       "way": "none",
+       "rest_of": "ten",
+       "except": [
+        "hamzah"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The page adds that the way of Warsh came before. He moves the vowel, and does not pause."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "17",
+     "verse": "37",
+     "quote": "والسكت أهملا",
+     "gives": [
+      {
+       "way": "none",
+       "readers": [
+        "khalaf"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The poem starts from Ḥamzah for Khalaf, the tenth imam, and says that he does not pause."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/422",
+     "quote": "وذهب جماعة إلى ترك السكت عن خلاد مطلقاً",
+     "gives": [
+      {
+       "way": "none",
+       "readers": [
+        "hamzah.khallad"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "The page says that al-Dānī mentions this in al-Taysīr from his reading with Abū al-Fatḥ, and that al-Shāṭibī followed him."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/422",
+     "quote": "وذهب آخرون إلى عدم السكت مطلقاً عن حمزة من روايتيه",
+     "gives": [
+      {
+       "way": "none",
+       "readers": [
+        "hamzah.khalaf",
+        "hamzah.khallad"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ]
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/423",
+     "quote": "والجمهور عن ابن ذكوان من سائر الطرق على عدم السكت وهو المشهور عنه وعليه العمل",
+     "gives": [
+      {
+       "way": "none",
+       "readers": [
+        "ibn-amir.ibn-dhakwan"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ]
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/424",
+     "quote": "أن الإدراج وهو عدم السكت عن الأشنانى أشهر وأكثر وعليه الجمهور",
+     "gives": [
+      {
+       "way": "none",
+       "readers": [
+        "asim.hafs"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "Al-Ushnānī is on one of the two routes from Ḥafṣ. Page 427 says that al-Fīl's way from ʿAmr, on the other route, has no such pause."
+    }
+   ],
+   "why": [
+    {
+     "way": "pause",
+     "book": "nashr-dabba",
+     "page": "1/419",
+     "quote": "فيسكت عليه لبيان الهمز وتحقيقه",
+     "says": "One pauses to bring the hamzah out clearly and say it in full."
+    }
+   ]
+  },
+  {
+   "id": "sakt.one-word",
+   "scope": "On a letter without a vowel that is not a long vowel, before a hamzah in the same word, as in القرآن (2:185), apart from شيء",
+   "title": "Before a hamzah in the same word",
+   "note": "A question mark means that al-Nashr names those who pause and gives no general statement for this reader.",
+   "ways": [
+    {
+     "id": "pause",
+     "description": "The voice stops for a moment on the letter before the hamzah, without taking a breath"
+    },
+    {
+     "id": "none",
+     "description": "There is no pause"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "256",
+     "quote": "لم يسكت على الساكن إلا في أصل مطرد",
+     "gives": [
+      {
+       "way": "none",
+       "readers": [
+        "hamzah.khalaf"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "When the letter and the hamzah are in one word. The one exception is شيء and شيئا."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "256",
+     "quote": "حيث وقعا لا غير",
+     "gives": [
+      {
+       "way": "none",
+       "readers": [
+        "hamzah.khalaf",
+        "hamzah.khallad"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On al-Dānī's reading with Abū al-Ḥasan: both reporters pause on the article and on شيء, \"and nowhere else\"."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "267",
+     "quote": "لم يسكت على الساكن إلا في أصل مطرد",
+     "gives": [
+      {
+       "way": "none",
+       "readers": [
+        "hamzah.khalaf"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "When the letter and the hamzah are in one word. The one exception is شيء and شيئا."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "267",
+     "quote": "حيث وقعا لا غير",
+     "gives": [
+      {
+       "way": "none",
+       "readers": [
+        "hamzah.khalaf",
+        "hamzah.khallad"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "19",
+     "verse": "229",
+     "quote": "وشيء وشيئا لم يزد",
+     "gives": [
+      {
+       "way": "none",
+       "readers": [
+        "hamzah.khalaf",
+        "hamzah.khallad"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The article and شيء, and no more."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/421",
+     "quote": "وروى آخرون عن حمزة من الروايتين السكت مطلقا أى على المنفصل والمتصل جمعا مالم يكن حرف مد",
+     "gives": [
+      {
+       "way": "pause",
+       "readers": [
+        "hamzah.khalaf",
+        "hamzah.khallad"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "In two words and in one word, as long as it is not a long vowel."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/422",
+     "quote": "وأما ابن ذكوان فروى عنه السكت وعدمه صاحب المبهج من جميع طرقه",
+     "gives": [
+      {
+       "way": "pause",
+       "readers": [
+        "ibn-amir.ibn-dhakwan"
+       ]
+      },
+      {
+       "way": "none",
+       "readers": [
+        "ibn-amir.ibn-dhakwan"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "The page goes on: on a letter in the same word or in two words, as long as it is not a long vowel. Page 423 has narrower reports, with the pause only between two words, or there and on the article and شيء."
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "110",
+     "quote": "يسكتون على الحرف الساكن قبل الهمزة",
+     "gives": [
+      {
+       "way": "pause",
+       "readers": [
+        "hamzah"
+       ]
+      }
+     ],
+     "note": "On Ḥamzah and others. The page adds that in the reports of Rajāʾ and Ḥammād he pauses more fully, in one word and in two. The general sentence does not say \"in one word\"; we read it so because it sets no limit for Ḥamzah. Khalaf, whom it names as well, pauses only between two words."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/423",
+     "quote": "فروى أبو على المالكى البغدادى صاحب الروضة عن الحمامى عنه السكت على ما كان من كلمة أو كلمتين غير المد",
+     "gives": [
+      {
+       "way": "pause",
+       "readers": [
+        "asim.hafs"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "On Ḥafṣ by way of al-Ushnānī. The page gives another report that pauses only between two words, on the article and on شيء."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/424",
+     "quote": "وروى عنه المطوعى السكت على ما كان من كلمة وكلمتين عموما",
+     "gives": [
+      {
+       "way": "pause",
+       "readers": [
+        "khalaf.idris"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "On Idrīs from Khalaf, the tenth imam."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/424",
+     "quote": "فروى الشطى وابن بويان السكت عنه فى المنفصل وما كان فى حكمه و(شىء) خصوصا",
+     "gives": [
+      {
+       "way": "none",
+       "readers": [
+        "khalaf.idris"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "On Idrīs. The last word means \"only\", so by this report he does not pause inside a word."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "256",
+     "quote": "وقرأ الباقون بوصل الساكن مع الهمزة من غير سكت",
+     "gives": [
+      {
+       "way": "none",
+       "rest_of": "seven",
+       "except": [
+        "hamzah"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The page adds that the way of Warsh came before. He moves the vowel, and does not pause."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "267",
+     "quote": "وقرأ الباقون بوصل الساكن مع الهمزة من غير سكت",
+     "gives": [
+      {
+       "way": "none",
+       "rest_of": "ten",
+       "except": [
+        "hamzah"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The page adds that the way of Warsh came before. He moves the vowel, and does not pause."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "17",
+     "verse": "37",
+     "quote": "والسكت أهملا",
+     "gives": [
+      {
+       "way": "none",
+       "readers": [
+        "khalaf"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The poem starts from Ḥamzah for Khalaf, the tenth imam, and says that he does not pause."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/422",
+     "quote": "وذهب جماعة إلى ترك السكت عن خلاد مطلقاً",
+     "gives": [
+      {
+       "way": "none",
+       "readers": [
+        "hamzah.khallad"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "The page says that al-Dānī mentions this in al-Taysīr from his reading with Abū al-Fatḥ, and that al-Shāṭibī followed him."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/422",
+     "quote": "وذهب آخرون إلى عدم السكت مطلقاً عن حمزة من روايتيه",
+     "gives": [
+      {
+       "way": "none",
+       "readers": [
+        "hamzah.khalaf",
+        "hamzah.khallad"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ]
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/423",
+     "quote": "والجمهور عن ابن ذكوان من سائر الطرق على عدم السكت وهو المشهور عنه وعليه العمل",
+     "gives": [
+      {
+       "way": "none",
+       "readers": [
+        "ibn-amir.ibn-dhakwan"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ]
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/424",
+     "quote": "أن الإدراج وهو عدم السكت عن الأشنانى أشهر وأكثر وعليه الجمهور",
+     "gives": [
+      {
+       "way": "none",
+       "readers": [
+        "asim.hafs"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "Al-Ushnānī is on one of the two routes from Ḥafṣ. Page 427 says that al-Fīl's way from ʿAmr, on the other route, has no such pause."
+    }
+   ],
+   "why": [
+    {
+     "way": "pause",
+     "book": "nashr-dabba",
+     "page": "1/419",
+     "quote": "فيسكت عليه لبيان الهمز وتحقيقه",
+     "says": "One pauses to bring the hamzah out clearly and say it in full."
+    }
+   ]
+  },
+  {
+   "id": "sakt.letters",
+   "scope": "On each of the separate letters that open some surahs, as in الم (2:1)",
+   "title": "The letters that open some surahs",
+   "note": "A question mark means that al-Nashr names those who pause and gives no general statement for this reader. Because of the pause, Abū Jaʿfar does not merge or hide any of these letters, and he says the hamzah of the name of Allah in 3:2 (al-Nashr 1/424-425).",
+   "ways": [
+    {
+     "id": "pause",
+     "description": "The reader pauses for a moment after each letter"
+    },
+    {
+     "id": "none",
+     "description": "There is no pause"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "282",
+     "quote": "وسائر حروف التهجي من أوائل السور بسكتة يسيرة",
+     "gives": [
+      {
+       "way": "pause",
+       "readers": [
+        "abu-jafar"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On Abū Jaʿfar. The page adds that this holds whether a surah opens with one letter or with more."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "282",
+     "quote": "والباقون لا يسكتون في ذلك ولا يفصلون",
+     "gives": [
+      {
+       "way": "none",
+       "rest_of": "ten",
+       "except": [
+        "abu-jafar"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "20",
+     "verse": "62",
+     "quote": "حروف التهجي افصل بسكت كحا ألف ألا",
+     "gives": [
+      {
+       "way": "pause",
+       "readers": [
+        "abu-jafar"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The first letter of the last word stands for Abū Jaʿfar."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/424",
+     "quote": "فقرأ أبو جعفر بالسكت على كل حرف منها",
+     "gives": [
+      {
+       "way": "pause",
+       "readers": [
+        "abu-jafar"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ]
+    }
+   ],
+   "why": [
+    {
+     "way": "pause",
+     "book": "nashr-dabba",
+     "page": "1/425",
+     "quote": "ليبين بهذا السكت أن الحروف كلها ليست للمعانى كالأدوات للأسماء والأفعال بل هى مفصولة",
+     "says": "The pause shows that these letters are not words that carry a meaning, but stand apart, even where they are written together."
+    }
+   ]
+  },
+  {
+   "id": "sakt.four",
+   "scope": "On عوجا before قيما (18:1-2), مرقدنا before هذا (36:52), من before راق (75:27) and بل before ران (83:14), when reading on",
+   "title": "Four places of Ḥafṣ",
+   "ways": [
+    {
+     "id": "pause",
+     "description": "The reader pauses for a moment, without taking a breath"
+    },
+    {
+     "id": "none",
+     "description": "There is no pause"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "414",
+     "quote": "على الألف سكتة لطيفة من غير قطع ولا تنوين",
+     "gives": [
+      {
+       "way": "pause",
+       "readers": [
+        "asim.hafs"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On Ḥafṣ in عوجا. The page goes on with the other three places. He says عوجا with an alif and no tanwīn, pauses, and then says قيما."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "414",
+     "quote": "والباقون يصلون ذلك من غير سكت",
+     "gives": [
+      {
+       "way": "none",
+       "rest_of": "seven",
+       "except": [
+        "asim.hafs"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "It adds that they merge the nūn and the lām into the rāʾ, in من راق and بل ران."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "442",
+     "quote": "يسكت على الألف سكتة لطيفة من غير قطع ولا تنوين",
+     "gives": [
+      {
+       "way": "pause",
+       "readers": [
+        "asim.hafs"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On Ḥafṣ in عوجا. The page goes on with the other three places."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "442",
+     "quote": "والباقون يصلون ذلك [كله] من غير سكت",
+     "gives": [
+      {
+       "way": "none",
+       "rest_of": "ten",
+       "except": [
+        "asim.hafs"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "66",
+     "verse": "830",
+     "quote": "وسكتة حفص دون قطع لطيفة على ألف التنوين في عوجا بلا",
+     "gives": [
+      {
+       "way": "pause",
+       "readers": [
+        "asim.hafs"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The next verse adds the other three places."
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "66",
+     "verse": "831",
+     "quote": "والباقون لا سكت موصلا",
+     "gives": [
+      {
+       "way": "none",
+       "rest_of": "seven",
+       "except": [
+        "asim.hafs"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/425",
+     "quote": "وهذا الذى فى الشاطبية والتيسير",
+     "gives": [
+      {
+       "way": "pause",
+       "readers": [
+        "asim.hafs"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "On the pause in all four places. The page says that most of the western scholars and some of the Iraqis report it from Ḥafṣ by both of his routes."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/425",
+     "quote": "وروى الادراج فى الأربعة كالباقين أبو القاسم الهذلى وأبو بكر بن مهران وغير واحد من العراقيين",
+     "gives": [
+      {
+       "way": "none",
+       "readers": [
+        "asim.hafs"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "On Ḥafṣ."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/425",
+     "quote": "وروى الادراج فى الأربعة كالباقين",
+     "gives": [
+      {
+       "way": "none",
+       "rest_of": "ten",
+       "except": [
+        "asim.hafs"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "\"Without the pause, like the rest\": so the page says of the others too that they do not pause."
+    }
+   ],
+   "why": [
+    {
+     "way": "pause",
+     "book": "nashr-dabba",
+     "page": "1/426",
+     "quote": "قصد بيان أن قيما بعده ليس متصلا بما قبله فى الإعراب",
+     "says": "In 18:1, to show that قيما does not belong in grammar to the word before it."
+    },
+    {
+     "way": "pause",
+     "book": "nashr-dabba",
+     "page": "1/426",
+     "quote": "بيان أن كلام الكفار قد انقضى",
+     "says": "In 36:52, to show that the words of the unbelievers have ended, and that what follows is not theirs."
+    },
+    {
+     "way": "pause",
+     "book": "nashr-dabba",
+     "page": "1/426",
+     "quote": "قصد بيان اللفظ ليظهر أنهما كلمتان",
+     "says": "In 75:27 and 83:14, to show that these are two words."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  {
+   "scope": "Ḥamzah, on a long vowel before a hamzah",
+   "book": "nashr-dabba",
+   "page": "1/421",
+   "quote": "وروى آخرون السكت عن حمزة من الروايتين غلى حرف المد أيضا",
+   "says": "Others report from both reporters of Ḥamzah a pause on a long vowel as well. Some of them do so between two words only, others in one word too (1/421-422). The print has غلى for على."
+  },
+  {
+   "scope": "Ḥamzah, Ibn al-Jazarī's choice",
+   "book": "nashr-dabba",
+   "page": "1/422",
+   "quote": "واختيارى عنه السكت فى غير حرف المد",
+   "says": "He prefers the pause for Ḥamzah on every such letter except a long vowel."
+  },
+  {
+   "scope": "Ruways",
+   "book": "nashr-dabba",
+   "page": "1/424",
+   "quote": "وأما رويس فانفرد عنه أبو العز القلانسى",
+   "says": "A single report of a light pause, lighter than Ḥamzah's, by one of his routes. We do not count it in the tables."
+  },
+  {
+   "scope": "Ḥafṣ, with the pause before a hamzah",
+   "book": "nashr-dabba",
+   "page": "1/427",
+   "quote": "لا يكون إلا مع المد",
+   "says": "Whoever reads so for Ḥafṣ lengthens a long vowel at the end of a word before a hamzah. The pause does not go with the short measure, since the two come by different routes. The same page says that Ibn Dhakwān, when he pauses, may have the long measure or the middle one."
+  },
+  {
+   "scope": "When the pause is made",
+   "book": "nashr-dabba",
+   "page": "1/426",
+   "quote": "إنما يتأتى السكت حال وصل الساكن بما بعده",
+   "says": "Only when reading on. If one stops on the letter itself, it is an ordinary stop. If one stops at the end of a word that has the letter and the hamzah inside it, such as القرآن, the pause stays, except for Ḥamzah, who changes the hamzah there. If the hamzah is the last letter, as in شيء, the pause stays only when one stops with part of the vowel (rawm). It cannot be made when one stops without a vowel (1/427)."
+  },
+  {
+   "scope": "Abū Jaʿfar on the opening letters",
+   "book": "nashr-dabba",
+   "page": "1/425",
+   "quote": "والصحيح السكت عن أبى جعفر على الحروف كلها من غير استثناء لشىء منها",
+   "says": "He pauses on all of them, with no exception. Two single reports that leave some out are not accepted, and the page says that Ibn Mihrān is alone in not mentioning the pause. He is the author of al-Mabsūṭ."
+  },
+  {
+   "scope": "Ibn Jammāz at the opening of Āl ʿImrān (3:1-2)",
+   "book": "nashr-dabba",
+   "page": "1/425",
+   "quote": "وانفرد الهذلى عن ابن جماز بوصل همزة (الله لا إله الا هو) فى أول آل عمران",
+   "says": "A single report: he joins the name of Allah to the letters before it, as the others do."
+  },
+  {
+   "scope": "The four places, by the path of al-Nashr",
+   "book": "nashr-dabba",
+   "page": "1/426",
+   "quote": "وصح الوجهان من السكت والادراج عنه وبهما عنه آخذ",
+   "says": "Both are sound from Ḥafṣ, with the pause and without it, and Ibn al-Jazarī takes both."
+  }
+ ],
+ "left": [
+  "Which of Ḥamzah's ways go together with which way of stopping on a hamzah, al-Nashr 1/427-428. That belongs to the chapter on stopping.",
+  "Which of the four places some books give Ḥafṣ and others do not, al-Nashr 1/425-426.",
+  "What al-Sabʿah says of the pause. We have not found its page yet.",
+  "Whether the readers whom al-Nashr does not name pause before a hamzah, by the path of Ṭayyibat al-Nashr. It names those who do, and we do not count silence about the rest as a statement.",
+  "The words of Ṭayyibat al-Nashr itself. For its path, al-Nashr is cited."
+ ]
+}

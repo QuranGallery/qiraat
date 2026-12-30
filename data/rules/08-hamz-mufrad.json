@@ -1,0 +1,1584 @@
+{
+ "format": 1,
+ "rule": "hamz-mufrad",
+ "title": "The single hamzah",
+ "agreed": [],
+ "entries": [
+  {
+   "id": "hamz-mufrad.sakin-first",
+   "scope": "When a hamzah without a vowel is the first letter of the root, as in يؤمنون (2:3)",
+   "title": "No vowel, first letter of the root",
+   "note": "مؤصدة (90:20, 104:8) is not in this table. Al-Nashr 1/395 gives it readers of its own. Qālūn has two ways in المؤتفكة; see the notes. A hamzah that comes after another hamzah, as in آدم, belongs to the chapter on two hamzahs in one word. A question mark means that the pages quoted here give no general statement for this reader.",
+   "ways": [
+    {
+     "id": "full",
+     "description": "The hamzah is said in full"
+    },
+    {
+     "id": "long",
+     "description": "The hamzah is turned into the long vowel that goes with the vowel before it"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "167",
+     "quote": "أن ورشا كان يسهل الهمزة المفردة سواء سكنت أو تحركت إذا كانت في موضع الفاء من الفعل",
+     "gives": [
+      {
+       "way": "long",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "Page 168 leaves out the family of الإيواء, such as تؤوي and المأوى."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "168",
+     "quote": "والباقون يحققون الهمزة في ذلك كله",
+     "gives": [
+      {
+       "way": "full",
+       "rest_of": "seven",
+       "except": [
+        "nafi.warsh",
+        "abu-amr"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The page goes on: Abū ʿAmr, Ḥamzah and Hishām have ways of their own, which come later. For the last two these are about stopping. Abū ʿAmr is left out here."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "215",
+     "quote": "أن ورشاً كان يسهل الهمزة المفردة سواء [سكنت] أو تحركت [إذا كانت] في موضع الفاء من الفعل",
+     "gives": [
+      {
+       "way": "long",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The page leaves out the family of الإيواء."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "216",
+     "quote": "والباقون يحققون الهمزة في ذلك كله",
+     "gives": [
+      {
+       "way": "full",
+       "rest_of": "ten",
+       "except": [
+        "nafi.warsh",
+        "abu-amr",
+        "abu-jafar"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The page goes on: Abū ʿAmr, Abū Jaʿfar, Ḥamzah and Hishām have ways of their own, which come later. For the last two these are about stopping. The first two are left out here."
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "18",
+     "verse": "214",
+     "quote": "إذا سكنت فاء من الفعل همزة فورش يريها حرف مد مبدلا",
+     "gives": [
+      {
+       "way": "long",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The next verse leaves out the family of الإيواء."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/391",
+     "quote": "وأما من طريق الأزرق فإنه يبدل الهمزة إذا وقعت فاء من الفعل",
+     "gives": [
+      {
+       "way": "long",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "Al-Azraq is from Warsh. The page leaves out the family of الإيواء."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/391",
+     "quote": "وافقه ورش من طريق الأصبهانى على الإبدال فى الباب كله",
+     "gives": [
+      {
+       "way": "long",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "Warsh by way of al-Aṣbahānī agrees with Abū Jaʿfar. The page leaves out ten words, five nouns and five verbs, one of them تؤوي."
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "108",
+     "quote": "يترك كل همزة ساكنة ومتحركة إذا كانتا فاءً من الفعل",
+     "gives": [
+      {
+       "way": "long",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "note": "On Nāfiʿ as Warsh reports him. The page names a difference on مأواهم, مأواكم and فأووا: turned by way of al-Aṣbahānī, and in full by the other way."
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "130",
+     "quote": "فكان نافع وابن كثير وعاصم وابن عامر وحمزة والكسائى يهمزون : (يؤمنون) وما أشبه ذلك",
+     "gives": [
+      {
+       "way": "full",
+       "readers": [
+        "nafi.qalun",
+        "ibn-kathir",
+        "asim",
+        "ibn-amir",
+        "hamzah",
+        "kisai"
+       ]
+      }
+     ],
+     "note": "The page gives Warsh from Nāfiʿ apart, so Nāfiʿ is counted here for Qālūn only. It adds that Ḥamzah liked to leave the hamzah when stopping."
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "130",
+     "quote": "وروى ورش عن نافع ترك الهمز الساكن فى مثل : (يؤمنون)",
+     "gives": [
+      {
+       "way": "long",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ]
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "172",
+     "quote": "كان إذا قرأ في الصلاة أو أدرج في قراءته أو قرأ بالإدغام لم يهمز كل همزة ساكنة؛ سواء كانت فاءً أو عينًا أو لامًا",
+     "gives": [
+      {
+       "way": "long",
+       "readers": [
+        "abu-amr"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On Abū ʿAmr. The page says that he did this when he prayed, read quickly, or read with the great merging. Al-Nashr 1/276-277 gives turning it from al-Sūsī in al-Taysīr, and saying it in full from al-Dūrī. He leaves out the words in which it has no vowel because of the grammar of the word, and a few others. See below."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "219",
+     "quote": "لم يهمز كل همزة ساكنة سواء كانت فاءً أو عيناً أو لاماً",
+     "gives": [
+      {
+       "way": "long",
+       "readers": [
+        "abu-amr"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On Abū ʿAmr. The page says that he did this when he prayed, read quickly, or read with the great merging. Al-Nashr 1/276-277 gives turning it from al-Sūsī in al-Taysīr, and saying it in full from al-Dūrī. He leaves out the words in which it has no vowel because of the grammar of the word, and a few others. See below."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "221",
+     "quote": "اعلم أن أبا جعفر كان يبدل كل همزة ساكنة",
+     "gives": [
+      {
+       "way": "long",
+       "readers": [
+        "abu-jafar"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The page leaves out only أنبئهم and نبئهم."
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "18",
+     "verse": "216",
+     "quote": "ويبدل للسوسي كل مسكن من الهمز مدا غير مجزوم أهملا",
+     "gives": [
+      {
+       "way": "long",
+       "readers": [
+        "abu-amr.susi"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "He leaves out the words in which it has no vowel because of the grammar of the word, and a few others. See below."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "16",
+     "verse": "28",
+     "quote": "وساكنه حقق حماه وأبدلن إذا غير أنبئهم ونبئهم فلا",
+     "gives": [
+      {
+       "way": "full",
+       "readers": [
+        "yaqub"
+       ]
+      },
+      {
+       "way": "long",
+       "readers": [
+        "abu-jafar"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The first letters stand for Yaʿqūb and Abū Jaʿfar. This poem gives only what differs from the reader it starts from, which is Abū ʿAmr for Yaʿqūb and Nāfiʿ for Abū Jaʿfar."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/390",
+     "quote": "فقرأ أبو جعفر جميع ذلك بإبدال الهمزة فيه حرف مد بحسب حركة ما قبله",
+     "gives": [
+      {
+       "way": "long",
+       "readers": [
+        "abu-jafar"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "The page leaves out أنبئهم and نبئهم, and names a difference on نبئنا."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/391",
+     "quote": "واختلف عن أبى عمرو فى إبدال الهمز الساكن",
+     "gives": [
+      {
+       "way": "full",
+       "readers": [
+        "abu-amr"
+       ]
+      },
+      {
+       "way": "long",
+       "readers": [
+        "abu-amr"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "He leaves out the words in which it has no vowel because of the grammar of the word, and a few others. See below."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/277",
+     "quote": "الهمز وهو الأصل عن أبى عمرو والثابت عنه من جميع الطرق",
+     "gives": [
+      {
+       "way": "full",
+       "readers": [
+        "abu-amr"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "On reading without the great merging."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/277",
+     "quote": "وهو الذى فى التيسير عن الدورى من قراءة الدانى على أبى القاسم عبد العزيز بن جعفر البغدادى",
+     "gives": [
+      {
+       "way": "full",
+       "readers": [
+        "abu-amr.duri"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On saying the hamzah in full, without the great merging."
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "104",
+     "quote": "أبو جعفر ، وعاصم برواية الأعشى عن أبي بكر ، يتركان كل همزة ساكنة",
+     "gives": [
+      {
+       "way": "long",
+       "readers": [
+        "abu-jafar"
+       ]
+      }
+     ],
+     "note": "Al-Aʿshā is from Shuʿbah by a route that is not one of the two counted here, so we do not count this for Shuʿbah. Page 106 says that Abū Jaʿfar has نبئهم in full with no difference, and that reports differ on نبئنا."
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "106",
+     "quote": "وأبو عمرو يترك كل همزة ساكنة ، إلا أن يكون سكونها علامة للجزم",
+     "gives": [
+      {
+       "way": "long",
+       "readers": [
+        "abu-amr"
+       ]
+      }
+     ],
+     "note": "Page 107 names more words that he says in full, among them الضأن, الذئب, بئر and بئس."
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "131",
+     "quote": "فكان إذا أدرج القراءة أو قرأ فى الصلاة لم يهمز كل همزة ساكنة",
+     "gives": [
+      {
+       "way": "long",
+       "readers": [
+        "abu-amr"
+       ]
+      }
+     ],
+     "note": "On Abū ʿAmr. The page says that he kept some words, among them those in which the missing vowel marks the jussive."
+    }
+   ],
+   "why": []
+  },
+  {
+   "id": "hamz-mufrad.sakin-later",
+   "scope": "When a hamzah without a vowel is the second or third letter of the root, as in كدأب (3:11) and شئتم (2:58)",
+   "title": "No vowel, second or third letter of the root",
+   "note": "بئس, بئر and الذئب are not in this table. They have their own entry or note. Warsh by way of al-Aṣbahānī leaves out some words; they are named below. A question mark means that the pages quoted here give no general statement for this reader.",
+   "ways": [
+    {
+     "id": "full",
+     "description": "The hamzah is said in full"
+    },
+    {
+     "id": "long",
+     "description": "The hamzah is turned into the long vowel that goes with the vowel before it"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/391",
+     "quote": "ولم يبدل مما وقع عيناً من الفعل سوى (بيس) كيف اتى (والبير . والذيب) وحقق ماعدا ذلك",
+     "gives": [
+      {
+       "way": "full",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "On Warsh by way of al-Azraq. He turns only بئس, البئر and الذئب."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/391",
+     "quote": "وافقه ورش من طريق الأصبهانى على الإبدال فى الباب كله",
+     "gives": [
+      {
+       "way": "long",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "Warsh by way of al-Aṣbahānī agrees with Abū Jaʿfar. The page leaves out ten words, among them الرأس, الكأس, البأس, اللؤلؤ, and جئت, قرأت and their like."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "172",
+     "quote": "كان إذا قرأ في الصلاة أو أدرج في قراءته أو قرأ بالإدغام لم يهمز كل همزة ساكنة؛ سواء كانت فاءً أو عينًا أو لامًا",
+     "gives": [
+      {
+       "way": "long",
+       "readers": [
+        "abu-amr"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On Abū ʿAmr. The page says that he did this when he prayed, read quickly, or read with the great merging. Al-Nashr 1/276-277 gives turning it from al-Sūsī in al-Taysīr, and saying it in full from al-Dūrī. He leaves out the words in which it has no vowel because of the grammar of the word, and a few others. See below."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "219",
+     "quote": "لم يهمز كل همزة ساكنة سواء كانت فاءً أو عيناً أو لاماً",
+     "gives": [
+      {
+       "way": "long",
+       "readers": [
+        "abu-amr"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On Abū ʿAmr. The page says that he did this when he prayed, read quickly, or read with the great merging. Al-Nashr 1/276-277 gives turning it from al-Sūsī in al-Taysīr, and saying it in full from al-Dūrī. He leaves out the words in which it has no vowel because of the grammar of the word, and a few others. See below."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "221",
+     "quote": "اعلم أن أبا جعفر كان يبدل كل همزة ساكنة",
+     "gives": [
+      {
+       "way": "long",
+       "readers": [
+        "abu-jafar"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The page leaves out only أنبئهم and نبئهم."
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "18",
+     "verse": "216",
+     "quote": "ويبدل للسوسي كل مسكن من الهمز مدا غير مجزوم أهملا",
+     "gives": [
+      {
+       "way": "long",
+       "readers": [
+        "abu-amr.susi"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "He leaves out the words in which it has no vowel because of the grammar of the word, and a few others. See below."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "16",
+     "verse": "28",
+     "quote": "وساكنه حقق حماه وأبدلن إذا غير أنبئهم ونبئهم فلا",
+     "gives": [
+      {
+       "way": "full",
+       "readers": [
+        "yaqub"
+       ]
+      },
+      {
+       "way": "long",
+       "readers": [
+        "abu-jafar"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The first letters stand for Yaʿqūb and Abū Jaʿfar. This poem gives only what differs from the reader it starts from, which is Abū ʿAmr for Yaʿqūb and Nāfiʿ for Abū Jaʿfar."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/390",
+     "quote": "فقرأ أبو جعفر جميع ذلك بإبدال الهمزة فيه حرف مد بحسب حركة ما قبله",
+     "gives": [
+      {
+       "way": "long",
+       "readers": [
+        "abu-jafar"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "The page leaves out أنبئهم and نبئهم, and names a difference on نبئنا."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/391",
+     "quote": "واختلف عن أبى عمرو فى إبدال الهمز الساكن",
+     "gives": [
+      {
+       "way": "full",
+       "readers": [
+        "abu-amr"
+       ]
+      },
+      {
+       "way": "long",
+       "readers": [
+        "abu-amr"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "He leaves out the words in which it has no vowel because of the grammar of the word, and a few others. See below."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/277",
+     "quote": "الهمز وهو الأصل عن أبى عمرو والثابت عنه من جميع الطرق",
+     "gives": [
+      {
+       "way": "full",
+       "readers": [
+        "abu-amr"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "On reading without the great merging."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/277",
+     "quote": "وهو الذى فى التيسير عن الدورى من قراءة الدانى على أبى القاسم عبد العزيز بن جعفر البغدادى",
+     "gives": [
+      {
+       "way": "full",
+       "readers": [
+        "abu-amr.duri"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On saying the hamzah in full, without the great merging."
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "104",
+     "quote": "أبو جعفر ، وعاصم برواية الأعشى عن أبي بكر ، يتركان كل همزة ساكنة",
+     "gives": [
+      {
+       "way": "long",
+       "readers": [
+        "abu-jafar"
+       ]
+      }
+     ],
+     "note": "Al-Aʿshā is from Shuʿbah by a route that is not one of the two counted here, so we do not count this for Shuʿbah. Page 106 says that Abū Jaʿfar has نبئهم in full with no difference, and that reports differ on نبئنا."
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "106",
+     "quote": "وأبو عمرو يترك كل همزة ساكنة ، إلا أن يكون سكونها علامة للجزم",
+     "gives": [
+      {
+       "way": "long",
+       "readers": [
+        "abu-amr"
+       ]
+      }
+     ],
+     "note": "Page 107 names more words that he says in full, among them الضأن, الذئب, بئر and بئس."
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "131",
+     "quote": "فكان إذا أدرج القراءة أو قرأ فى الصلاة لم يهمز كل همزة ساكنة",
+     "gives": [
+      {
+       "way": "long",
+       "readers": [
+        "abu-amr"
+       ]
+      }
+     ],
+     "note": "On Abū ʿAmr. The page says that he kept some words, among them those in which the missing vowel marks the jussive."
+    }
+   ],
+   "why": []
+  },
+  {
+   "id": "hamz-mufrad.bis",
+   "scope": "In بئس, wherever it comes, and in بئر (22:45)",
+   "title": "The words بئس and بئر",
+   "note": "A question mark means that the pages quoted here give no general statement for this reader.",
+   "ways": [
+    {
+     "id": "full",
+     "description": "The hamzah is said in full"
+    },
+    {
+     "id": "long",
+     "description": "The hamzah is turned into the long vowel that goes with the vowel before it"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "169",
+     "quote": "وسهل ورش أيضا الهمزة من",
+     "gives": [
+      {
+       "way": "long",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The words follow: بئس, بئسما, البئر, الذئب and لئلا."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "169",
+     "quote": "والباقون يحققون الهمزة في ذلك كله حيث وقع",
+     "gives": [
+      {
+       "way": "full",
+       "rest_of": "seven",
+       "except": [
+        "nafi.warsh",
+        "abu-amr"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "Al-Kisāʾī agrees with Warsh in الذئب only, the page says. Abū ʿAmr is left out here, since pages 172-173 give his own way and name these words."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "216",
+     "quote": "وسهل ورش أيضاً الهمزة من (بئس وبئسما وبئر والذئب ولئلا) في جميع القرآن",
+     "gives": [
+      {
+       "way": "long",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "216",
+     "quote": "والباقون يحققون الهمزة في ذلك كله حيث وقع",
+     "gives": [
+      {
+       "way": "full",
+       "rest_of": "ten",
+       "except": [
+        "nafi.warsh",
+        "abu-amr",
+        "abu-jafar"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "Al-Kisāʾī and Khalaf agree with Warsh in الذئب only, the page says. Abū ʿAmr and Abū Jaʿfar are left out here, since pages 219 and 221 give their own ways and name بئس for both."
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "18",
+     "verse": "222",
+     "quote": "ووالاه فى بئر وفى بئس ورشهم",
+     "gives": [
+      {
+       "way": "long",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "Warsh follows al-Sūsī in these words."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/391",
+     "quote": "ولم يبدل مما وقع عيناً من الفعل سوى (بيس) كيف اتى (والبير . والذيب)",
+     "gives": [
+      {
+       "way": "long",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "On Warsh by way of al-Azraq."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/391",
+     "quote": "وافقه ورش من طريق الأصبهانى على الإبدال فى الباب كله",
+     "gives": [
+      {
+       "way": "long",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "Warsh by way of al-Aṣbahānī agrees with Abū Jaʿfar. These words are not among those that the page leaves out."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "172",
+     "quote": "كان إذا قرأ في الصلاة أو أدرج في قراءته أو قرأ بالإدغام لم يهمز كل همزة ساكنة؛ سواء كانت فاءً أو عينًا أو لامًا",
+     "gives": [
+      {
+       "way": "long",
+       "readers": [
+        "abu-amr"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On Abū ʿAmr. The page says that he did this when he prayed, read quickly, or read with the great merging. Al-Nashr 1/276-277 gives turning it from al-Sūsī in al-Taysīr, and saying it in full from al-Dūrī. He leaves out the words in which it has no vowel because of the grammar of the word, and a few others. See below."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "219",
+     "quote": "لم يهمز كل همزة ساكنة سواء كانت فاءً أو عيناً أو لاماً",
+     "gives": [
+      {
+       "way": "long",
+       "readers": [
+        "abu-amr"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On Abū ʿAmr. The page says that he did this when he prayed, read quickly, or read with the great merging. Al-Nashr 1/276-277 gives turning it from al-Sūsī in al-Taysīr, and saying it in full from al-Dūrī. He leaves out the words in which it has no vowel because of the grammar of the word, and a few others. See below."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "221",
+     "quote": "اعلم أن أبا جعفر كان يبدل كل همزة ساكنة",
+     "gives": [
+      {
+       "way": "long",
+       "readers": [
+        "abu-jafar"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The page leaves out only أنبئهم and نبئهم."
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "18",
+     "verse": "216",
+     "quote": "ويبدل للسوسي كل مسكن من الهمز مدا غير مجزوم أهملا",
+     "gives": [
+      {
+       "way": "long",
+       "readers": [
+        "abu-amr.susi"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "He leaves out the words in which it has no vowel because of the grammar of the word, and a few others. See below."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "16",
+     "verse": "28",
+     "quote": "وساكنه حقق حماه وأبدلن إذا غير أنبئهم ونبئهم فلا",
+     "gives": [
+      {
+       "way": "full",
+       "readers": [
+        "yaqub"
+       ]
+      },
+      {
+       "way": "long",
+       "readers": [
+        "abu-jafar"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The first letters stand for Yaʿqūb and Abū Jaʿfar. This poem gives only what differs from the reader it starts from, which is Abū ʿAmr for Yaʿqūb and Nāfiʿ for Abū Jaʿfar."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/390",
+     "quote": "فقرأ أبو جعفر جميع ذلك بإبدال الهمزة فيه حرف مد بحسب حركة ما قبله",
+     "gives": [
+      {
+       "way": "long",
+       "readers": [
+        "abu-jafar"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "The page leaves out أنبئهم and نبئهم, and names a difference on نبئنا."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/391",
+     "quote": "واختلف عن أبى عمرو فى إبدال الهمز الساكن",
+     "gives": [
+      {
+       "way": "full",
+       "readers": [
+        "abu-amr"
+       ]
+      },
+      {
+       "way": "long",
+       "readers": [
+        "abu-amr"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "He leaves out the words in which it has no vowel because of the grammar of the word, and a few others. See below."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/277",
+     "quote": "الهمز وهو الأصل عن أبى عمرو والثابت عنه من جميع الطرق",
+     "gives": [
+      {
+       "way": "full",
+       "readers": [
+        "abu-amr"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "On reading without the great merging."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/277",
+     "quote": "وهو الذى فى التيسير عن الدورى من قراءة الدانى على أبى القاسم عبد العزيز بن جعفر البغدادى",
+     "gives": [
+      {
+       "way": "full",
+       "readers": [
+        "abu-amr.duri"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On saying the hamzah in full, without the great merging."
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "104",
+     "quote": "أبو جعفر ، وعاصم برواية الأعشى عن أبي بكر ، يتركان كل همزة ساكنة",
+     "gives": [
+      {
+       "way": "long",
+       "readers": [
+        "abu-jafar"
+       ]
+      }
+     ],
+     "note": "Al-Aʿshā is from Shuʿbah by a route that is not one of the two counted here, so we do not count this for Shuʿbah. Page 106 says that Abū Jaʿfar has نبئهم in full with no difference, and that reports differ on نبئنا."
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "107",
+     "quote": "وقرأت على أبي الصقر برواية ابن فرح عن أبي عمرو عن اليزيدي هذا كله بغير همز . وبرواية غيره عن أبي عمرو بالهمز فيها",
+     "gives": [
+      {
+       "way": "long",
+       "readers": [
+        "abu-amr.duri"
+       ]
+      },
+      {
+       "way": "full",
+       "readers": [
+        "abu-amr.duri",
+        "abu-amr.susi"
+       ]
+      }
+     ],
+     "note": "\"All this\" is الضأن, الذئب, بئر, بئس, تؤوي and تؤويه. Ibn Faraḥ reports from al-Dūrī. Page 108 adds that al-Sūsī did not say the hamzah in تؤوي and تؤويه. Al-Nashr 1/393 says that a report through Ibn Faraḥ which leaves out none of Abū ʿAmr's exceptions goes against everyone else."
+    }
+   ],
+   "why": []
+  },
+  {
+   "id": "hamz-mufrad.fath-after-damm",
+   "scope": "When a hamzah with a fatḥah comes after a ḍammah and is the first letter of the root, as in مؤجلا (3:145)",
+   "title": "A fatḥah after a ḍammah",
+   "note": "A question mark means that the pages quoted here give no general statement for this reader.",
+   "ways": [
+    {
+     "id": "full",
+     "description": "The hamzah is said in full"
+    },
+    {
+     "id": "waw",
+     "description": "The hamzah is turned into a wāw"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "167",
+     "quote": "أن ورشا كان يسهل الهمزة المفردة سواء سكنت أو تحركت إذا كانت في موضع الفاء من الفعل",
+     "gives": [
+      {
+       "way": "waw",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "Among the page's examples with a vowel are يؤده and مؤجلا. Page 168 leaves out others, such as يؤوده and مآب, where the vowels are different."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "168",
+     "quote": "والباقون يحققون الهمزة في ذلك كله",
+     "gives": [
+      {
+       "way": "full",
+       "rest_of": "seven",
+       "except": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "Page 175 says that there is no difference from Abū ʿAmr on this."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "175",
+     "quote": "فلا خلاف عنه في تحقيق الهمزة في ذلك",
+     "gives": [
+      {
+       "way": "full",
+       "readers": [
+        "abu-amr"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On Abū ʿAmr, for words such as يؤلف and مؤذن."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "215",
+     "quote": "أن ورشاً كان يسهل الهمزة المفردة سواء [سكنت] أو تحركت [إذا كانت] في موضع الفاء من الفعل",
+     "gives": [
+      {
+       "way": "waw",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "216",
+     "quote": "والباقون يحققون الهمزة في ذلك كله",
+     "gives": [
+      {
+       "way": "full",
+       "rest_of": "ten",
+       "except": [
+        "nafi.warsh",
+        "abu-jafar"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The page says that Abū Jaʿfar has a way of his own, which comes later."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "220",
+     "quote": "فلا خلاف عنه في تحقيق [الهمز] في ذلك",
+     "gives": [
+      {
+       "way": "full",
+       "readers": [
+        "abu-amr"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On Abū ʿAmr, for words such as يؤلف and مؤذن."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "221",
+     "quote": "وهو إذا وقعت الهمزة مفتوحة بعد ضم وكانت فاءً [من] الفعل",
+     "gives": [
+      {
+       "way": "waw",
+       "readers": [
+        "abu-jafar"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On what Abū Jaʿfar turns as a steady rule. The page leaves out يؤيد for Ibn Wardān."
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "18",
+     "verse": "215",
+     "quote": "والواو عنه إن تفتح إثر الضم نحو مؤجلا",
+     "gives": [
+      {
+       "way": "waw",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On Warsh."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "16",
+     "verse": "29",
+     "quote": "وأبدل يؤيد جد ونحو مؤجلا",
+     "gives": [
+      {
+       "way": "waw",
+       "readers": [
+        "abu-jafar"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "It gives يؤيد to Ibn Jammāz only, and words like مؤجلا to Abū Jaʿfar. This poem gives only what differs from the reader it starts from, which is Abū ʿAmr for Yaʿqūb and Nāfiʿ for Abū Jaʿfar."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/395",
+     "quote": "فاتفق أبو جعفر وورش على إبدالها واواً",
+     "gives": [
+      {
+       "way": "waw",
+       "readers": [
+        "abu-jafar",
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "The page names a difference from Ibn Wardān on يؤيد (3:13), and from Warsh on مؤذن."
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "104",
+     "quote": "ويتركان من الهمزة المتحركة أيضاً مثل قوله (فليُوَدِ)",
+     "gives": [
+      {
+       "way": "waw",
+       "readers": [
+        "abu-jafar"
+       ]
+      }
+     ],
+     "note": "On Abū Jaʿfar, and on Shuʿbah by way of al-Aʿshā, a route that is not one of the two counted here."
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "108",
+     "quote": "يترك كل همزة ساكنة ومتحركة إذا كانتا فاءً من الفعل",
+     "gives": [
+      {
+       "way": "waw",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "note": "On Nāfiʿ as Warsh reports him. The examples with a vowel are all of this kind."
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "130",
+     "quote": "أو متحركة مثل",
+     "gives": [
+      {
+       "way": "full",
+       "readers": [
+        "nafi.qalun",
+        "ibn-kathir",
+        "asim",
+        "ibn-amir",
+        "hamzah",
+        "kisai"
+       ]
+      }
+     ],
+     "note": "The page says that these say the hamzah in full, without a vowel or with one, as in ويؤخركم and يؤده. It gives Warsh from Nāfiʿ apart, so Nāfiʿ is counted here for Qālūn only."
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "131",
+     "quote": "وكذلك المتحرك مثل : (ويؤخركم) و(لا يؤاخذكم)",
+     "gives": [
+      {
+       "way": "waw",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "note": "On Warsh from Nāfiʿ, who leaves the hamzah in such words."
+    }
+   ],
+   "why": []
+  },
+  {
+   "id": "hamz-mufrad.fath-after-kasr",
+   "scope": "When a hamzah with a fatḥah comes after a kasrah, in the words that the books list, such as فئة (2:249)",
+   "title": "A fatḥah after a kasrah",
+   "note": "لئلا is not in this table; see the notes. Warsh by way of al-Aṣbahānī agrees with Abū Jaʿfar in three words, خاسئا (67:4), ناشئة (73:6) and ملئت (72:8), al-Nashr 1/396. A question mark means that the pages quoted here give no general statement for this reader.",
+   "ways": [
+    {
+     "id": "full",
+     "description": "The hamzah is said in full"
+    },
+    {
+     "id": "ya",
+     "description": "The hamzah is turned into a yāʾ"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "221",
+     "quote": "وكذلك يبدل الهمزة المفتوحة بعد",
+     "gives": [
+      {
+       "way": "ya",
+       "readers": [
+        "abu-jafar"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "Page 222 goes on: a kasrah, into a yāʾ, in the words that it lists. It names a difference from him on موطئا."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "16",
+     "verse": "30",
+     "quote": "كذاك قري استهزى وناشية ريا نبوى يبطى شانئك خاسئا ألا",
+     "gives": [
+      {
+       "way": "ya",
+       "readers": [
+        "abu-jafar"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The next verse adds ملئت, الخاطئة, مئة and فئة, and a difference on موطئا. This poem gives only what differs from the reader it starts from, which is Abū ʿAmr for Yaʿqūb and Nāfiʿ for Abū Jaʿfar."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/396",
+     "quote": "أن تكون مفتوحة وقبلها مكسور فإن أبا جعفر يبدلها ياء",
+     "gives": [
+      {
+       "way": "ya",
+       "readers": [
+        "abu-jafar"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "In the words that the page lists. It names a difference on موطئا (9:120). Two reporters alone give the hamzah in full from Ibn Wardān in خاطئة, الخاطئة, مئة and فئة, against the other reporters, the page says. Warsh by way of al-Aṣbahānī has the yāʾ too, but only in خاسئا, ناشئة and ملئت, and in فبأي."
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "104",
+     "quote": "ويتركان من الهمزة المتحركة أيضاً مثل قوله",
+     "gives": [
+      {
+       "way": "ya",
+       "readers": [
+        "abu-jafar"
+       ]
+      }
+     ],
+     "note": "On Abū Jaʿfar. The list that follows goes on to page 105, where مئة, فئة and others are printed with a yāʾ."
+    }
+   ],
+   "why": []
+  },
+  {
+   "id": "hamz-mufrad.damm-before-waw",
+   "scope": "When a hamzah with a ḍammah comes after a kasrah and before a wāw, as in مستهزئون (2:14)",
+   "title": "A ḍammah after a kasrah and before a wāw",
+   "note": "Nāfiʿ agrees with Abū Jaʿfar in one word, الصابئون (5:69). A question mark means that the pages quoted here give no general statement for this reader.",
+   "ways": [
+    {
+     "id": "full",
+     "description": "The hamzah is said in full"
+    },
+    {
+     "id": "dropped",
+     "description": "The hamzah is dropped, and the letter before it takes a ḍammah"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "222",
+     "quote": "وكذلك يحذف الهمزة المضمومة إذا وقعت بعد كسرة وكان بعدها واو",
+     "gives": [
+      {
+       "way": "dropped",
+       "readers": [
+        "abu-jafar"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The page names a difference from Ibn Wardān on المنشئون."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "16",
+     "verse": "32",
+     "quote": "ويحذف مستهزون والباب",
+     "gives": [
+      {
+       "way": "dropped",
+       "readers": [
+        "abu-jafar"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The next verse says that there is a difference from Ibn Wardān on منشئون. This poem gives only what differs from the reader it starts from, which is Abū ʿAmr for Yaʿqūb and Nāfiʿ for Abū Jaʿfar."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/397",
+     "quote": "فإن أبا جعفر يحذف الهمزة ويضم ماقبلها من أجل الواو",
+     "gives": [
+      {
+       "way": "dropped",
+       "readers": [
+        "abu-jafar"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "The page names a difference from Ibn Wardān on المنشئون (56:72). Both ways are sound. Nāfiʿ agrees on الصابئون (5:69). It adds that some teachers do not name أنبئوني, يتكئون and يستنبئونك, that others state them, and that no difference is seen except in what was transmitted."
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "105",
+     "quote": "وزاد أبو جعفر ترك الهمز من قوله",
+     "gives": [
+      {
+       "way": "dropped",
+       "readers": [
+        "abu-jafar"
+       ]
+      }
+     ],
+     "note": "The list that follows goes on to page 106, where مستهزئون, متكئون and others are printed without the hamzah. The page says that Nāfiʿ agrees on الصابئين and الصابئون."
+    }
+   ],
+   "why": []
+  }
+ ],
+ "notes": [
+  {
+   "scope": "Words Abū ʿAmr says in full although he turns the others",
+   "book": "nashr-dabba",
+   "page": "1/392",
+   "quote": "على استثناء خمس عشرة كلمة فى خمسة وثلاثين موضعاً تنحصر فى خمس معان",
+   "says": "Fifteen words in thirty-five places, for five reasons."
+  },
+  {
+   "scope": "Words Abū ʿAmr says in full although he turns the others",
+   "book": "taysir-shaghdali-1436",
+   "page": "173",
+   "quote": "أن يكون سكون الهمزة للجزم",
+   "says": "The first reason: the vowel is missing because the word is jussive, as in ننسأها (2:106) and تسؤهم (3:120)."
+  },
+  {
+   "scope": "Words Abū ʿAmr says in full although he turns the others",
+   "book": "taysir-shaghdali-1436",
+   "page": "174",
+   "quote": "أو يكون للبناء",
+   "says": "The second: the word is an imperative, as in أنبئهم (2:33) and اقرأ (17:14)."
+  },
+  {
+   "scope": "Words Abū ʿAmr says in full although he turns the others",
+   "book": "taysir-shaghdali-1436",
+   "page": "174",
+   "quote": "أو يكون ترك الهمز فيه أثقل من الهمز",
+   "says": "The third: leaving the hamzah would be heavier than saying it, in تؤوي (33:51) and تؤويه (70:13)."
+  },
+  {
+   "scope": "Words Abū ʿAmr says in full although he turns the others",
+   "book": "nashr-dabba",
+   "page": "1/393",
+   "quote": "فلو ترك همزه لاشتبه برى الشارب وهو امتلاؤه",
+   "says": "The fourth: رئيا (19:74), which means a fine look, would be taken for the word for drinking one's fill."
+  },
+  {
+   "scope": "Words Abū ʿAmr says in full although he turns the others",
+   "book": "taysir-shaghdali-1436",
+   "page": "174",
+   "quote": "أو يكون يُخرجُ من لغة إلى لغة",
+   "says": "The fifth: مؤصدة (90:20 and 104:8) would pass from one dialect of the Arabs to another."
+  },
+  {
+   "scope": "Words Abū ʿAmr says in full although he turns the others",
+   "book": "nashr-dabba",
+   "page": "1/394",
+   "quote": "فكان الهمز فى هذا أولى وهو الصواب",
+   "says": "بارئكم (2:54), for those who read it from Abū ʿAmr without a vowel on the hamzah. Ibn Ghalbūn turned it into a yāʾ, page 393 says. Ibn al-Jazarī does not accept this, since the missing vowel is only for lightness."
+  },
+  {
+   "scope": "Abū Jaʿfar, رؤيا and its like",
+   "book": "nashr-dabba",
+   "page": "1/391",
+   "quote": "يقلب الواو ياء ويدغم الياء فى الياء التى بعدها",
+   "says": "He turns the hamzah into a wāw, then the wāw into a yāʾ, and merges it into the next yāʾ."
+  },
+  {
+   "scope": "Abū Jaʿfar, تؤوي (33:51) and تؤويه (70:13)",
+   "book": "nashr-dabba",
+   "page": "1/391",
+   "quote": "جمع بين الواوين مظهراً",
+   "says": "He says both wāws, without merging."
+  },
+  {
+   "scope": "الذئب (12:13, 12:14, 12:17)",
+   "book": "nashr-dabba",
+   "page": "1/394",
+   "quote": "فوافقهم على إبداله ورش والكسائى وخلف",
+   "says": "Warsh, al-Kisāʾī and Khalaf turn it too, besides Abū Jaʿfar, and Abū ʿAmr where he turns such a hamzah. The page counts two places in Yūsuf, but the word stands in three verses."
+  },
+  {
+   "scope": "اللؤلؤ, the first hamzah",
+   "book": "nashr-dabba",
+   "page": "1/394",
+   "quote": "فوافقهم على إبداله أبو بكر",
+   "says": "Abū Bakr, who is Shuʿbah, turns it too, besides Abū Jaʿfar, and Abū ʿAmr where he turns such a hamzah."
+  },
+  {
+   "scope": "المؤتفكة and المؤتفكات, Qālūn",
+   "book": "nashr-dabba",
+   "page": "1/394",
+   "quote": "والوجهان عنه صحيحان بهما قرأت وبهما آخذ",
+   "says": "Both ways are sound from him, in full and turned. The page says that the western and Egyptian teachers give only the full hamzah from him, and al-Taysīr p. 168 counts him with the rest, in full. So the table shows only that for the first path."
+  },
+  {
+   "scope": "لئلا (2:150, 4:165, 57:29)",
+   "book": "nashr-dabba",
+   "page": "1/397",
+   "quote": "واختص الأزرق عن ورش بإبدال الهمزة ياء فى (لئلا)",
+   "says": "Al-Azraq from Warsh turns it into a yāʾ. Al-Taysīr p. 169 and al-Shāṭibiyyah v. 224 say the same of Warsh."
+  },
+  {
+   "scope": "لئلا (2:150, 4:165, 57:29)",
+   "book": "durrah-zubi-1414",
+   "page": "17",
+   "verse": "35",
+   "quote": "لئلا أجد",
+   "says": "The poem names this word apart for Abū Jaʿfar. We read it as the full hamzah, against Warsh. Al-Mabsūṭ p. 106 differs: it lists the word among those he reads without the hamzah."
+  },
+  {
+   "scope": "لئلا (2:150, 4:165, 57:29)",
+   "book": "mabsut-hakimi-1401",
+   "page": "108",
+   "quote": "قرأناه على أبي القاسم بالهمز وعلى البخاري بغير همز",
+   "says": "On Nāfiʿ as Warsh reports him: in full with one teacher, without the hamzah with another. The page says it of النسيء (9:37) as well."
+  },
+  {
+   "scope": "مؤذن (7:44, 12:70), Warsh",
+   "book": "nashr-dabba",
+   "page": "1/395",
+   "quote": "فروى عنه الأصبهانى تحقيق الهمزة فيه",
+   "says": "Al-Aṣbahānī says it in full from him. Al-Azraq turns it, as in the other words."
+  },
+  {
+   "scope": "A hamzah without a vowel that takes one because of the next word",
+   "book": "nashr-dabba",
+   "page": "1/407",
+   "quote": "خففت فى مذهب من يبدلها ولم تبدل لحركتها",
+   "says": "In من يشأ الله (6:39) and فإن يشأ الله (42:24) it is not turned when reading on. The print has خففت, though the sense asks for حققت, \"said in full\"; entered as a suspected slip of the print, m0016. If one stops on it, it is turned by Abū Jaʿfar and by Warsh by way of al-Aṣbahānī."
+  },
+  {
+   "scope": "A hamzah that loses its vowel only because one stops on it",
+   "book": "nashr-dabba",
+   "page": "1/407",
+   "quote": "إذا سكنت فى الوقف فهى محققة فى مذهب من يبدل الهمزة الساكنة وهذا مما لا خلاف فيه",
+   "says": "It is said in full by those who turn a vowelless hamzah, and there is no difference on this. The ways of Ḥamzah and Hishām when stopping are another chapter."
+  }
+ ],
+ "left": [
+  "Single words with their own differences: النبي and its like, هزوا and كفوا, رئيا, يأجوج ومأجوج, ضيزى, مؤصدة, يألتكم (49:14), متكأ (12:31), أرأيت, هاأنتم, اللائي, النسيء, كهيئة, ييأس, جزء and others, al-Nashr 1/394-407. They belong to their own surahs.",
+  "The words that al-Aṣbahānī from Warsh eases or turns on his own, such as الفؤاد and فبأي, al-Nashr 1/395-399.",
+  "A hamzah with a ḍammah after a fatḥah, as in يطئون, or with a kasrah after a kasrah, as in متكئين. Abū Jaʿfar drops it in a few words, and Nāfiʿ agrees with him on الصابئين (2:62, 22:17), al-Nashr 1/397.",
+  "Why the others turn or keep the hamzah. Besides the words that Abū ʿAmr leaves out, the pages give reasons only for a few single words, such as يؤيد for Ibn Wardān and مؤذن for al-Aṣbahānī, al-Nashr 1/395.",
+  "The words of Ṭayyibat al-Nashr itself. For its path, al-Nashr is cited."
+ ]
+}

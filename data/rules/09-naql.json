@@ -1,0 +1,455 @@
+{
+ "format": 1,
+ "rule": "naql",
+ "title": "Moving the vowel of a hamzah to the letter before it (naql)",
+ "agreed": [],
+ "entries": [
+  {
+   "id": "naql.general",
+   "scope": "When a word ends in a letter without a vowel that is not a long vowel, and the next word begins with a hamzah, as in قد أفلح (23:1), or when a hamzah follows the article, as in الأرض (2:11), when reading on",
+   "title": "A letter without a vowel, then a hamzah in the next word or after the article",
+   "note": "كتابيه إني has its own entry, and single words with readers of their own are in the notes. Pausing on the letter before the hamzah is another chapter; here such a reader counts as keeping the hamzah. How Ḥamzah stops on such words is another chapter too.",
+   "ways": [
+    {
+     "id": "kept",
+     "description": "The hamzah is said, and the letter before it stays without a vowel"
+    },
+    {
+     "id": "moved",
+     "description": "The letter before the hamzah takes its vowel, and the hamzah is dropped"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "169",
+     "quote": "أن ورشا كان يلقي حركة الهمزة على الساكن قبلها",
+     "gives": [
+      {
+       "way": "moved",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The page sets two conditions: the letter is not a long vowel, and it ends a word while the hamzah begins the next. Page 170 then counts words with the article among them. In the print of page 170 المتصل stands where المنفصل is expected; see m0015 in the list of mistakes."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "171",
+     "quote": "وقرأ الباقون بتحقيق الهمزة في سائر ما تقدم مع تخليص الساكن قبلها",
+     "gives": [
+      {
+       "way": "kept",
+       "rest_of": "seven",
+       "except": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "217",
+     "quote": "أن ورشاً كان يلقي حركة الهمزة على الساكن قبلها",
+     "gives": [
+      {
+       "way": "moved",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The page says that the article, though written as one with the hamzah, is treated by the readers as separate from it."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "218",
+     "quote": "وقرأ الباقون بتحقيق الهمزة في جميع ما تقدم مع تخليص الساكن قبلها",
+     "gives": [
+      {
+       "way": "kept",
+       "rest_of": "ten",
+       "except": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "Just before, the page names one word that Ibn Wardān reads like Warsh, الآن, and one that Ruways does, من إستبرق (55:54). See below."
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "19",
+     "verse": "226",
+     "quote": "وحرك لورش كل ساكن اخر صحيح بشكل الهمز واحذفه مسهلا",
+     "gives": [
+      {
+       "way": "moved",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "17",
+     "verse": "36",
+     "quote": "ولا نقل إلا الآن مع يونس بدا",
+     "gives": [
+      {
+       "way": "kept",
+       "readers": [
+        "abu-jafar"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "\"No moving, except in\" the words that follow. The poem starts from Nāfiʿ for Abū Jaʿfar, so we read this as said of him. The letter after the words stands for Ibn Wardān."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/408",
+     "quote": "اختص بروايته ورش بشرط أن يكون آخر كلمة وأن يكون غير حرف مد وأن تكون الهمزة أول الكلمة الأخرى",
+     "gives": [
+      {
+       "way": "moved",
+       "readers": [
+        "nafi.warsh"
+       ]
+      },
+      {
+       "way": "kept",
+       "rest_of": "ten",
+       "except": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "The page says that Warsh alone reports this, so we count the rest as keeping the hamzah. Page 409 names one single report of it from Ibn Jammāz. See below."
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "109",
+     "quote": "ويترك أيضاً كل همزة متحركة قبلها ساكن ويرد حركتها الى الساكن قبلها إذا كانا في كلمتين",
+     "gives": [
+      {
+       "way": "moved",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "note": "On Nāfiʿ as Warsh reports him. The page does not say here what the others do. Page 110, after more names, says \"and they leave no other hamzah than those we have named\", but it is not clear who is meant, so we do not count it."
+    }
+   ],
+   "why": [
+    {
+     "way": "moved",
+     "book": "nashr-dabba",
+     "page": "1/408",
+     "quote": "وهو نوع من أنواع تخفيف الهمز المفرد لغة لبعض العرب",
+     "says": "It is one of the ways of making a single hamzah lighter, in the speech of some Arabs."
+    }
+   ]
+  },
+  {
+   "id": "naql.kitabiyah",
+   "scope": "In كتابيه إني (69:19-20), when reading the two verses together",
+   "title": "كتابيه إني",
+   "note": "Al-Nashr 1/409 speaks here of Warsh only, so the others have a question mark for its path. By page 1/408 he alone moves the vowel in this chapter, but the page does not repeat it for this word.",
+   "ways": [
+    {
+     "id": "kept",
+     "description": "The hāʾ stays without a vowel and the hamzah is said"
+    },
+    {
+     "id": "moved",
+     "description": "The hāʾ takes the vowel of the hamzah, and the hamzah is dropped"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "171",
+     "quote": "فسكّنوا الهاء وحققوا الهمزة بعدها على مراد القطع والاستئناف",
+     "gives": [
+      {
+       "way": "kept",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On those who report from Warsh by way of Abū Yaʿqūb, who is al-Azraq. Al-Dānī says that he recited so and holds to it."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "171",
+     "quote": "وقرأ الباقون بتحقيق الهمزة في سائر ما تقدم مع تخليص الساكن قبلها",
+     "gives": [
+      {
+       "way": "kept",
+       "rest_of": "seven",
+       "except": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "218",
+     "quote": "فسكنوا الهاء وحققوا الهمزة بعدها على مراد القطع والاستئناف",
+     "gives": [
+      {
+       "way": "kept",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On those who report from Warsh by way of Abū Yaʿqūb, who is al-Azraq."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "218",
+     "quote": "وقرأ الباقون بتحقيق الهمزة في جميع ما تقدم مع تخليص الساكن قبلها",
+     "gives": [
+      {
+       "way": "kept",
+       "rest_of": "ten",
+       "except": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "19",
+     "verse": "234",
+     "quote": "وكتابيه بالإسكان عن ورش أصح تقبلا",
+     "gives": [
+      {
+       "way": "kept",
+       "readers": [
+        "nafi.warsh"
+       ]
+      },
+      {
+       "way": "moved",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The verse calls the way without a vowel on the hāʾ sounder. So it knows of the other way too, though it does not state it in words. That is our reading, and al-Nashr 1/409 supports it: it says that the verse points to the weakness of that way."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/409",
+     "quote": "فروى الجمهور عنه إسكان الهاء وتحقيق الهمزة على مراد القطع والاستئناف",
+     "gives": [
+      {
+       "way": "kept",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "On Warsh. The page says that al-Taysīr gives only this."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/409",
+     "quote": "وروى النقل فيه كسائر الباب جماعة من أهل الأداء",
+     "gives": [
+      {
+       "way": "moved",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "On Warsh. The page says that several authorities are definite about this by way of al-Aṣbahānī, and that some give it by way of al-Azraq too. Ibn al-Jazarī himself prefers not to move the vowel here."
+    }
+   ],
+   "why": [
+    {
+     "way": "kept",
+     "book": "nashr-dabba",
+     "page": "1/409",
+     "quote": "وذلك أن هذه الهاء هاء سكت وحكمها السكون",
+     "says": "This hāʾ is one that is added for stopping, and such a hāʾ has no vowel."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  {
+   "scope": "Ibn Jammāz",
+   "book": "nashr-dabba",
+   "page": "1/409",
+   "quote": "وانفرد الهذلى عن أصحابه عن الهاشمى عن ابن جماز بالنقل كمذهب ورش",
+   "says": "A single report: al-Hudhalī alone has Ibn Jammāz move the vowel in the whole Quran, like Warsh. The page adds that al-ʿUmarī reports the same from Abū Jaʿfar by his own teachers. We do not count either in the table."
+  },
+  {
+   "scope": "آلآن (10:51, 10:91)",
+   "book": "nashr-dabba",
+   "page": "1/409",
+   "quote": "ووافقه على (آلآن) فى موضعى يونس",
+   "says": "Here Qālūn and Ibn Wardān, who are named on page 410, move the vowel like Warsh."
+  },
+  {
+   "scope": "آلآن (10:51, 10:91)",
+   "book": "shatibiyyah-zubi-1431",
+   "page": "19",
+   "verse": "229",
+   "quote": "ولنافع لدى يونس اٰلاٰن بالنقل نقلا",
+   "says": "All of Nāfiʿ, so Qālūn as well as Warsh, move it."
+  },
+  {
+   "scope": "آلآن (10:51, 10:91)",
+   "book": "mabsut-hakimi-1401",
+   "page": "109",
+   "quote": "ووافقه أبو جعفر وأصحاب نافع في يونس",
+   "says": "Abū Jaʿfar and the companions of Nāfiʿ agree with Warsh. The page does not set Ibn Wardān apart."
+  },
+  {
+   "scope": "الآن in the other places, as in 2:71, Ibn Wardān",
+   "book": "nashr-dabba",
+   "page": "1/410",
+   "quote": "والوجهان صحيحان عنه نص عليهما له غير واحد من الأئمة",
+   "says": "Both ways are sound from him, moving the vowel and keeping the hamzah."
+  },
+  {
+   "scope": "الآن in the other places, as in 2:71, Ibn Wardān",
+   "book": "tahbir-qudah-1421",
+   "page": "218",
+   "quote": "عيسى بن وردان على النقل في كلمة (الآن) حيث وقع",
+   "says": "He moves the vowel, wherever the word comes."
+  },
+  {
+   "scope": "من إستبرق (55:54)",
+   "book": "nashr-dabba",
+   "page": "1/409",
+   "quote": "ووافقه على النقل فى (من استبرق) فقط فى الرحمن رويس",
+   "says": "Ruways moves the vowel in this one place. So has al-Durrah, v. 37."
+  },
+  {
+   "scope": "عادا الأولى (53:50), when reading on",
+   "book": "nashr-dabba",
+   "page": "1/410",
+   "quote": "على نقل حركة الهمزة المضمومة بعد اللام وادغام التنوين قبلها فيها حالة الوصل من غير خلاف",
+   "says": "So read Warsh, Qālūn, Abū ʿAmr, Abū Jaʿfar and Yaʿqūb: they move the vowel to the lām, and merge the tanwīn into it. Qālūn also has a hamzah in place of the wāw, by one of two sound ways. Al-Dānī and al-Shāṭibiyyah (v. 232) give him only the hamzah."
+  },
+  {
+   "scope": "عادا الأولى (53:50), when reading on",
+   "book": "nashr-dabba",
+   "page": "1/412",
+   "quote": "وقرأ الباقون ابن كثير وابن عامر والكوفيون بكسر التنوين وإسكان اللام وتحقيق الهمزة بعدها",
+   "says": "The rest, Ibn Kathīr, Ibn ʿĀmir and the Kufans, give the tanwīn a kasrah, leave the lām without a vowel and say the hamzah."
+  },
+  {
+   "scope": "ردءا (28:34)",
+   "book": "nashr-dabba",
+   "page": "1/414",
+   "quote": "فقرأه بالنقل نافع وأبو جعفر",
+   "says": "Nāfiʿ and Abū Jaʿfar move the vowel. Abū Jaʿfar has an alif in place of the tanwīn, whether he stops or not. Nāfiʿ has it when he stops. Al-Durrah, v. 36, has the alif for Abū Jaʿfar too."
+  },
+  {
+   "scope": "ملء الأرض (3:91), the word ملء",
+   "book": "nashr-dabba",
+   "page": "1/414",
+   "quote": "فاختلف فيه عن ابن وردان والأصبهانى عن ورش",
+   "says": "Ibn Wardān, and Warsh by way of al-Aṣbahānī, have two ways, and the page calls both sound from each. By the path of al-Durrah (v. 36) Ibn Wardān only moves it. The way of al-Aṣbahānī belongs to the path of al-Ṭayyibah only."
+  },
+  {
+   "scope": "ملء الأرض (3:91), the word ملء",
+   "book": "mabsut-hakimi-1401",
+   "page": "109",
+   "quote": "ووافقه ابن كثير في قوله (ملء الأرض)",
+   "says": "Here al-Mabsūṭ differs from al-Nashr: it has Ibn Kathīr agree with Warsh. Al-Nashr 1/414 counts Ibn Kathīr among those who keep the hamzah in this word."
+  },
+  {
+   "scope": "القرآن and its like",
+   "book": "nashr-dabba",
+   "page": "1/414",
+   "quote": "فقرأه بالنقل ابن كثير",
+   "says": "Ibn Kathīr moves the vowel to the rāʾ."
+  },
+  {
+   "scope": "واسأل and فاسأل, as a command after a wāw or a fāʾ",
+   "book": "nashr-dabba",
+   "page": "1/414",
+   "quote": "فقرأه بالنقل ابن كثير والكسائى وخلف",
+   "says": "Ibn Kathīr, al-Kisāʾī and Khalaf move the vowel to the sīn. For Khalaf, so has al-Durrah, v. 37."
+  },
+  {
+   "scope": "The four words with the hamzah inside: ردءا, ملء, القرآن, واسأل",
+   "book": "nashr-dabba",
+   "page": "1/414",
+   "quote": "وقرأ الباقون الكلمات الأربع بغير نقل",
+   "says": "The others keep the hamzah in all four."
+  },
+  {
+   "scope": "Starting to read at a word with the article, such as الأرض",
+   "book": "nashr-dabba",
+   "page": "1/415",
+   "quote": "وهذان الوجهان جائزان فى كل ما ينقل اليه من لامات التعريف لكل من ينقل",
+   "says": "Whoever moves the vowel may start in two ways: with the vowel of the article and then the lām, or straight from the lām."
+  }
+ ],
+ "left": [
+  "The single words above as entries of their own. They will be entered at their verses.",
+  "The three ways of starting to read at الأولى in 53:50, al-Nashr 1/412-413.",
+  "What happens to a long vowel before the lām that has taken a vowel, as in في الأرض, and to the mīm of the plural, al-Nashr 1/416-418.",
+  "What al-Sabʿah says of moving the vowel. We have not found its page yet.",
+  "Why the rest keep the hamzah. The pages do not discuss it.",
+  "The words of Ṭayyibat al-Nashr itself. For its path, al-Nashr is cited."
+ ]
+}

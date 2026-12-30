@@ -140,6 +140,36 @@
    "correction": "وأبو عمرو يسقطها",
    "state": "suspected",
    "evidence": "On two hamzahs in two words with the same vowel. The print says that Abū ʿAmr drops both. Taḥbīr al-Taysīr, ed. al-Quḍāh, p. 213, which follows this book, has يسقطها, the first only. Al-Nashr 1/382 also gives him the dropping of the first. No other edition of al-Taysīr has been compared yet."
+  },
+  {
+   "id": "m0015",
+   "kind": "print",
+   "book": "taysir-shaghdali-1436",
+   "page": "170",
+   "as_it_stands": "فهو يجري عند القراء مجرى المتصل",
+   "correction": "فهو يجري عند القراء مجرى المنفصل",
+   "state": "suspected",
+   "evidence": "On the article before a hamzah. The sentence says that it is joined to the hamzah in writing, \"but\" is treated by the readers as joined, which gives no contrast. Taḥbīr al-Taysīr, ed. al-Quḍāh, p. 217, which follows this book, has المنفصل, separate. No other edition of al-Taysīr has been compared yet."
+  },
+  {
+   "id": "m0016",
+   "kind": "print",
+   "book": "nashr-dabba",
+   "page": "1/407",
+   "as_it_stands": "خففت فى مذهب من يبدلها ولم تبدل لحركتها",
+   "correction": "حققت فى مذهب من يبدلها ولم تبدل لحركتها",
+   "state": "suspected",
+   "evidence": "On a vowelless hamzah that takes a vowel from the next word. The sentence goes on: \"and is not turned, because of its vowel\", which asks for \"said in full\" and not for \"made light\". No other edition and no manuscript has been compared yet."
+  },
+  {
+   "id": "m0017",
+   "kind": "print",
+   "book": "nashr-dabba",
+   "page": "1/421",
+   "as_it_stands": "وروى آخرون السكت عن حمزة من الروايتين غلى حرف المد أيضا",
+   "correction": "وروى آخرون السكت عن حمزة من الروايتين على حرف المد أيضا",
+   "state": "suspected",
+   "evidence": "On the pause on a long vowel. The word غلى gives no sense here, and the sentence asks for على, \"on\". No other edition and no manuscript has been compared yet."
   }
  ]
 }

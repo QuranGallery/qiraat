@@ -1,0 +1,3040 @@
+{
+ "format": 1,
+ "rule": "waqf-hamz",
+ "title": "Stopping on a word with a hamzah (Ḥamzah and Hishām)",
+ "agreed": [],
+ "entries": [
+  {
+   "id": "waqf-hamz.end-vowel",
+   "title": "At the end of a word, after a vowel",
+   "scope": "When stopping on a word that ends in a hamzah with a vowel before it, as in يستهزئ (2:15) and اقرأ (96:1). A word with a tanwīn of fatḥah, as in دعاء (2:171), counts as having its hamzah in the middle.",
+   "note": "The entry follows the rule by the letters around the hamzah. In the table \"changed\" is this rule, except for the two books of other routes, which only say that the hamzah is left.",
+   "ways": [
+    {
+     "id": "changed",
+     "description": "The hamzah turns into the long vowel that fits the vowel before it: an alif, a yāʾ or a wāw"
+    },
+    {
+     "id": "same",
+     "description": "Stopping changes nothing: the reader says the word as when reading on"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "175",
+     "quote": "أن حمزة وهشاما كانا يقفان على الهمزة الساكنة أو المتحركة",
+     "gives": [
+      {
+       "way": "changed",
+       "readers": [
+        "hamzah",
+        "ibn-amir.hisham"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "It goes on: when it is at the end of the word, by making it light."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "224",
+     "quote": "أن حمزة وهشاماً كانا يقفان على الهمزة الساكنة والمتحركة إذا وقعت طرفاً في الكلمة بتسهيلها",
+     "gives": [
+      {
+       "way": "changed",
+       "readers": [
+        "hamzah",
+        "ibn-amir.hisham"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "19",
+     "verse": "236",
+     "quote": "فأبدله عنه حرف مد مسكنا",
+     "gives": [
+      {
+       "way": "changed",
+       "readers": [
+        "hamzah"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "Verse 235 names Ḥamzah for the whole chapter. The verse goes on: when a letter with a vowel is before it."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/431",
+     "quote": "وإن كان قبله كسر أبدل ياء",
+     "gives": [
+      {
+       "way": "changed",
+       "readers": [
+        "hamzah"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "The page has the same for the other two vowels: a wāw after a ḍammah, an alif after a fatḥah. It says that Ḥamzah stops so without any difference from him."
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "20",
+     "verse": "242",
+     "quote": "ومثله يقول هشام ما تطرف مسهلا",
+     "gives": [
+      {
+       "way": "changed",
+       "readers": [
+        "ibn-amir.hisham"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "Hishām says the same as Ḥamzah for a hamzah at the end of a word."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/468",
+     "quote": "تسهيل الهمز فى ذلك كله على نحو ما يسهله حمزة من غير فرق",
+     "gives": [
+      {
+       "way": "changed",
+       "readers": [
+        "ibn-amir.hisham"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "On Hishām, for a hamzah at the end of a word. The page names al-Dānī among those who report it."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/468",
+     "quote": "وغيرهم عن هشام من جميع طرقه التحقيق كسائر القراء",
+     "gives": [
+      {
+       "way": "same",
+       "readers": [
+        "ibn-amir.hisham"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "On Hishām, for a hamzah at the end of a word. The page then calls both ways sound."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/468",
+     "quote": "التحقيق كسائر القراء",
+     "gives": [
+      {
+       "way": "same",
+       "rest_of": "ten",
+       "except": [
+        "hamzah",
+        "ibn-amir.hisham"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "\"Full, like the other readers\": so the page says of the others that they keep the hamzah when they stop."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "17",
+     "verse": "37",
+     "quote": "وحقق همز الوقف",
+     "gives": [
+      {
+       "way": "same",
+       "readers": [
+        "khalaf"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The poem starts from Ḥamzah for Khalaf, the tenth imam, and says that he keeps the hamzah when stopping."
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "110",
+     "quote": "ويترك حمزة كل همزة عند السكت ، ساكنة أو متحركة ، وسط الكلمة كانت أو أواخرها ، إلا في رواية خلاد فإنه خص ترك المتحركة دون الساكنة",
+     "gives": [
+      {
+       "way": "changed",
+       "readers": [
+        "hamzah.khalaf",
+        "hamzah.khallad"
+       ]
+      },
+      {
+       "way": "same",
+       "readers": [
+        "hamzah.khallad"
+       ]
+      }
+     ],
+     "note": "The word السكت means stopping here, as the editor notes. In the report of Khallād only a hamzah with a vowel is left, as in يستهزئ, and not a vowelless one, as in اقرأ. So he is under both ways here. The page does not say what takes the place of the hamzah."
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "111",
+     "quote": "وأما الآخرون فانهم لا يحبون ترك الهمز عند الوقف في شيء من الحروف",
+     "gives": [
+      {
+       "way": "same",
+       "rest_of": "ten",
+       "except": [
+        "hamzah",
+        "khalaf"
+       ]
+      }
+     ],
+     "note": "Page 110 says that Khalaf, the tenth imam, differs from Ḥamzah in most of this and agrees with him in a few words, so we leave him out here. Hishām is not set apart."
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "130",
+     "quote": "إلا أن حمزة كان يستحب ترك الهمز فى القرآن كله إذا أراد أن يقف",
+     "gives": [
+      {
+       "way": "changed",
+       "readers": [
+        "hamzah"
+       ]
+      }
+     ],
+     "note": "It does not say here what takes the place of the hamzah."
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "130",
+     "quote": "والباقون يقفون بالهمز كما يصلون",
+     "gives": [
+      {
+       "way": "same",
+       "rest_of": "seven",
+       "except": [
+        "hamzah"
+       ]
+      }
+     ],
+     "note": "It goes on, to page 131, that Warsh leaves the vowelless hamzah and some with a vowel, as in يؤخركم (14:10), and that is so when he reads on as well. The same page has Abū ʿAmr leave the vowelless hamzah when he reads fast or in prayer. Hishām is not set apart."
+    }
+   ],
+   "why": [
+    {
+     "way": "changed",
+     "book": "nashr-dabba",
+     "page": "1/429",
+     "quote": "لأن الوقف محل استراحة القارئ والمتكلم",
+     "says": "A stop is a place where the reader rests, so making the hamzah light fits it even for one who says it in full when reading on."
+    },
+    {
+     "way": "changed",
+     "book": "nashr-dabba",
+     "page": "1/430",
+     "quote": "إن قراءته اشتملت على شدة التحقيق والترتيل والمد والسكت فناسب التسهيل فى الوقف",
+     "says": "Ḥamzah's reading is strict in full hamzahs, slow reading, long vowels and pauses, so ease at the stop suits it. The page adds that he had this by sound transmission from those before him, and that it is also reported that he keeps the hamzah at the stop when he reads fast."
+    }
+   ]
+  },
+  {
+   "id": "waqf-hamz.end-alif",
+   "title": "At the end of a word, after an alif",
+   "scope": "When stopping on a word that ends in a hamzah with an alif before it, as in السماء (2:19). A word with a tanwīn of fatḥah, as in دعاء (2:171), counts as having its hamzah in the middle.",
+   "ways": [
+    {
+     "id": "changed",
+     "description": "The hamzah turns into an alif. Then two alifs meet: one is dropped, or both are kept and the sound is lengthened"
+    },
+    {
+     "id": "same",
+     "description": "Stopping changes nothing: the reader says the word as when reading on"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "175",
+     "quote": "أن حمزة وهشاما كانا يقفان على الهمزة الساكنة أو المتحركة",
+     "gives": [
+      {
+       "way": "changed",
+       "readers": [
+        "hamzah",
+        "ibn-amir.hisham"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "It goes on: when it is at the end of the word, by making it light."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "224",
+     "quote": "أن حمزة وهشاماً كانا يقفان على الهمزة الساكنة والمتحركة إذا وقعت طرفاً في الكلمة بتسهيلها",
+     "gives": [
+      {
+       "way": "changed",
+       "readers": [
+        "hamzah",
+        "ibn-amir.hisham"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "178",
+     "quote": "أبدلت الهمزة بعدها ألفا بأي حركة تحركت",
+     "gives": [
+      {
+       "way": "changed",
+       "readers": [
+        "hamzah"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "Page 179 adds that one may lengthen and drop neither, and calls that the better way."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "225",
+     "quote": "أبدلت الهمزة بعدها ألفاً بأي حركة تحركت",
+     "gives": [
+      {
+       "way": "changed",
+       "readers": [
+        "hamzah"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "20",
+     "verse": "239",
+     "quote": "ويبدله مهما تطرف مثله",
+     "gives": [
+      {
+       "way": "changed",
+       "readers": [
+        "hamzah"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "Verse 235 names Ḥamzah for the whole chapter. The verse adds: short, or long."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/432",
+     "quote": "ثم يبدل الفا من جنس ما قبله",
+     "gives": [
+      {
+       "way": "changed",
+       "readers": [
+        "hamzah"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ]
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "20",
+     "verse": "242",
+     "quote": "ومثله يقول هشام ما تطرف مسهلا",
+     "gives": [
+      {
+       "way": "changed",
+       "readers": [
+        "ibn-amir.hisham"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "Hishām says the same as Ḥamzah for a hamzah at the end of a word."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/468",
+     "quote": "تسهيل الهمز فى ذلك كله على نحو ما يسهله حمزة من غير فرق",
+     "gives": [
+      {
+       "way": "changed",
+       "readers": [
+        "ibn-amir.hisham"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "On Hishām, for a hamzah at the end of a word. The page names al-Dānī among those who report it."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/468",
+     "quote": "وغيرهم عن هشام من جميع طرقه التحقيق كسائر القراء",
+     "gives": [
+      {
+       "way": "same",
+       "readers": [
+        "ibn-amir.hisham"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "On Hishām, for a hamzah at the end of a word. The page then calls both ways sound."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/468",
+     "quote": "التحقيق كسائر القراء",
+     "gives": [
+      {
+       "way": "same",
+       "rest_of": "ten",
+       "except": [
+        "hamzah",
+        "ibn-amir.hisham"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "\"Full, like the other readers\": so the page says of the others that they keep the hamzah when they stop."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "17",
+     "verse": "37",
+     "quote": "وحقق همز الوقف",
+     "gives": [
+      {
+       "way": "same",
+       "readers": [
+        "khalaf"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The poem starts from Ḥamzah for Khalaf, the tenth imam, and says that he keeps the hamzah when stopping."
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "110",
+     "quote": "ويترك حمزة كل همزة عند السكت ، ساكنة أو متحركة ، وسط الكلمة كانت أو أواخرها",
+     "gives": [
+      {
+       "way": "changed",
+       "readers": [
+        "hamzah"
+       ]
+      }
+     ],
+     "note": "The last word before the comma means stopping here, as the editor notes. The page adds that in the report of Khallād only a hamzah with a vowel is left. It does not say here what takes the place of the hamzah."
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "111",
+     "quote": "وأما الآخرون فانهم لا يحبون ترك الهمز عند الوقف في شيء من الحروف",
+     "gives": [
+      {
+       "way": "same",
+       "rest_of": "ten",
+       "except": [
+        "hamzah",
+        "khalaf"
+       ]
+      }
+     ],
+     "note": "Page 110 says that Khalaf, the tenth imam, differs from Ḥamzah in most of this and agrees with him in a few words, so we leave him out here. Hishām is not set apart."
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "130",
+     "quote": "إلا أن حمزة كان يستحب ترك الهمز فى القرآن كله إذا أراد أن يقف",
+     "gives": [
+      {
+       "way": "changed",
+       "readers": [
+        "hamzah"
+       ]
+      }
+     ],
+     "note": "It does not say here what takes the place of the hamzah."
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "130",
+     "quote": "والباقون يقفون بالهمز كما يصلون",
+     "gives": [
+      {
+       "way": "same",
+       "rest_of": "seven",
+       "except": [
+        "hamzah"
+       ]
+      }
+     ],
+     "note": "It goes on, to page 131, that Warsh leaves the vowelless hamzah and some with a vowel, as in يؤخركم (14:10), and that is so when he reads on as well. The same page has Abū ʿAmr leave the vowelless hamzah when he reads fast or in prayer. Hishām is not set apart."
+    }
+   ],
+   "why": [
+    {
+     "way": "changed",
+     "book": "nashr-dabba",
+     "page": "1/429",
+     "quote": "لأن الوقف محل استراحة القارئ والمتكلم",
+     "says": "A stop is a place where the reader rests, so making the hamzah light fits it even for one who says it in full when reading on."
+    },
+    {
+     "way": "changed",
+     "book": "nashr-dabba",
+     "page": "1/430",
+     "quote": "إن قراءته اشتملت على شدة التحقيق والترتيل والمد والسكت فناسب التسهيل فى الوقف",
+     "says": "Ḥamzah's reading is strict in full hamzahs, slow reading, long vowels and pauses, so ease at the stop suits it. The page adds that he had this by sound transmission from those before him, and that it is also reported that he keeps the hamzah at the stop when he reads fast."
+    }
+   ]
+  },
+  {
+   "id": "waqf-hamz.end-added",
+   "title": "At the end of a word, after an added yāʾ or wāw",
+   "scope": "When stopping on a word that ends in a hamzah after a yāʾ or wāw that is not one of the root letters, as in النسيء (9:37) and قروء (2:228). A word with a tanwīn of fatḥah, as in دعاء (2:171), counts as having its hamzah in the middle.",
+   "ways": [
+    {
+     "id": "changed",
+     "description": "The hamzah turns into a yāʾ or a wāw, and the letter before it merges into it"
+    },
+    {
+     "id": "same",
+     "description": "Stopping changes nothing: the reader says the word as when reading on"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "175",
+     "quote": "أن حمزة وهشاما كانا يقفان على الهمزة الساكنة أو المتحركة",
+     "gives": [
+      {
+       "way": "changed",
+       "readers": [
+        "hamzah",
+        "ibn-amir.hisham"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "It goes on: when it is at the end of the word, by making it light."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "224",
+     "quote": "أن حمزة وهشاماً كانا يقفان على الهمزة الساكنة والمتحركة إذا وقعت طرفاً في الكلمة بتسهيلها",
+     "gives": [
+      {
+       "way": "changed",
+       "readers": [
+        "hamzah",
+        "ibn-amir.hisham"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "178",
+     "quote": "أبدلا الهمزة مع الياء ياءً، ومع الواو واواً، وأدغما قبلهما فيهما",
+     "gives": [
+      {
+       "way": "changed",
+       "readers": [
+        "hamzah",
+        "ibn-amir.hisham"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "Said of Ḥamzah and Hishām together."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "225",
+     "quote": "أبدلا الهمزة مع الياء ياءً ومع الواو واواً وأدغما ما [قبلهما فيهما]",
+     "gives": [
+      {
+       "way": "changed",
+       "readers": [
+        "hamzah",
+        "ibn-amir.hisham"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "Said of Ḥamzah and Hishām together."
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "20",
+     "verse": "240",
+     "quote": "ويدغم فيه الواو والياء مبدلا إذا زيدتا",
+     "gives": [
+      {
+       "way": "changed",
+       "readers": [
+        "hamzah"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "Verse 235 names Ḥamzah for the whole chapter."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/432",
+     "quote": "أن يبدل الهمز من جنس ذلك الحرف الزائد ويدغم الحرف فيه",
+     "gives": [
+      {
+       "way": "changed",
+       "readers": [
+        "hamzah"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ]
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "20",
+     "verse": "242",
+     "quote": "ومثله يقول هشام ما تطرف مسهلا",
+     "gives": [
+      {
+       "way": "changed",
+       "readers": [
+        "ibn-amir.hisham"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "Hishām says the same as Ḥamzah for a hamzah at the end of a word."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/468",
+     "quote": "تسهيل الهمز فى ذلك كله على نحو ما يسهله حمزة من غير فرق",
+     "gives": [
+      {
+       "way": "changed",
+       "readers": [
+        "ibn-amir.hisham"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "On Hishām, for a hamzah at the end of a word. The page names al-Dānī among those who report it."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/468",
+     "quote": "وغيرهم عن هشام من جميع طرقه التحقيق كسائر القراء",
+     "gives": [
+      {
+       "way": "same",
+       "readers": [
+        "ibn-amir.hisham"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "On Hishām, for a hamzah at the end of a word. The page then calls both ways sound."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/468",
+     "quote": "التحقيق كسائر القراء",
+     "gives": [
+      {
+       "way": "same",
+       "rest_of": "ten",
+       "except": [
+        "hamzah",
+        "ibn-amir.hisham"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "\"Full, like the other readers\": so the page says of the others that they keep the hamzah when they stop."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "17",
+     "verse": "37",
+     "quote": "وحقق همز الوقف",
+     "gives": [
+      {
+       "way": "same",
+       "readers": [
+        "khalaf"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The poem starts from Ḥamzah for Khalaf, the tenth imam, and says that he keeps the hamzah when stopping."
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "110",
+     "quote": "ويترك حمزة كل همزة عند السكت ، ساكنة أو متحركة ، وسط الكلمة كانت أو أواخرها",
+     "gives": [
+      {
+       "way": "changed",
+       "readers": [
+        "hamzah"
+       ]
+      }
+     ],
+     "note": "The last word before the comma means stopping here, as the editor notes. The page adds that in the report of Khallād only a hamzah with a vowel is left. It does not say here what takes the place of the hamzah."
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "111",
+     "quote": "وأما الآخرون فانهم لا يحبون ترك الهمز عند الوقف في شيء من الحروف",
+     "gives": [
+      {
+       "way": "same",
+       "rest_of": "ten",
+       "except": [
+        "hamzah",
+        "khalaf"
+       ]
+      }
+     ],
+     "note": "Page 110 says that Khalaf, the tenth imam, differs from Ḥamzah in most of this and agrees with him in a few words, so we leave him out here. Hishām is not set apart."
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "130",
+     "quote": "إلا أن حمزة كان يستحب ترك الهمز فى القرآن كله إذا أراد أن يقف",
+     "gives": [
+      {
+       "way": "changed",
+       "readers": [
+        "hamzah"
+       ]
+      }
+     ],
+     "note": "It does not say here what takes the place of the hamzah."
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "130",
+     "quote": "والباقون يقفون بالهمز كما يصلون",
+     "gives": [
+      {
+       "way": "same",
+       "rest_of": "seven",
+       "except": [
+        "hamzah"
+       ]
+      }
+     ],
+     "note": "It goes on, to page 131, that Warsh leaves the vowelless hamzah and some with a vowel, as in يؤخركم (14:10), and that is so when he reads on as well. The same page has Abū ʿAmr leave the vowelless hamzah when he reads fast or in prayer. Hishām is not set apart."
+    }
+   ],
+   "why": [
+    {
+     "way": "changed",
+     "book": "nashr-dabba",
+     "page": "1/429",
+     "quote": "لأن الوقف محل استراحة القارئ والمتكلم",
+     "says": "A stop is a place where the reader rests, so making the hamzah light fits it even for one who says it in full when reading on."
+    },
+    {
+     "way": "changed",
+     "book": "nashr-dabba",
+     "page": "1/430",
+     "quote": "إن قراءته اشتملت على شدة التحقيق والترتيل والمد والسكت فناسب التسهيل فى الوقف",
+     "says": "Ḥamzah's reading is strict in full hamzahs, slow reading, long vowels and pauses, so ease at the stop suits it. The page adds that he had this by sound transmission from those before him, and that it is also reported that he keeps the hamzah at the stop when he reads fast."
+    }
+   ]
+  },
+  {
+   "id": "waqf-hamz.end-other",
+   "title": "At the end of a word, after any other letter without a vowel",
+   "scope": "When stopping on a word that ends in a hamzah after a letter without a vowel that is a root letter and not an alif, as in دفء (16:5) and شيء (2:20). A word with a tanwīn of fatḥah, as in دعاء (2:171), counts as having its hamzah in the middle.",
+   "note": "After a root yāʾ or wāw some merge instead. See the notes.",
+   "ways": [
+    {
+     "id": "changed",
+     "description": "The letter before the hamzah takes its vowel, and the hamzah is dropped"
+    },
+    {
+     "id": "same",
+     "description": "Stopping changes nothing: the reader says the word as when reading on"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "175",
+     "quote": "أن حمزة وهشاما كانا يقفان على الهمزة الساكنة أو المتحركة",
+     "gives": [
+      {
+       "way": "changed",
+       "readers": [
+        "hamzah",
+        "ibn-amir.hisham"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "It goes on: when it is at the end of the word, by making it light."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "224",
+     "quote": "أن حمزة وهشاماً كانا يقفان على الهمزة الساكنة والمتحركة إذا وقعت طرفاً في الكلمة بتسهيلها",
+     "gives": [
+      {
+       "way": "changed",
+       "readers": [
+        "hamzah",
+        "ibn-amir.hisham"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "177",
+     "quote": "ألقيا حركتها على ذلك الساكن، وأسقطاها إنكان ذلك الساكن أصليا غير ألف",
+     "gives": [
+      {
+       "way": "changed",
+       "readers": [
+        "hamzah",
+        "ibn-amir.hisham"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "Said of Ḥamzah and Hishām together. The print joins إن and كان."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "224",
+     "quote": "ألقيا حركتها [على] ذلك الساكن وأسقطاها إن كان ذلك الساكن أصلياً غير ألف",
+     "gives": [
+      {
+       "way": "changed",
+       "readers": [
+        "hamzah",
+        "ibn-amir.hisham"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "Said of Ḥamzah and Hishām together."
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "19",
+     "verse": "237",
+     "quote": "وحرك به ما قبله متسكنا وأسقطه",
+     "gives": [
+      {
+       "way": "changed",
+       "readers": [
+        "hamzah"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "Verse 235 names Ḥamzah for the whole chapter."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/432",
+     "quote": "فتسهيله أن تنقل حركة الهمزة إلى ذلك الساكن ويحرك بها ثم تحذف هى",
+     "gives": [
+      {
+       "way": "changed",
+       "readers": [
+        "hamzah"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ]
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "20",
+     "verse": "242",
+     "quote": "ومثله يقول هشام ما تطرف مسهلا",
+     "gives": [
+      {
+       "way": "changed",
+       "readers": [
+        "ibn-amir.hisham"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "Hishām says the same as Ḥamzah for a hamzah at the end of a word."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/468",
+     "quote": "تسهيل الهمز فى ذلك كله على نحو ما يسهله حمزة من غير فرق",
+     "gives": [
+      {
+       "way": "changed",
+       "readers": [
+        "ibn-amir.hisham"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "On Hishām, for a hamzah at the end of a word. The page names al-Dānī among those who report it."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/468",
+     "quote": "وغيرهم عن هشام من جميع طرقه التحقيق كسائر القراء",
+     "gives": [
+      {
+       "way": "same",
+       "readers": [
+        "ibn-amir.hisham"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "On Hishām, for a hamzah at the end of a word. The page then calls both ways sound."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/468",
+     "quote": "التحقيق كسائر القراء",
+     "gives": [
+      {
+       "way": "same",
+       "rest_of": "ten",
+       "except": [
+        "hamzah",
+        "ibn-amir.hisham"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "\"Full, like the other readers\": so the page says of the others that they keep the hamzah when they stop."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "17",
+     "verse": "37",
+     "quote": "وحقق همز الوقف",
+     "gives": [
+      {
+       "way": "same",
+       "readers": [
+        "khalaf"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The poem starts from Ḥamzah for Khalaf, the tenth imam, and says that he keeps the hamzah when stopping."
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "110",
+     "quote": "ويترك حمزة كل همزة عند السكت ، ساكنة أو متحركة ، وسط الكلمة كانت أو أواخرها",
+     "gives": [
+      {
+       "way": "changed",
+       "readers": [
+        "hamzah"
+       ]
+      }
+     ],
+     "note": "The last word before the comma means stopping here, as the editor notes. The page adds that in the report of Khallād only a hamzah with a vowel is left. It does not say here what takes the place of the hamzah."
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "111",
+     "quote": "وأما الآخرون فانهم لا يحبون ترك الهمز عند الوقف في شيء من الحروف",
+     "gives": [
+      {
+       "way": "same",
+       "rest_of": "ten",
+       "except": [
+        "hamzah",
+        "khalaf"
+       ]
+      }
+     ],
+     "note": "Page 110 says that Khalaf, the tenth imam, differs from Ḥamzah in most of this and agrees with him in a few words, so we leave him out here. Hishām is not set apart."
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "130",
+     "quote": "إلا أن حمزة كان يستحب ترك الهمز فى القرآن كله إذا أراد أن يقف",
+     "gives": [
+      {
+       "way": "changed",
+       "readers": [
+        "hamzah"
+       ]
+      }
+     ],
+     "note": "It does not say here what takes the place of the hamzah."
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "130",
+     "quote": "والباقون يقفون بالهمز كما يصلون",
+     "gives": [
+      {
+       "way": "same",
+       "rest_of": "seven",
+       "except": [
+        "hamzah"
+       ]
+      }
+     ],
+     "note": "It goes on, to page 131, that Warsh leaves the vowelless hamzah and some with a vowel, as in يؤخركم (14:10), and that is so when he reads on as well. The same page has Abū ʿAmr leave the vowelless hamzah when he reads fast or in prayer. Hishām is not set apart."
+    }
+   ],
+   "why": [
+    {
+     "way": "changed",
+     "book": "nashr-dabba",
+     "page": "1/429",
+     "quote": "لأن الوقف محل استراحة القارئ والمتكلم",
+     "says": "A stop is a place where the reader rests, so making the hamzah light fits it even for one who says it in full when reading on."
+    },
+    {
+     "way": "changed",
+     "book": "nashr-dabba",
+     "page": "1/430",
+     "quote": "إن قراءته اشتملت على شدة التحقيق والترتيل والمد والسكت فناسب التسهيل فى الوقف",
+     "says": "Ḥamzah's reading is strict in full hamzahs, slow reading, long vowels and pauses, so ease at the stop suits it. The page adds that he had this by sound transmission from those before him, and that it is also reported that he keeps the hamzah at the stop when he reads fast."
+    }
+   ]
+  },
+  {
+   "id": "waqf-hamz.mid-sakin",
+   "title": "In the middle of a word, vowelless",
+   "scope": "When stopping on a word with a vowelless hamzah in the middle, as in المؤمنون (2:285), or with one that comes after a prefix or after the word before it, as in فأووا (18:16) and الذي اؤتمن (2:283)",
+   "ways": [
+    {
+     "id": "changed",
+     "description": "The hamzah turns into the long vowel that fits the vowel before it"
+    },
+    {
+     "id": "same",
+     "description": "Stopping changes nothing: the reader says the word as when reading on"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "180",
+     "quote": "وتفرد حمزة بتسهيل الهمزة المتوسطة",
+     "gives": [
+      {
+       "way": "changed",
+       "readers": [
+        "hamzah"
+       ]
+      },
+      {
+       "way": "same",
+       "rest_of": "seven",
+       "except": [
+        "hamzah"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "\"Ḥamzah alone\": so the page says of the others that they do not."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "226",
+     "quote": "وتفرد حمزة بتسهيل الهمزة المتوسطة",
+     "gives": [
+      {
+       "way": "changed",
+       "readers": [
+        "hamzah"
+       ]
+      },
+      {
+       "way": "same",
+       "rest_of": "ten",
+       "except": [
+        "hamzah"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "\"Ḥamzah alone\": so the page says of the others that they do not."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "180",
+     "quote": "أن الهمزة إذا توسطت وسكنت؛ فهي تبدل حرفا خالصا",
+     "gives": [
+      {
+       "way": "changed",
+       "readers": [
+        "hamzah"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "226",
+     "quote": "أن الهمزة إذا توسطت وسكنت فهي تبدل حرفاً خالصاً",
+     "gives": [
+      {
+       "way": "changed",
+       "readers": [
+        "hamzah"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "19",
+     "verse": "236",
+     "quote": "فأبدله عنه حرف مد مسكنا",
+     "gives": [
+      {
+       "way": "changed",
+       "readers": [
+        "hamzah"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "Verse 235 names Ḥamzah for the whole chapter."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/431",
+     "quote": "وتخفيفه أن يبدل بحركة ما قبله",
+     "gives": [
+      {
+       "way": "changed",
+       "readers": [
+        "hamzah"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "Some western teachers set apart a hamzah that is in the middle only because of what is joined before it, and Ibn al-Jazarī calls that a mistake."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/430",
+     "quote": "وقد اختص حمزة بذلك",
+     "gives": [
+      {
+       "way": "same",
+       "rest_of": "ten",
+       "except": [
+        "hamzah"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "\"Ḥamzah alone has this\", of making the hamzah light when stopping. Among the ten the page then names only Hishām, and a report from Qālūn, and both only for a hamzah at the end of a word."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "17",
+     "verse": "37",
+     "quote": "وحقق همز الوقف",
+     "gives": [
+      {
+       "way": "same",
+       "readers": [
+        "khalaf"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The poem starts from Ḥamzah for Khalaf, the tenth imam, and says that he keeps the hamzah when stopping."
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "110",
+     "quote": "ويترك حمزة كل همزة عند السكت ، ساكنة أو متحركة ، وسط الكلمة كانت أو أواخرها ، إلا في رواية خلاد فإنه خص ترك المتحركة دون الساكنة",
+     "gives": [
+      {
+       "way": "changed",
+       "readers": [
+        "hamzah.khalaf"
+       ]
+      },
+      {
+       "way": "same",
+       "readers": [
+        "hamzah.khallad"
+       ]
+      }
+     ],
+     "note": "The word السكت means stopping here, as the editor notes. In the report of Khallād only a hamzah with a vowel is left, not a vowelless one. The page does not say here what takes the place of the hamzah."
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "111",
+     "quote": "وأما الآخرون فانهم لا يحبون ترك الهمز عند الوقف في شيء من الحروف",
+     "gives": [
+      {
+       "way": "same",
+       "rest_of": "ten",
+       "except": [
+        "hamzah",
+        "khalaf"
+       ]
+      }
+     ],
+     "note": "Page 110 says that Khalaf, the tenth imam, differs from Ḥamzah in most of this and agrees with him in a few words, so we leave him out here. Hishām is not set apart."
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "130",
+     "quote": "إلا أن حمزة كان يستحب ترك الهمز فى القرآن كله إذا أراد أن يقف",
+     "gives": [
+      {
+       "way": "changed",
+       "readers": [
+        "hamzah"
+       ]
+      }
+     ],
+     "note": "It does not say here what takes the place of the hamzah."
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "130",
+     "quote": "والباقون يقفون بالهمز كما يصلون",
+     "gives": [
+      {
+       "way": "same",
+       "rest_of": "seven",
+       "except": [
+        "hamzah"
+       ]
+      }
+     ],
+     "note": "It goes on, to page 131, that Warsh leaves the vowelless hamzah and some with a vowel, as in يؤخركم (14:10), and that is so when he reads on as well. The same page has Abū ʿAmr leave the vowelless hamzah when he reads fast or in prayer. Hishām is not set apart."
+    }
+   ],
+   "why": [
+    {
+     "way": "changed",
+     "book": "nashr-dabba",
+     "page": "1/429",
+     "quote": "لأن الوقف محل استراحة القارئ والمتكلم",
+     "says": "A stop is a place where the reader rests, so making the hamzah light fits it even for one who says it in full when reading on."
+    },
+    {
+     "way": "changed",
+     "book": "nashr-dabba",
+     "page": "1/430",
+     "quote": "إن قراءته اشتملت على شدة التحقيق والترتيل والمد والسكت فناسب التسهيل فى الوقف",
+     "says": "Ḥamzah's reading is strict in full hamzahs, slow reading, long vowels and pauses, so ease at the stop suits it. The page adds that he had this by sound transmission from those before him, and that it is also reported that he keeps the hamzah at the stop when he reads fast."
+    }
+   ]
+  },
+  {
+   "id": "waqf-hamz.mid-alif",
+   "title": "In the middle of a word, with a vowel, after an alif",
+   "scope": "When stopping on a word with a hamzah in the middle that has a vowel and an alif before it, as in نساؤكم (2:223)",
+   "ways": [
+    {
+     "id": "changed",
+     "description": "The hamzah is said between a hamzah and the letter of its own vowel (a softened hamzah, close to an alif, a wāw or a yāʾ), and the alif before it may be long or short"
+    },
+    {
+     "id": "same",
+     "description": "Stopping changes nothing: the reader says the word as when reading on"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "180",
+     "quote": "وتفرد حمزة بتسهيل الهمزة المتوسطة",
+     "gives": [
+      {
+       "way": "changed",
+       "readers": [
+        "hamzah"
+       ]
+      },
+      {
+       "way": "same",
+       "rest_of": "seven",
+       "except": [
+        "hamzah"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "\"Ḥamzah alone\": so the page says of the others that they do not."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "226",
+     "quote": "وتفرد حمزة بتسهيل الهمزة المتوسطة",
+     "gives": [
+      {
+       "way": "changed",
+       "readers": [
+        "hamzah"
+       ]
+      },
+      {
+       "way": "same",
+       "rest_of": "ten",
+       "except": [
+        "hamzah"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "\"Ḥamzah alone\": so the page says of the others that they do not."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "183",
+     "quote": "جعلت الهمزة بعدها بين بين",
+     "gives": [
+      {
+       "way": "changed",
+       "readers": [
+        "hamzah"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "Pages 183-184 allow both measures of the alif, and call the longer one closer to the rule."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "228",
+     "quote": "جعلت الهمزة بعدها بين بين",
+     "gives": [
+      {
+       "way": "changed",
+       "readers": [
+        "hamzah"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "20",
+     "verse": "238",
+     "quote": "سوى أنه من بعد ما ألف جرى يسهله مهما توسط مدخلا",
+     "gives": [
+      {
+       "way": "changed",
+       "readers": [
+        "hamzah"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "Verse 235 names Ḥamzah for the whole chapter."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/433",
+     "quote": "فتسهيله بين بين أى بين الهمزة وحركته",
+     "gives": [
+      {
+       "way": "changed",
+       "readers": [
+        "hamzah"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ]
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/430",
+     "quote": "وقد اختص حمزة بذلك",
+     "gives": [
+      {
+       "way": "same",
+       "rest_of": "ten",
+       "except": [
+        "hamzah"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "\"Ḥamzah alone has this\", of making the hamzah light when stopping. Among the ten the page then names only Hishām, and a report from Qālūn, and both only for a hamzah at the end of a word."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "17",
+     "verse": "37",
+     "quote": "وحقق همز الوقف",
+     "gives": [
+      {
+       "way": "same",
+       "readers": [
+        "khalaf"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The poem starts from Ḥamzah for Khalaf, the tenth imam, and says that he keeps the hamzah when stopping."
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "110",
+     "quote": "ويترك حمزة كل همزة عند السكت ، ساكنة أو متحركة ، وسط الكلمة كانت أو أواخرها",
+     "gives": [
+      {
+       "way": "changed",
+       "readers": [
+        "hamzah"
+       ]
+      }
+     ],
+     "note": "The last word before the comma means stopping here, as the editor notes. The page adds that in the report of Khallād only a hamzah with a vowel is left. It does not say here what takes the place of the hamzah."
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "111",
+     "quote": "وأما الآخرون فانهم لا يحبون ترك الهمز عند الوقف في شيء من الحروف",
+     "gives": [
+      {
+       "way": "same",
+       "rest_of": "ten",
+       "except": [
+        "hamzah",
+        "khalaf"
+       ]
+      }
+     ],
+     "note": "Page 110 says that Khalaf, the tenth imam, differs from Ḥamzah in most of this and agrees with him in a few words, so we leave him out here. Hishām is not set apart."
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "130",
+     "quote": "إلا أن حمزة كان يستحب ترك الهمز فى القرآن كله إذا أراد أن يقف",
+     "gives": [
+      {
+       "way": "changed",
+       "readers": [
+        "hamzah"
+       ]
+      }
+     ],
+     "note": "It does not say here what takes the place of the hamzah."
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "130",
+     "quote": "والباقون يقفون بالهمز كما يصلون",
+     "gives": [
+      {
+       "way": "same",
+       "rest_of": "seven",
+       "except": [
+        "hamzah"
+       ]
+      }
+     ],
+     "note": "It goes on, to page 131, that Warsh leaves the vowelless hamzah and some with a vowel, as in يؤخركم (14:10), and that is so when he reads on as well. The same page has Abū ʿAmr leave the vowelless hamzah when he reads fast or in prayer. Hishām is not set apart."
+    }
+   ],
+   "why": [
+    {
+     "way": "changed",
+     "book": "nashr-dabba",
+     "page": "1/429",
+     "quote": "لأن الوقف محل استراحة القارئ والمتكلم",
+     "says": "A stop is a place where the reader rests, so making the hamzah light fits it even for one who says it in full when reading on."
+    },
+    {
+     "way": "changed",
+     "book": "nashr-dabba",
+     "page": "1/430",
+     "quote": "إن قراءته اشتملت على شدة التحقيق والترتيل والمد والسكت فناسب التسهيل فى الوقف",
+     "says": "Ḥamzah's reading is strict in full hamzahs, slow reading, long vowels and pauses, so ease at the stop suits it. The page adds that he had this by sound transmission from those before him, and that it is also reported that he keeps the hamzah at the stop when he reads fast."
+    }
+   ]
+  },
+  {
+   "id": "waqf-hamz.mid-added",
+   "title": "In the middle of a word, with a vowel, after an added yāʾ",
+   "scope": "When stopping on a word with a hamzah in the middle that has a vowel, after a yāʾ that is not one of the root letters, as in خطيئة (4:112)",
+   "ways": [
+    {
+     "id": "changed",
+     "description": "The hamzah turns into a yāʾ, and the yāʾ before it merges into it"
+    },
+    {
+     "id": "same",
+     "description": "Stopping changes nothing: the reader says the word as when reading on"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "180",
+     "quote": "وتفرد حمزة بتسهيل الهمزة المتوسطة",
+     "gives": [
+      {
+       "way": "changed",
+       "readers": [
+        "hamzah"
+       ]
+      },
+      {
+       "way": "same",
+       "rest_of": "seven",
+       "except": [
+        "hamzah"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "\"Ḥamzah alone\": so the page says of the others that they do not."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "226",
+     "quote": "وتفرد حمزة بتسهيل الهمزة المتوسطة",
+     "gives": [
+      {
+       "way": "changed",
+       "readers": [
+        "hamzah"
+       ]
+      },
+      {
+       "way": "same",
+       "rest_of": "ten",
+       "except": [
+        "hamzah"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "\"Ḥamzah alone\": so the page says of the others that they do not."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "183",
+     "quote": "وإن كان زائدا أبدلت وأدغمت إذا كان ياء أو واوا",
+     "gives": [
+      {
+       "way": "changed",
+       "readers": [
+        "hamzah"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The page adds that no example with a wāw comes in the Quran."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "227",
+     "quote": "وإن كان زائداً أبدلت وأدغمت [إذا] كان ياءً أو واواً",
+     "gives": [
+      {
+       "way": "changed",
+       "readers": [
+        "hamzah"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "20",
+     "verse": "240",
+     "quote": "ويدغم فيه الواو والياء مبدلا إذا زيدتا",
+     "gives": [
+      {
+       "way": "changed",
+       "readers": [
+        "hamzah"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "Verse 235 names Ḥamzah for the whole chapter."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/433",
+     "quote": "كان ياء زائدة أبدل وأدغم كما تقدم فى المتطرف",
+     "gives": [
+      {
+       "way": "changed",
+       "readers": [
+        "hamzah"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ]
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/430",
+     "quote": "وقد اختص حمزة بذلك",
+     "gives": [
+      {
+       "way": "same",
+       "rest_of": "ten",
+       "except": [
+        "hamzah"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "\"Ḥamzah alone has this\", of making the hamzah light when stopping. Among the ten the page then names only Hishām, and a report from Qālūn, and both only for a hamzah at the end of a word."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "17",
+     "verse": "37",
+     "quote": "وحقق همز الوقف",
+     "gives": [
+      {
+       "way": "same",
+       "readers": [
+        "khalaf"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The poem starts from Ḥamzah for Khalaf, the tenth imam, and says that he keeps the hamzah when stopping."
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "110",
+     "quote": "ويترك حمزة كل همزة عند السكت ، ساكنة أو متحركة ، وسط الكلمة كانت أو أواخرها",
+     "gives": [
+      {
+       "way": "changed",
+       "readers": [
+        "hamzah"
+       ]
+      }
+     ],
+     "note": "The last word before the comma means stopping here, as the editor notes. The page adds that in the report of Khallād only a hamzah with a vowel is left. It does not say here what takes the place of the hamzah."
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "111",
+     "quote": "وأما الآخرون فانهم لا يحبون ترك الهمز عند الوقف في شيء من الحروف",
+     "gives": [
+      {
+       "way": "same",
+       "rest_of": "ten",
+       "except": [
+        "hamzah",
+        "khalaf"
+       ]
+      }
+     ],
+     "note": "Page 110 says that Khalaf, the tenth imam, differs from Ḥamzah in most of this and agrees with him in a few words, so we leave him out here. Hishām is not set apart."
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "130",
+     "quote": "إلا أن حمزة كان يستحب ترك الهمز فى القرآن كله إذا أراد أن يقف",
+     "gives": [
+      {
+       "way": "changed",
+       "readers": [
+        "hamzah"
+       ]
+      }
+     ],
+     "note": "It does not say here what takes the place of the hamzah."
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "130",
+     "quote": "والباقون يقفون بالهمز كما يصلون",
+     "gives": [
+      {
+       "way": "same",
+       "rest_of": "seven",
+       "except": [
+        "hamzah"
+       ]
+      }
+     ],
+     "note": "It goes on, to page 131, that Warsh leaves the vowelless hamzah and some with a vowel, as in يؤخركم (14:10), and that is so when he reads on as well. The same page has Abū ʿAmr leave the vowelless hamzah when he reads fast or in prayer. Hishām is not set apart."
+    }
+   ],
+   "why": [
+    {
+     "way": "changed",
+     "book": "nashr-dabba",
+     "page": "1/429",
+     "quote": "لأن الوقف محل استراحة القارئ والمتكلم",
+     "says": "A stop is a place where the reader rests, so making the hamzah light fits it even for one who says it in full when reading on."
+    },
+    {
+     "way": "changed",
+     "book": "nashr-dabba",
+     "page": "1/430",
+     "quote": "إن قراءته اشتملت على شدة التحقيق والترتيل والمد والسكت فناسب التسهيل فى الوقف",
+     "says": "Ḥamzah's reading is strict in full hamzahs, slow reading, long vowels and pauses, so ease at the stop suits it. The page adds that he had this by sound transmission from those before him, and that it is also reported that he keeps the hamzah at the stop when he reads fast."
+    }
+   ]
+  },
+  {
+   "id": "waqf-hamz.mid-other",
+   "title": "In the middle of a word, with a vowel, after any other letter without a vowel",
+   "scope": "When stopping on a word with a hamzah in the middle that has a vowel, after a letter without a vowel that is a root letter and not an alif, as in القرآن (2:185)",
+   "note": "After a root yāʾ or wāw some merge instead. See the notes.",
+   "ways": [
+    {
+     "id": "changed",
+     "description": "The letter before the hamzah takes its vowel, and the hamzah is dropped"
+    },
+    {
+     "id": "same",
+     "description": "Stopping changes nothing: the reader says the word as when reading on"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "180",
+     "quote": "وتفرد حمزة بتسهيل الهمزة المتوسطة",
+     "gives": [
+      {
+       "way": "changed",
+       "readers": [
+        "hamzah"
+       ]
+      },
+      {
+       "way": "same",
+       "rest_of": "seven",
+       "except": [
+        "hamzah"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "\"Ḥamzah alone\": so the page says of the others that they do not."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "226",
+     "quote": "وتفرد حمزة بتسهيل الهمزة المتوسطة",
+     "gives": [
+      {
+       "way": "changed",
+       "readers": [
+        "hamzah"
+       ]
+      },
+      {
+       "way": "same",
+       "rest_of": "ten",
+       "except": [
+        "hamzah"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "\"Ḥamzah alone\": so the page says of the others that they do not."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "182",
+     "quote": "ألقيت حركتها على ذلك الساكن وحركته بها ما لم يكن ألفا",
+     "gives": [
+      {
+       "way": "changed",
+       "readers": [
+        "hamzah"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "227",
+     "quote": "ألقيت حركتها [على ذلك الساكن وحركته بها] ما لم يكن ألفاً",
+     "gives": [
+      {
+       "way": "changed",
+       "readers": [
+        "hamzah"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "19",
+     "verse": "237",
+     "quote": "وحرك به ما قبله متسكنا وأسقطه",
+     "gives": [
+      {
+       "way": "changed",
+       "readers": [
+        "hamzah"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "Verse 235 names Ḥamzah for the whole chapter."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/433",
+     "quote": "فتسهيله بالنقل كما تقدم فى المتطرف سواء",
+     "gives": [
+      {
+       "way": "changed",
+       "readers": [
+        "hamzah"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ]
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/430",
+     "quote": "وقد اختص حمزة بذلك",
+     "gives": [
+      {
+       "way": "same",
+       "rest_of": "ten",
+       "except": [
+        "hamzah"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "\"Ḥamzah alone has this\", of making the hamzah light when stopping. Among the ten the page then names only Hishām, and a report from Qālūn, and both only for a hamzah at the end of a word."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "17",
+     "verse": "37",
+     "quote": "وحقق همز الوقف",
+     "gives": [
+      {
+       "way": "same",
+       "readers": [
+        "khalaf"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The poem starts from Ḥamzah for Khalaf, the tenth imam, and says that he keeps the hamzah when stopping."
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "110",
+     "quote": "ويترك حمزة كل همزة عند السكت ، ساكنة أو متحركة ، وسط الكلمة كانت أو أواخرها",
+     "gives": [
+      {
+       "way": "changed",
+       "readers": [
+        "hamzah"
+       ]
+      }
+     ],
+     "note": "The last word before the comma means stopping here, as the editor notes. The page adds that in the report of Khallād only a hamzah with a vowel is left. It does not say here what takes the place of the hamzah."
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "111",
+     "quote": "وأما الآخرون فانهم لا يحبون ترك الهمز عند الوقف في شيء من الحروف",
+     "gives": [
+      {
+       "way": "same",
+       "rest_of": "ten",
+       "except": [
+        "hamzah",
+        "khalaf"
+       ]
+      }
+     ],
+     "note": "Page 110 says that Khalaf, the tenth imam, differs from Ḥamzah in most of this and agrees with him in a few words, so we leave him out here. Hishām is not set apart."
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "130",
+     "quote": "إلا أن حمزة كان يستحب ترك الهمز فى القرآن كله إذا أراد أن يقف",
+     "gives": [
+      {
+       "way": "changed",
+       "readers": [
+        "hamzah"
+       ]
+      }
+     ],
+     "note": "It does not say here what takes the place of the hamzah."
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "130",
+     "quote": "والباقون يقفون بالهمز كما يصلون",
+     "gives": [
+      {
+       "way": "same",
+       "rest_of": "seven",
+       "except": [
+        "hamzah"
+       ]
+      }
+     ],
+     "note": "It goes on, to page 131, that Warsh leaves the vowelless hamzah and some with a vowel, as in يؤخركم (14:10), and that is so when he reads on as well. The same page has Abū ʿAmr leave the vowelless hamzah when he reads fast or in prayer. Hishām is not set apart."
+    }
+   ],
+   "why": [
+    {
+     "way": "changed",
+     "book": "nashr-dabba",
+     "page": "1/429",
+     "quote": "لأن الوقف محل استراحة القارئ والمتكلم",
+     "says": "A stop is a place where the reader rests, so making the hamzah light fits it even for one who says it in full when reading on."
+    },
+    {
+     "way": "changed",
+     "book": "nashr-dabba",
+     "page": "1/430",
+     "quote": "إن قراءته اشتملت على شدة التحقيق والترتيل والمد والسكت فناسب التسهيل فى الوقف",
+     "says": "Ḥamzah's reading is strict in full hamzahs, slow reading, long vowels and pauses, so ease at the stop suits it. The page adds that he had this by sound transmission from those before him, and that it is also reported that he keeps the hamzah at the stop when he reads fast."
+    }
+   ]
+  },
+  {
+   "id": "waqf-hamz.mid-turned",
+   "title": "In the middle of a word, with a fatḥah, after a kasrah or a ḍammah",
+   "scope": "When stopping on a word with a hamzah in the middle that has a fatḥah, after a kasrah as in خاطئة (96:16), or after a ḍammah as in يؤلف (24:43)",
+   "ways": [
+    {
+     "id": "changed",
+     "description": "The hamzah turns into a yāʾ after a kasrah, and into a wāw after a ḍammah"
+    },
+    {
+     "id": "same",
+     "description": "Stopping changes nothing: the reader says the word as when reading on"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "180",
+     "quote": "وتفرد حمزة بتسهيل الهمزة المتوسطة",
+     "gives": [
+      {
+       "way": "changed",
+       "readers": [
+        "hamzah"
+       ]
+      },
+      {
+       "way": "same",
+       "rest_of": "seven",
+       "except": [
+        "hamzah"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "\"Ḥamzah alone\": so the page says of the others that they do not."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "226",
+     "quote": "وتفرد حمزة بتسهيل الهمزة المتوسطة",
+     "gives": [
+      {
+       "way": "changed",
+       "readers": [
+        "hamzah"
+       ]
+      },
+      {
+       "way": "same",
+       "rest_of": "ten",
+       "except": [
+        "hamzah"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "\"Ḥamzah alone\": so the page says of the others that they do not."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "185",
+     "quote": "أبدلها في حال التسهيل مع الكسرة ياء، ومع الضمة واوا",
+     "gives": [
+      {
+       "way": "changed",
+       "readers": [
+        "hamzah"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The condition stands on pages 184-185: the hamzah has a fatḥah, and a kasrah or a ḍammah is before it."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "228",
+     "quote": "أبدلتها في حال التسهيل مع [الكسرة] ياءً ومع [الضمة] واواً",
+     "gives": [
+      {
+       "way": "changed",
+       "readers": [
+        "hamzah"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "20",
+     "verse": "241",
+     "quote": "ويسمع بعد الكسر والضم همزه لدى فتحه ياء وواوا محولا",
+     "gives": [
+      {
+       "way": "changed",
+       "readers": [
+        "hamzah"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "Verse 235 names Ḥamzah for the whole chapter."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/438",
+     "quote": "وفى الصورة الثانية وهى المفتوحة بعد كسر بإبدالها ياء",
+     "gives": [
+      {
+       "way": "changed",
+       "readers": [
+        "hamzah"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "Just before, the page has the wāw after a ḍammah."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/430",
+     "quote": "وقد اختص حمزة بذلك",
+     "gives": [
+      {
+       "way": "same",
+       "rest_of": "ten",
+       "except": [
+        "hamzah"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "\"Ḥamzah alone has this\", of making the hamzah light when stopping. Among the ten the page then names only Hishām, and a report from Qālūn, and both only for a hamzah at the end of a word."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "17",
+     "verse": "37",
+     "quote": "وحقق همز الوقف",
+     "gives": [
+      {
+       "way": "same",
+       "readers": [
+        "khalaf"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The poem starts from Ḥamzah for Khalaf, the tenth imam, and says that he keeps the hamzah when stopping."
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "110",
+     "quote": "ويترك حمزة كل همزة عند السكت ، ساكنة أو متحركة ، وسط الكلمة كانت أو أواخرها",
+     "gives": [
+      {
+       "way": "changed",
+       "readers": [
+        "hamzah"
+       ]
+      }
+     ],
+     "note": "The last word before the comma means stopping here, as the editor notes. The page adds that in the report of Khallād only a hamzah with a vowel is left. It does not say here what takes the place of the hamzah."
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "111",
+     "quote": "وأما الآخرون فانهم لا يحبون ترك الهمز عند الوقف في شيء من الحروف",
+     "gives": [
+      {
+       "way": "same",
+       "rest_of": "ten",
+       "except": [
+        "hamzah",
+        "khalaf"
+       ]
+      }
+     ],
+     "note": "Page 110 says that Khalaf, the tenth imam, differs from Ḥamzah in most of this and agrees with him in a few words, so we leave him out here. Hishām is not set apart."
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "130",
+     "quote": "إلا أن حمزة كان يستحب ترك الهمز فى القرآن كله إذا أراد أن يقف",
+     "gives": [
+      {
+       "way": "changed",
+       "readers": [
+        "hamzah"
+       ]
+      }
+     ],
+     "note": "It does not say here what takes the place of the hamzah."
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "130",
+     "quote": "والباقون يقفون بالهمز كما يصلون",
+     "gives": [
+      {
+       "way": "same",
+       "rest_of": "seven",
+       "except": [
+        "hamzah"
+       ]
+      }
+     ],
+     "note": "It goes on, to page 131, that Warsh leaves the vowelless hamzah and some with a vowel, as in يؤخركم (14:10), and that is so when he reads on as well. The same page has Abū ʿAmr leave the vowelless hamzah when he reads fast or in prayer. Hishām is not set apart."
+    }
+   ],
+   "why": [
+    {
+     "way": "changed",
+     "book": "nashr-dabba",
+     "page": "1/429",
+     "quote": "لأن الوقف محل استراحة القارئ والمتكلم",
+     "says": "A stop is a place where the reader rests, so making the hamzah light fits it even for one who says it in full when reading on."
+    },
+    {
+     "way": "changed",
+     "book": "nashr-dabba",
+     "page": "1/430",
+     "quote": "إن قراءته اشتملت على شدة التحقيق والترتيل والمد والسكت فناسب التسهيل فى الوقف",
+     "says": "Ḥamzah's reading is strict in full hamzahs, slow reading, long vowels and pauses, so ease at the stop suits it. The page adds that he had this by sound transmission from those before him, and that it is also reported that he keeps the hamzah at the stop when he reads fast."
+    }
+   ]
+  },
+  {
+   "id": "waqf-hamz.mid-between",
+   "title": "In the middle of a word, with a vowel, after a vowel, in all other cases",
+   "scope": "When stopping on a word with a hamzah in the middle that has a vowel, with a vowel before it, other than a fatḥah after a kasrah or a ḍammah, as in سألتهم (9:65), رءوف (2:143) and سئل (2:108)",
+   "note": "For words like مستهزءون (2:14) and سنقرئك (87:6) there are other ways too. See the notes.",
+   "ways": [
+    {
+     "id": "changed",
+     "description": "The hamzah is said between a hamzah and the letter of its own vowel: a softened hamzah, close to an alif, a wāw or a yāʾ"
+    },
+    {
+     "id": "same",
+     "description": "Stopping changes nothing: the reader says the word as when reading on"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "180",
+     "quote": "وتفرد حمزة بتسهيل الهمزة المتوسطة",
+     "gives": [
+      {
+       "way": "changed",
+       "readers": [
+        "hamzah"
+       ]
+      },
+      {
+       "way": "same",
+       "rest_of": "seven",
+       "except": [
+        "hamzah"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "\"Ḥamzah alone\": so the page says of the others that they do not."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "226",
+     "quote": "وتفرد حمزة بتسهيل الهمزة المتوسطة",
+     "gives": [
+      {
+       "way": "changed",
+       "readers": [
+        "hamzah"
+       ]
+      },
+      {
+       "way": "same",
+       "rest_of": "ten",
+       "except": [
+        "hamzah"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "\"Ḥamzah alone\": so the page says of the others that they do not."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "185",
+     "quote": "ثم بعد هذا تجعلها بين بين في جميع أحوالها وحركاتها وحركات ما قبلها",
+     "gives": [
+      {
+       "way": "changed",
+       "readers": [
+        "hamzah"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "Page 186 makes an exception for a hamzah with a ḍammah that is written as a yāʾ, as in سنقرئك (87:6). See the notes."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "228",
+     "quote": "ثم بعد هذا تجعلها بين بين في جميع حركاتها وأحوالها وحركات ما قبلها",
+     "gives": [
+      {
+       "way": "changed",
+       "readers": [
+        "hamzah"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "20",
+     "verse": "242",
+     "quote": "وفى غير هذا بين بين",
+     "gives": [
+      {
+       "way": "changed",
+       "readers": [
+        "hamzah"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "Verse 235 names Ḥamzah for the whole chapter."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/438",
+     "quote": "وتسهيلها فى الصور السبع الباقية بين بين",
+     "gives": [
+      {
+       "way": "changed",
+       "readers": [
+        "hamzah"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ]
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/430",
+     "quote": "وقد اختص حمزة بذلك",
+     "gives": [
+      {
+       "way": "same",
+       "rest_of": "ten",
+       "except": [
+        "hamzah"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "\"Ḥamzah alone has this\", of making the hamzah light when stopping. Among the ten the page then names only Hishām, and a report from Qālūn, and both only for a hamzah at the end of a word."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "17",
+     "verse": "37",
+     "quote": "وحقق همز الوقف",
+     "gives": [
+      {
+       "way": "same",
+       "readers": [
+        "khalaf"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The poem starts from Ḥamzah for Khalaf, the tenth imam, and says that he keeps the hamzah when stopping."
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "110",
+     "quote": "ويترك حمزة كل همزة عند السكت ، ساكنة أو متحركة ، وسط الكلمة كانت أو أواخرها",
+     "gives": [
+      {
+       "way": "changed",
+       "readers": [
+        "hamzah"
+       ]
+      }
+     ],
+     "note": "The last word before the comma means stopping here, as the editor notes. The page adds that in the report of Khallād only a hamzah with a vowel is left. It does not say here what takes the place of the hamzah."
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "111",
+     "quote": "وأما الآخرون فانهم لا يحبون ترك الهمز عند الوقف في شيء من الحروف",
+     "gives": [
+      {
+       "way": "same",
+       "rest_of": "ten",
+       "except": [
+        "hamzah",
+        "khalaf"
+       ]
+      }
+     ],
+     "note": "Page 110 says that Khalaf, the tenth imam, differs from Ḥamzah in most of this and agrees with him in a few words, so we leave him out here. Hishām is not set apart."
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "130",
+     "quote": "إلا أن حمزة كان يستحب ترك الهمز فى القرآن كله إذا أراد أن يقف",
+     "gives": [
+      {
+       "way": "changed",
+       "readers": [
+        "hamzah"
+       ]
+      }
+     ],
+     "note": "It does not say here what takes the place of the hamzah."
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "130",
+     "quote": "والباقون يقفون بالهمز كما يصلون",
+     "gives": [
+      {
+       "way": "same",
+       "rest_of": "seven",
+       "except": [
+        "hamzah"
+       ]
+      }
+     ],
+     "note": "It goes on, to page 131, that Warsh leaves the vowelless hamzah and some with a vowel, as in يؤخركم (14:10), and that is so when he reads on as well. The same page has Abū ʿAmr leave the vowelless hamzah when he reads fast or in prayer. Hishām is not set apart."
+    }
+   ],
+   "why": [
+    {
+     "way": "changed",
+     "book": "nashr-dabba",
+     "page": "1/429",
+     "quote": "لأن الوقف محل استراحة القارئ والمتكلم",
+     "says": "A stop is a place where the reader rests, so making the hamzah light fits it even for one who says it in full when reading on."
+    },
+    {
+     "way": "changed",
+     "book": "nashr-dabba",
+     "page": "1/430",
+     "quote": "إن قراءته اشتملت على شدة التحقيق والترتيل والمد والسكت فناسب التسهيل فى الوقف",
+     "says": "Ḥamzah's reading is strict in full hamzahs, slow reading, long vowels and pauses, so ease at the stop suits it. The page adds that he had this by sound transmission from those before him, and that it is also reported that he keeps the hamzah at the stop when he reads fast."
+    }
+   ]
+  },
+  {
+   "id": "waqf-hamz.prefix",
+   "title": "At the start of a word that is written together with what comes before it",
+   "scope": "When stopping on a word whose first letter is a hamzah with a vowel, after the article, a particle of one letter, or the يا and ها that are written with it, as in الأرض (2:11), بأنهم (2:61) and يأيها (2:21)",
+   "ways": [
+    {
+     "id": "changed",
+     "description": "The hamzah is treated as one in the middle of a word, by the rules above"
+    },
+    {
+     "id": "same",
+     "description": "Stopping changes nothing: the reader says the word as when reading on"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "189",
+     "quote": "فكان بعضهم يرى التسهيل في ذلك",
+     "gives": [
+      {
+       "way": "changed",
+       "readers": [
+        "hamzah"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The page goes on: because the hamzah has come to stand in the middle."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "189",
+     "quote": "وكان آخرون لا يرون إلا التحقيق",
+     "gives": [
+      {
+       "way": "same",
+       "readers": [
+        "hamzah"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "Because the hamzah begins the word. The page calls both ways good, and says that the transmitters state both."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "230",
+     "quote": "يرى التسهيل في ذلك",
+     "gives": [
+      {
+       "way": "changed",
+       "readers": [
+        "hamzah"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On some of the author's companions, about Ḥamzah."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "230",
+     "quote": "وكان آخرون لا يرون إلا التحقيق",
+     "gives": [
+      {
+       "way": "same",
+       "readers": [
+        "hamzah"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The page calls both ways good."
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "20",
+     "verse": "248",
+     "quote": "وما فيه يلفى واسطا بزوائد دخلن عليه فيه وجهان أعملا",
+     "gives": [
+      {
+       "way": "changed",
+       "readers": [
+        "hamzah"
+       ]
+      },
+      {
+       "way": "same",
+       "readers": [
+        "hamzah"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "\"Two ways are in use.\" Verse 235 names Ḥamzah for the whole chapter."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/434",
+     "quote": "هذا هو مذهب الجمهور من أهل الأداء وعليه العراقيون قاطبة",
+     "gives": [
+      {
+       "way": "changed",
+       "readers": [
+        "hamzah"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "On easing after an alif, and moving the vowel to the lām of the article."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/434",
+     "quote": "وذهب كثير من أهل الاداء إلى الوقف بالتحقيق فى هذا القسم",
+     "gives": [
+      {
+       "way": "same",
+       "readers": [
+        "hamzah"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "The page says that al-Taysīr and al-Shāṭibiyyah give both ways."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/430",
+     "quote": "وقد اختص حمزة بذلك",
+     "gives": [
+      {
+       "way": "same",
+       "rest_of": "ten",
+       "except": [
+        "hamzah"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "\"Ḥamzah alone has this\", of making the hamzah light when stopping. Among the ten the page then names only Hishām, and a report from Qālūn, and both only for a hamzah at the end of a word."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "17",
+     "verse": "37",
+     "quote": "وحقق همز الوقف",
+     "gives": [
+      {
+       "way": "same",
+       "readers": [
+        "khalaf"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The poem starts from Ḥamzah for Khalaf, the tenth imam, and says that he keeps the hamzah when stopping."
+    }
+   ],
+   "why": [
+    {
+     "way": "changed",
+     "book": "nashr-dabba",
+     "page": "1/429",
+     "quote": "لأن الوقف محل استراحة القارئ والمتكلم",
+     "says": "A stop is a place where the reader rests, so making the hamzah light fits it even for one who says it in full when reading on."
+    },
+    {
+     "way": "changed",
+     "book": "nashr-dabba",
+     "page": "1/430",
+     "quote": "إن قراءته اشتملت على شدة التحقيق والترتيل والمد والسكت فناسب التسهيل فى الوقف",
+     "says": "Ḥamzah's reading is strict in full hamzahs, slow reading, long vowels and pauses, so ease at the stop suits it. The page adds that he had this by sound transmission from those before him, and that it is also reported that he keeps the hamzah at the stop when he reads fast."
+    }
+   ]
+  },
+  {
+   "id": "waqf-hamz.separate",
+   "title": "At the start of a word of its own, after a letter without a vowel",
+   "scope": "When stopping on a word that begins with a hamzah, read together with a word before it that ends in a letter without a vowel, not a long vowel, as in قد أفلح (23:1). The mīm of the plural is apart: see the notes",
+   "note": "Al-Dānī gave only the full hamzah here, so says al-Nashr 1/435. The table shows both ways for the first path, because al-Shāṭibiyyah has both.",
+   "ways": [
+    {
+     "id": "changed",
+     "description": "The letter before the hamzah takes its vowel, and the hamzah is dropped"
+    },
+    {
+     "id": "same",
+     "description": "Stopping changes nothing: the reader says the word as when reading on"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "19",
+     "verse": "227",
+     "quote": "وعن حمزة فى الوقف خلف",
+     "gives": [
+      {
+       "way": "changed",
+       "readers": [
+        "hamzah"
+       ]
+      },
+      {
+       "way": "same",
+       "readers": [
+        "hamzah"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "\"A difference\" from Ḥamzah when stopping, on the moving of the vowel that verse 226 speaks of."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/435",
+     "quote": "وهو أحد الوجهين فى الشاطبية",
+     "gives": [
+      {
+       "way": "changed",
+       "readers": [
+        "hamzah"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "On moving the vowel. The page says that al-Shāṭibī added this to what is in al-Taysīr."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/435",
+     "quote": "والوجهان من النقل والتحقيق صحيحان معمول بهما",
+     "gives": [
+      {
+       "way": "changed",
+       "readers": [
+        "hamzah"
+       ]
+      },
+      {
+       "way": "same",
+       "readers": [
+        "hamzah"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ]
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/430",
+     "quote": "وقد اختص حمزة بذلك",
+     "gives": [
+      {
+       "way": "same",
+       "rest_of": "ten",
+       "except": [
+        "hamzah"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "\"Ḥamzah alone has this\", of making the hamzah light when stopping. Among the ten the page then names only Hishām, and a report from Qālūn, and both only for a hamzah at the end of a word."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "17",
+     "verse": "37",
+     "quote": "وحقق همز الوقف",
+     "gives": [
+      {
+       "way": "same",
+       "readers": [
+        "khalaf"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The poem starts from Ḥamzah for Khalaf, the tenth imam, and says that he keeps the hamzah when stopping."
+    }
+   ],
+   "why": [
+    {
+     "way": "changed",
+     "book": "nashr-dabba",
+     "page": "1/429",
+     "quote": "لأن الوقف محل استراحة القارئ والمتكلم",
+     "says": "A stop is a place where the reader rests, so making the hamzah light fits it even for one who says it in full when reading on."
+    },
+    {
+     "way": "changed",
+     "book": "nashr-dabba",
+     "page": "1/430",
+     "quote": "إن قراءته اشتملت على شدة التحقيق والترتيل والمد والسكت فناسب التسهيل فى الوقف",
+     "says": "Ḥamzah's reading is strict in full hamzahs, slow reading, long vowels and pauses, so ease at the stop suits it. The page adds that he had this by sound transmission from those before him, and that it is also reported that he keeps the hamzah at the stop when he reads fast."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  {
+   "scope": "Whether the written form is followed",
+   "book": "taysir-shaghdali-1436",
+   "page": "188",
+   "quote": "فإنما يراعى فيه خط المصحف دون القياس",
+   "says": "Al-Dānī says that whatever Ḥamzah makes light follows the way the word is written, and not the rule. Al-Nashr 1/446 explains that he does not mean a form that breaks the rules of Arabic."
+  },
+  {
+   "scope": "Whether the written form is followed",
+   "book": "nashr-dabba",
+   "page": "1/463",
+   "quote": "وذهب جمهور أهل الأداء إلى القول بالتخفيف القياسى",
+   "says": "Most teachers go by the rule as it has been transmitted, and not by the written form."
+  },
+  {
+   "scope": "A hamzah with a ḍammah after a kasrah, written as a yāʾ, as in سنقرئك (87:6)",
+   "book": "taysir-shaghdali-1436",
+   "page": "186",
+   "quote": "فإنك تبدلها ياء مضمومة إتباعا لمذهب حمزة في اتباع الخط عند الوقف على الهمز",
+   "says": "Al-Dānī turns it into a yāʾ with a ḍammah, as it is written."
+  },
+  {
+   "scope": "أنبئهم (2:33) and نبئهم (15:51, 54:28), the vowel of the hāʾ",
+   "book": "taysir-shaghdali-1436",
+   "page": "182",
+   "quote": "فكان بعضهم يرى كسرها من أجل الياء، وكان آخرون يقرؤونها على ضمتها",
+   "says": "When the hamzah has become a yāʾ, some give the hāʾ a kasrah and others keep its ḍammah. The page calls both sound."
+  },
+  {
+   "scope": "أنبئهم (2:33) and نبئهم (15:51, 54:28), the vowel of the hāʾ",
+   "book": "nashr-dabba",
+   "page": "1/432",
+   "quote": "والضم هو القياس وهو الأصح",
+   "says": "Ibn al-Jazarī holds the ḍammah to be the sounder way."
+  },
+  {
+   "scope": "رءيا (19:74), تؤوي (33:51) and تؤويه (70:13)",
+   "book": "taysir-shaghdali-1436",
+   "page": "181",
+   "quote": "فمنهم من يدغم اتباعا للخط، ومنهم من يظهر لكون البدل عارضا، والوجهان جائزان",
+   "says": "The letter that has replaced the hamzah may merge into the next, or stay apart. The page allows both."
+  },
+  {
+   "scope": "A root yāʾ or wāw before the hamzah, as in شيء, سوء and, in the middle, كهيئة",
+   "book": "nashr-dabba",
+   "page": "1/440",
+   "quote": "وذكره فى التيسير وغيره",
+   "says": "Some treat it like an added one, and merge. Al-Dānī read so with Abū al-Fatḥ. The page names al-Shāṭibī among those who have it: v. 251 gives it from some. Most give only the moving of the vowel."
+  },
+  {
+   "scope": "Words with a tanwīn of fatḥah, as in دعاء and ملجأ",
+   "book": "nashr-dabba",
+   "page": "1/468",
+   "quote": "مجرى المتوسط من أجل التنوين المبدل فى الوقف ألفا",
+   "says": "The hamzah counts as one in the middle, because the tanwīn becomes an alif at the stop. So Ḥamzah treats it by the rules for the middle of a word, and Hishām does not change it."
+  },
+  {
+   "scope": "The mīm of the plural before a hamzah, as in عليكم أنفسكم (5:105)",
+   "book": "nashr-dabba",
+   "page": "1/441",
+   "quote": "لا خلاف فى تحقيق مثل هذا فى الوقف عندنا",
+   "says": "Al-Sakhāwī says so, and Ibn al-Jazarī calls it the sound way. The vowel is not moved to this mīm. The page also tells of Ibn Mihrān, who reports ways that do move it."
+  },
+  {
+   "scope": "A hamzah with a ḍammah after a kasrah and before a wāw, as in مستهزءون (2:14)",
+   "book": "nashr-dabba",
+   "page": "1/443",
+   "quote": "هذا الوجه من أصح الوجوه المأخوذ بها لحمزة فى الوقف",
+   "says": "The hamzah may also be dropped, with a ḍammah on the letter before the wāw. Ibn al-Jazarī counts this among the soundest ways for Ḥamzah. To drop the hamzah and keep the kasrah is the weak one, he says. The page quotes al-Shāṭibiyyah, v. 247, on this."
+  },
+  {
+   "scope": "A report from Qālūn",
+   "book": "nashr-dabba",
+   "page": "1/430",
+   "quote": "وأبو سليمان عن قالون فى المنصوب المنون",
+   "says": "One route has Qālūn make the hamzah light when stopping on words with a tanwīn of fatḥah. It is not among the routes counted here."
+  },
+  {
+   "scope": "Khallād, a single report",
+   "book": "nashr-dabba",
+   "page": "1/468",
+   "quote": "فإذا وقف وقف بالهمز فى جميع أقسامه كسائر الجماعة",
+   "says": "One route has Khallād keep every hamzah when stopping. The page says that it stands alone, so we do not count it in the tables."
+  }
+ ],
+ "left": [
+  "Showing the vowel of the last letter when stopping (rawm and ishmām), and easing the hamzah with it, al-Nashr 1/463-466. That belongs with the chapter on stopping at the end of words.",
+  "The words where the written form gives a way of its own, one by one, al-Nashr 1/446-463.",
+  "A hamzah that begins a word of its own after a vowel or a long vowel, al-Nashr 1/436-439. Most keep it in full.",
+  "The other ways on al-Nashr 1/440-445 that are not in the notes. The book accepts some and rejects others.",
+  "What Khalaf, the tenth imam, does in the few words in which al-Mabsūṭ p. 110 has him agree with Ḥamzah. The page does not name them.",
+  "The words of Ṭayyibat al-Nashr itself. For its path, al-Nashr is cited."
+ ]
+}
