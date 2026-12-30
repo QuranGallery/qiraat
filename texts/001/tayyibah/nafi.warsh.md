@@ -1,6 +1,6 @@
 # Surah 1: Warsh from Nāfiʿ
 
-**A draft. Not for recitation, teaching or printing.** No scholar has reviewed this text. The general rules, such as the length of the madd and how to stop, are not entered yet, and the text has not been compared with a printed muṣḥaf of its reading.
+**A draft. Not for recitation, teaching or printing.** No scholar has reviewed this text. The general rules, such as the length of the madd and how to stop, are recorded apart and are not applied here, and the text has not been compared with a printed muṣḥaf of its reading.
 
 By the path of Ṭayyibat al-Nashr. A stroke separates two ways of the same reader. A small word above the line names a sound that the letters cannot show. The text shows how the words are read, not how a muṣḥaf of this reading spells them. Verses are numbered by the Kufan count.
 
@@ -46,4 +46,4 @@ By the path of Ṭayyibat al-Nashr. A stroke separates two ways of the same read
 
    The merging is heard only when the two verses are read without a stop between them. It follows from the general rule on merging a letter that has a vowel, which has its own page: texts/rules/idgham-kabir.md.
 
-The words without a number are those of the ruler. We have entered no difference among the twenty in them. The evidence, the reasons and what is not entered yet are in [the comparison](../compare.md).
+The words without a number are those of the ruler. We have entered no word difference among the twenty in them. The evidence, the reasons and what is not entered yet are in [the comparison](../compare.md).

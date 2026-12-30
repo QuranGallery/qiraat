@@ -1,6 +1,6 @@
 # Surah 1: Ruways from Yaʿqūb
 
-**A draft. Not for recitation, teaching or printing.** No scholar has reviewed this text. The general rules, such as the length of the madd and how to stop, are not entered yet, and the text has not been compared with a printed muṣḥaf of its reading.
+**A draft. Not for recitation, teaching or printing.** No scholar has reviewed this text. The general rules, such as the length of the madd and how to stop, are recorded apart and are not applied here, and the text has not been compared with a printed muṣḥaf of its reading.
 
 By the path of Ṭayyibat al-Nashr. A stroke separates two ways of the same reader. A small word above the line names a sound that the letters cannot show. The text shows how the words are read, not how a muṣḥaf of this reading spells them. Verses are numbered by the Kufan count.
 
@@ -50,4 +50,4 @@ By the path of Ṭayyibat al-Nashr. A stroke separates two ways of the same read
    > The page and the next two list the words in which Yaʿqūb or Ruways merges. This place is not among them, apart from the general report of al-Miṣbāḥ at the end of 1/302, which is given separately below. That he keeps the letters apart here is worked out from that.
    > Reported from al-Miṣbāḥ. The page goes on that Abū Ḥayyān has it too, and 1/303 adds "and so we read to his students from him, and sometimes we took it from him", and that it is what al-Zubayrī transmits from Rawḥ, Ruways and the other companions of Yaʿqūb.
 
-The words without a number are those of the ruler. We have entered no difference among the twenty in them. The evidence, the reasons and what is not entered yet are in [the comparison](../compare.md).
+The words without a number are those of the ruler. We have entered no word difference among the twenty in them. The evidence, the reasons and what is not entered yet are in [the comparison](../compare.md).

@@ -86,7 +86,7 @@ comes first.
   allow a reading to match no word, one word or several, and a place to lie between two words. In 9:100 Ibn Kathīr reads `من تحتها`
   where the rest of the seven read `تحتها` (*al-Taysīr*, ed. Pretzl, edition not yet confirmed, p. 119).
   A place between two words is checked by the words on either side of it.
-- **The ruler.** Positions are counted on the text of Ḥafṣ in the Madinah muṣḥaf, with the Kufan verse count. For *al-Fātiḥah* the words were read from the printed page and typed by us. If a file is used for the other surahs, its version and its checksum are fixed when it is added.
+- **The ruler.** Positions are counted on the text of Ḥafṣ in the Madinah muṣḥaf, with the Kufan verse count. For *al-Fātiḥah* and *al-Baqarah* the words were read from the printed page and typed by us. If a file is used for another surah, its version and its checksum are fixed when it is added.
 - **No reading is the "normal" one.** The ruler only measures. The other readings are not described as departures from it.
 - **Two different counts.** The counting system a reader is associated with, and the one a printed muṣḥaf of his reading uses, are
   recorded separately. One is never worked out from the other.
@@ -99,6 +99,8 @@ comes first.
 - **Silence is not evidence.** If a book does not mention a place, that is not recorded as agreement. The one
   exception is a book that states its own rule for silence: *al-Durrah* (verse 8) says it mentions a reader only where he differs from
   the reader he is based on. Such a reading cites that rule and is marked as worked out by us.
+  It is not silence when *al-Nashr* says that the readers differ between two ways which it names, and then names only those who have
+  one of them. The page itself then gives the other way to the others. This is entered, and a note says how it was worked out.
 - **More than one way.** When a transmitter has two ways, both are recorded, each with its path and its own status. We do not choose a default. If a
   book prefers one, that is recorded as the book's view.
 - **Paths are not mixed.** What is true by the path of *al-Shāṭibiyyah* may not be true by the path of *al-Ṭayyibah*. Every entry says

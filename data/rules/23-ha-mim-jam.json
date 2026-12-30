@@ -1,0 +1,2165 @@
+{
+ "format": 1,
+ "rule": "ha-mim-jam",
+ "title": "The hāʾ and the mīm of the plural",
+ "agreed": [
+  {
+   "scope": "The mīm of the plural when stopping",
+   "book": "nashr-dabba",
+   "page": "1/274",
+   "quote": "والباقون بإسكان الميم فى جميع القرآن وأجمعوا على إسكانها وقفاً",
+   "says": "It has no vowel for all."
+  },
+  {
+   "scope": "The mīm before a letter without a vowel, when a ḍammah is before it, as in يلعنهم الله (2:159), منهم الذين (9:61), عليكم القتال (2:216) and أنتم الأعلون (3:139)",
+   "book": "nashr-dabba",
+   "page": "1/274",
+   "quote": "وأجمعوا على ضم الميم إذا كان قبلها ضم سواء كان هاء أم كافا أم تاء",
+   "says": "The mīm has a ḍammah for all when going on. The words are of a hāʾ, a kāf and a tāʾ."
+  },
+  {
+   "scope": "The mīm before a letter without a vowel",
+   "book": "shatibiyyah-zubi-1431",
+   "page": "10",
+   "verse": "113",
+   "quote": "ومن دون وصل ضمها قبل ساكن لكل",
+   "says": "It has a ḍammah without an added wāw. The verse then gives Abū ʿAmr's kasrah."
+  },
+  {
+   "scope": "The hāʾ of ومن يولهم (8:16)",
+   "book": "tahbir-qudah-1421",
+   "page": "187",
+   "quote": "فإنه لا خلاف في كسر الهاء منه",
+   "says": "It has a kasrah for all, Ruways too."
+  }
+ ],
+ "entries": [
+  {
+   "id": "ha-mim-jam.ha-three",
+   "scope": "In عليهم, إليهم and لديهم, wherever they come",
+   "title": "The hāʾ of ʿalayhim, ilayhim and ladayhim",
+   "ways": [
+    {
+     "id": "kasrah",
+     "description": "The hāʾ has a kasrah"
+    },
+    {
+     "id": "dammah",
+     "description": "The hāʾ has a ḍammah"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "130",
+     "quote": "حمزة: ﴿عليهم﴾، و﴿إليهم﴾، و﴿لديهم﴾ بضم الهاء، والباقون بكسرها",
+     "gives": [
+      {
+       "way": "dammah",
+       "readers": [
+        "hamzah"
+       ]
+      },
+      {
+       "way": "kasrah",
+       "rest_of": "seven"
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "9",
+     "verse": "110",
+     "quote": "عليهم إليهم حمزة ولديهمۥ جميعا بضم الهاء وقفا وموصلا",
+     "gives": [
+      {
+       "way": "dammah",
+       "readers": [
+        "hamzah"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "When stopping and when going on."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "186",
+     "quote": "حمزة: عليهم وإليهم ولديهم بضم الهاء قلت: وافقه يعقوب في ذلك",
+     "gives": [
+      {
+       "way": "dammah",
+       "readers": [
+        "hamzah",
+        "yaqub"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "187",
+     "quote": "والباقون بكسرها مطلقاً",
+     "gives": [
+      {
+       "way": "kasrah",
+       "rest_of": "ten",
+       "except": [
+        "hamzah",
+        "yaqub"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The rest are those other than Ḥamzah and Yaʿqūb, named on page 186."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "14",
+     "verse": "11-12",
+     "quote": "واكسر عليهم إليهم لديهم فتى والضم فى الهاء حللا عن الياء إن تسكن",
+     "gives": [
+      {
+       "way": "kasrah",
+       "readers": [
+        "khalaf"
+       ]
+      },
+      {
+       "way": "dammah",
+       "readers": [
+        "yaqub"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The signs of Khalaf, one of the ten, and of Yaʿqūb."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/272",
+     "quote": "وقرأ يعقوب جميع ذلك بضم الهاء، وافقه حمزة فى: عليهم وإليهم ولديهم فقط",
+     "gives": [
+      {
+       "way": "dammah",
+       "readers": [
+        "yaqub",
+        "hamzah"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ]
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/273",
+     "quote": "وبذلك قرأ الباقون فى جميع الباب",
+     "gives": [
+      {
+       "way": "kasrah",
+       "rest_of": "ten",
+       "except": [
+        "yaqub",
+        "hamzah"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "The words follow a mention of the kasrah of the hāʾ. The rest are those other than Yaʿqūb and Ḥamzah, named on 1/272."
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "108",
+     "quote": "فقرأ: (عليهم) بضم الهاء حمزة",
+     "gives": [
+      {
+       "way": "dammah",
+       "readers": [
+        "hamzah"
+       ]
+      }
+     ]
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "87",
+     "quote": "قرأ حمزة (عليهم) و (إليهم) و (لديهم) بضم الهاء في هذه الأحرف الثلاثة كل القرآن",
+     "gives": [
+      {
+       "way": "dammah",
+       "readers": [
+        "hamzah"
+       ]
+      }
+     ]
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "87",
+     "quote": "وكل ما أشبه ذلك من هاء قبلها ياء ساكنة في جميع القرآن بضم الهاء",
+     "gives": [
+      {
+       "way": "dammah",
+       "readers": [
+        "yaqub"
+       ]
+      }
+     ],
+     "note": "The sentence begins with Yaʿqūb and names these three words first."
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "88",
+     "quote": "والباقون يكسرون الهاء ويسكنون الميم",
+     "gives": [
+      {
+       "way": "kasrah",
+       "rest_of": "ten",
+       "except": [
+        "hamzah",
+        "yaqub"
+       ]
+      }
+     ]
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "108",
+     "quote": "وقرأ الباقون: (عليهم) وأخواتها بكسر الهاء",
+     "gives": [
+      {
+       "way": "kasrah",
+       "rest_of": "seven",
+       "except": [
+        "hamzah"
+       ]
+      }
+     ]
+    }
+   ],
+   "why": [],
+   "note": "It is the same when stopping: whoever has the ḍammah here keeps it (al-Nashr 1/274)."
+  },
+  {
+   "id": "ha-mim-jam.ha-ya",
+   "scope": "In the pronouns for two or for many after a yāʾ without a vowel, other than the three words above, as in عليهما, فيهم, عليهن, أيديهم and يزكيهم",
+   "title": "The hāʾ after a yāʾ in the other words",
+   "ways": [
+    {
+     "id": "kasrah",
+     "description": "The hāʾ has a kasrah"
+    },
+    {
+     "id": "dammah",
+     "description": "The hāʾ has a ḍammah"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "186",
+     "quote": "وزاد ضم كل هاء ضمير جمع أو تثنية وقعت بعد ياء ساكنة",
+     "gives": [
+      {
+       "way": "dammah",
+       "readers": [
+        "yaqub"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On Yaʿqūb."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "187",
+     "quote": "والباقون بكسرها مطلقاً",
+     "gives": [
+      {
+       "way": "kasrah",
+       "rest_of": "ten",
+       "except": [
+        "yaqub"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "Ḥamzah has the ḍammah in the three words above only, so he is with the rest here."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "14",
+     "verse": "11-12",
+     "quote": "والضم فى الهاء حللا عن الياء إن تسكن سوى الفرد",
+     "gives": [
+      {
+       "way": "dammah",
+       "readers": [
+        "yaqub"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The sign of Yaʿqūb. \"Except the single\" leaves out the pronoun for one, as in عليه."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/272",
+     "quote": "وقرأ يعقوب جميع ذلك بضم الهاء، وافقه حمزة فى: عليهم وإليهم ولديهم فقط",
+     "gives": [
+      {
+       "way": "dammah",
+       "readers": [
+        "yaqub"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "The page says it of every hāʾ of a pronoun for two or more after a yāʾ without a vowel."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/273",
+     "quote": "وبذلك قرأ الباقون فى جميع الباب",
+     "gives": [
+      {
+       "way": "kasrah",
+       "rest_of": "ten",
+       "except": [
+        "yaqub"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "The words follow a mention of the kasrah of the hāʾ. Ḥamzah has the ḍammah in the three words above only."
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "87",
+     "quote": "وكل ما أشبه ذلك من هاء قبلها ياء ساكنة في جميع القرآن بضم الهاء",
+     "gives": [
+      {
+       "way": "dammah",
+       "readers": [
+        "yaqub"
+       ]
+      }
+     ],
+     "note": "The sentence is about Yaʿqūb. Pages 87 and 88 also give reports of a kasrah from Ruways and Rawḥ in some of these words, and name words in which the author himself read the kasrah, such as أيديهن وأرجلهن."
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "88",
+     "quote": "والباقون يكسرون الهاء ويسكنون الميم",
+     "gives": [
+      {
+       "way": "kasrah",
+       "rest_of": "ten",
+       "except": [
+        "yaqub"
+       ]
+      }
+     ],
+     "note": "Ḥamzah has the ḍammah in the three words above only."
+    }
+   ],
+   "why": [],
+   "note": "Al-Taysīr, al-Shāṭibiyyah and al-Sabʿah give the ḍammah to Ḥamzah in the three words above and do not speak of these words apart. Before a letter without a vowel see below."
+  },
+  {
+   "id": "ha-mim-jam.ha-dropped",
+   "scope": "In words whose yāʾ is dropped, for a jazm or a command, as in وإن يأتهم (7:169), ويخزهم (9:14), أولم يكفهم (29:51), فاستفتهم (37:11) and فآتهم (7:38), other than ومن يولهم (8:16) and the four words below",
+   "title": "The hāʾ after a yāʾ that is dropped",
+   "ways": [
+    {
+     "id": "kasrah",
+     "description": "The hāʾ has a kasrah"
+    },
+    {
+     "id": "dammah",
+     "description": "The hāʾ has a ḍammah"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "187",
+     "quote": "زاد رويس فضم ما سقطت منه الياء لجزم أو أمر",
+     "gives": [
+      {
+       "way": "dammah",
+       "readers": [
+        "yaqub.ruways"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The page leaves out ومن يولهم (8:16)."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "187",
+     "quote": "والباقون بكسرها مطلقاً",
+     "gives": [
+      {
+       "way": "kasrah",
+       "rest_of": "ten",
+       "except": [
+        "yaqub.ruways"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "14",
+     "verse": "12",
+     "quote": "واضمم ان تزل طاب إلا من يولهم فلا",
+     "gives": [
+      {
+       "way": "dammah",
+       "readers": [
+        "yaqub.ruways"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The sign of Ruways. The words speak of the yāʾ when it is gone."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/272",
+     "quote": "فإن رويسا يضم الهاء فى ذلك كله إلا قوله تعالى (ومن يولهم يومئذ) فى الأنفال",
+     "gives": [
+      {
+       "way": "dammah",
+       "readers": [
+        "yaqub.ruways"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ]
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/273",
+     "quote": "وبذلك قرأ الباقون فى جميع الباب",
+     "gives": [
+      {
+       "way": "kasrah",
+       "rest_of": "ten",
+       "except": [
+        "yaqub.ruways"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "The words follow a mention of the kasrah of the hāʾ."
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "87",
+     "quote": "وزاد رويس في روايته عنه ضم الهاء وإن سقطت الياء قبلها لعلة",
+     "gives": [
+      {
+       "way": "dammah",
+       "readers": [
+        "yaqub.ruways"
+       ]
+      }
+     ],
+     "note": "From Yaʿqūb. The page leaves out ومن يولهم (8:16)."
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "88",
+     "quote": "والباقون يكسرون الهاء ويسكنون الميم",
+     "gives": [
+      {
+       "way": "kasrah",
+       "rest_of": "ten",
+       "except": [
+        "yaqub.ruways"
+       ]
+      }
+     ]
+    }
+   ],
+   "why": []
+  },
+  {
+   "id": "ha-mim-jam.ha-four",
+   "scope": "In ويلههم (15:3), يغنهم (24:32) and وقهم (40:7, 40:9)",
+   "title": "The hāʾ of four words whose yāʾ is dropped",
+   "ways": [
+    {
+     "id": "kasrah",
+     "description": "The hāʾ has a kasrah"
+    },
+    {
+     "id": "dammah",
+     "description": "The hāʾ has a ḍammah"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "187",
+     "quote": "زاد رويس فضم ما سقطت منه الياء لجزم أو أمر",
+     "gives": [
+      {
+       "way": "dammah",
+       "readers": [
+        "yaqub.ruways"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The page names وقهم and يغنهم among its examples."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "187",
+     "quote": "والباقون بكسرها مطلقاً",
+     "gives": [
+      {
+       "way": "kasrah",
+       "rest_of": "ten",
+       "except": [
+        "yaqub.ruways"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "14",
+     "verse": "12",
+     "quote": "واضمم ان تزل طاب إلا من يولهم فلا",
+     "gives": [
+      {
+       "way": "dammah",
+       "readers": [
+        "yaqub.ruways"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The sign of Ruways."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/273",
+     "quote": "وضم الهاء فى الأربعة الجمهور عن رويس",
+     "gives": [
+      {
+       "way": "dammah",
+       "readers": [
+        "yaqub.ruways"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ]
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/273",
+     "quote": "فكسر الهاء فى الأربعة القاضى أبو العلاء عن النحاس",
+     "gives": [
+      {
+       "way": "kasrah",
+       "readers": [
+        "yaqub.ruways"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "On Ruways. The page adds others who have the kasrah in 15:3, 24:32 and 40:9 only, and one who has it in 40:7 too. The name is printed without a dot; al-Nakhkhās is meant."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/273",
+     "quote": "وبذلك قرأ الباقون فى جميع الباب",
+     "gives": [
+      {
+       "way": "kasrah",
+       "rest_of": "ten",
+       "except": [
+        "yaqub.ruways"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "The words follow a mention of the kasrah of the hāʾ."
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "87",
+     "quote": "وزاد رويس في روايته عنه ضم الهاء وإن سقطت الياء قبلها لعلة",
+     "gives": [
+      {
+       "way": "dammah",
+       "readers": [
+        "yaqub.ruways"
+       ]
+      }
+     ],
+     "note": "From Yaʿqūb. The page names يلههم and قهم among its examples."
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "88",
+     "quote": "والباقون يكسرون الهاء ويسكنون الميم",
+     "gives": [
+      {
+       "way": "kasrah",
+       "rest_of": "ten",
+       "except": [
+        "yaqub.ruways"
+       ]
+      }
+     ]
+    }
+   ],
+   "why": []
+  },
+  {
+   "id": "ha-mim-jam.mim-moving",
+   "scope": "Before a letter with a vowel other than a hamzah, when going on, as in عليهم غير (1:7) and رزقناهم ينفقون (2:3)",
+   "title": "The mīm of the plural",
+   "ways": [
+    {
+     "id": "sukun",
+     "description": "The mīm has no vowel"
+    },
+    {
+     "id": "silah",
+     "description": "The mīm has a ḍammah and is joined to a wāw (ṣilah)"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "130",
+     "quote": "ابن كثير وقالون بخلاف عنه يضمان الميم التي للجمع، ويصلانها بواو مع الهمز وغيرها",
+     "gives": [
+      {
+       "way": "silah",
+       "readers": [
+        "ibn-kathir",
+        "nafi.qalun"
+       ]
+      },
+      {
+       "way": "sukun",
+       "readers": [
+        "nafi.qalun"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "\"With a difference from him\" means that Qālūn also has the other way."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "130",
+     "quote": "وورش يضمها ويصلها مع الهمزة فقط، والباقون يسكنونها",
+     "gives": [
+      {
+       "way": "sukun",
+       "readers": [
+        "nafi.warsh"
+       ]
+      },
+      {
+       "way": "sukun",
+       "rest_of": "seven",
+       "except": [
+        "ibn-kathir",
+        "nafi.qalun"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "Warsh joins it before a hamzah only."
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "9",
+     "verse": "111",
+     "quote": "وصل ضم ميم الجمع قبل محرك دراكا وقالون بتخييره جلا",
+     "gives": [
+      {
+       "way": "silah",
+       "readers": [
+        "ibn-kathir",
+        "nafi.qalun"
+       ]
+      },
+      {
+       "way": "sukun",
+       "readers": [
+        "nafi.qalun"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The sign of Ibn Kathīr. Qālūn leaves the choice."
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "10",
+     "verse": "112",
+     "quote": "ومن قبل همز القطع صلها لورشهم وأسكنها الباقون بعد لتكملا",
+     "gives": [
+      {
+       "way": "sukun",
+       "readers": [
+        "nafi.warsh"
+       ]
+      },
+      {
+       "way": "sukun",
+       "rest_of": "seven",
+       "except": [
+        "ibn-kathir",
+        "nafi.qalun"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "Warsh joins it before a hamzah only."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "187",
+     "quote": "ابن كثير وأبو جعفر وقالون بخلاف عنه يضمون [الميم] التي للجمع [ويصلونها] بواو مع الهمزة وغيرها",
+     "gives": [
+      {
+       "way": "silah",
+       "readers": [
+        "ibn-kathir",
+        "abu-jafar",
+        "nafi.qalun"
+       ]
+      },
+      {
+       "way": "sukun",
+       "readers": [
+        "nafi.qalun"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "187",
+     "quote": "وورش يضمها [ويصلها] مع الهمزة فقط، والباقون يسكنونها",
+     "gives": [
+      {
+       "way": "sukun",
+       "readers": [
+        "nafi.warsh"
+       ]
+      },
+      {
+       "way": "sukun",
+       "rest_of": "ten",
+       "except": [
+        "ibn-kathir",
+        "abu-jafar",
+        "nafi.qalun"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "Warsh joins it before a hamzah only."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "14",
+     "verse": "13",
+     "quote": "وصل ضم ميم الجمع أصل",
+     "gives": [
+      {
+       "way": "silah",
+       "readers": [
+        "abu-jafar"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The sign of Abū Jaʿfar."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/273",
+     "quote": "فضم الميم من جميع ذلك، ووصلها بواو فى اللفظ وصلا ابن كثير وأبو جعفر واختلف عن قالون",
+     "gives": [
+      {
+       "way": "silah",
+       "readers": [
+        "ibn-kathir",
+        "abu-jafar",
+        "nafi.qalun"
+       ]
+      },
+      {
+       "way": "sukun",
+       "readers": [
+        "nafi.qalun"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "The page then lists the books that give each way for Qālūn. Al-Taysīr and al-Shāṭibiyyah have both."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/274",
+     "quote": "ووافق ورش على الصلة إذا وقع بعد ميم الجمع همزة قطع",
+     "gives": [
+      {
+       "way": "sukun",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "Only before such a hamzah, so here Warsh is with the rest, whom the page gives next."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/274",
+     "quote": "والباقون بإسكان الميم فى جميع القرآن وأجمعوا على إسكانها وقفاً",
+     "gives": [
+      {
+       "way": "sukun",
+       "rest_of": "ten",
+       "except": [
+        "ibn-kathir",
+        "abu-jafar",
+        "nafi.qalun",
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ]
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "108",
+     "quote": "فكان ابن كثير يصل الميم بواو انضمت الهاء قبلها أو انكسرت",
+     "gives": [
+      {
+       "way": "silah",
+       "readers": [
+        "ibn-kathir"
+       ]
+      }
+     ]
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "109",
+     "quote": "وكان أبو عمرو وعاصم وابن عامر والكسائى يكسرون الهاء ويسكنون الميم",
+     "gives": [
+      {
+       "way": "sukun",
+       "readers": [
+        "abu-amr",
+        "asim",
+        "ibn-amir",
+        "kisai"
+       ]
+      }
+     ]
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "88",
+     "quote": "وأبو جعفر وابن كثير يضمان كل ميم جمع في جميع القرآن",
+     "gives": [
+      {
+       "way": "silah",
+       "readers": [
+        "abu-jafar",
+        "ibn-kathir"
+       ]
+      }
+     ]
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "88",
+     "quote": "ونافع يخير في ذلك برواية اسماعيل وقالون",
+     "gives": [
+      {
+       "way": "silah",
+       "readers": [
+        "nafi.qalun"
+       ]
+      },
+      {
+       "way": "sukun",
+       "readers": [
+        "nafi.qalun"
+       ]
+      }
+     ],
+     "note": "Ismāʿīl is another transmitter from Nāfiʿ, not one of the two counted here."
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "89",
+     "quote": "وأما رواية ورش فإنه يضم الميم عند ألف القطع ويسكن ما سوى ذلك",
+     "gives": [
+      {
+       "way": "sukun",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ]
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "88",
+     "quote": "والباقون يكسرون الهاء ويسكنون الميم",
+     "gives": [
+      {
+       "way": "sukun",
+       "rest_of": "ten",
+       "except": [
+        "hamzah",
+        "yaqub",
+        "abu-jafar",
+        "ibn-kathir",
+        "nafi"
+       ]
+      }
+     ],
+     "note": "Ḥamzah and Yaʿqūb were named before this for the hāʾ. The page gives Abū Jaʿfar, Ibn Kathīr and Nāfiʿ after it."
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "108",
+     "quote": "فقال إسماعيل بن جعفر وابن جماز وقالون والمسيبى: الهاء مكسورة والميم مرفوعة أو منجزمة، أنت فيها مخير",
+     "gives": [
+      {
+       "way": "silah",
+       "readers": [
+        "nafi.qalun"
+       ]
+      },
+      {
+       "way": "sukun",
+       "readers": [
+        "nafi.qalun"
+       ]
+      }
+     ],
+     "note": "The first two named and al-Musayyabī are other transmitters from Nāfiʿ. The page goes on with a report from which Ibn Mujāhid concludes that Nāfiʿ himself read without a vowel."
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "108-109",
+     "quote": "وقال ورش: الهاء مكسورة والميم موقوفة إلا أن تلقاها ألف أصلية",
+     "gives": [
+      {
+       "way": "sukun",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "note": "The page calls the hamzah an alif of the word itself."
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "108",
+     "quote": "هذه الثلاثة الأحرف بالضم وإسكان الميم",
+     "gives": [
+      {
+       "way": "sukun",
+       "readers": [
+        "hamzah"
+       ]
+      }
+     ],
+     "note": "The sentence is about Ḥamzah, in عليهم, إليهم and لديهم."
+    }
+   ],
+   "why": []
+  },
+  {
+   "id": "ha-mim-jam.mim-hamzah",
+   "scope": "Before a hamzah that is always said (hamzat al-qaṭʿ), when going on, as in عليهم أأنذرتهم أم (2:6) and معكم إنما (2:14)",
+   "title": "The mīm of the plural before a hamzah",
+   "ways": [
+    {
+     "id": "sukun",
+     "description": "The mīm has no vowel"
+    },
+    {
+     "id": "silah",
+     "description": "The mīm has a ḍammah and is joined to a wāw (ṣilah)"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "130",
+     "quote": "ابن كثير وقالون بخلاف عنه يضمان الميم التي للجمع، ويصلانها بواو مع الهمز وغيرها",
+     "gives": [
+      {
+       "way": "silah",
+       "readers": [
+        "ibn-kathir",
+        "nafi.qalun"
+       ]
+      },
+      {
+       "way": "sukun",
+       "readers": [
+        "nafi.qalun"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "130",
+     "quote": "وورش يضمها ويصلها مع الهمزة فقط، والباقون يسكنونها",
+     "gives": [
+      {
+       "way": "silah",
+       "readers": [
+        "nafi.warsh"
+       ]
+      },
+      {
+       "way": "sukun",
+       "rest_of": "seven",
+       "except": [
+        "ibn-kathir",
+        "nafi.qalun"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "9",
+     "verse": "111",
+     "quote": "وصل ضم ميم الجمع قبل محرك دراكا وقالون بتخييره جلا",
+     "gives": [
+      {
+       "way": "silah",
+       "readers": [
+        "ibn-kathir",
+        "nafi.qalun"
+       ]
+      },
+      {
+       "way": "sukun",
+       "readers": [
+        "nafi.qalun"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The sign of Ibn Kathīr. Qālūn leaves the choice."
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "10",
+     "verse": "112",
+     "quote": "ومن قبل همز القطع صلها لورشهم وأسكنها الباقون بعد لتكملا",
+     "gives": [
+      {
+       "way": "silah",
+       "readers": [
+        "nafi.warsh"
+       ]
+      },
+      {
+       "way": "sukun",
+       "rest_of": "seven",
+       "except": [
+        "ibn-kathir",
+        "nafi.qalun"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "187",
+     "quote": "ابن كثير وأبو جعفر وقالون بخلاف عنه يضمون [الميم] التي للجمع [ويصلونها] بواو مع الهمزة وغيرها",
+     "gives": [
+      {
+       "way": "silah",
+       "readers": [
+        "ibn-kathir",
+        "abu-jafar",
+        "nafi.qalun"
+       ]
+      },
+      {
+       "way": "sukun",
+       "readers": [
+        "nafi.qalun"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "187",
+     "quote": "وورش يضمها [ويصلها] مع الهمزة فقط، والباقون يسكنونها",
+     "gives": [
+      {
+       "way": "silah",
+       "readers": [
+        "nafi.warsh"
+       ]
+      },
+      {
+       "way": "sukun",
+       "rest_of": "ten",
+       "except": [
+        "ibn-kathir",
+        "abu-jafar",
+        "nafi.qalun"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "14",
+     "verse": "13",
+     "quote": "وصل ضم ميم الجمع أصل",
+     "gives": [
+      {
+       "way": "silah",
+       "readers": [
+        "abu-jafar"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The sign of Abū Jaʿfar."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/273",
+     "quote": "فضم الميم من جميع ذلك، ووصلها بواو فى اللفظ وصلا ابن كثير وأبو جعفر واختلف عن قالون",
+     "gives": [
+      {
+       "way": "silah",
+       "readers": [
+        "ibn-kathir",
+        "abu-jafar",
+        "nafi.qalun"
+       ]
+      },
+      {
+       "way": "sukun",
+       "readers": [
+        "nafi.qalun"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ]
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/274",
+     "quote": "ووافق ورش على الصلة إذا وقع بعد ميم الجمع همزة قطع",
+     "gives": [
+      {
+       "way": "silah",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ]
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/274",
+     "quote": "والباقون بإسكان الميم فى جميع القرآن وأجمعوا على إسكانها وقفاً",
+     "gives": [
+      {
+       "way": "sukun",
+       "rest_of": "ten",
+       "except": [
+        "ibn-kathir",
+        "abu-jafar",
+        "nafi.qalun",
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ]
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "109",
+     "quote": "فإذا لقيتها ألف أصلية وصل الميم بواو فى الوصل",
+     "gives": [
+      {
+       "way": "silah",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "note": "From Warsh. The page calls the hamzah an alif of the word itself."
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "108",
+     "quote": "فكان ابن كثير يصل الميم بواو انضمت الهاء قبلها أو انكسرت",
+     "gives": [
+      {
+       "way": "silah",
+       "readers": [
+        "ibn-kathir"
+       ]
+      }
+     ]
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "88",
+     "quote": "وأبو جعفر وابن كثير يضمان كل ميم جمع في جميع القرآن",
+     "gives": [
+      {
+       "way": "silah",
+       "readers": [
+        "abu-jafar",
+        "ibn-kathir"
+       ]
+      }
+     ]
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "88",
+     "quote": "ونافع يخير في ذلك برواية اسماعيل وقالون",
+     "gives": [
+      {
+       "way": "silah",
+       "readers": [
+        "nafi.qalun"
+       ]
+      },
+      {
+       "way": "sukun",
+       "readers": [
+        "nafi.qalun"
+       ]
+      }
+     ],
+     "note": "Ismāʿīl is another transmitter from Nāfiʿ, not one of the two counted here."
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "89",
+     "quote": "وأما رواية ورش فإنه يضم الميم عند ألف القطع ويسكن ما سوى ذلك",
+     "gives": [
+      {
+       "way": "silah",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ]
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "108",
+     "quote": "فقال إسماعيل بن جعفر وابن جماز وقالون والمسيبى: الهاء مكسورة والميم مرفوعة أو منجزمة، أنت فيها مخير",
+     "gives": [
+      {
+       "way": "silah",
+       "readers": [
+        "nafi.qalun"
+       ]
+      },
+      {
+       "way": "sukun",
+       "readers": [
+        "nafi.qalun"
+       ]
+      }
+     ],
+     "note": "The first two named and al-Musayyabī are other transmitters from Nāfiʿ. The page goes on with a report from which Ibn Mujāhid concludes that Nāfiʿ himself read without a vowel."
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "109",
+     "quote": "وكان أبو عمرو وعاصم وابن عامر والكسائى يكسرون الهاء ويسكنون الميم",
+     "gives": [
+      {
+       "way": "sukun",
+       "readers": [
+        "abu-amr",
+        "asim",
+        "ibn-amir",
+        "kisai"
+       ]
+      }
+     ]
+    }
+   ],
+   "why": [],
+   "note": "How long the added wāw is before the hamzah follows the rule of the madd. For Ḥamzah's stop on a word after it see the rule on stopping on a hamzah."
+  },
+  {
+   "id": "ha-mim-jam.sakin-ya",
+   "scope": "Before a letter without a vowel, when a yāʾ without a vowel is before the hāʾ, as in عليهم القتال (2:246) and يريهم الله (2:167)",
+   "title": "The hāʾ and the mīm before a letter without a vowel, after a yāʾ",
+   "ways": [
+    {
+     "id": "kasr-damm",
+     "description": "The hāʾ has a kasrah and the mīm a ḍammah"
+    },
+    {
+     "id": "kasr-kasr",
+     "description": "Both have a kasrah"
+    },
+    {
+     "id": "damm-damm",
+     "description": "Both have a ḍammah"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "130",
+     "quote": "حمزة والكسائي: يضمان الهاء والميم إذا كان قبل الهاء كسرة أو ياء ساكنة؛ وأتى بعد الميم ألف وصل",
+     "gives": [
+      {
+       "way": "damm-damm",
+       "readers": [
+        "hamzah",
+        "kisai"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "131",
+     "quote": "وأبو عمرو يكسر الهاء والميم في ذلك كله في حال الوصل أيضا. والباقون: يكسرون الهاء ويضمون الميم فيه",
+     "gives": [
+      {
+       "way": "kasr-kasr",
+       "readers": [
+        "abu-amr"
+       ]
+      },
+      {
+       "way": "kasr-damm",
+       "rest_of": "seven",
+       "except": [
+        "hamzah",
+        "kisai"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The rest are those other than Ḥamzah and al-Kisāʾī, named on page 130."
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "10",
+     "verse": "113",
+     "quote": "ومن دون وصل ضمها قبل ساكن لكل وبعد الهاء كسر فتى العلا",
+     "gives": [
+      {
+       "way": "kasr-kasr",
+       "readers": [
+        "abu-amr"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "Abū ʿAmr b. al-ʿAlāʾ is named. The mīm has a ḍammah for all the others."
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "10",
+     "verse": "114",
+     "quote": "مع الكسر قبل الها أو الياء ساكنا وفى الوصل كسر الهاء بالضم شمللا",
+     "gives": [
+      {
+       "way": "damm-damm",
+       "readers": [
+        "hamzah",
+        "kisai"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The sign of Ḥamzah and al-Kisāʾī: their hāʾ has a ḍammah when going on, and verse 113 gives the mīm its ḍammah."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "187",
+     "quote": "حمزة والكسائي وخلف يضمون الهاء والميم إذا كان قبل الهاء كسرة أو ياء ساكنة وأتى بعد الميم ألف وصل",
+     "gives": [
+      {
+       "way": "damm-damm",
+       "readers": [
+        "hamzah",
+        "kisai",
+        "khalaf"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "188",
+     "quote": "وكذلك يعقوب ورويس على أصلهما المتقدم",
+     "gives": [
+      {
+       "way": "damm-damm",
+       "readers": [
+        "yaqub"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "\"Their rule given before\" is the ḍammah of the hāʾ after a yāʾ. That the mīm follows it is said in al-Durrah."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "188",
+     "quote": "وأبو عمرو يكسر الهاء والميم في ذلك كله في حال الوصل أيضاً",
+     "gives": [
+      {
+       "way": "kasr-kasr",
+       "readers": [
+        "abu-amr"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "188",
+     "quote": "والباقون يكسرون الهاء ويضمون الميم فيه",
+     "gives": [
+      {
+       "way": "kasr-damm",
+       "rest_of": "ten",
+       "except": [
+        "hamzah",
+        "kisai",
+        "khalaf",
+        "yaqub",
+        "abu-amr"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "14",
+     "verse": "13",
+     "quote": "وقبل ساكن أتبعا حز غيره أصله تلا",
+     "gives": [
+      {
+       "way": "damm-damm",
+       "readers": [
+        "yaqub"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The sign of Yaʿqūb: his mīm follows the vowel of his hāʾ. The others of this poem follow their base."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/274",
+     "quote": "فكسر الميم والهاء فى ذلك كله أبو عمرو",
+     "gives": [
+      {
+       "way": "kasr-kasr",
+       "readers": [
+        "abu-amr"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ]
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/274",
+     "quote": "وضم الميم وكسر الهاء نافع وابن كثير وابن عامر وعاصم وأبو جعفر، وضم الميم والهاء جميعا حمزة والكسائى وخلف",
+     "gives": [
+      {
+       "way": "kasr-damm",
+       "readers": [
+        "nafi",
+        "ibn-kathir",
+        "ibn-amir",
+        "asim",
+        "abu-jafar"
+       ]
+      },
+      {
+       "way": "damm-damm",
+       "readers": [
+        "hamzah",
+        "kisai",
+        "khalaf"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ]
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/274",
+     "quote": "وأتبع يعقوب الميم الهاء على أصله المتقدم فضمها حيث ضم الهاء وكسرها حيث كسرها",
+     "gives": [
+      {
+       "way": "damm-damm",
+       "readers": [
+        "yaqub"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "His hāʾ has a ḍammah after a yāʾ."
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "109",
+     "quote": "فكان عاصم ونافع وابن كثير وابن عامر يمضون على كسر الهاء ويضمون الميم إذا لقيها ساكن",
+     "gives": [
+      {
+       "way": "kasr-damm",
+       "readers": [
+        "asim",
+        "nafi",
+        "ibn-kathir",
+        "ibn-amir"
+       ]
+      }
+     ]
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "109",
+     "quote": "وكان أبو عمرو يكسر الهاء أيضاً ويكسر الميم",
+     "gives": [
+      {
+       "way": "kasr-kasr",
+       "readers": [
+        "abu-amr"
+       ]
+      }
+     ]
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "109",
+     "quote": "وكان حمزة والكسائى يضمان الميم والهاء معاً",
+     "gives": [
+      {
+       "way": "damm-damm",
+       "readers": [
+        "hamzah",
+        "kisai"
+       ]
+      }
+     ]
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "88",
+     "quote": "فإن أبا جعفر ونافعاً وابن كثير وابن عامر وعاصماً يكسرون الهاء ويضمون الميم فيها. وأبو عمرو يكسر الهاء والميم جميعاً فيها. وحمزة والكسائي وخلف يضمون الهاء والميم جميعاً فيها",
+     "gives": [
+      {
+       "way": "kasr-damm",
+       "readers": [
+        "abu-jafar",
+        "nafi",
+        "ibn-kathir",
+        "ibn-amir",
+        "asim"
+       ]
+      },
+      {
+       "way": "kasr-kasr",
+       "readers": [
+        "abu-amr"
+       ]
+      },
+      {
+       "way": "damm-damm",
+       "readers": [
+        "hamzah",
+        "kisai",
+        "khalaf"
+       ]
+      }
+     ]
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "88",
+     "quote": "ويعقوب يكسرها إذا كسر الهاء قبلها، ويضمها إذا ضم الهاء قبلها",
+     "gives": [
+      {
+       "way": "damm-damm",
+       "readers": [
+        "yaqub"
+       ]
+      }
+     ],
+     "note": "On the mīm."
+    }
+   ],
+   "why": [],
+   "note": "This is only when going on. When stopping, the mīm has no vowel for all, and each has the hāʾ by his own rule: the ḍammah for Yaʿqūb, and for Ḥamzah in the three words above; the kasrah for Ḥamzah in the other words, and for al-Kisāʾī and Khalaf (Taḥbīr p. 187)."
+  },
+  {
+   "id": "ha-mim-jam.sakin-kasrah",
+   "scope": "Before a letter without a vowel, when a kasrah is before the hāʾ, as in قلوبهم العجل (2:93) and بهم الأسباب (2:166), other than the words whose yāʾ is dropped",
+   "title": "The hāʾ and the mīm before a letter without a vowel, after a kasrah",
+   "ways": [
+    {
+     "id": "kasr-damm",
+     "description": "The hāʾ has a kasrah and the mīm a ḍammah"
+    },
+    {
+     "id": "kasr-kasr",
+     "description": "Both have a kasrah"
+    },
+    {
+     "id": "damm-damm",
+     "description": "Both have a ḍammah"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "130",
+     "quote": "حمزة والكسائي: يضمان الهاء والميم إذا كان قبل الهاء كسرة أو ياء ساكنة؛ وأتى بعد الميم ألف وصل",
+     "gives": [
+      {
+       "way": "damm-damm",
+       "readers": [
+        "hamzah",
+        "kisai"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "131",
+     "quote": "وأبو عمرو يكسر الهاء والميم في ذلك كله في حال الوصل أيضا. والباقون: يكسرون الهاء ويضمون الميم فيه",
+     "gives": [
+      {
+       "way": "kasr-kasr",
+       "readers": [
+        "abu-amr"
+       ]
+      },
+      {
+       "way": "kasr-damm",
+       "rest_of": "seven",
+       "except": [
+        "hamzah",
+        "kisai"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The rest are those other than Ḥamzah and al-Kisāʾī, named on page 130."
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "10",
+     "verse": "113",
+     "quote": "ومن دون وصل ضمها قبل ساكن لكل وبعد الهاء كسر فتى العلا",
+     "gives": [
+      {
+       "way": "kasr-kasr",
+       "readers": [
+        "abu-amr"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "Abū ʿAmr b. al-ʿAlāʾ is named. The mīm has a ḍammah for all the others."
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "10",
+     "verse": "114",
+     "quote": "مع الكسر قبل الها أو الياء ساكنا وفى الوصل كسر الهاء بالضم شمللا",
+     "gives": [
+      {
+       "way": "damm-damm",
+       "readers": [
+        "hamzah",
+        "kisai"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The sign of Ḥamzah and al-Kisāʾī: their hāʾ has a ḍammah when going on, and verse 113 gives the mīm its ḍammah."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "187",
+     "quote": "حمزة والكسائي وخلف يضمون الهاء والميم إذا كان قبل الهاء كسرة أو ياء ساكنة وأتى بعد الميم ألف وصل",
+     "gives": [
+      {
+       "way": "damm-damm",
+       "readers": [
+        "hamzah",
+        "kisai",
+        "khalaf"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "188",
+     "quote": "وافقه يعقوب فيما لم يكن قبل الهاء [ياء] [ساكنة]",
+     "gives": [
+      {
+       "way": "kasr-kasr",
+       "readers": [
+        "yaqub"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "With Abū ʿAmr, who has a kasrah in both."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "188",
+     "quote": "وأبو عمرو يكسر الهاء والميم في ذلك كله في حال الوصل أيضاً",
+     "gives": [
+      {
+       "way": "kasr-kasr",
+       "readers": [
+        "abu-amr"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "188",
+     "quote": "والباقون يكسرون الهاء ويضمون الميم فيه",
+     "gives": [
+      {
+       "way": "kasr-damm",
+       "rest_of": "ten",
+       "except": [
+        "hamzah",
+        "kisai",
+        "khalaf",
+        "yaqub",
+        "abu-amr"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "14",
+     "verse": "13",
+     "quote": "وقبل ساكن أتبعا حز غيره أصله تلا",
+     "gives": [
+      {
+       "way": "kasr-kasr",
+       "readers": [
+        "yaqub"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The sign of Yaʿqūb: his mīm follows the vowel of his hāʾ. The others of this poem follow their base."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/274",
+     "quote": "فكسر الميم والهاء فى ذلك كله أبو عمرو",
+     "gives": [
+      {
+       "way": "kasr-kasr",
+       "readers": [
+        "abu-amr"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ]
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/274",
+     "quote": "وضم الميم وكسر الهاء نافع وابن كثير وابن عامر وعاصم وأبو جعفر، وضم الميم والهاء جميعا حمزة والكسائى وخلف",
+     "gives": [
+      {
+       "way": "kasr-damm",
+       "readers": [
+        "nafi",
+        "ibn-kathir",
+        "ibn-amir",
+        "asim",
+        "abu-jafar"
+       ]
+      },
+      {
+       "way": "damm-damm",
+       "readers": [
+        "hamzah",
+        "kisai",
+        "khalaf"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ]
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/274",
+     "quote": "وأتبع يعقوب الميم الهاء على أصله المتقدم فضمها حيث ضم الهاء وكسرها حيث كسرها",
+     "gives": [
+      {
+       "way": "kasr-kasr",
+       "readers": [
+        "yaqub"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "His hāʾ has a kasrah after a kasrah."
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "109",
+     "quote": "فكان عاصم ونافع وابن كثير وابن عامر يمضون على كسر الهاء ويضمون الميم إذا لقيها ساكن",
+     "gives": [
+      {
+       "way": "kasr-damm",
+       "readers": [
+        "asim",
+        "nafi",
+        "ibn-kathir",
+        "ibn-amir"
+       ]
+      }
+     ]
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "109",
+     "quote": "وكان أبو عمرو يكسر الهاء أيضاً ويكسر الميم",
+     "gives": [
+      {
+       "way": "kasr-kasr",
+       "readers": [
+        "abu-amr"
+       ]
+      }
+     ]
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "109",
+     "quote": "وكان حمزة والكسائى يضمان الميم والهاء معاً",
+     "gives": [
+      {
+       "way": "damm-damm",
+       "readers": [
+        "hamzah",
+        "kisai"
+       ]
+      }
+     ]
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "88",
+     "quote": "فإن أبا جعفر ونافعاً وابن كثير وابن عامر وعاصماً يكسرون الهاء ويضمون الميم فيها. وأبو عمرو يكسر الهاء والميم جميعاً فيها. وحمزة والكسائي وخلف يضمون الهاء والميم جميعاً فيها",
+     "gives": [
+      {
+       "way": "kasr-damm",
+       "readers": [
+        "abu-jafar",
+        "nafi",
+        "ibn-kathir",
+        "ibn-amir",
+        "asim"
+       ]
+      },
+      {
+       "way": "kasr-kasr",
+       "readers": [
+        "abu-amr"
+       ]
+      },
+      {
+       "way": "damm-damm",
+       "readers": [
+        "hamzah",
+        "kisai",
+        "khalaf"
+       ]
+      }
+     ]
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "88",
+     "quote": "ويعقوب يكسرها إذا كسر الهاء قبلها، ويضمها إذا ضم الهاء قبلها",
+     "gives": [
+      {
+       "way": "kasr-kasr",
+       "readers": [
+        "yaqub"
+       ]
+      }
+     ],
+     "note": "On the mīm."
+    }
+   ],
+   "why": [],
+   "note": "This is only when going on. When stopping, the mīm has no vowel and the hāʾ has a kasrah for all. In ويلههم الأمل (15:3), يغنهم الله (24:32) and وقهم السيئات (40:9), whose yāʾ is dropped, the mīm of Ruways follows his hāʾ, which has two ways by al-Nashr (1/273-274). The others read these three as here."
+  }
+ ],
+ "notes": [
+  {
+   "scope": "One report from Ibn Jammāz",
+   "book": "nashr-dabba",
+   "page": "1/274",
+   "quote": "وانفرد الهذلى عن الهاشمى عن ابن جماز بعدم الصلة مطلقا كيف وقعت إلا أنه مقيد بما لم يكن قبل همز قطع",
+   "says": "Al-Hudhalī alone tells it: no added wāw, except before a hamzah. It is recorded and not entered as his reading."
+  },
+  {
+   "scope": "ببغيهم (6:146) and حليهم (7:148)",
+   "book": "nashr-dabba",
+   "page": "1/273",
+   "quote": "وانفرد فارس بن احمد عن يعقوب بضم الهاء فى (ببغيهم) فى الأنعام (وحليهم) فى الأعراف، ولم يرو ذلك غيره",
+   "says": "Fāris b. Aḥmad alone tells a ḍammah of the hāʾ in these two from Yaʿqūb."
+  },
+  {
+   "scope": "أيديهن وأرجلهن (60:12)",
+   "book": "nashr-dabba",
+   "page": "1/273",
+   "quote": "وانفرد ابن مهران عن يعقوب بكسر الهاء من (أيديهن وأرجلهن)",
+   "says": "Ibn Mihrān alone tells a kasrah of the hāʾ here from Yaʿqūb. He is the author of al-Mabsūṭ, where it is on page 88."
+  },
+  {
+   "scope": "Other transmitters from al-Kisāʾī",
+   "book": "mabsut-hakimi-1401",
+   "page": "89",
+   "quote": "والكسائي في رواية نصير يضم الميم عند رؤوس الآيات إذا كان ما قبل الميم مضموماً",
+   "says": "Nuṣayr, and Qutaybah after him on the page, have the ḍammah of the mīm in some places. Neither is one of the two transmitters counted here."
+  },
+  {
+   "scope": "Which way for Qālūn came through which teacher",
+   "book": "tahbir-qudah-1421",
+   "page": "187",
+   "quote": "وبالإسكان قرأ المؤلف لقالون على أبي الحسن وبالصلة على أبي الفتح",
+   "says": "\"The author\" is al-Dānī."
+  }
+ ],
+ "left": [
+  "The reasons the scholars give for each way.",
+  "Whether Qālūn's two ways may be mixed in one reading.",
+  "The words of Ṭayyibat al-Nashr itself. For its path, al-Nashr is cited."
+ ]
+}

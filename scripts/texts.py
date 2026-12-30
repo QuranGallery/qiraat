@@ -11,11 +11,14 @@ import surahs
 
 ROOT = Path(__file__).parent.parent
 LABEL = ("**A draft. Not for recitation, teaching or printing.** No scholar has reviewed this text. The general rules, such as the length of the madd "
-         "and how to stop, are not entered yet, and the text has not been compared with a printed muṣḥaf of its reading.")
+         "and how to stop, are recorded apart and are not applied here, and the text has not been compared with a printed muṣḥaf of its reading.")
 RULE_LABEL = "**A draft.** No scholar has reviewed this page."
 KEY = ("**bold**: verified. *(d)*: disputed. No mark: unverified, which is every reading that rests on one family of books. **?**: not known yet. "
        "⁺ after a way: a book of another route, which does not depend on the books of this path, gives it too. "
        "Ways in square brackets are not of this path: a book of another route gives them to this reader, or (*wrong*) mentions them and calls them wrong.")
+LONG_KEY = KEY.replace("after a way:", "after a reader:").replace("gives it too.", "gives him this way too.").replace(
+    "Ways in square brackets are not of this path: a book of another route gives them to this reader, or (*wrong*) mentions them and calls them wrong.",
+    "A reader in square brackets does not have the way by this path: a book of another route gives it to him, or (*wrong*) mentions it from him and calls it wrong.")
 NAMES = {
     "nafi": "Nāfiʿ", "ibn-kathir": "Ibn Kathīr", "abu-amr": "Abū ʿAmr", "ibn-amir": "Ibn ʿĀmir", "asim": "ʿĀṣim", "hamzah": "Ḥamzah",
     "kisai": "al-Kisāʾī", "abu-jafar": "Abū Jaʿfar", "yaqub": "Yaʿqūb", "khalaf": "Khalaf (one of the ten)",
@@ -48,18 +51,21 @@ def cites(evidence, numbers, books):
 
 def combinations(doc, cells):
     """Every form of each word this reader has: {place: [form, ...]}, the forms of one entry kept together."""
-    forms = {p: [] for p in surahs.ruler_words(doc)}
-    choices = [[(e, next(w for w in e["ways"] if w["id"] == way)) for way in cells[e["id"]]["ways"]] for e in doc["entries"]]
-    if not all(choices):
+    ruler = surahs.ruler_words(doc)
+    forms = {p: [word] for p, word in ruler.items()}
+    if not all(cells[e["id"]]["ways"] for e in doc["entries"]):
         return None
-    for combo in surahs.itertools.product(*choices):
-        words = surahs.apply([x for _, w in combo for x in w["edits"]], surahs.ruler_words(doc))
-        for e, w in combo:
-            for p in e["places"] if "sign" in w else ():
-                words[p] += f"<sup>{w['sign']}</sup>"
-        for place, word in words.items():
-            if word not in forms[place]:
-                forms[place].append(word)
+    for group in surahs.groups(doc["entries"]):
+        found = {p: [] for e in group for p in e["places"]}
+        for combo in surahs.itertools.product(*([(e, w) for w in e["ways"] if w["id"] in cells[e["id"]]["ways"]] for e in group)):
+            words = surahs.apply([x for _, w in combo for x in w["edits"]], {p: ruler[p] for p in found})
+            for e, w in combo:
+                for p in e["places"] if "sign" in w else ():
+                    words[p] += f"<sup>{w['sign']}</sup>"
+            for place, word in words.items():
+                if word not in found[place]:
+                    found[place].append(word)
+        forms.update(found)
     return forms
 
 
@@ -80,6 +86,32 @@ def shown(cell):
     show = lambda w, c: (f"**{w}**" if c["status"] == "verified" else w + (" *(d)*" if c["status"] == "disputed" else "")) + ("⁺" if c["agrees"] else "")
     return (" / ".join(show(w, c) for w, c in cell["ways"].items()) or "**?**") + "".join(f" [{w}]" for w in cell["elsewhere"]) + "".join(
         f" [{w} *wrong*]" for w in cell["rejected"])
+
+
+def readers_table(e, cells):
+    """One entry of a long surah: a row for each way, a column for each path, and in each cell the readers."""
+    def who(path, mark):
+        marks = {t: mark(cells[path][t]) for t in surahs.transmitters(check.READINGS)}
+        out = []
+        for imam in surahs.TEN:
+            pair = surahs.expand(imam, check.READINGS)
+            whole = len({marks[t] for t in pair}) == 1
+            out += [marks[t].format(name(r)) for r, t in ([(imam, pair[0])] if whole else zip(pair, pair)) if marks[t]]
+        return ", ".join(out)
+
+    def way(w):
+        def mark(cell):
+            out = "[{0}]" if w in cell["elsewhere"] else ""
+            if w in cell["ways"]:
+                c = cell["ways"][w]
+                out = {"verified": "**{0}**", "disputed": "{0} *(d)*"}.get(c["status"], "{0}") + ("⁺" if c["agrees"] else "")
+            return " ".join(filter(None, (out, "[{0} *wrong*]" if w in cell["rejected"] else "")))
+        return mark
+
+    rows = [(w["id"], [who(path, way(w["id"])) for path in surahs.PATHS]) for w in e["ways"]]
+    rows.append(("**?**", [who(path, lambda cell: "" if cell["ways"] else "{0}") for path in surahs.PATHS]))
+    return "\n".join(["| Way | " + " | ".join(f"By the path of {title}" for title in surahs.PATHS.values()) + " |", "|---" * (len(surahs.PATHS) + 1) + "|"]
+                     + [f"| {w} | " + " | ".join(row) + " |" for w, row in rows if w != "**?**" or any(row)])
 
 
 def quoted(x):
@@ -145,32 +177,39 @@ def build(folder=ROOT / "data"):
         places = lambda e: ", ".join(e["places"])
         word = lambda e: " ".join(dict.fromkeys(surahs.ruler_words(doc)[p] for p in e["places"]))
 
+        long = len(entries) > 12  # one table for the whole surah would be too wide to read
+        whole = lambda path, t: all(result[e["id"]][path][t]["ways"] for e in entries)
         both = [f"# Surah {doc['surah']}: the readings side by side", LABEL,
                 "Made by `scripts/texts.py` from `data/`. Places are surah:verse:word, on the text of Ḥafṣ with the Kufan count.",
-                KEY]
+                LONG_KEY if long else KEY]
         for path, title in surahs.PATHS.items():
             both.append(f"## By the path of {title}")
+            if long:
+                both.append("The whole text of each reader: " + (", ".join(f"[{name(t)}]({path}/{t}.md)" for t in readers if whole(path, t)) or "none yet") + ".")
+                continue
             head = "| Reader | " + " | ".join(f"{word(e)}<br>{e['title']}<br>{places(e)}" for e in entries) + " |"
             rows = [head, "|---" * (len(entries) + 1) + "|"]
             for t in readers:
                 cells = [shown(result[e["id"]][path][t]) for e in entries]
-                whole = all(result[e["id"]][path][t]["ways"] for e in entries)
-                rows.append(f"| {f'[{name(t)}]({path}/{t}.md)' if whole else name(t)} | " + " | ".join(cells) + " |")
+                rows.append(f"| {f'[{name(t)}]({path}/{t}.md)' if whole(path, t) else name(t)} | " + " | ".join(cells) + " |")
             both.append("\n".join(rows))
         both.append("## The differences, and what the books say")
         for n, e in enumerate(entries, 1):
             both += [f"### {n}. {word(e)} ({places(e)}): {e['title']}", "\n".join(f"- **{w['id']}**: {w['description']}." for w in e["ways"])]
+            if long:
+                both.append(readers_table(e, result[e["id"]]))
             if "note" in e:
                 both.append(e["note"])
             both.append(evidence_rows(e, books))
-            both += ["Why, as the scholars explain it:", "\n".join(f"- **{x['way']}**: {x['says']} {cite(x, books)}\n  <br><span dir=\"rtl\" lang=\"ar\">{x['quote']}</span>" for x in e["why"])]
+            if e["why"]:
+                both += ["Why, as the scholars explain it:", "\n".join(f"- **{x['way']}**: {x['says']} {cite(x, books)}\n  <br><span dir=\"rtl\" lang=\"ar\">{x['quote']}</span>" for x in e["why"])]
         listed = lambda items: "\n".join(f"- {', '.join(x['places'])}: {x['says']} {cite(x, books)}\n  <br><span dir=\"rtl\" lang=\"ar\">{x['quote']}</span>" for x in items)
-        both += ["## What the books say is agreed", listed(doc["agreed"]),
-                 "## Reports from outside the twenty transmitters", "They are recorded because the books have them. They are not among the readings above.", listed(doc["reports"])]
+        both += ["## What the books say is agreed", listed(doc["agreed"])] if doc["agreed"] else []
+        both += [] if not doc["reports"] else ["## Reports from outside the twenty transmitters", "They are recorded because the books have them. They are not among the readings above.", listed(doc["reports"])]
         ends = doc["verse_ends"]
         both += ["## Where the counts end a verse differently",
                  "\n".join(f"- After {d['after']} ({surahs.ruler_words(doc)[d['after']]}): counted by the {', '.join(COUNTS[c] for c in d['counted_by'])}; not by the "
-                           f"{', '.join(COUNTS[c] for c in COUNTS if c not in d['counted_by'])}." for d in ends["differences"]),
+                           f"{', '.join(COUNTS[c] for c in COUNTS if c not in d['counted_by'])}." for d in ends["differences"]) or "In no place.",
                  "\n".join(f"{cite(c, books)}\n<br><span dir=\"rtl\" lang=\"ar\">{c['quote']}</span>" for c in ends["evidence"]),
                  "## Not entered yet", "\n".join(f"- {x}" for x in doc["left"])]
         files[f"{number}/compare.md"] = "\n\n".join(both) + "\n"
@@ -208,7 +247,7 @@ def build(folder=ROOT / "data"):
                 double = [n for n, e in enumerate(entries, 1) if len(cells[e["id"]]["ways"]) > 1]
                 if len(double) > 1:
                     text.append(f"Places {', '.join(map(str, double))} each have two ways here. Which of them go together is not recorded, beyond what the notes above say, so they may not simply be combined.")
-                text.append(f"The words without a number are those of the ruler. We have entered no difference among the twenty in them. The evidence, the reasons and what is not entered yet are in [the comparison](../compare.md).")
+                text.append(f"The words without a number are those of the ruler. We have entered no word difference among the twenty in them. The evidence, the reasons and what is not entered yet are in [the comparison](../compare.md).")
                 files[f"{number}/{path}/{t}.md"] = "\n\n".join(text) + "\n"
     return files
 

@@ -14,7 +14,7 @@ TEN = SEVEN + ("abu-jafar", "yaqub", "khalaf")
 COUNTS = ("madani-first", "madani-last", "makki", "basri", "shami", "kufi")
 PLACE = re.compile(r"([1-9][0-9]{0,2}):([1-9][0-9]{0,2}):([1-9][0-9]{0,2})")
 VERSE = re.compile(r"[1-9][0-9]{0,3}(-[1-9][0-9]{0,3})?")
-QURAN = re.compile(r"[\u0621-\u063a\u0641-\u0652\u0670\u0671\u06e5\u06e6]+")
+QURAN = re.compile(r"[\u0621-\u063a\u0640-\u0655\u0670\u0671\u06e5-\u06e7]+")
 TOP = ({"format", "surah", "ruler", "verse_ends", "agreed", "entries", "reports", "left"}, set())
 RECORDS = {
     "ruler": ({"source", "verses"}, set()),
@@ -125,6 +125,15 @@ def forms(entry, way, words):
     way = next(w for w in entry["ways"] if w["id"] == way)
     read = apply(way["edits"], dict(words))
     return {p: read[p] + (f" ({way['sign']})" if "sign" in way else "") for p in entry["places"]}
+
+
+def groups(entries):
+    """The entries in groups: two entries that share a place are in one group."""
+    out = []
+    for e in entries:
+        near = [g for g in out if any(e["places"].keys() & x["places"].keys() for x in g)]
+        out = [g for g in out if g not in near] + [[x for g in near for x in g] + [e]]
+    return out
 
 
 def ruler_words(doc):
@@ -308,9 +317,10 @@ def check_doc(name, doc, books, readings, mistakes, tools, rule=False):
             order.append(entry)
     if errors:
         return errors
-    for combo in itertools.product(*(e["ways"] for e in order)):  # shortcut: every combination; by verse when a surah has more than 12 entries
-        try:
-            apply([x for w in combo for x in w["edits"]], dict(words))
-        except ValueError as problem:
-            return [f"{name}: {problem}"]
+    for group in groups(order):
+        for combo in itertools.product(*(e["ways"] for e in group)):
+            try:
+                apply([x for w in combo for x in w["edits"]], dict(words))
+            except ValueError as problem:
+                return [f"{name}: {problem}"]
     return []

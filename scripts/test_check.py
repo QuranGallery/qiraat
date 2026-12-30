@@ -224,6 +224,55 @@ class Checks(unittest.TestCase):
             self.assertEqual(have("1.al-sirat", "sin"), of("ibn-kathir.qunbul", "yaqub.ruways"))
             self.assertTrue(all(c["ways"] for e in read.values() for c in e[path].values()))
 
+    def test_baqarah(self):
+        """Readings of al-Baqarah that every student knows, and the size of each count. They guard the entries; they are not evidence."""
+        doc = json.loads((DATA / "surahs" / "002.json").read_text(encoding="utf-8"))
+        size = {c: 286 + sum((c in d["counted_by"]) - ("kufi" in d["counted_by"]) for d in doc["verse_ends"]["differences"]) for c in surahs.COUNTS}
+        self.assertEqual(size, {"madani-first": 285, "madani-last": 285, "makki": 285, "basri": 287, "shami": 285, "kufi": 286})
+        read = json.loads(texts.build()["002/readings.json"])["readings"]
+        of = lambda *imams: {t for i in imams for t in surahs.expand(i, READINGS)}
+        known = {
+            "2.yakhdaun": ("alif", of("nafi", "ibn-kathir", "abu-amr")),
+            "2.yakdhibun": ("light", of("asim", "hamzah", "kisai", "khalaf")),
+            "2.fa-azallahuma": ("alif", of("hamzah")),
+            "2.wa-qalu": ("hadhf", of("ibn-amir")),
+            "2.fa-yakun": ("nasb", of("ibn-amir")),
+            "2.wattakhidhu": ("fath", of("nafi", "ibn-amir")),
+            "2.wa-wassa": ("awsa", of("nafi", "abu-jafar", "ibn-amir")),
+            "2.laysa-al-birr": ("nasb", of("hamzah", "asim.hafs")),
+            "2.yaqula": ("raf", of("nafi")),
+            "2.al-afw": ("raf", of("abu-amr")),
+            "2.ataytum": ("short", of("ibn-kathir")),
+            "2.nunshizuha": ("zay", of("asim", "hamzah", "kisai", "khalaf", "ibn-amir")),
+            "2.tasaddaqu": ("light", of("asim")),
+            "2.tijarah": ("nasb", of("asim")),
+            "2.maysarah": ("damm", of("nafi")),
+            "2.fa-yaghfir": ("raf", of("asim", "ibn-amir", "abu-jafar", "yaqub")),
+            "2.nufarriqu": ("ya", of("yaqub")),
+        }
+        for path in surahs.PATHS:
+            for entry, (way, readers) in known.items():
+                with self.subTest(path=path, entry=entry):
+                    self.assertEqual({t for t, c in read[entry][path].items() if way in c["ways"]}, readers)
+            self.assertTrue(all(c["ways"] for e in read.values() for c in e[path].values()))
+
+    def test_readers_table(self):
+        """A way that is held and also called wrong shows both, and the pair of an imam is then not merged."""
+        way = {"yes": {"ways": {"a": {"status": "disputed", "agrees": [1]}}, "elsewhere": {}, "rejected": {"a": [2]}},
+               "no": {"ways": {"a": {"status": "disputed", "agrees": [1]}}, "elsewhere": {}, "rejected": {}},
+               "other": {"ways": {}, "elsewhere": {"a": [0]}, "rejected": {}}}
+        kind = lambda t: "yes" if t == "asim.hafs" else "other" if t.startswith("hamzah") else "no"
+        cells = {path: {t: way[kind(t)] for t in surahs.transmitters(READINGS)} for path in surahs.PATHS}
+        table = texts.readers_table({"ways": [{"id": "a"}]}, cells)
+        for text in ("Ḥafṣ from ʿĀṣim *(d)*⁺ [Ḥafṣ from ʿĀṣim *wrong*]", "Shuʿbah from ʿĀṣim *(d)*⁺,", "Nāfiʿ *(d)*⁺,", "[Ḥamzah],", "| **?** | Ḥamzah |"):
+            self.assertIn(text, table)
+
+    def test_groups(self):
+        e = lambda *places: {"places": dict.fromkeys(places, "x")}
+        a, b, c, d = e("1"), e("2"), e("1", "2"), e("3")
+        self.assertEqual([len(g) for g in surahs.groups([a, b, c, d])], [3, 1])
+        self.assertEqual([len(g) for g in surahs.groups([a, b, d])], [1, 1, 1])
+
     def test_pages(self):
         for a, b, same in (("1/133", "1/133-134", True), ("70", "70", True), ("1/70", "2/70", False), ("1/133-134", "1/135", False), ("70", "1/70", False)):
             self.assertEqual(same_page(a, b), same, (a, b))

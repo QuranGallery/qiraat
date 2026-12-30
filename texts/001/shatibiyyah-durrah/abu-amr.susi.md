@@ -1,6 +1,6 @@
 # Surah 1: al-Sūsī from Abū ʿAmr
 
-**A draft. Not for recitation, teaching or printing.** No scholar has reviewed this text. The general rules, such as the length of the madd and how to stop, are not entered yet, and the text has not been compared with a printed muṣḥaf of its reading.
+**A draft. Not for recitation, teaching or printing.** No scholar has reviewed this text. The general rules, such as the length of the madd and how to stop, are recorded apart and are not applied here, and the text has not been compared with a printed muṣḥaf of its reading.
 
 By the path of al-Shāṭibiyyah and al-Durrah. A stroke separates two ways of the same reader. A small word above the line names a sound that the letters cannot show. The text shows how the words are read, not how a muṣḥaf of this reading spells them. Verses are numbered by the Kufan count.
 
@@ -51,4 +51,4 @@ By the path of al-Shāṭibiyyah and al-Durrah. A stroke separates two ways of t
    > The page speaks of Abū ʿAmr. It is given to al-Sūsī only because al-Nashr 1/276 says that this book keeps the rule to him, and Taḥbīr al-Taysīr p. 189 says the same. Al-Nashr also finds a second way for al-Sūsī in this book, without merging.
    > The poem speaks of Abū ʿAmr (verse 116). It is given to al-Sūsī only because al-Nashr 1/276 says that al-Shāṭibī kept the rule to him.
 
-The words without a number are those of the ruler. We have entered no difference among the twenty in them. The evidence, the reasons and what is not entered yet are in [the comparison](../compare.md).
+The words without a number are those of the ruler. We have entered no word difference among the twenty in them. The evidence, the reasons and what is not entered yet are in [the comparison](../compare.md).

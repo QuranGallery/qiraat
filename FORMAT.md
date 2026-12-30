@@ -101,7 +101,7 @@ the order of the chapters in the books. The file is built like a surah, with the
 ## The texts
 
 `texts/` is made by `scripts/texts.py` and never edited by hand: for each surah `compare.md`, with all twenty side by side and the
-evidence, `readings.json`, the same as data, and one text for each transmitter by each path. For each general
+evidence (one table for a surah of up to twelve entries, and a table under each entry for a longer one), `readings.json`, the same as data, and one text for each transmitter by each path. For each general
 rule there is `rules/<rule>.md`, a page to read, and `rules/<rule>.json`, the same as data. In `readings.json` the numbers under
 `evidence`, `agrees`, `elsewhere` and `rejected` count the evidence of that entry from 0. `elsewhere` holds ways that only a book of another
 route gives to this reader, and `rejected` ways that such a book mentions and calls wrong.

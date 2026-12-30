@@ -1,6 +1,6 @@
 # Surah 1: the readings side by side
 
-**A draft. Not for recitation, teaching or printing.** No scholar has reviewed this text. The general rules, such as the length of the madd and how to stop, are not entered yet, and the text has not been compared with a printed muṣḥaf of its reading.
+**A draft. Not for recitation, teaching or printing.** No scholar has reviewed this text. The general rules, such as the length of the madd and how to stop, are recorded apart and are not applied here, and the text has not been compared with a printed muṣḥaf of its reading.
 
 Made by `scripts/texts.py` from `data/`. Places are surah:verse:word, on the text of Ḥafṣ with the Kufan count.
 
