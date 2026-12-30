@@ -10,7 +10,8 @@ When the work is complete, anyone will be able to:
 2. **See who said what, and why the readings differ.** Each reading, who read it, how the scholars explain it, and the book and page that
    says so.
 3. **Read each riwāyah by itself,** as a full text.
-4. **Compare** any of them side by side, word by word.
+4. **Compare** any of them side by side, word by word, and look inside each word: every letter with its signs, whether it is written, read or
+   both, and every rule that applies to it, each with its book and page.
 5. **Use the books.** As many books of qirāʾāt as we can find, recorded and, where we have the right, digitized.
 6. **See the research.** Where a book, a copyist, a printer or a digital copy made a mistake, what it was and how it is known.
 
