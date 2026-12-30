@@ -199,7 +199,7 @@ Why, as the scholars explain it:
 - *Taḥbīr al-Taysīr* p. 187 (al-Shāṭibiyyah and al-Durrah). kasrah: the rest of the ten, worked out by us as Nāfiʿ, Ibn Kathīr, Abū ʿAmr, Ibn ʿĀmir, ʿĀṣim, al-Kisāʾī, Abū Jaʿfar, Khalaf (one of the ten). The rest are those other than Ḥamzah and Yaʿqūb, named on p. 186.
   <br><span dir="rtl" lang="ar">والباقون بكسرها مطلقاً</span>
 - *al-Durrah* p. 14, verse 11-12 (al-Shāṭibiyyah and al-Durrah). kasrah: Khalaf (one of the ten); dammah: Yaʿqūb. The letter fāʾ stands for Khalaf, one of the ten, and ḥāʾ for Yaʿqūb.
-  <br><span dir="rtl" lang="ar">واكسر عليهم إليهم لديهم فتى والضم في الهاء حللا عن الياء إن تسكن</span>
+  <br><span dir="rtl" lang="ar">واكسر عليهم إليهم لديهم فتى والضم فى الهاء حللا عن الياء إن تسكن</span>
 - *al-Nashr* 1/272 (Ṭayyibat al-Nashr). dammah: Yaʿqūb, Ḥamzah.
   <br><span dir="rtl" lang="ar">وقرأ يعقوب جميع ذلك بضم الهاء، وافقه حمزة فى: عليهم وإليهم ولديهم فقط</span>
 - *al-Nashr* 1/273 (Ṭayyibat al-Nashr). kasrah: the rest of the ten, worked out by us as Nāfiʿ, Ibn Kathīr, Abū ʿAmr, Ibn ʿĀmir, ʿĀṣim, al-Kisāʾī, Abū Jaʿfar, Khalaf (one of the ten). The words follow a mention of the kasrah of the hāʾ. The rest are those other than Yaʿqūb and Ḥamzah, named on 1/272.

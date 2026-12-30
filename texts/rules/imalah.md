@@ -2519,7 +2519,7 @@ Where: In جاء (4:43) and شاء (2:20), wherever they come.
 - *al-Durrah* p. 18, verse 44 (al-Shāṭibiyyah and al-Durrah). open: Yaʿqūb. Yaʿqūb tilts nothing but the first أعمى in al-Isrāʾ, and what verse 45 adds: كافرين in 27:43. In verse 45 Ruways has كافرين and الكافرين in all places, and Rawḥ the yāʾ of يس.
   <br><span dir="rtl" lang="ar">ولا تمل حز سوى أعمى بسبحان أولا</span>
 - *al-Durrah* p. 18, verse 43 (al-Shāṭibiyyah and al-Durrah). tilted: Khalaf (one of the ten). On Khalaf, whose sign comes in verse 44. Of the three-letter verbs he tilts only these.
-  <br><span dir="rtl" lang="ar">معه عين الثلاثي ران شا جاء ميلا</span>
+  <br><span dir="rtl" lang="ar">معه عين الثلاثى ران شا جاء ميلا</span>
 - *al-Nashr* 2/41 (al-Shāṭibiyyah and al-Durrah, Ṭayyibat al-Nashr). open: Ḥafṣ from ʿĀṣim. "And he tilts nothing else."
   <br><span dir="rtl" lang="ar">ووافقهم حفص على إمالة (مجراها) فى سورة هود ولم يمل غيره</span>
 - *al-Nashr* 2/59 (al-Shāṭibiyyah and al-Durrah, Ṭayyibat al-Nashr). tilted: Ḥamzah. The ten follow, wherever and however they come.
@@ -2600,7 +2600,7 @@ Where: In فزادهم الله مرضا (2:10).
 - *al-Durrah* p. 18, verse 44 (al-Shāṭibiyyah and al-Durrah). open: Yaʿqūb. Yaʿqūb tilts nothing but the first أعمى in al-Isrāʾ, and what verse 45 adds: كافرين in 27:43. In verse 45 Ruways has كافرين and الكافرين in all places, and Rawḥ the yāʾ of يس.
   <br><span dir="rtl" lang="ar">ولا تمل حز سوى أعمى بسبحان أولا</span>
 - *al-Durrah* p. 18, verse 43 (al-Shāṭibiyyah and al-Durrah). open: Khalaf (one of the ten). On Khalaf, whose sign comes in verse 44. The middle letter of the three-letter verb is open like the words before it, and he tilts only ران, شاء and جاء.
-  <br><span dir="rtl" lang="ar">معه عين الثلاثي ران شا جاء ميلا</span>
+  <br><span dir="rtl" lang="ar">معه عين الثلاثى ران شا جاء ميلا</span>
 - *al-Nashr* 2/41 (al-Shāṭibiyyah and al-Durrah, Ṭayyibat al-Nashr). open: Ḥafṣ from ʿĀṣim. "And he tilts nothing else."
   <br><span dir="rtl" lang="ar">ووافقهم حفص على إمالة (مجراها) فى سورة هود ولم يمل غيره</span>
 - *al-Nashr* 2/59 (al-Shāṭibiyyah and al-Durrah, Ṭayyibat al-Nashr). tilted: Ḥamzah. The ten follow, wherever and however they come.
@@ -2681,7 +2681,7 @@ Where: In زاد with what is joined to it, after 2:10, as in زادهم (9:124)
 - *al-Durrah* p. 18, verse 44 (al-Shāṭibiyyah and al-Durrah). open: Yaʿqūb. Yaʿqūb tilts nothing but the first أعمى in al-Isrāʾ, and what verse 45 adds: كافرين in 27:43. In verse 45 Ruways has كافرين and الكافرين in all places, and Rawḥ the yāʾ of يس.
   <br><span dir="rtl" lang="ar">ولا تمل حز سوى أعمى بسبحان أولا</span>
 - *al-Durrah* p. 18, verse 43 (al-Shāṭibiyyah and al-Durrah). open: Khalaf (one of the ten). On Khalaf, whose sign comes in verse 44. The middle letter of the three-letter verb is open like the words before it, and he tilts only ران, شاء and جاء.
-  <br><span dir="rtl" lang="ar">معه عين الثلاثي ران شا جاء ميلا</span>
+  <br><span dir="rtl" lang="ar">معه عين الثلاثى ران شا جاء ميلا</span>
 - *al-Nashr* 2/41 (al-Shāṭibiyyah and al-Durrah, Ṭayyibat al-Nashr). open: Ḥafṣ from ʿĀṣim. "And he tilts nothing else."
   <br><span dir="rtl" lang="ar">ووافقهم حفص على إمالة (مجراها) فى سورة هود ولم يمل غيره</span>
 - *al-Nashr* 2/59 (al-Shāṭibiyyah and al-Durrah, Ṭayyibat al-Nashr). tilted: Ḥamzah. The ten follow, wherever and however they come.
@@ -2752,7 +2752,7 @@ Where: In خاف (2:182), طاب (4:3), ضاق (11:77), حاق (11:8), زاغ (5
 - *al-Durrah* p. 18, verse 44 (al-Shāṭibiyyah and al-Durrah). open: Yaʿqūb. Yaʿqūb tilts nothing but the first أعمى in al-Isrāʾ, and what verse 45 adds: كافرين in 27:43. In verse 45 Ruways has كافرين and الكافرين in all places, and Rawḥ the yāʾ of يس.
   <br><span dir="rtl" lang="ar">ولا تمل حز سوى أعمى بسبحان أولا</span>
 - *al-Durrah* p. 18, verse 43 (al-Shāṭibiyyah and al-Durrah). open: Khalaf (one of the ten). On Khalaf, whose sign comes in verse 44. The middle letter of the three-letter verb is open like the words before it, and he tilts only ران, شاء and جاء.
-  <br><span dir="rtl" lang="ar">معه عين الثلاثي ران شا جاء ميلا</span>
+  <br><span dir="rtl" lang="ar">معه عين الثلاثى ران شا جاء ميلا</span>
 - *al-Nashr* 2/41 (al-Shāṭibiyyah and al-Durrah, Ṭayyibat al-Nashr). open: Ḥafṣ from ʿĀṣim. "And he tilts nothing else."
   <br><span dir="rtl" lang="ar">ووافقهم حفص على إمالة (مجراها) فى سورة هود ولم يمل غيره</span>
 - *al-Nashr* 2/59 (al-Shāṭibiyyah and al-Durrah, Ṭayyibat al-Nashr). tilted: Ḥamzah. The ten follow, wherever and however they come.
@@ -2821,7 +2821,7 @@ Where: In خاب (14:15, 20:61, 20:111, 91:10).
 - *al-Durrah* p. 18, verse 44 (al-Shāṭibiyyah and al-Durrah). open: Yaʿqūb. Yaʿqūb tilts nothing but the first أعمى in al-Isrāʾ, and what verse 45 adds: كافرين in 27:43. In verse 45 Ruways has كافرين and الكافرين in all places, and Rawḥ the yāʾ of يس.
   <br><span dir="rtl" lang="ar">ولا تمل حز سوى أعمى بسبحان أولا</span>
 - *al-Durrah* p. 18, verse 43 (al-Shāṭibiyyah and al-Durrah). open: Khalaf (one of the ten). On Khalaf, whose sign comes in verse 44. The middle letter of the three-letter verb is open like the words before it, and he tilts only ران, شاء and جاء.
-  <br><span dir="rtl" lang="ar">معه عين الثلاثي ران شا جاء ميلا</span>
+  <br><span dir="rtl" lang="ar">معه عين الثلاثى ران شا جاء ميلا</span>
 - *al-Nashr* 2/41 (al-Shāṭibiyyah and al-Durrah, Ṭayyibat al-Nashr). open: Ḥafṣ from ʿĀṣim. "And he tilts nothing else."
   <br><span dir="rtl" lang="ar">ووافقهم حفص على إمالة (مجراها) فى سورة هود ولم يمل غيره</span>
 - *al-Nashr* 2/59 (al-Shāṭibiyyah and al-Durrah, Ṭayyibat al-Nashr). tilted: Ḥamzah. The ten follow, wherever and however they come.
@@ -2900,7 +2900,7 @@ Where: In بل ران (83:14).
 - *al-Durrah* p. 18, verse 44 (al-Shāṭibiyyah and al-Durrah). open: Yaʿqūb. Yaʿqūb tilts nothing but the first أعمى in al-Isrāʾ, and what verse 45 adds: كافرين in 27:43. In verse 45 Ruways has كافرين and الكافرين in all places, and Rawḥ the yāʾ of يس.
   <br><span dir="rtl" lang="ar">ولا تمل حز سوى أعمى بسبحان أولا</span>
 - *al-Durrah* p. 18, verse 43 (al-Shāṭibiyyah and al-Durrah). tilted: Khalaf (one of the ten). On Khalaf, whose sign comes in verse 44. Of the three-letter verbs he tilts only these.
-  <br><span dir="rtl" lang="ar">معه عين الثلاثي ران شا جاء ميلا</span>
+  <br><span dir="rtl" lang="ar">معه عين الثلاثى ران شا جاء ميلا</span>
 - *al-Nashr* 2/41 (al-Shāṭibiyyah and al-Durrah, Ṭayyibat al-Nashr). open: Ḥafṣ from ʿĀṣim. "And he tilts nothing else."
   <br><span dir="rtl" lang="ar">ووافقهم حفص على إمالة (مجراها) فى سورة هود ولم يمل غيره</span>
 - *al-Nashr* 2/59 (al-Shāṭibiyyah and al-Durrah, Ṭayyibat al-Nashr). tilted: Ḥamzah. The ten follow, wherever and however they come.

@@ -219,7 +219,7 @@ Al-Nashr 1/346 and 1/351 speak of lengthening from Warsh by the route of al-Azra
 - Before a hamzah in the same word, as in جاء and أولئك: All lengthen it. *al-Taysīr* p. 157
   <br><span dir="rtl" lang="ar">فلا خلاف بينهم في تمكين حرف المد زيادة</span>
 - Before a hamzah in the same word, as in جاء and أولئك: It is lengthened, for all. *al-Shāṭibiyyah* p. 14, verse 168
-  <br><span dir="rtl" lang="ar">إذا ألف أو ياؤها بعد كسرة أو الواو عن ضم لقي الهمز طولا</span>
+  <br><span dir="rtl" lang="ar">إذا ألف أو ياؤها بعد كسرة أو الواو عن ضم لقى الهمز طولا</span>
 - Before a hamzah in the same word, as in جاء and أولئك: Ibn al-Jazarī searched for shortening here and found it in no reading, sound or odd. He found a text for lengthening: a report from Ibn Masʿūd, carried back to the Prophet ﷺ. *al-Nashr* 1/315
   <br><span dir="rtl" lang="ar">وقد تتبعته فلم أجده فى قراءة صحيحة ولا شاذة بل رأيت النص بمده</span>
 - Before a hamzah in the same word, as in جاء and أولئك: They do not differ on lengthening it. The page adds that some go far in it and some are moderate. *al-Mabsūṭ* p. 122
@@ -270,11 +270,11 @@ Al-Nashr 1/346 and 1/351 speak of lengthening from Warsh by the route of al-Azra
 - Wāw or yāʾ after a fatḥah: the word شيء: For Ḥamzah, some lengthen the word شيء in all its forms. Page 1/348 says that this means the middle measure. *al-Nashr* 1/347
   <br><span dir="rtl" lang="ar">فذهب أبو الطيب بن غلبون وصاحب العنوان وأبو على الحسن بن بليمة وغيرهم إلى مده</span>
 - Wāw or yāʾ after a fatḥah: when stopping: When one stops, all may leave out the madd. The verse before gives the two other ways and calls them long and short; al-Nashr 1/346 takes that "short" to mean the middle measure. Warsh leaves out the madd only where there is no hamzah. *al-Shāṭibiyyah* p. 15, verse 181
-  <br><span dir="rtl" lang="ar">وعنهم سقوط المد فيه وورشهم يوافقهم في حيث لا همز مدخلا</span>
+  <br><span dir="rtl" lang="ar">وعنهم سقوط المد فيه وورشهم يوافقهم فى حيث لا همز مدخلا</span>
 - The letter ʿayn at the head of sūrahs 19 and 42: Those who teach recitation differ, for every reader, whether it is full, middle or short. *al-Nashr* 1/348
   <br><span dir="rtl" lang="ar">فاختلف أهل الأداء فى إشباعها وفى توسطها وفى قصرها لكل من القراء</span>
 - The letter ʿayn at the head of sūrahs 19 and 42: There are two ways, and long is preferred. *al-Shāṭibiyyah* p. 15, verse 177
-  <br><span dir="rtl" lang="ar">وفي عين الوجهان والطول فضلا</span>
+  <br><span dir="rtl" lang="ar">وفى عين الوجهان والطول فضلا</span>
 - Lengthening for the sake of the meaning: In لا إله إلا الله and the like, some of those who read short between two words lengthen, to give weight to the denial. Ibn al-Jazarī recited so and chose it. *al-Nashr* 1/344
   <br><span dir="rtl" lang="ar">وهو قد ورد عن أصحاب القصر فى المنفصل لهذا المعنى</span>
 - Lengthening for the sake of the meaning: By some routes Ḥamzah lengthens لا in such words, to the middle measure. *al-Nashr* 1/345

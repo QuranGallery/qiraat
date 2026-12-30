@@ -58,7 +58,7 @@ Easing goes with or without an alif between the two. That is in the next table. 
 - *al-Shāṭibiyyah* p. 15, verse 183 (al-Shāṭibiyyah and al-Durrah). eased: Nāfiʿ, Ibn Kathīr, Abū ʿAmr, Hishām from Ibn ʿĀmir; full: Hishām from Ibn ʿĀmir. The code word سما stands for Nāfiʿ, Ibn Kathīr and Abū ʿAmr. The first letter of the last word stands for Hishām, who has both ways when the second hamzah has a fatḥah.
   <br><span dir="rtl" lang="ar">وتسهيل أخرى همزتين بكلمة سما وبذات الفتح خلف لتجملا</span>
 - *al-Shāṭibiyyah* p. 15, verse 184 (al-Shāṭibiyyah and al-Durrah). alif: Warsh from Nāfiʿ; eased: Warsh from Nāfiʿ. From Warsh, the people of Egypt turn it into an alif, and in Baghdad it is passed on as eased.
-  <br><span dir="rtl" lang="ar">وقل ألفا عن أهل مصر تبدلت لورش وفي بغداد يروى مسهلا</span>
+  <br><span dir="rtl" lang="ar">وقل ألفا عن أهل مصر تبدلت لورش وفى بغداد يروى مسهلا</span>
 - *al-Durrah* p. 15, verse 23 (al-Shāṭibiyyah and al-Durrah). full: Rawḥ from Yaʿqūb; eased: Abū Jaʿfar. The first letters stand for Rawḥ and Abū Jaʿfar. This poem gives only what differs from the reader it starts from. For Yaʿqūb that is Abū ʿAmr, for Abū Jaʿfar it is Nāfiʿ.
   <br><span dir="rtl" lang="ar">لثانيهما حقق يمين وسهلن بمد أتى</span>
 - *al-Nashr* 1/363 (Ṭayyibat al-Nashr). eased: Ibn Kathīr, Abū ʿAmr, Abū Jaʿfar, Qālūn from Nāfiʿ, Ruways from Yaʿqūb, Warsh from Nāfiʿ. For Warsh this is the route of al-Aṣbahānī.
@@ -125,7 +125,7 @@ Where: When a word begins with the hamzah of a question and the next letter is a
 - *al-Shāṭibiyyah* p. 16, verse 196 (al-Shāṭibiyyah and al-Durrah). between: Abū ʿAmr, Qālūn from Nāfiʿ, Hishām from Ibn ʿĀmir. The first letters stand for Abū ʿAmr, Qālūn and Hishām. Putting the alif between is called madd here.
   <br><span dir="rtl" lang="ar">ومدك قبل الفتح والكسر حجة بها لذ</span>
 - *al-Durrah* p. 15, verse 23 (al-Shāṭibiyyah and al-Durrah). between: Abū Jaʿfar; none: Yaʿqūb. The first letters stand for Abū Jaʿfar and Yaʿqūb. Leaving out the alif is called short here.
-  <br><span dir="rtl" lang="ar">بمد أتى والقصر في الباب حللا</span>
+  <br><span dir="rtl" lang="ar">بمد أتى والقصر فى الباب حللا</span>
 - *al-Nashr* 1/364 (al-Shāṭibiyyah and al-Durrah, Ṭayyibat al-Nashr). between: Abū ʿAmr, Abū Jaʿfar, Qālūn from Nāfiʿ.
   <br><span dir="rtl" lang="ar">وفصل بين الهمزتين بألف أبو عمرو وأبو جعفر وقالون</span>
 - *al-Nashr* 1/364 (al-Shāṭibiyyah and al-Durrah, Ṭayyibat al-Nashr). between: Hishām from Ibn ʿĀmir.
@@ -251,7 +251,7 @@ Where: When a word begins with the hamzah of a question and the next letter is a
 - *al-Shāṭibiyyah* p. 16, verse 196 (al-Shāṭibiyyah and al-Durrah). between: Abū ʿAmr, Qālūn from Nāfiʿ, Hishām from Ibn ʿĀmir; none: Hishām from Ibn ʿĀmir. The first letters stand for Abū ʿAmr, Qālūn and Hishām. Before a kasrah Hishām has both ways, except in the seven places.
   <br><span dir="rtl" lang="ar">ومدك قبل الفتح والكسر حجة بها لذ وقبل الكسر خلف له ولا</span>
 - *al-Durrah* p. 15, verse 23 (al-Shāṭibiyyah and al-Durrah). between: Abū Jaʿfar; none: Yaʿqūb. The first letters stand for Abū Jaʿfar and Yaʿqūb. Leaving out the alif is called short here.
-  <br><span dir="rtl" lang="ar">بمد أتى والقصر في الباب حللا</span>
+  <br><span dir="rtl" lang="ar">بمد أتى والقصر فى الباب حللا</span>
 - *al-Nashr* 1/370 (al-Shāṭibiyyah and al-Durrah, Ṭayyibat al-Nashr). between: Abū ʿAmr, Abū Jaʿfar, Qālūn from Nāfiʿ. Hishām comes next on the page.
   <br><span dir="rtl" lang="ar">وفصل بين الهمزتين بألف فى جميع الباب أبو عمرو وأبو جعفر وقالون</span>
 - *al-Nashr* 1/370 (al-Shāṭibiyyah and al-Durrah, Ṭayyibat al-Nashr). between: Hishām from Ibn ʿĀmir.
@@ -312,7 +312,7 @@ The two ways of Hishām are not free in every place. See the notes below for how
 - *al-Shāṭibiyyah* p. 15, verse 183 (al-Shāṭibiyyah and al-Durrah). eased: Nāfiʿ, Ibn Kathīr, Abū ʿAmr. The code word سما stands for Nāfiʿ, Ibn Kathīr and Abū ʿAmr.
   <br><span dir="rtl" lang="ar">وتسهيل أخرى همزتين بكلمة سما</span>
 - *al-Shāṭibiyyah* p. 17, verse 201 (al-Shāṭibiyyah and al-Durrah). full: Hishām from Ibn ʿĀmir; eased: Hishām from Ibn ʿĀmir. One of his ways: in 3:15 like Ḥafṣ, that is, both in full. In the other two like Qālūn, that is, eased.
-  <br><span dir="rtl" lang="ar">وفي آل عمران رووا لهشامهم كحفص وفي الباقي كقالون واعتلى</span>
+  <br><span dir="rtl" lang="ar">وفى آل عمران رووا لهشامهم كحفص وفى الباقى كقالون واعتلى</span>
 - *al-Durrah* p. 15, verse 23 (al-Shāṭibiyyah and al-Durrah). full: Rawḥ from Yaʿqūb; eased: Abū Jaʿfar. The first letters stand for Rawḥ and Abū Jaʿfar. This poem gives only what differs from the reader it starts from. For Yaʿqūb that is Abū ʿAmr, for Abū Jaʿfar it is Nāfiʿ.
   <br><span dir="rtl" lang="ar">لثانيهما حقق يمين وسهلن بمد أتى</span>
 - *al-Nashr* 1/374 (al-Shāṭibiyyah and al-Durrah, Ṭayyibat al-Nashr). eased: Nāfiʿ, Ibn Kathīr, Abū ʿAmr, Abū Jaʿfar, Ruways from Yaʿqūb; full: the rest of the ten, worked out by us as Ibn ʿĀmir, ʿĀṣim, Ḥamzah, al-Kisāʾī, Khalaf (one of the ten), Rawḥ from Yaʿqūb. Pages 375 and 376 add that Hishām has more than one way.
@@ -371,7 +371,7 @@ Where: In أؤنبئكم (3:15), أأنزل (38:8) and أألقي (54:25), where
 - *al-Shāṭibiyyah* p. 17, verse 200 (al-Shāṭibiyyah and al-Durrah). between: Hishām from Ibn ʿĀmir, Abū ʿAmr, Qālūn from Nāfiʿ; none: Hishām from Ibn ʿĀmir, Abū ʿAmr. The first letters stand for Hishām, Abū ʿAmr and Qālūn. The first two have both ways.
   <br><span dir="rtl" lang="ar">ومدك قبل الضم لبى حبيبه بخلفهما برا وجاء ليفصلا</span>
 - *al-Durrah* p. 15, verse 23 (al-Shāṭibiyyah and al-Durrah). between: Abū Jaʿfar; none: Yaʿqūb. The first letters stand for Abū Jaʿfar and Yaʿqūb. Leaving out the alif is called short here.
-  <br><span dir="rtl" lang="ar">بمد أتى والقصر في الباب حللا</span>
+  <br><span dir="rtl" lang="ar">بمد أتى والقصر فى الباب حللا</span>
 - *al-Nashr* 1/374 (al-Shāṭibiyyah and al-Durrah, Ṭayyibat al-Nashr). between: Abū Jaʿfar.
   <br><span dir="rtl" lang="ar">وفصل بينهما بألف أبو جعفر، واختلف عن أبى عمرو وقالون وهشام</span>
 - *al-Nashr* 1/375 (al-Shāṭibiyyah and al-Durrah, Ṭayyibat al-Nashr). none: Abū ʿAmr.
@@ -408,7 +408,7 @@ Where: In أؤنبئكم (3:15), أأنزل (38:8) and أألقي (54:25), where
 - The hamzah of the question before the article, in the same six places: Nobody says it in full. All soften it, and differ only on how: many turn it into an alif, others ease it. *al-Nashr* 1/377
   <br><span dir="rtl" lang="ar">وأجمعوا على عدم تحقيقها لكونها همزة وصل وهمزة الوصل لا تثبت إلا ابتداء. وأجمعوا على تليينها</span>
 - The hamzah of the question before the article, in the same six places: For all, turning it into an alif is the better way, and easing it is also passed on from all. *al-Shāṭibiyyah* p. 16, verse 193
-  <br><span dir="rtl" lang="ar">فللكل ذا أولى ويقصره الذي يسهل عن كل كالآن مثلا</span>
+  <br><span dir="rtl" lang="ar">فللكل ذا أولى ويقصره الذى يسهل عن كل كالآن مثلا</span>
 - A hamzah with no vowel after another hamzah, as in آدم, أوتي and إيمان: All turn the second into the long vowel that goes with the vowel before it. *al-Nashr* 1/381
   <br><span dir="rtl" lang="ar">ابدالا لازما واجبا لجميع القراء ليس عنهم فى ذلك اختلاف</span>
 
@@ -427,9 +427,9 @@ Where: In أؤنبئكم (3:15), أأنزل (38:8) and أألقي (54:25), where
 - أئنكم لتكفرون (41:9): Hishām eases the second here only. The sentence begins on page 162. *al-Taysīr* p. 163
   <br><span dir="rtl" lang="ar">ويسهل الثانية هنا خاصة</span>
 - أئنكم لتكفرون (41:9): Hishām has both ways here. *al-Shāṭibiyyah* p. 16, verse 198
-  <br><span dir="rtl" lang="ar">وفي فصلت حرف وبالخلف سهلا</span>
+  <br><span dir="rtl" lang="ar">وفى فصلت حرف وبالخلف سهلا</span>
 - The seven places where Hishām always puts an alif between before a kasrah: They are 19:66, 7:81, 7:113 and 26:41, and, in the next verse, 37:52, 37:86 and 41:9. *al-Shāṭibiyyah* p. 16, verse 197
-  <br><span dir="rtl" lang="ar">وفي سبعة لا خلف عنه بمريم وفي حرفي الأعراف والشعرا العلى</span>
+  <br><span dir="rtl" lang="ar">وفى سبعة لا خلف عنه بمريم وفى حرفى الأعراف والشعرا العلى</span>
 - Second hamzah with a ḍammah, Hishām: In al-Shāṭibiyyah he has three ways: full with an alif in all three places; full without it in all three; or full without it in 3:15 and eased with it in 38:8 and 54:25. The page adds two more, each from a single source: eased with an alif in all three; and full with an alif in 3:15 and 54:25, full without it in 38:8. *al-Nashr* 1/376
   <br><span dir="rtl" lang="ar">وهذه الثلاثة الأوجه فى الشاطبية</span>
 - آلد (11:72) and أأمنتم (67:16), where the letter after the second hamzah has a vowel: Those who turn the hamzah into an alif for Warsh do not lengthen it here, as there is no cause for it. *al-Nashr* 1/364

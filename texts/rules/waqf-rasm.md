@@ -257,7 +257,7 @@ Al-Nashr 2/134 adds that one book has the hāʾ on عم and لم from the whole 
 - *al-Durrah* p. 18, verse 46 (al-Shāṭibiyyah and al-Durrah). ha: Yaʿqūb. On Yaʿqūb and لم. The next verse adds the other four.
   <br><span dir="rtl" lang="ar">ولم حلا</span>
 - *al-Durrah* p. 18, verse 47 (al-Shāṭibiyyah and al-Durrah). ha: Yaʿqūb. "And the rest of them as al-Bazzī."
-  <br><span dir="rtl" lang="ar">وسائرها كالبز مع هو وهي وعنه نحو عليهنه إليه روى الملا</span>
+  <br><span dir="rtl" lang="ar">وسائرها كالبز مع هو وهى وعنه نحو عليهنه إليه روى الملا</span>
 - *al-Nashr* 2/134 (Ṭayyibat al-Nashr). ha: Yaʿqūb; none: Yaʿqūb. The page tells which book has the hāʾ in which of the five words. Two books have the hāʾ for Ruways only: one in all five words, one in the last three.
   <br><span dir="rtl" lang="ar">وبالوجهين آخذ ليعقوب فى الأحرف الخمسة لثبوتها عندى عنه من روايتيه</span>
 - *al-Nashr* 2/134 (al-Shāṭibiyyah and al-Durrah, Ṭayyibat al-Nashr). ha: al-Bazzī from Ibn Kathīr. The author adds that al-Taysīr left its own way here: its author read without the hāʾ with the teacher of its chain for al-Bazzī, and with it only with Ibn Ghalbūn.
@@ -309,7 +309,7 @@ Where: When one stops on هو (2:29) or هي (2:68), in every place and also wit
 - *Taḥbīr al-Taysīr* p. 266 (al-Shāṭibiyyah and al-Durrah). ha: Yaʿqūb; none: the rest of the ten, worked out by us as Nāfiʿ, Ibn Kathīr, Abū ʿAmr, Ibn ʿĀmir, ʿĀṣim, Ḥamzah, al-Kisāʾī, Abū Jaʿfar, Khalaf (one of the ten). "He alone."
   <br><span dir="rtl" lang="ar">وتفرد يعقوب وحده في الوقف بهاءِ السكت أيضاً على قوله (هو وهي) كيف وقعا</span>
 - *al-Durrah* p. 18, verse 47 (al-Shāṭibiyyah and al-Durrah). ha: Yaʿqūb.
-  <br><span dir="rtl" lang="ar">وسائرها كالبز مع هو وهي وعنه نحو عليهنه إليه روى الملا</span>
+  <br><span dir="rtl" lang="ar">وسائرها كالبز مع هو وهى وعنه نحو عليهنه إليه روى الملا</span>
 - *al-Nashr* 2/135 (al-Shāṭibiyyah and al-Durrah, Ṭayyibat al-Nashr). ha: Yaʿqūb.
   <br><span dir="rtl" lang="ar">فوقف على ذلك بالهاء يعقوب من غير خلاف عنه</span>
 - *al-Nashr* 2/128 (al-Shāṭibiyyah and al-Durrah, Ṭayyibat al-Nashr). none: the rest of the ten, worked out by us as Nāfiʿ, Ibn Kathīr, Abū ʿAmr, Ibn ʿĀmir, ʿĀṣim, Ḥamzah, al-Kisāʾī, Abū Jaʿfar, Khalaf (one of the ten). The general rule: every reader stops by what is written, unless something else is told of him. The page tells nothing else here of these readers.
@@ -354,7 +354,7 @@ Some books have this hāʾ for one transmitter only: two for Ruways, and one for
 - *Taḥbīr al-Taysīr* p. 266 (al-Shāṭibiyyah and al-Durrah). none: the rest of the ten, worked out by us as Nāfiʿ, Ibn Kathīr, Abū ʿAmr, Ibn ʿĀmir, ʿĀṣim, Ḥamzah, al-Kisāʾī, Abū Jaʿfar, Khalaf (one of the ten). "He alone."
   <br><span dir="rtl" lang="ar">وتفرد يعقوب وحده في الوقف بهاءِ السكت أيضاً</span>
 - *al-Durrah* p. 18, verse 47 (al-Shāṭibiyyah and al-Durrah). ha: Yaʿqūb. "From him" with a hāʾ on the like of عليهن and إلي.
-  <br><span dir="rtl" lang="ar">وسائرها كالبز مع هو وهي وعنه نحو عليهنه إليه روى الملا</span>
+  <br><span dir="rtl" lang="ar">وسائرها كالبز مع هو وهى وعنه نحو عليهنه إليه روى الملا</span>
 - *al-Nashr* 2/135 (Ṭayyibat al-Nashr). ha: Yaʿqūb; none: Yaʿqūb.
   <br><span dir="rtl" lang="ar">والوجهان ثابتان عن يعقوب بهما قرأت وبهما آخذ</span>
 - *al-Nashr* 2/128 (al-Shāṭibiyyah and al-Durrah, Ṭayyibat al-Nashr). none: the rest of the ten, worked out by us as Nāfiʿ, Ibn Kathīr, Abū ʿAmr, Ibn ʿĀmir, ʿĀṣim, Ḥamzah, al-Kisāʾī, Abū Jaʿfar, Khalaf (one of the ten). The general rule: every reader stops by what is written, unless something else is told of him. The page tells nothing else here of these readers.
@@ -399,7 +399,7 @@ Al-Nashr 2/135 adds that one book has this hāʾ for Rawḥ only. Al-Nashr 2/136
 - *Taḥbīr al-Taysīr* p. 266 (al-Shāṭibiyyah and al-Durrah). none: the rest of the ten, worked out by us as Nāfiʿ, Ibn Kathīr, Abū ʿAmr, Ibn ʿĀmir, ʿĀṣim, Ḥamzah, al-Kisāʾī, Abū Jaʿfar, Khalaf (one of the ten). "He alone."
   <br><span dir="rtl" lang="ar">وتفرد يعقوب وحده في الوقف بهاءِ السكت أيضاً</span>
 - *al-Durrah* p. 18, verse 47 (al-Shāṭibiyyah and al-Durrah). ha: Yaʿqūb. "From him" with a hāʾ on the like of عليهن and إلي.
-  <br><span dir="rtl" lang="ar">وسائرها كالبز مع هو وهي وعنه نحو عليهنه إليه روى الملا</span>
+  <br><span dir="rtl" lang="ar">وسائرها كالبز مع هو وهى وعنه نحو عليهنه إليه روى الملا</span>
 - *al-Nashr* 2/135 (Ṭayyibat al-Nashr). ha: Yaʿqūb; none: Yaʿqūb. "Most" drop the hāʾ, and both are sound.
   <br><span dir="rtl" lang="ar">والأكثرون على حذف الهاء وقفا وكلاهما ثابت عن يعقوب</span>
 - *al-Nashr* 2/128 (al-Shāṭibiyyah and al-Durrah, Ṭayyibat al-Nashr). none: the rest of the ten, worked out by us as Nāfiʿ, Ibn Kathīr, Abū ʿAmr, Ibn ʿĀmir, ʿĀṣim, Ḥamzah, al-Kisāʾī, Abū Jaʿfar, Khalaf (one of the ten). The general rule: every reader stops by what is written, unless something else is told of him. The page tells nothing else here of these readers.
@@ -481,7 +481,7 @@ Where: When one stops on يا ويلتى (5:31, 11:72, 25:28), يا أسفى (12
 - *Taḥbīr al-Taysīr* p. 266 (al-Shāṭibiyyah and al-Durrah). none: the rest of the ten, worked out by us as Nāfiʿ, Ibn Kathīr, Abū ʿAmr, Ibn ʿĀmir, ʿĀṣim, Ḥamzah, al-Kisāʾī, Abū Jaʿfar, Khalaf (one of the ten). "He alone." Within his reading this hāʾ is of Ruways only.
   <br><span dir="rtl" lang="ar">وتفرد يعقوب وحده في الوقف بهاءِ السكت أيضاً</span>
 - *al-Durrah* p. 19, verse 48 (al-Shāṭibiyyah and al-Durrah). ha: Ruways from Yaʿqūb. "A word of lament", by the sign of Ruways.
-  <br><span dir="rtl" lang="ar">وذو ندبة مع ثم طب ولها احذفن بسلطانيه مالي وما هي موصلا</span>
+  <br><span dir="rtl" lang="ar">وذو ندبة مع ثم طب ولها احذفن بسلطانيه مالى وما هى موصلا</span>
 - *al-Nashr* 2/136 (Ṭayyibat al-Nashr). ha: Ruways from Yaʿqūb.
   <br><span dir="rtl" lang="ar">فاختلف فيها عن رويس فقطع ابن مهران له بالهاء</span>
 - *al-Nashr* 2/136 (Ṭayyibat al-Nashr). none: Ruways from Yaʿqūb.
@@ -526,7 +526,7 @@ Where: When one stops on ثم with a fatḥah on the first letter (2:115, 26:64,
 - *Taḥbīr al-Taysīr* p. 266 (al-Shāṭibiyyah and al-Durrah). none: the rest of the ten, worked out by us as Nāfiʿ, Ibn Kathīr, Abū ʿAmr, Ibn ʿĀmir, ʿĀṣim, Ḥamzah, al-Kisāʾī, Abū Jaʿfar, Khalaf (one of the ten). "He alone." Within his reading this hāʾ is of Ruways only.
   <br><span dir="rtl" lang="ar">وتفرد يعقوب وحده في الوقف بهاءِ السكت أيضاً</span>
 - *al-Durrah* p. 19, verse 48 (al-Shāṭibiyyah and al-Durrah). ha: Ruways from Yaʿqūb.
-  <br><span dir="rtl" lang="ar">وذو ندبة مع ثم طب ولها احذفن بسلطانيه مالي وما هي موصلا</span>
+  <br><span dir="rtl" lang="ar">وذو ندبة مع ثم طب ولها احذفن بسلطانيه مالى وما هى موصلا</span>
 - *al-Nashr* 2/136 (Ṭayyibat al-Nashr). ha: Ruways from Yaʿqūb.
   <br><span dir="rtl" lang="ar">فاختلف فيها عن رويس فقطع ابن مهران له بالهاء</span>
 - *al-Nashr* 2/136 (Ṭayyibat al-Nashr). ha: Yaʿqūb. Al-Dānī alone is named for it. With him Rawḥ has the hāʾ too. When the page calls both ways sound, it speaks of Ruways only.
@@ -913,7 +913,7 @@ Where: In يتسنه (2:259), when going on.
 - *al-Nashr* 2/142 (al-Shāṭibiyyah and al-Durrah, Ṭayyibat al-Nashr). kept: the rest of the ten, worked out by us as Nāfiʿ, Ibn Kathīr, Abū ʿAmr, Ibn ʿĀmir, ʿĀṣim, Abū Jaʿfar.
   <br><span dir="rtl" lang="ar">وأثبتها الباقون فى الحالين</span>
 - *al-Durrah* p. 19, verse 49 (al-Shāṭibiyyah and al-Durrah). dropped: Yaʿqūb.
-  <br><span dir="rtl" lang="ar">حماه وأثبت فز كذا احذف كتابيه حسابي تسن اقتد لدى الوصل حفلا</span>
+  <br><span dir="rtl" lang="ar">حماه وأثبت فز كذا احذف كتابيه حسابى تسن اقتد لدى الوصل حفلا</span>
 
 ## اقتده, when going on
 
@@ -954,7 +954,7 @@ Where: In اقتده (6:90), when going on.
 - *al-Nashr* 2/142 (al-Shāṭibiyyah and al-Durrah, Ṭayyibat al-Nashr). sukun: the rest of the ten, worked out by us as Nāfiʿ, Ibn Kathīr, Abū ʿAmr, ʿĀṣim, Abū Jaʿfar.
   <br><span dir="rtl" lang="ar">وأثبتها الباقون فى الحالين</span>
 - *al-Durrah* p. 19, verse 49 (al-Shāṭibiyyah and al-Durrah). dropped: Yaʿqūb.
-  <br><span dir="rtl" lang="ar">حماه وأثبت فز كذا احذف كتابيه حسابي تسن اقتد لدى الوصل حفلا</span>
+  <br><span dir="rtl" lang="ar">حماه وأثبت فز كذا احذف كتابيه حسابى تسن اقتد لدى الوصل حفلا</span>
 - *al-Nashr* 2/142 (al-Shāṭibiyyah and al-Durrah, Ṭayyibat al-Nashr). long: Ibn Dhakwān from Ibn ʿĀmir. On Ibn Dhakwān.
   <br><span dir="rtl" lang="ar">فروى الجمهور عنه الاشباع وهو الذى فى التيسير</span>
 - *al-Nashr* 2/142 (al-Shāṭibiyyah and al-Durrah, Ṭayyibat al-Nashr). short: Ibn Dhakwān from Ibn ʿĀmir, Hishām from Ibn ʿĀmir. On Ibn Dhakwān, "as Hishām has it". The page says that al-Shāṭibī has this from Ibn Dhakwān too, that the author does not know it from al-Shāṭibī's own way, and that it is sound but rare.
@@ -993,7 +993,7 @@ Where: In كتابيه (69:19, 69:25) and حسابيه (69:20, 69:26), when goin
 ### What the books say
 
 - *al-Durrah* p. 19, verse 49 (al-Shāṭibiyyah and al-Durrah). dropped: Yaʿqūb.
-  <br><span dir="rtl" lang="ar">حماه وأثبت فز كذا احذف كتابيه حسابي تسن اقتد لدى الوصل حفلا</span>
+  <br><span dir="rtl" lang="ar">حماه وأثبت فز كذا احذف كتابيه حسابى تسن اقتد لدى الوصل حفلا</span>
 - *al-Nashr* 2/142 (al-Shāṭibiyyah and al-Durrah, Ṭayyibat al-Nashr). dropped: Yaʿqūb.
   <br><span dir="rtl" lang="ar">فحذف الهاء منهما وصلا وأثبتها وقفا يعقوب</span>
 - *al-Nashr* 2/142 (al-Shāṭibiyyah and al-Durrah, Ṭayyibat al-Nashr). kept: the rest of the ten, worked out by us as Nāfiʿ, Ibn Kathīr, Abū ʿAmr, Ibn ʿĀmir, ʿĀṣim, Ḥamzah, al-Kisāʾī, Abū Jaʿfar, Khalaf (one of the ten).
@@ -1032,7 +1032,7 @@ Where: In ماليه (69:28), سلطانيه (69:29) and ماهيه (101:10), wh
 ### What the books say
 
 - *al-Durrah* p. 19, verse 48-49 (al-Shāṭibiyyah and al-Durrah). dropped: Yaʿqūb; kept: Khalaf (one of the ten). The signs of Yaʿqūb and Khalaf.
-  <br><span dir="rtl" lang="ar">ولها احذفن بسلطانيه مالي وما هي موصلا حماه وأثبت فز</span>
+  <br><span dir="rtl" lang="ar">ولها احذفن بسلطانيه مالى وما هى موصلا حماه وأثبت فز</span>
 - *al-Nashr* 2/142 (al-Shāṭibiyyah and al-Durrah, Ṭayyibat al-Nashr). dropped: Ḥamzah, Yaʿqūb.
   <br><span dir="rtl" lang="ar">فحذف الهاء من الثلاثة فى الوصل حمزة ويعقوب</span>
 - *al-Nashr* 2/142 (al-Shāṭibiyyah and al-Durrah, Ṭayyibat al-Nashr). kept: the rest of the ten, worked out by us as Nāfiʿ, Ibn Kathīr, Abū ʿAmr, Ibn ʿĀmir, ʿĀṣim, al-Kisāʾī, Abū Jaʿfar, Khalaf (one of the ten).

@@ -67,7 +67,7 @@ Where: When a hamzah without a vowel is the first letter of the root, as in يؤ
 - *Taḥbīr al-Taysīr* p. 221 (al-Shāṭibiyyah and al-Durrah). long: Abū Jaʿfar. The page leaves out only أنبئهم and نبئهم.
   <br><span dir="rtl" lang="ar">اعلم أن أبا جعفر كان يبدل كل همزة ساكنة</span>
 - *al-Shāṭibiyyah* p. 18, verse 216 (al-Shāṭibiyyah and al-Durrah). long: al-Sūsī from Abū ʿAmr. He leaves out the words in which it has no vowel because of the grammar of the word, and a few others. See below.
-  <br><span dir="rtl" lang="ar">ويبدل للسوسي كل مسكن من الهمز مدا غير مجزوم أهملا</span>
+  <br><span dir="rtl" lang="ar">ويبدل للسوسى كل مسكن من الهمز مدا غير مجزوم أهملا</span>
 - *al-Durrah* p. 16, verse 28 (al-Shāṭibiyyah and al-Durrah). full: Yaʿqūb; long: Abū Jaʿfar. The first letters stand for Yaʿqūb and Abū Jaʿfar. This poem gives only what differs from the reader it starts from, which is Abū ʿAmr for Yaʿqūb and Nāfiʿ for Abū Jaʿfar.
   <br><span dir="rtl" lang="ar">وساكنه حقق حماه وأبدلن إذا غير أنبئهم ونبئهم فلا</span>
 - *al-Nashr* 1/390 (al-Shāṭibiyyah and al-Durrah, Ṭayyibat al-Nashr). long: Abū Jaʿfar. The page leaves out أنبئهم and نبئهم, and names a difference on نبئنا.
@@ -130,7 +130,7 @@ Where: When a hamzah without a vowel is the second or third letter of the root, 
 - *Taḥbīr al-Taysīr* p. 221 (al-Shāṭibiyyah and al-Durrah). long: Abū Jaʿfar. The page leaves out only أنبئهم and نبئهم.
   <br><span dir="rtl" lang="ar">اعلم أن أبا جعفر كان يبدل كل همزة ساكنة</span>
 - *al-Shāṭibiyyah* p. 18, verse 216 (al-Shāṭibiyyah and al-Durrah). long: al-Sūsī from Abū ʿAmr. He leaves out the words in which it has no vowel because of the grammar of the word, and a few others. See below.
-  <br><span dir="rtl" lang="ar">ويبدل للسوسي كل مسكن من الهمز مدا غير مجزوم أهملا</span>
+  <br><span dir="rtl" lang="ar">ويبدل للسوسى كل مسكن من الهمز مدا غير مجزوم أهملا</span>
 - *al-Durrah* p. 16, verse 28 (al-Shāṭibiyyah and al-Durrah). full: Yaʿqūb; long: Abū Jaʿfar. The first letters stand for Yaʿqūb and Abū Jaʿfar. This poem gives only what differs from the reader it starts from, which is Abū ʿAmr for Yaʿqūb and Nāfiʿ for Abū Jaʿfar.
   <br><span dir="rtl" lang="ar">وساكنه حقق حماه وأبدلن إذا غير أنبئهم ونبئهم فلا</span>
 - *al-Nashr* 1/390 (al-Shāṭibiyyah and al-Durrah, Ṭayyibat al-Nashr). long: Abū Jaʿfar. The page leaves out أنبئهم and نبئهم, and names a difference on نبئنا.
@@ -203,7 +203,7 @@ A question mark means that the pages quoted here give no general statement for t
 - *Taḥbīr al-Taysīr* p. 221 (al-Shāṭibiyyah and al-Durrah). long: Abū Jaʿfar. The page leaves out only أنبئهم and نبئهم.
   <br><span dir="rtl" lang="ar">اعلم أن أبا جعفر كان يبدل كل همزة ساكنة</span>
 - *al-Shāṭibiyyah* p. 18, verse 216 (al-Shāṭibiyyah and al-Durrah). long: al-Sūsī from Abū ʿAmr. He leaves out the words in which it has no vowel because of the grammar of the word, and a few others. See below.
-  <br><span dir="rtl" lang="ar">ويبدل للسوسي كل مسكن من الهمز مدا غير مجزوم أهملا</span>
+  <br><span dir="rtl" lang="ar">ويبدل للسوسى كل مسكن من الهمز مدا غير مجزوم أهملا</span>
 - *al-Durrah* p. 16, verse 28 (al-Shāṭibiyyah and al-Durrah). full: Yaʿqūb; long: Abū Jaʿfar. The first letters stand for Yaʿqūb and Abū Jaʿfar. This poem gives only what differs from the reader it starts from, which is Abū ʿAmr for Yaʿqūb and Nāfiʿ for Abū Jaʿfar.
   <br><span dir="rtl" lang="ar">وساكنه حقق حماه وأبدلن إذا غير أنبئهم ونبئهم فلا</span>
 - *al-Nashr* 1/390 (al-Shāṭibiyyah and al-Durrah, Ṭayyibat al-Nashr). long: Abū Jaʿfar. The page leaves out أنبئهم and نبئهم, and names a difference on نبئنا.
@@ -319,7 +319,7 @@ Where: When a hamzah with a fatḥah comes after a kasrah, in the words that the
 - *Taḥbīr al-Taysīr* p. 221 (al-Shāṭibiyyah and al-Durrah). ya: Abū Jaʿfar. Page 222 goes on: a kasrah, into a yāʾ, in the words that it lists. It names a difference from him on موطئا.
   <br><span dir="rtl" lang="ar">وكذلك يبدل الهمزة المفتوحة بعد</span>
 - *al-Durrah* p. 16, verse 30 (al-Shāṭibiyyah and al-Durrah). ya: Abū Jaʿfar. The next verse adds ملئت, الخاطئة, مئة and فئة, and a difference on موطئا. This poem gives only what differs from the reader it starts from, which is Abū ʿAmr for Yaʿqūb and Nāfiʿ for Abū Jaʿfar.
-  <br><span dir="rtl" lang="ar">كذاك قري استهزى وناشية ريا نبوى يبطى شانئك خاسئا ألا</span>
+  <br><span dir="rtl" lang="ar">كذاك قرى استهزى وناشية ريا نبوى يبطى شانئك خاسئا ألا</span>
 - *al-Nashr* 1/396 (al-Shāṭibiyyah and al-Durrah, Ṭayyibat al-Nashr). ya: Abū Jaʿfar. In the words that the page lists. It names a difference on موطئا (9:120). Two reporters alone give the hamzah in full from Ibn Wardān in خاطئة, الخاطئة, مئة and فئة, against the other reporters, the page says. Warsh by way of al-Aṣbahānī has the yāʾ too, but only in خاسئا, ناشئة and ملئت, and in فبأي.
   <br><span dir="rtl" lang="ar">أن تكون مفتوحة وقبلها مكسور فإن أبا جعفر يبدلها ياء</span>
 - *al-Mabsūṭ* p. 104 (its own route). ya: Abū Jaʿfar. On Abū Jaʿfar. The list that follows goes on to page 105, where مئة, فئة and others are printed with a yāʾ.

@@ -129,7 +129,7 @@ A sakt is a short silence without taking a breath. By the path of Ṭayyibat al-
 - Before the surahs al-Qiyāmah, al-Muṭaffifīn, al-Balad and al-Humazah, for those who do not say the basmalah between surahs: Nothing is transmitted from the readers about it. It is a preference of the teachers. *al-Taysīr* p. 128
   <br><span dir="rtl" lang="ar">وليس في ذلك أثرٌ يروى عنهم، وإنما هو استحباب من الشيوخ</span>
 - Before the surahs al-Qiyāmah, al-Muṭaffifīn, al-Balad and al-Humazah, for those who do not say the basmalah between surahs: Some said the basmalah for them at the four, without a text for it, and kept a silence there for Ḥamzah. *al-Shāṭibiyyah* p. 9, verse 103-104
-  <br><span dir="rtl" lang="ar">وبعضهم في الأربع الزهر بسملا لهم دون نص وهو فيهن ساكت لحمزة</span>
+  <br><span dir="rtl" lang="ar">وبعضهم فى الأربع الزهر بسملا لهم دون نص وهو فيهن ساكت لحمزة</span>
 - Before the surahs al-Qiyāmah, al-Muṭaffifīn, al-Balad and al-Humazah, for those who do not say the basmalah between surahs: Many of those who join for Ḥamzah, Abū ʿAmr, Ibn ʿĀmir, Yaʿqūb or Warsh chose the sakt at these four. *al-Nashr* 1/261
   <br><span dir="rtl" lang="ar">اختار كثير منهم لهم السكت</span>
 - Before the surahs al-Qiyāmah, al-Muṭaffifīn, al-Balad and al-Humazah, for those who do not say the basmalah between surahs: Many of those who keep the sakt for Abū ʿAmr, Ibn ʿĀmir, Yaʿqūb and Warsh chose the basmalah there. *al-Nashr* 1/261

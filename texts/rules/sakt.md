@@ -123,7 +123,7 @@ In the table, "there is no pause" also covers a reader who moves the vowel of th
 - *Taḥbīr al-Taysīr* p. 267 (al-Shāṭibiyyah and al-Durrah). none: Khalaf from Ḥamzah, Khallād from Ḥamzah. As in al-Taysīr: on the article and on شيء, "and nowhere else".
   <br><span dir="rtl" lang="ar">حيث وقعا لا غير</span>
 - *al-Shāṭibiyyah* p. 19, verse 227 (al-Shāṭibiyyah and al-Durrah). pause: Khalaf from Ḥamzah. On the letter that the verse before speaks of, one that ends a word and is not a long vowel.
-  <br><span dir="rtl" lang="ar">روى خلف في الوصل سكتا مقللا</span>
+  <br><span dir="rtl" lang="ar">روى خلف فى الوصل سكتا مقللا</span>
 - *al-Shāṭibiyyah* p. 19, verse 229 (al-Shāṭibiyyah and al-Durrah). none: Khalaf from Ḥamzah, Khallād from Ḥamzah. On the other way: the article and شيء, and no more.
   <br><span dir="rtl" lang="ar">وشيء وشيئا لم يزد</span>
 - *al-Nashr* 1/421 (Ṭayyibat al-Nashr). pause: Khalaf from Ḥamzah, Khallād from Ḥamzah.
@@ -273,7 +273,7 @@ A question mark means that al-Nashr names those who pause and gives no general s
 - *Taḥbīr al-Taysīr* p. 282 (al-Shāṭibiyyah and al-Durrah). none: the rest of the ten, worked out by us as Nāfiʿ, Ibn Kathīr, Abū ʿAmr, Ibn ʿĀmir, ʿĀṣim, Ḥamzah, al-Kisāʾī, Yaʿqūb, Khalaf (one of the ten).
   <br><span dir="rtl" lang="ar">والباقون لا يسكتون في ذلك ولا يفصلون</span>
 - *al-Durrah* p. 20, verse 62 (al-Shāṭibiyyah and al-Durrah). pause: Abū Jaʿfar. The first letter of the last word stands for Abū Jaʿfar.
-  <br><span dir="rtl" lang="ar">حروف التهجي افصل بسكت كحا ألف ألا</span>
+  <br><span dir="rtl" lang="ar">حروف التهجى افصل بسكت كحا ألف ألا</span>
 - *al-Nashr* 1/424 (al-Shāṭibiyyah and al-Durrah, Ṭayyibat al-Nashr). pause: Abū Jaʿfar.
   <br><span dir="rtl" lang="ar">فقرأ أبو جعفر بالسكت على كل حرف منها</span>
 
@@ -323,7 +323,7 @@ Where: On عوجا before قيما (18:1-2), مرقدنا before هذا (36:52),
 - *Taḥbīr al-Taysīr* p. 442 (al-Shāṭibiyyah and al-Durrah). none: the rest of the ten, worked out by us as Nāfiʿ, Ibn Kathīr, Abū ʿAmr, Ibn ʿĀmir, Ḥamzah, al-Kisāʾī, Abū Jaʿfar, Yaʿqūb, Khalaf (one of the ten), Shuʿbah from ʿĀṣim.
   <br><span dir="rtl" lang="ar">والباقون يصلون ذلك [كله] من غير سكت</span>
 - *al-Shāṭibiyyah* p. 66, verse 830 (al-Shāṭibiyyah and al-Durrah). pause: Ḥafṣ from ʿĀṣim. The next verse adds the other three places.
-  <br><span dir="rtl" lang="ar">وسكتة حفص دون قطع لطيفة على ألف التنوين في عوجا بلا</span>
+  <br><span dir="rtl" lang="ar">وسكتة حفص دون قطع لطيفة على ألف التنوين فى عوجا بلا</span>
 - *al-Shāṭibiyyah* p. 66, verse 831 (al-Shāṭibiyyah and al-Durrah). none: the rest of the seven, worked out by us as Nāfiʿ, Ibn Kathīr, Abū ʿAmr, Ibn ʿĀmir, Ḥamzah, al-Kisāʾī, Shuʿbah from ʿĀṣim.
   <br><span dir="rtl" lang="ar">والباقون لا سكت موصلا</span>
 - *al-Nashr* 1/425 (al-Shāṭibiyyah and al-Durrah, Ṭayyibat al-Nashr). pause: Ḥafṣ from ʿĀṣim. On the pause in all four places. The page says that most of the western scholars and some of the Iraqis report it from Ḥafṣ by both of his routes.

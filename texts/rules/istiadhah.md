@@ -97,7 +97,7 @@ It is not a part of the Quran. Saying it aloud is what is chosen for every reade
 - Aloud or quietly, from Qālūn: One man alone reports it quietly from Qālūn. *al-Nashr* 1/253
   <br><span dir="rtl" lang="ar">وقد انفرد أبو إسحاق إبراهيم ابن أحمد الطبرى عن الحلوانى عن قالون بإخفائها فى جميع القرآن</span>
 - Aloud or quietly, from Ḥamzah and Nāfiʿ: The poem speaks of saying it quietly as something that "our custodians" refused, and adds that some, such as al-Mahdawī, practised it. What the first words mean is explained in commentaries that have not been read yet. *al-Shāṭibiyyah* p. 8, verse 99
-  <br><span dir="rtl" lang="ar">وإخفاؤه فصل أباه وعاتنا وكم من فتى كالمهدوي فيه أعملا</span>
+  <br><span dir="rtl" lang="ar">وإخفاؤه فصل أباه وعاتنا وكم من فتى كالمهدوى فيه أعملا</span>
 - Where quietly is better, for everyone: When reciting alone, reciting quietly, or taking turns in a circle and not being the one who begins. *al-Nashr* 1/254
   <br><span dir="rtl" lang="ar">ومن المواضع التى يستحب فيها الإخفاء إذا قرأ خالياً سواء قرأ جهراً أو سراً ومنها إذا قرأ سرا فإنه يسر أيضاً ومنها إذا قرأ فى الدور ولم يكن فى قراءته مبتدئاً يسر بالتعوذ لتتصل القراءة</span>
 - In the prayer: In the prayer it is chosen to say it quietly. The page goes on to the views of the jurists. *al-Nashr* 1/253
@@ -107,7 +107,7 @@ It is not a part of the Quran. Saying it aloud is what is chosen for every reade
 - The words: additions: The first of eight longer wordings that pages 249-251 list with those who report them. *al-Nashr* 1/249
   <br><span dir="rtl" lang="ar">«أعوذ بالله السميع العليم من الشيطان الرجيم» نص عليها الحافظ أبو عمرو الدانى فى جامعه وقال إن على استعماله عامة أهل الأداء من أهل الحرمين والعراقين والشام</span>
 - The words: additions: The wording of al-Naḥl is the easy one. Whoever adds words that glorify God is not called ignorant. *al-Shāṭibiyyah* p. 8, verse 96
-  <br><span dir="rtl" lang="ar">على ما أتى في النحل يسرا وإن تزد لربك تنزيها فلست مجهلا</span>
+  <br><span dir="rtl" lang="ar">على ما أتى فى النحل يسرا وإن تزد لربك تنزيها فلست مجهلا</span>
 
 ## Not entered yet
 

@@ -50,13 +50,13 @@ Where: When a word ends in a hamzah and the next begins with one, and the two ar
 - *Taḥbīr al-Taysīr* p. 213 (al-Shāṭibiyyah and al-Durrah). first-dropped: Qālūn from Nāfiʿ, Abū ʿAmr, al-Bazzī from Ibn Kathīr; full: the rest of the ten, worked out by us as Ibn ʿĀmir, ʿĀṣim, Ḥamzah, al-Kisāʾī, Khalaf (one of the ten), Rawḥ from Yaʿqūb.
   <br><span dir="rtl" lang="ar">وقالون وأبو عمرو والبزي يسقطون الأولى والباقون يحققون الهمزتين معاً</span>
 - *al-Shāṭibiyyah* p. 17, verse 202 (al-Shāṭibiyyah and al-Durrah). first-dropped: Abū ʿAmr. Said of all three pairs. The son of al-ʿAlāʾ is Abū ʿAmr.
-  <br><span dir="rtl" lang="ar">وأسقط الأولى في اتفاقهما معا إذا كانتا من كلمتين فتى العلا</span>
+  <br><span dir="rtl" lang="ar">وأسقط الأولى فى اتفاقهما معا إذا كانتا من كلمتين فتى العلا</span>
 - *al-Shāṭibiyyah* p. 17, verse 204 (al-Shāṭibiyyah and al-Durrah). first-dropped: Qālūn from Nāfiʿ, al-Bazzī from Ibn Kathīr. With two fatḥahs they agree with Abū ʿAmr. In the other two pairs they ease the first.
-  <br><span dir="rtl" lang="ar">وقالون والبزي في الفتح وافقا وفي غيره كاليا وكالواو سهلا</span>
+  <br><span dir="rtl" lang="ar">وقالون والبزى فى الفتح وافقا وفى غيره كاليا وكالواو سهلا</span>
 - *al-Shāṭibiyyah* p. 17, verse 206 (al-Shāṭibiyyah and al-Durrah). second-eased: Warsh from Nāfiʿ, Qunbul from Ibn Kathīr; second-long: Warsh from Nāfiʿ, Qunbul from Ibn Kathīr. Said of all three pairs. The second hamzah is said like a long vowel, which is easing, and some say that a pure long vowel takes its place.
   <br><span dir="rtl" lang="ar">والأخرى كمد عند ورش وقنبل وقد قيل محض المد عنها تبدلا</span>
 - *al-Durrah* p. 16, verse 27 (al-Shāṭibiyyah and al-Durrah). second-eased: Abū Jaʿfar, Ruways from Yaʿqūb; full: Rawḥ from Yaʿqūb. Said of all three pairs. The first letters stand for Abū Jaʿfar, Ruways and Rawḥ. This poem gives only what differs from the reader it starts from, which is Abū ʿAmr for Yaʿqūb and Nāfiʿ for Abū Jaʿfar.
-  <br><span dir="rtl" lang="ar">وحال اتفاق سهل الثان إذ طرا وحققهما كالاختلاف يعي ولا</span>
+  <br><span dir="rtl" lang="ar">وحال اتفاق سهل الثان إذ طرا وحققهما كالاختلاف يعى ولا</span>
 - *al-Nashr* 1/383 (Ṭayyibat al-Nashr). first-dropped: Qunbul from Ibn Kathīr, Ruways from Yaʿqūb. Said of all three pairs. They agree with Abū ʿAmr, who is named at the end of page 382 as dropping the first. Page 384 tells of one book that gives two more ways by Ibn Shannabūdh: like al-Bazzī, and like Abū Jaʿfar.
   <br><span dir="rtl" lang="ar">وافقه على ذلك ابن شنبوذ عن قنبل من أكثر طرقه ، وأبو الطيب عن رويس</span>
 - *al-Nashr* 1/382 (al-Shāṭibiyyah and al-Durrah, Ṭayyibat al-Nashr). first-dropped: Abū ʿAmr. Said of all three pairs.
@@ -141,13 +141,13 @@ The table gives the general rule. Three places have more to them: بالسوء �
 - *Taḥbīr al-Taysīr* p. 212 (al-Shāṭibiyyah and al-Durrah). first-dropped: Abū ʿAmr; full: the rest of the ten, worked out by us as Ibn ʿĀmir, ʿĀṣim, Ḥamzah, al-Kisāʾī, Khalaf (one of the ten), Rawḥ from Yaʿqūb.
   <br><span dir="rtl" lang="ar">وأبو عمرو يسقطها والباقون يحققون الهمزتين [معاً]</span>
 - *al-Shāṭibiyyah* p. 17, verse 202 (al-Shāṭibiyyah and al-Durrah). first-dropped: Abū ʿAmr. Said of all three pairs. The son of al-ʿAlāʾ is Abū ʿAmr.
-  <br><span dir="rtl" lang="ar">وأسقط الأولى في اتفاقهما معا إذا كانتا من كلمتين فتى العلا</span>
+  <br><span dir="rtl" lang="ar">وأسقط الأولى فى اتفاقهما معا إذا كانتا من كلمتين فتى العلا</span>
 - *al-Shāṭibiyyah* p. 17, verse 204 (al-Shāṭibiyyah and al-Durrah). first-eased: Qālūn from Nāfiʿ, al-Bazzī from Ibn Kathīr. With two fatḥahs they agree with Abū ʿAmr. In the other two pairs they ease the first.
-  <br><span dir="rtl" lang="ar">وقالون والبزي في الفتح وافقا وفي غيره كاليا وكالواو سهلا</span>
+  <br><span dir="rtl" lang="ar">وقالون والبزى فى الفتح وافقا وفى غيره كاليا وكالواو سهلا</span>
 - *al-Shāṭibiyyah* p. 17, verse 206 (al-Shāṭibiyyah and al-Durrah). second-eased: Warsh from Nāfiʿ, Qunbul from Ibn Kathīr; second-long: Warsh from Nāfiʿ, Qunbul from Ibn Kathīr. Said of all three pairs. The second hamzah is said like a long vowel, which is easing, and some say that a pure long vowel takes its place.
   <br><span dir="rtl" lang="ar">والأخرى كمد عند ورش وقنبل وقد قيل محض المد عنها تبدلا</span>
 - *al-Durrah* p. 16, verse 27 (al-Shāṭibiyyah and al-Durrah). second-eased: Abū Jaʿfar, Ruways from Yaʿqūb; full: Rawḥ from Yaʿqūb. Said of all three pairs. The first letters stand for Abū Jaʿfar, Ruways and Rawḥ. This poem gives only what differs from the reader it starts from, which is Abū ʿAmr for Yaʿqūb and Nāfiʿ for Abū Jaʿfar.
-  <br><span dir="rtl" lang="ar">وحال اتفاق سهل الثان إذ طرا وحققهما كالاختلاف يعي ولا</span>
+  <br><span dir="rtl" lang="ar">وحال اتفاق سهل الثان إذ طرا وحققهما كالاختلاف يعى ولا</span>
 - *al-Nashr* 1/383 (Ṭayyibat al-Nashr). first-dropped: Qunbul from Ibn Kathīr, Ruways from Yaʿqūb. Said of all three pairs. They agree with Abū ʿAmr, who is named at the end of page 382 as dropping the first. Page 384 tells of one book that gives two more ways by Ibn Shannabūdh: like al-Bazzī, and like Abū Jaʿfar.
   <br><span dir="rtl" lang="ar">وافقه على ذلك ابن شنبوذ عن قنبل من أكثر طرقه ، وأبو الطيب عن رويس</span>
 - *al-Nashr* 1/382 (al-Shāṭibiyyah and al-Durrah, Ṭayyibat al-Nashr). first-dropped: Abū ʿAmr. Said of all three pairs.
@@ -230,13 +230,13 @@ Where: When a word ends in a hamzah and the next begins with one, and the two ar
 - *Taḥbīr al-Taysīr* p. 213 (al-Shāṭibiyyah and al-Durrah). first-eased: Qālūn from Nāfiʿ, al-Bazzī from Ibn Kathīr; first-dropped: Abū ʿAmr; full: the rest of the ten, worked out by us as Ibn ʿĀmir, ʿĀṣim, Ḥamzah, al-Kisāʾī, Khalaf (one of the ten), Rawḥ from Yaʿqūb. The bracket that opens at "the rest" closes a few words later. The editor notes that these words are missing from one manuscript, and that another ends them differently.
   <br><span dir="rtl" lang="ar">وقالون والبزي يجعلان الأولى كالواو المضمومة [أي] بين بين وأبو عمرو يسقطها [والباقون يحققونهما معاً</span>
 - *al-Shāṭibiyyah* p. 17, verse 202 (al-Shāṭibiyyah and al-Durrah). first-dropped: Abū ʿAmr. Said of all three pairs. The son of al-ʿAlāʾ is Abū ʿAmr.
-  <br><span dir="rtl" lang="ar">وأسقط الأولى في اتفاقهما معا إذا كانتا من كلمتين فتى العلا</span>
+  <br><span dir="rtl" lang="ar">وأسقط الأولى فى اتفاقهما معا إذا كانتا من كلمتين فتى العلا</span>
 - *al-Shāṭibiyyah* p. 17, verse 204 (al-Shāṭibiyyah and al-Durrah). first-eased: Qālūn from Nāfiʿ, al-Bazzī from Ibn Kathīr. With two fatḥahs they agree with Abū ʿAmr. In the other two pairs they ease the first.
-  <br><span dir="rtl" lang="ar">وقالون والبزي في الفتح وافقا وفي غيره كاليا وكالواو سهلا</span>
+  <br><span dir="rtl" lang="ar">وقالون والبزى فى الفتح وافقا وفى غيره كاليا وكالواو سهلا</span>
 - *al-Shāṭibiyyah* p. 17, verse 206 (al-Shāṭibiyyah and al-Durrah). second-eased: Warsh from Nāfiʿ, Qunbul from Ibn Kathīr; second-long: Warsh from Nāfiʿ, Qunbul from Ibn Kathīr. Said of all three pairs. The second hamzah is said like a long vowel, which is easing, and some say that a pure long vowel takes its place.
   <br><span dir="rtl" lang="ar">والأخرى كمد عند ورش وقنبل وقد قيل محض المد عنها تبدلا</span>
 - *al-Durrah* p. 16, verse 27 (al-Shāṭibiyyah and al-Durrah). second-eased: Abū Jaʿfar, Ruways from Yaʿqūb; full: Rawḥ from Yaʿqūb. Said of all three pairs. The first letters stand for Abū Jaʿfar, Ruways and Rawḥ. This poem gives only what differs from the reader it starts from, which is Abū ʿAmr for Yaʿqūb and Nāfiʿ for Abū Jaʿfar.
-  <br><span dir="rtl" lang="ar">وحال اتفاق سهل الثان إذ طرا وحققهما كالاختلاف يعي ولا</span>
+  <br><span dir="rtl" lang="ar">وحال اتفاق سهل الثان إذ طرا وحققهما كالاختلاف يعى ولا</span>
 - *al-Nashr* 1/383 (Ṭayyibat al-Nashr). first-dropped: Qunbul from Ibn Kathīr, Ruways from Yaʿqūb. Said of all three pairs. They agree with Abū ʿAmr, who is named at the end of page 382 as dropping the first. Page 384 tells of one book that gives two more ways by Ibn Shannabūdh: like al-Bazzī, and like Abū Jaʿfar.
   <br><span dir="rtl" lang="ar">وافقه على ذلك ابن شنبوذ عن قنبل من أكثر طرقه ، وأبو الطيب عن رويس</span>
 - *al-Nashr* 1/382 (al-Shāṭibiyyah and al-Durrah, Ṭayyibat al-Nashr). first-dropped: Abū ʿAmr. Said of all three pairs.
@@ -314,9 +314,9 @@ How the second is changed depends on the two vowels. See below.
 - *Taḥbīr al-Taysīr* p. 213 (al-Shāṭibiyyah and al-Durrah). second-changed: Nāfiʿ, Ibn Kathīr, Abū Jaʿfar, Abū ʿAmr, Ruways from Yaʿqūb; full: the rest of the ten, worked out by us as Ibn ʿĀmir, ʿĀṣim, Ḥamzah, al-Kisāʾī, Khalaf (one of the ten), Rawḥ from Yaʿqūb.
   <br><span dir="rtl" lang="ar">فالحرميان وأبو جعفر وأبو عمرو ورويس يسهلون الثانية، والباقون يحققونهما معاً</span>
 - *al-Shāṭibiyyah* p. 17, verse 209 (al-Shāṭibiyyah and al-Durrah). second-changed: Nāfiʿ, Ibn Kathīr, Abū ʿAmr. The code word سما stands for Nāfiʿ, Ibn Kathīr and Abū ʿAmr.
-  <br><span dir="rtl" lang="ar">وتسهيل الأخرى في اختلافهما سما</span>
+  <br><span dir="rtl" lang="ar">وتسهيل الأخرى فى اختلافهما سما</span>
 - *al-Durrah* p. 16, verse 27 (al-Shāṭibiyyah and al-Durrah). full: Rawḥ from Yaʿqūb. The first letter stands for Rawḥ. This poem gives only what differs from the reader it starts from, which is Abū ʿAmr for Yaʿqūb and Nāfiʿ for Abū Jaʿfar.
-  <br><span dir="rtl" lang="ar">وحققهما كالاختلاف يعي ولا</span>
+  <br><span dir="rtl" lang="ar">وحققهما كالاختلاف يعى ولا</span>
 - *al-Nashr* 1/388 (al-Shāṭibiyyah and al-Durrah, Ṭayyibat al-Nashr). second-changed: Nāfiʿ, Ibn Kathīr, Abū ʿAmr, Abū Jaʿfar, Ruways from Yaʿqūb.
   <br><span dir="rtl" lang="ar">فقرأ نافع وابن كثير وأبو عمرو وأبو جعفر ورويس بتحقيق الهمزة الأولى وتسهيل الهمزة الثانية من الأقسام الخمسة</span>
 - *al-Nashr* 1/389 (al-Shāṭibiyyah and al-Durrah, Ṭayyibat al-Nashr). full: Ibn ʿĀmir, ʿĀṣim, Ḥamzah, al-Kisāʾī, Khalaf (one of the ten), Rawḥ from Yaʿqūb.
@@ -346,7 +346,7 @@ How the second is changed depends on the two vowels. See below.
 - هؤلاء إن (2:31) and البغاء إن (24:33), Warsh: Al-Dānī was taught by Ibn Khāqān to turn the second into a yāʾ with a kasrah, in these two places only. He says that this is well known from Warsh in recitation, not from a written text. *al-Taysīr* p. 164
   <br><span dir="rtl" lang="ar">وذلك مشهور عن ورش في الأداء دون النص</span>
 - هؤلاء إن (2:31) and البغاء إن (24:33), Warsh: Some read them for Warsh with a yāʾ that has a light kasrah. *al-Shāṭibiyyah* p. 17, verse 207
-  <br><span dir="rtl" lang="ar">وفي هؤلا إن والبغا إن لورشهم بياء خفيف الكسر بعضهم تلا</span>
+  <br><span dir="rtl" lang="ar">وفى هؤلا إن والبغا إن لورشهم بياء خفيف الكسر بعضهم تلا</span>
 - A long vowel before a hamzah that has been eased or dropped: The alif before it may keep its full length, as if the hamzah were there, or be short. The first is better. *al-Taysīr* p. 165
   <br><span dir="rtl" lang="ar">ويجوز أن تُقصر الألف لعدم الهمزة لفظا، والأول أوجه</span>
 - A long vowel before a hamzah that has been eased or dropped: It may be short, and long remains the better way. *al-Shāṭibiyyah* p. 17, verse 208

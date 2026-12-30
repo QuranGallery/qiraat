@@ -2229,7 +2229,7 @@ Where: In اركب معنا (11:42).
 - *al-Shāṭibiyyah* p. 23, verse 284 (al-Shāṭibiyyah and al-Durrah). clear: al-Bazzī from Ibn Kathīr, Qālūn from Nāfiʿ, Khallād from Ḥamzah, Ibn ʿĀmir, Khalaf from Ḥamzah, Warsh from Nāfiʿ; merged: al-Bazzī from Ibn Kathīr, Qālūn from Nāfiʿ, Khallād from Ḥamzah. The verse is on who is clear. The first letters of the words are the signs of the readers. The first three, al-Bazzī, Qālūn and Khallād, are clear "with a difference".
   <br><span dir="rtl" lang="ar">وفى اركب هدى بر قريب بخلفهم كما ضاع جا</span>
 - *al-Durrah* p. 18, verse 41 (al-Shāṭibiyyah and al-Durrah). clear: Khalaf (one of the ten), Abū Jaʿfar. This poem gives only what differs from the reader it starts from: Nāfiʿ for Abū Jaʿfar, Abū ʿAmr for Yaʿqūb, Ḥamzah for Khalaf.
-  <br><span dir="rtl" lang="ar">وفي اركب فشا ألا</span>
+  <br><span dir="rtl" lang="ar">وفى اركب فشا ألا</span>
 - *al-Nashr* 2/11 (al-Shāṭibiyyah and al-Durrah, Ṭayyibat al-Nashr). merged: Abū ʿAmr, al-Kisāʾī, Yaʿqūb. Page 12 names reports that Yaʿqūb is clear, and says that they are not from Ruways or Rawḥ.
   <br><span dir="rtl" lang="ar">أدغمه أيضا أبو عمرو والكسائى ويعقوب</span>
 - *al-Nashr* 2/11 (al-Shāṭibiyyah and al-Durrah). merged: al-Bazzī from Ibn Kathīr; clear: al-Bazzī from Ibn Kathīr.
@@ -2355,7 +2355,7 @@ Where a cell for the path of al-Ṭayyibah shows "?", al-Nashr names on this onl
 - *al-Shāṭibiyyah* p. 23, verse 280 (al-Shāṭibiyyah and al-Durrah). merged: al-Dūrī from Abū ʿAmr, al-Sūsī from Abū ʿAmr; clear: al-Dūrī from Abū ʿAmr. The first letters stand for al-Dūrī, "with a difference", and al-Sūsī.
   <br><span dir="rtl" lang="ar">والراء جزما بلامها كواصبر لحكم طال بالخلف يذبلا</span>
 - *al-Durrah* p. 17, verse 39 (al-Shāṭibiyyah and al-Durrah). clear: Yaʿqūb. This poem gives only what differs from the reader it starts from: Nāfiʿ for Abū Jaʿfar, Abū ʿAmr for Yaʿqūb, Ḥamzah for Khalaf. The verse before speaks of being clear.
-  <br><span dir="rtl" lang="ar">نبذت وكاغفر لي يرد صاد حولا</span>
+  <br><span dir="rtl" lang="ar">نبذت وكاغفر لى يرد صاد حولا</span>
 - *al-Nashr* 2/12 (al-Shāṭibiyyah and al-Durrah, Ṭayyibat al-Nashr). merged: al-Sūsī from Abū ʿAmr.
   <br><span dir="rtl" lang="ar">فأدغم الراء فى اللام فى ذلك أبو عمرو من رواية السوسى</span>
 - *al-Nashr* 2/12 (Ṭayyibat al-Nashr). merged: al-Dūrī from Abū ʿAmr; clear: al-Dūrī from Abū ʿAmr. Page 13 calls both ways sound from Abū ʿAmr, and says that whoever has the great merging from him has this without any difference.
@@ -2475,7 +2475,7 @@ Where: In ومن يرد ثواب (3:145), in both its places in the verse.
 - *al-Shāṭibiyyah* p. 23, verse 282 (al-Shāṭibiyyah and al-Durrah). clear: Nāfiʿ, Ibn Kathīr, ʿĀṣim. The verse before speaks of being clear.
   <br><span dir="rtl" lang="ar">وحرمى نصر صاد مريم من يرد ثواب</span>
 - *al-Durrah* p. 17, verse 39 (al-Shāṭibiyyah and al-Durrah). clear: Yaʿqūb. This poem gives only what differs from the reader it starts from: Nāfiʿ for Abū Jaʿfar, Abū ʿAmr for Yaʿqūb, Ḥamzah for Khalaf. The verse before speaks of being clear.
-  <br><span dir="rtl" lang="ar">نبذت وكاغفر لي يرد صاد حولا</span>
+  <br><span dir="rtl" lang="ar">نبذت وكاغفر لى يرد صاد حولا</span>
 - *al-Nashr* 2/13 (al-Shāṭibiyyah and al-Durrah, Ṭayyibat al-Nashr). merged: Abū ʿAmr, Ibn ʿĀmir, Ḥamzah, al-Kisāʾī, Khalaf (one of the ten).
   <br><span dir="rtl" lang="ar">فأدغم الدال فى الثاء أبو عمرو وابن عامر وحمزة والكسائى وخلف</span>
 - *al-Nashr* 2/13 (al-Shāṭibiyyah and al-Durrah, Ṭayyibat al-Nashr). clear: Nāfiʿ, Ibn Kathīr, ʿĀṣim, Abū Jaʿfar, Yaʿqūb.
@@ -2677,7 +2677,7 @@ Where a cell for the path of al-Ṭayyibah shows "?", al-Nashr names on this onl
 - *al-Shāṭibiyyah* p. 23, verse 279 (al-Shāṭibiyyah and al-Durrah). merged: Ḥamzah, al-Kisāʾī, Abū ʿAmr. The first letters of the words are the signs of the readers.
   <br><span dir="rtl" lang="ar">وعذت على إدغامه ونبذتها شواهد حماد</span>
 - *al-Durrah* p. 17, verse 39 (al-Shāṭibiyyah and al-Durrah). clear: Yaʿqūb. This poem gives only what differs from the reader it starts from: Nāfiʿ for Abū Jaʿfar, Abū ʿAmr for Yaʿqūb, Ḥamzah for Khalaf. The verse before speaks of being clear.
-  <br><span dir="rtl" lang="ar">نبذت وكاغفر لي يرد صاد حولا</span>
+  <br><span dir="rtl" lang="ar">نبذت وكاغفر لى يرد صاد حولا</span>
 - *al-Nashr* 2/16 (al-Shāṭibiyyah and al-Durrah, Ṭayyibat al-Nashr). merged: Abū ʿAmr, Ḥamzah, al-Kisāʾī, Khalaf (one of the ten).
   <br><span dir="rtl" lang="ar">فأدغمها أبو عمرو وحمزة والكسائى وخلف</span>
 - *al-Nashr* 2/16 (al-Shāṭibiyyah and al-Durrah, Ṭayyibat al-Nashr). clear: Hishām from Ibn ʿĀmir. On Hishām. The page says that this is what al-Taysīr and al-Shāṭibiyyah have.
