@@ -1,0 +1,774 @@
+{
+ "rule": "basmalah",
+ "label": "A draft. No scholar has reviewed this page.",
+ "readings": {
+  "basmalah.between": {
+   "shatibiyyah-durrah": {
+    "nafi.qalun": {
+     "ways": {
+      "basmalah": {
+       "status": "unverified",
+       "evidence": [
+        0,
+        3,
+        9
+       ],
+       "agrees": []
+      }
+     },
+     "elsewhere": {},
+     "rejected": {}
+    },
+    "nafi.warsh": {
+     "ways": {
+      "basmalah": {
+       "status": "unverified",
+       "evidence": [
+        11,
+        18
+       ],
+       "agrees": []
+      },
+      "sakt": {
+       "status": "unverified",
+       "evidence": [
+        1,
+        4,
+        5,
+        10,
+        17
+       ],
+       "agrees": []
+      },
+      "wasl": {
+       "status": "unverified",
+       "evidence": [
+        5,
+        10,
+        16
+       ],
+       "agrees": []
+      }
+     },
+     "elsewhere": {},
+     "rejected": {}
+    },
+    "ibn-kathir.bazzi": {
+     "ways": {
+      "basmalah": {
+       "status": "unverified",
+       "evidence": [
+        0,
+        3,
+        9
+       ],
+       "agrees": []
+      }
+     },
+     "elsewhere": {},
+     "rejected": {}
+    },
+    "ibn-kathir.qunbul": {
+     "ways": {
+      "basmalah": {
+       "status": "unverified",
+       "evidence": [
+        0,
+        3,
+        9
+       ],
+       "agrees": []
+      }
+     },
+     "elsewhere": {},
+     "rejected": {}
+    },
+    "abu-amr.duri": {
+     "ways": {
+      "sakt": {
+       "status": "unverified",
+       "evidence": [
+        1,
+        4,
+        5,
+        10,
+        13
+       ],
+       "agrees": []
+      },
+      "wasl": {
+       "status": "unverified",
+       "evidence": [
+        5,
+        10,
+        12
+       ],
+       "agrees": []
+      }
+     },
+     "elsewhere": {},
+     "rejected": {}
+    },
+    "abu-amr.susi": {
+     "ways": {
+      "sakt": {
+       "status": "unverified",
+       "evidence": [
+        1,
+        4,
+        5,
+        10,
+        13
+       ],
+       "agrees": []
+      },
+      "wasl": {
+       "status": "unverified",
+       "evidence": [
+        5,
+        10,
+        12
+       ],
+       "agrees": []
+      }
+     },
+     "elsewhere": {},
+     "rejected": {}
+    },
+    "ibn-amir.hisham": {
+     "ways": {
+      "basmalah": {
+       "status": "unverified",
+       "evidence": [
+        6
+       ],
+       "agrees": []
+      },
+      "sakt": {
+       "status": "unverified",
+       "evidence": [
+        1,
+        4,
+        5,
+        10,
+        15
+       ],
+       "agrees": []
+      },
+      "wasl": {
+       "status": "unverified",
+       "evidence": [
+        5,
+        10,
+        14
+       ],
+       "agrees": []
+      }
+     },
+     "elsewhere": {},
+     "rejected": {}
+    },
+    "ibn-amir.ibn-dhakwan": {
+     "ways": {
+      "basmalah": {
+       "status": "unverified",
+       "evidence": [
+        6
+       ],
+       "agrees": []
+      },
+      "sakt": {
+       "status": "unverified",
+       "evidence": [
+        1,
+        4,
+        5,
+        10,
+        15
+       ],
+       "agrees": []
+      },
+      "wasl": {
+       "status": "unverified",
+       "evidence": [
+        5,
+        10,
+        14
+       ],
+       "agrees": []
+      }
+     },
+     "elsewhere": {},
+     "rejected": {}
+    },
+    "asim.shubah": {
+     "ways": {
+      "basmalah": {
+       "status": "unverified",
+       "evidence": [
+        0,
+        3,
+        9
+       ],
+       "agrees": []
+      }
+     },
+     "elsewhere": {},
+     "rejected": {}
+    },
+    "asim.hafs": {
+     "ways": {
+      "basmalah": {
+       "status": "unverified",
+       "evidence": [
+        0,
+        3,
+        9
+       ],
+       "agrees": []
+      }
+     },
+     "elsewhere": {},
+     "rejected": {}
+    },
+    "hamzah.khalaf": {
+     "ways": {
+      "wasl": {
+       "status": "unverified",
+       "evidence": [
+        1,
+        4,
+        10
+       ],
+       "agrees": []
+      }
+     },
+     "elsewhere": {},
+     "rejected": {}
+    },
+    "hamzah.khallad": {
+     "ways": {
+      "wasl": {
+       "status": "unverified",
+       "evidence": [
+        1,
+        4,
+        10
+       ],
+       "agrees": []
+      }
+     },
+     "elsewhere": {},
+     "rejected": {}
+    },
+    "kisai.abu-al-harith": {
+     "ways": {
+      "basmalah": {
+       "status": "unverified",
+       "evidence": [
+        0,
+        3,
+        9
+       ],
+       "agrees": []
+      }
+     },
+     "elsewhere": {},
+     "rejected": {}
+    },
+    "kisai.duri": {
+     "ways": {
+      "basmalah": {
+       "status": "unverified",
+       "evidence": [
+        0,
+        3,
+        9
+       ],
+       "agrees": []
+      }
+     },
+     "elsewhere": {},
+     "rejected": {}
+    },
+    "abu-jafar.ibn-wardan": {
+     "ways": {
+      "basmalah": {
+       "status": "unverified",
+       "evidence": [
+        3,
+        19
+       ],
+       "agrees": []
+      }
+     },
+     "elsewhere": {},
+     "rejected": {}
+    },
+    "abu-jafar.ibn-jammaz": {
+     "ways": {
+      "basmalah": {
+       "status": "unverified",
+       "evidence": [
+        3,
+        19
+       ],
+       "agrees": []
+      }
+     },
+     "elsewhere": {},
+     "rejected": {}
+    },
+    "yaqub.ruways": {
+     "ways": {
+      "sakt": {
+       "status": "unverified",
+       "evidence": [
+        4,
+        5,
+        21
+       ],
+       "agrees": []
+      },
+      "wasl": {
+       "status": "unverified",
+       "evidence": [
+        5,
+        21
+       ],
+       "agrees": []
+      }
+     },
+     "elsewhere": {},
+     "rejected": {}
+    },
+    "yaqub.rawh": {
+     "ways": {
+      "sakt": {
+       "status": "unverified",
+       "evidence": [
+        4,
+        5,
+        21
+       ],
+       "agrees": []
+      },
+      "wasl": {
+       "status": "unverified",
+       "evidence": [
+        5,
+        21
+       ],
+       "agrees": []
+      }
+     },
+     "elsewhere": {},
+     "rejected": {}
+    },
+    "khalaf.ishaq": {
+     "ways": {
+      "wasl": {
+       "status": "unverified",
+       "evidence": [
+        4,
+        21
+       ],
+       "agrees": []
+      }
+     },
+     "elsewhere": {},
+     "rejected": {}
+    },
+    "khalaf.idris": {
+     "ways": {
+      "wasl": {
+       "status": "unverified",
+       "evidence": [
+        4,
+        21
+       ],
+       "agrees": []
+      }
+     },
+     "elsewhere": {},
+     "rejected": {}
+    }
+   },
+   "tayyibah": {
+    "nafi.qalun": {
+     "ways": {
+      "basmalah": {
+       "status": "unverified",
+       "evidence": [
+        22
+       ],
+       "agrees": []
+      }
+     },
+     "elsewhere": {},
+     "rejected": {}
+    },
+    "nafi.warsh": {
+     "ways": {
+      "basmalah": {
+       "status": "unverified",
+       "evidence": [
+        22,
+        24
+       ],
+       "agrees": []
+      },
+      "sakt": {
+       "status": "unverified",
+       "evidence": [
+        24
+       ],
+       "agrees": []
+      },
+      "wasl": {
+       "status": "unverified",
+       "evidence": [
+        24
+       ],
+       "agrees": []
+      }
+     },
+     "elsewhere": {},
+     "rejected": {}
+    },
+    "ibn-kathir.bazzi": {
+     "ways": {
+      "basmalah": {
+       "status": "unverified",
+       "evidence": [
+        22
+       ],
+       "agrees": []
+      }
+     },
+     "elsewhere": {},
+     "rejected": {}
+    },
+    "ibn-kathir.qunbul": {
+     "ways": {
+      "basmalah": {
+       "status": "unverified",
+       "evidence": [
+        22
+       ],
+       "agrees": []
+      }
+     },
+     "elsewhere": {},
+     "rejected": {}
+    },
+    "abu-amr.duri": {
+     "ways": {
+      "basmalah": {
+       "status": "unverified",
+       "evidence": [
+        24
+       ],
+       "agrees": []
+      },
+      "sakt": {
+       "status": "unverified",
+       "evidence": [
+        24
+       ],
+       "agrees": []
+      },
+      "wasl": {
+       "status": "unverified",
+       "evidence": [
+        24
+       ],
+       "agrees": []
+      }
+     },
+     "elsewhere": {},
+     "rejected": {}
+    },
+    "abu-amr.susi": {
+     "ways": {
+      "basmalah": {
+       "status": "unverified",
+       "evidence": [
+        24
+       ],
+       "agrees": []
+      },
+      "sakt": {
+       "status": "unverified",
+       "evidence": [
+        24
+       ],
+       "agrees": []
+      },
+      "wasl": {
+       "status": "unverified",
+       "evidence": [
+        24
+       ],
+       "agrees": []
+      }
+     },
+     "elsewhere": {},
+     "rejected": {}
+    },
+    "ibn-amir.hisham": {
+     "ways": {
+      "basmalah": {
+       "status": "unverified",
+       "evidence": [
+        24
+       ],
+       "agrees": []
+      },
+      "sakt": {
+       "status": "unverified",
+       "evidence": [
+        24
+       ],
+       "agrees": []
+      },
+      "wasl": {
+       "status": "unverified",
+       "evidence": [
+        24
+       ],
+       "agrees": []
+      }
+     },
+     "elsewhere": {},
+     "rejected": {}
+    },
+    "ibn-amir.ibn-dhakwan": {
+     "ways": {
+      "basmalah": {
+       "status": "unverified",
+       "evidence": [
+        24
+       ],
+       "agrees": []
+      },
+      "sakt": {
+       "status": "unverified",
+       "evidence": [
+        24
+       ],
+       "agrees": []
+      },
+      "wasl": {
+       "status": "unverified",
+       "evidence": [
+        24
+       ],
+       "agrees": []
+      }
+     },
+     "elsewhere": {},
+     "rejected": {}
+    },
+    "asim.shubah": {
+     "ways": {
+      "basmalah": {
+       "status": "unverified",
+       "evidence": [
+        22
+       ],
+       "agrees": []
+      }
+     },
+     "elsewhere": {},
+     "rejected": {}
+    },
+    "asim.hafs": {
+     "ways": {
+      "basmalah": {
+       "status": "unverified",
+       "evidence": [
+        22
+       ],
+       "agrees": []
+      }
+     },
+     "elsewhere": {},
+     "rejected": {}
+    },
+    "hamzah.khalaf": {
+     "ways": {
+      "wasl": {
+       "status": "unverified",
+       "evidence": [
+        22
+       ],
+       "agrees": []
+      }
+     },
+     "elsewhere": {},
+     "rejected": {}
+    },
+    "hamzah.khallad": {
+     "ways": {
+      "wasl": {
+       "status": "unverified",
+       "evidence": [
+        22
+       ],
+       "agrees": []
+      }
+     },
+     "elsewhere": {},
+     "rejected": {}
+    },
+    "kisai.abu-al-harith": {
+     "ways": {
+      "basmalah": {
+       "status": "unverified",
+       "evidence": [
+        22
+       ],
+       "agrees": []
+      }
+     },
+     "elsewhere": {},
+     "rejected": {}
+    },
+    "kisai.duri": {
+     "ways": {
+      "basmalah": {
+       "status": "unverified",
+       "evidence": [
+        22
+       ],
+       "agrees": []
+      }
+     },
+     "elsewhere": {},
+     "rejected": {}
+    },
+    "abu-jafar.ibn-wardan": {
+     "ways": {
+      "basmalah": {
+       "status": "unverified",
+       "evidence": [
+        22
+       ],
+       "agrees": []
+      }
+     },
+     "elsewhere": {},
+     "rejected": {}
+    },
+    "abu-jafar.ibn-jammaz": {
+     "ways": {
+      "basmalah": {
+       "status": "unverified",
+       "evidence": [
+        22
+       ],
+       "agrees": []
+      }
+     },
+     "elsewhere": {},
+     "rejected": {}
+    },
+    "yaqub.ruways": {
+     "ways": {
+      "basmalah": {
+       "status": "unverified",
+       "evidence": [
+        24
+       ],
+       "agrees": []
+      },
+      "sakt": {
+       "status": "unverified",
+       "evidence": [
+        24
+       ],
+       "agrees": []
+      },
+      "wasl": {
+       "status": "unverified",
+       "evidence": [
+        24
+       ],
+       "agrees": []
+      }
+     },
+     "elsewhere": {},
+     "rejected": {}
+    },
+    "yaqub.rawh": {
+     "ways": {
+      "basmalah": {
+       "status": "unverified",
+       "evidence": [
+        24
+       ],
+       "agrees": []
+      },
+      "sakt": {
+       "status": "unverified",
+       "evidence": [
+        24
+       ],
+       "agrees": []
+      },
+      "wasl": {
+       "status": "unverified",
+       "evidence": [
+        24
+       ],
+       "agrees": []
+      }
+     },
+     "elsewhere": {},
+     "rejected": {}
+    },
+    "khalaf.ishaq": {
+     "ways": {
+      "sakt": {
+       "status": "unverified",
+       "evidence": [
+        23
+       ],
+       "agrees": []
+      },
+      "wasl": {
+       "status": "unverified",
+       "evidence": [
+        23
+       ],
+       "agrees": []
+      }
+     },
+     "elsewhere": {},
+     "rejected": {}
+    },
+    "khalaf.idris": {
+     "ways": {
+      "sakt": {
+       "status": "unverified",
+       "evidence": [
+        23
+       ],
+       "agrees": []
+      },
+      "wasl": {
+       "status": "unverified",
+       "evidence": [
+        23
+       ],
+       "agrees": []
+      }
+     },
+     "elsewhere": {},
+     "rejected": {}
+    }
+   }
+  }
+ }
+}

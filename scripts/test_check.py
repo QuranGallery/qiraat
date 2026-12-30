@@ -86,14 +86,14 @@ class Checks(unittest.TestCase):
             with self.subTest(expected):
                 self.assertIn(expected, self.broken(name, change))
 
-    def broken_surah(self, change):
+    def broken_surah(self, change, file="surahs/001.json"):
         with tempfile.TemporaryDirectory() as folder:
             for path in DATA.glob("*.json"):
                 (Path(folder) / path.name).write_text(path.read_text(encoding="utf-8"), encoding="utf-8")
-            (Path(folder) / "surahs").mkdir()
-            doc = json.loads((DATA / "surahs/001.json").read_text(encoding="utf-8"))
+            (Path(folder) / file).parent.mkdir()
+            doc = json.loads((DATA / file).read_text(encoding="utf-8"))
             change(doc)
-            (Path(folder) / "surahs/001.json").write_text(json.dumps(doc), encoding="utf-8")
+            (Path(folder) / file).write_text(json.dumps(doc), encoding="utf-8")
             return "\n".join(check(folder))
 
     def test_each_break_in_a_surah_is_noticed(self):
@@ -102,7 +102,7 @@ class Checks(unittest.TestCase):
         gives = lambda d: evidence(d)["gives"]
         cases = [
             (lambda d: d.update(extra=1), "unknown field"),
-            (lambda d: d.update(surah=2), "wrong format number or surah"),
+            (lambda d: d.update(surah=2), "not the name of the file"),
             (lambda d: d["ruler"]["verses"][3].pop(0), "the word at 1:4:1 is"),
             (lambda d: entry(d)["ways"][1]["edits"][0].update({"from": "\u0632"}), "is not found exactly once"),
             (lambda d: d["ruler"]["verses"][3].__setitem__(0, "malik"), "not a word of the Quran"),
@@ -138,6 +138,51 @@ class Checks(unittest.TestCase):
         for i, (change, expected) in enumerate(cases):
             with self.subTest(i=i, expected=expected):
                 self.assertIn(expected, self.broken_surah(change))
+
+    def test_each_break_of_a_rule_is_noticed(self):
+        entry = lambda d: d["entries"][0]
+        for change, expected in (
+            (lambda d: None, ""),
+            (lambda d: d.update(rule="madd"), "not the name of the file"),
+            (lambda d: d.update(surah=1), "unknown field"),
+            (lambda d: entry(d).pop("scope"), "missing field 'scope'"),
+            (lambda d: entry(d).update(places={}), "unknown field"),
+            (lambda d: entry(d)["ways"][0].update(edits=[]), "unknown field"),
+            (lambda d: entry(d)["evidence"][0]["gives"][0].update(way="silence"), "unknown way"),
+            (lambda d: entry(d)["evidence"][0].update(paths=["tayyibah"]), "does not speak for this path"),
+            (lambda d: d["notes"][0].update(page="240"), "wrong volume"),
+            (lambda d: d["agreed"][0].update(book="nobody"), "unknown book"),
+            (lambda d: entry(d)["ways"][1].update(description=entry(d)["ways"][0]["description"]), "described the same"),
+            (lambda d: entry(d)["ways"][0].update(id="a | b"), "not a valid name for a way"),
+            (lambda d: d.update(title="\ud800"), "hidden character"),
+        ):
+            got = self.broken_surah(change, "rules/02-basmalah.json")
+            self.assertIn(expected, got)
+            self.assertEqual(bool(expected), bool(got), got)
+
+    def test_files_of_the_rules(self):
+        with tempfile.TemporaryDirectory() as folder:
+            for path in DATA.glob("*.json"):
+                (Path(folder) / path.name).write_text(path.read_text(encoding="utf-8"), encoding="utf-8")
+            rules = Path(folder) / "rules"
+            rules.write_text("")
+            self.assertIn("rules: not a folder", check(folder))
+            rules.unlink()
+            rules.mkdir()
+            for name in ("02-basmalah.json", "03-basmalah.json"):
+                (rules / name).write_text((DATA / "rules/02-basmalah.json").read_text(encoding="utf-8"), encoding="utf-8")
+            self.assertIn("rules: 'basmalah.json' is there twice", check(folder))
+
+    def test_basmalah(self):
+        """As above, for the basmalah between two surahs."""
+        read = json.loads(texts.build()["rules/basmalah.json"])["readings"]["basmalah.between"]
+        of = lambda *imams: {t for i in imams for t in surahs.expand(i, READINGS)}
+        have = lambda path, way: {t for t, c in read[path].items() if way in c["ways"]}
+        for path in surahs.PATHS:
+            always = of("ibn-kathir", "asim", "kisai", "abu-jafar", "nafi.qalun")
+            self.assertEqual({t for t, c in read[path].items() if list(c["ways"]) == ["basmalah"]}, always)
+            self.assertEqual({t for t, c in read[path].items() if list(c["ways"]) == ["wasl"]}, of("hamzah") if path == "tayyibah" else of("hamzah", "khalaf"))
+            self.assertLessEqual(of("abu-amr", "ibn-amir", "yaqub", "nafi.warsh"), have(path, "sakt") & have(path, "wasl"))
 
     def test_reading_status(self):
         book = lambda author, built_on=(): {"author": author, "built_on": list(built_on), "examined": True, "confirmed": "title page"}

@@ -258,7 +258,7 @@ It may show where to look. Datasets often copy each other, so many of them agree
 ## 12. Automatic checks
 
 The checks are written before the first data is added. We run them before every commit, and nothing that fails is committed.
-The chain of transmission and the word differences are checked now. The checks marked *later* are written before the first entry that needs them. They confirm that:
+The chain of transmission, the word differences and the general rules are checked now. The checks marked *later* are written before the first entry that needs them. They confirm that:
 
 - every file matches the published format, and an unknown field is an error;
 - every identifier exists and is unique, and (*later*) none has disappeared since the last release;

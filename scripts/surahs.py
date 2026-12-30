@@ -1,4 +1,4 @@
-"""Checks data/surahs/*.json and works out who reads what, by which path, with its status. Used by check.py and texts.py."""
+"""Checks data/surahs/*.json and data/rules/*.json and works out who reads what, by which path, with its status. Used by check.py and texts.py."""
 import itertools
 import json
 import re
@@ -29,7 +29,14 @@ RECORDS = {
     "evidence": ({"book", "page", "quote", "gives"}, {"verse", "paths", "note"}),
     "why": ({"way", "book", "page", "quote", "says"}, set()),
 }
-LISTS = {"verses", "evidence", "differences", "counted_by", "ways", "edits", "gives", "paths", "why", "readers", "except",
+RULE_TOP = ({"format", "rule", "title", "agreed", "entries", "notes", "left"}, set())
+RULE_RECORDS = {  # a rule has a stated scope where a word difference has its places
+    "agreed": ({"scope", "book", "page", "quote", "says"}, {"verse"}),
+    "note": ({"scope", "book", "page", "quote", "says"}, {"verse"}),
+    "entry": ({"id", "scope", "title", "ways", "evidence", "why"}, {"note"}),
+    "way": ({"id", "description"}, set()),
+}
+LISTS = {"notes", "verses", "evidence", "differences", "counted_by", "ways", "edits", "gives", "paths", "why", "readers", "except",
          "agreed", "entries", "reports", "left"}
 
 
@@ -124,16 +131,16 @@ def ruler_words(doc):
     return {f"{doc['surah']}:{v}:{w}": word for v, verse in enumerate(doc["ruler"]["verses"], 1) for w, word in enumerate(verse, 1)}
 
 
-def load(folder):
-    return {p.name: json.loads(p.read_text(encoding="utf-8")) for p in sorted((Path(folder) / "surahs").glob("*.json"))}
+def load(folder, kind="surahs"):
+    return {p.name: json.loads(p.read_text(encoding="utf-8")) for p in sorted((Path(folder) / kind).glob("*.json"))}
 
 
-def check_surah(name, doc, books, readings, mistakes, tools):
-    """tools: the helpers of check.py (page_error, text_error, carries, QUOTE, WORD, MARKS)"""
+def check_doc(name, doc, books, readings, mistakes, tools, rule=False):
+    """A surah, or a general rule. tools: the helpers of check.py (page_error, text_error, carries, QUOTE, WORD, MARKS)"""
     errors = []
 
     def record(where, item, kind):
-        required, optional = TOP if kind == "top" else RECORDS[kind]
+        required, optional = (RULE_TOP if rule else TOP) if kind == "top" else {**RECORDS, **(RULE_RECORDS if rule else {})}[kind]
         if not isinstance(item, dict):
             errors.append(f"{where}: not a record")
             return False
@@ -182,17 +189,17 @@ def check_surah(name, doc, books, readings, mistakes, tools):
 
     if not record(name, doc, "top"):
         return errors
-    if doc["format"] != tools.FORMAT or name != f"{doc['surah']:03d}.json" or not 1 <= doc["surah"] <= 114:
-        errors.append(f"{name}: wrong format number or surah")
-    if not record(f"{name} ruler", doc["ruler"], "ruler"):
+    if doc["format"] != tools.FORMAT or (name[3:] != f"{doc['rule']}.json" if rule else name != f"{doc['surah']:03d}.json" or not 1 <= doc["surah"] <= 114):
+        errors.append(f"{name}: wrong format number, or not the name of the file")
+    if not rule and not record(f"{name} ruler", doc["ruler"], "ruler"):
         return errors
-    verses = doc["ruler"]["verses"]
-    if not verses or not all(isinstance(v, list) and v and all(isinstance(w, str) and QURAN.fullmatch(w) and w == unicodedata.normalize("NFC", w) for w in v) for v in verses):
+    verses = [] if rule else doc["ruler"]["verses"]
+    if not rule and (not verses or not all(isinstance(v, list) and v and all(isinstance(w, str) and QURAN.fullmatch(w) and w == unicodedata.normalize("NFC", w) for w in v) for v in verses)):
         return errors + [f"{name}: the ruler has something that is not a word of the Quran"]
-    words = ruler_words(doc)
+    words = {} if rule else ruler_words(doc)
     strings(f"{name} left", doc["left"])
 
-    if record(f"{name} verse_ends", doc["verse_ends"], "verse_ends"):
+    if not rule and record(f"{name} verse_ends", doc["verse_ends"], "verse_ends"):
         if not doc["verse_ends"]["evidence"]:
             errors.append(f"{name} verse_ends: no evidence")
         for c in doc["verse_ends"]["evidence"]:
@@ -207,11 +214,12 @@ def check_surah(name, doc, books, readings, mistakes, tools):
                 last = d["after"] in {f"{doc['surah']}:{v}:{len(x)}" for v, x in enumerate(verses, 1)}
                 if last != ("kufi" in d["counted_by"]):
                     errors.append(f"{name} verse_ends: {d['after']} does not fit the ruler, which has the Kufan count")
-    for kind, items in (("agreed", doc["agreed"]), ("report", doc["reports"])):
+    for kind, items in (("agreed", doc["agreed"]), ("note", doc["notes"]) if rule else ("report", doc["reports"])):
         for i, x in enumerate(items):
             where = f"{name} {kind}[{i}]"
             if record(where, x, kind):
-                placed(where, x["places"])
+                if not rule:
+                    placed(where, x["places"])
                 cited(where, x)
 
     seen, order = set(), []
@@ -221,10 +229,11 @@ def check_surah(name, doc, books, readings, mistakes, tools):
             continue
         before = len(errors)
         where = f"{name} '{entry['id']}'"
-        if entry["id"] in seen or not tools.ID.fullmatch(entry["id"]) or not entry["id"].startswith(f"{doc['surah']}."):
+        if entry["id"] in seen or not tools.ID.fullmatch(entry["id"]) or not entry["id"].startswith(f"{doc['rule' if rule else 'surah']}."):
             errors.append(f"{where}: not a valid identifier, or used twice")
         seen.add(entry["id"])
-        placed(where, entry["places"])
+        if not rule:
+            placed(where, entry["places"])
         if not entry["evidence"]:
             errors.append(f"{where}: no evidence")
         ways = []
@@ -232,6 +241,12 @@ def check_surah(name, doc, books, readings, mistakes, tools):
             if not record(where, w, "way"):
                 continue
             ways.append(w["id"])
+            if rule:
+                if not tools.ID.fullmatch(w["id"]):
+                    errors.append(f"{where}: '{w['id']}' is not a valid name for a way")
+                if [x.get("description") for x in entry["ways"] if isinstance(x, dict)].count(w["description"]) > 1:
+                    errors.append(f"{where}: two ways are described the same")
+                continue
             for x in w["edits"]:
                 if record(where, x, "edit") and (x["place"] not in entry["places"] or not QURAN.fullmatch(x["from"]) or not (QURAN.fullmatch(x["to"]) or x["to"] == "")):
                     errors.append(f"{where}: way '{w['id']}' has a wrong edit")
@@ -282,7 +297,7 @@ def check_surah(name, doc, books, readings, mistakes, tools):
                 cited(f"{where} why", x)
                 if x["way"] not in ways:
                     errors.append(f"{where} why: unknown way '{x['way']}'")
-        if len(errors) == before:
+        if len(errors) == before and not rule:
             try:
                 shown = [tuple(forms(entry, w, words).values()) for w in ways]
             except ValueError as problem:

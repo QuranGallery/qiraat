@@ -1,9 +1,9 @@
 # Format of the data
 
-How the rules in [GUIDELINES.md](GUIDELINES.md) are written down. This is format 1. It covers the chain of transmission and the
-word differences. The format for the general rules is added here, with its checks, before the first such entry.
+How the rules in [GUIDELINES.md](GUIDELINES.md) are written down. This is format 1. It covers the chain of transmission, the
+word differences and the general rules.
 
-Except for the surahs, every file is `data/<name>.json` and holds `format` and one list called `<name>`. Every field is required unless it says otherwise. A
+Except for the surahs and the general rules, every file is `data/<name>.json` and holds `format` and one list called `<name>`. Every field is required unless it says otherwise. A
 field that is not named here is an error.
 
 **`books.json`**: one record per edition we cite.
@@ -88,10 +88,21 @@ How `gives` is read:
 
 Who reads what, and its status, are not in the file. The scripts work them out from `gives` by GUIDELINES.md, section 6.
 
+## A general rule: `data/rules/02-basmalah.json`
+
+What follows from a rule is stated once, here, and not at every word (GUIDELINES.md, section 5). The number at the start of the file name is
+the order of the chapters in the books. The file is built like a surah, with these differences:
+
+- `rule` and `title` name it. There is no `ruler` and no `verse_ends`.
+- An entry has a `scope`, in words, where a word difference has its `places`. Its ways have only an `id` and a `description`.
+- What is in `agreed` has a `scope` too. `notes` takes the place of `reports`: what else the books say, such as the preference of some
+  teachers or a report that is called unsound. Neither changes who reads what.
+
 ## The texts
 
 `texts/` is made by `scripts/texts.py` and never edited by hand: for each surah `compare.md`, with all twenty side by side and the
-evidence, `readings.json`, the same as data, and one text for each transmitter by each path. In `readings.json` the numbers under
+evidence, `readings.json`, the same as data, and one text for each transmitter by each path. For each general
+rule there is `rules/<rule>.md`, a page to read, and `rules/<rule>.json`, the same as data. In `readings.json` the numbers under
 `evidence`, `agrees`, `elsewhere` and `rejected` count the evidence of that entry from 0. `elsewhere` holds ways that only a book of another
 route gives to this reader, and `rejected` ways that such a book mentions and calls wrong.
 

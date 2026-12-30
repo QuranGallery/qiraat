@@ -1,0 +1,709 @@
+{
+ "format": 1,
+ "rule": "basmalah",
+ "title": "The basmalah",
+ "agreed": [
+  {
+   "scope": "Between al-Anfāl and al-Tawbah, and beginning al-Tawbah",
+   "book": "taysir-shaghdali-1436",
+   "page": "127",
+   "quote": "فإنه لا خلاف في ترك [التسمية] بينهما",
+   "says": "No reader says the basmalah between al-Anfāl and al-Tawbah."
+  },
+  {
+   "scope": "Between al-Anfāl and al-Tawbah, and beginning al-Tawbah",
+   "book": "nashr-dabba",
+   "page": "1/264",
+   "quote": "لا خلاف فى حذف البسملة بين الأنفال وبراءة عن كل من بسمل بين السورتين. وكذلك فى الابتداء ببراءة على الصحيح عند أهل الأداء",
+   "says": "It is left out between them, and also when one begins with al-Tawbah, which is what is sound among those who teach the recitation. The page adds that some tried to allow it at its beginning."
+  },
+  {
+   "scope": "Beginning a surah",
+   "book": "taysir-shaghdali-1436",
+   "page": "128",
+   "quote": "ولا خلاف في التسمية في أول فاتحة الكتاب، وفي أول كل سورة ابتدأ القارئ بها، ولم يصلها بما قبلها؛ في مذهب من فصل ومن لم يفصل",
+   "says": "Everyone says it at the start of al-Fātiḥah, and of any surah one begins with."
+  },
+  {
+   "scope": "Beginning a surah",
+   "book": "nashr-dabba",
+   "page": "1/263",
+   "quote": "أن كلا من الفاصلين بالبسملة والواصلين والساكتين إذا ابتدأ سورة من السور بسمل بلا خلاف عن أحد منهم إلا إذا ابتدأ (براءة)",
+   "says": "Whoever begins with a surah says it, whichever way he has between surahs, except at al-Tawbah."
+  },
+  {
+   "scope": "Al-Fātiḥah, even when joined to the surah before it",
+   "book": "nashr-dabba",
+   "page": "1/263",
+   "quote": "ولذلك لم يكن بينهم خلاف فى اثبات البسملة أول الفاتحة سواء وصلت بسورة الناس قبلها أو ابتدئ بها",
+   "says": "All of them say it at the start of al-Fātiḥah, whether it is joined to al-Nās before it or begun with."
+  },
+  {
+   "scope": "Where to stop when the basmalah is said between two surahs",
+   "book": "nashr-dabba",
+   "page": "1/267",
+   "quote": "والرابع وصلها بالماضية وقطعها عن الآتية وهو ممنوع",
+   "says": "Joining the basmalah to the end of the surah before, and then stopping on it, is not allowed."
+  },
+  {
+   "scope": "Where to stop when the basmalah is said between two surahs",
+   "book": "taysir-shaghdali-1436",
+   "page": "129",
+   "quote": "والقطع عليها إذا وُصلت بأواخر السور غير جائز",
+   "says": "One may not stop on the basmalah when it is joined to the end of a surah."
+  }
+ ],
+ "entries": [
+  {
+   "id": "basmalah.between",
+   "scope": "From the end of a surah to the start of the next, except between al-Anfāl and al-Tawbah, and except before al-Fātiḥah",
+   "title": "What is said between two surahs",
+   "note": "A sakt is a short silence without taking a breath. By the path of Ṭayyibat al-Nashr the three ways of Warsh do not come by one route: al-Aṣbahānī has only the basmalah from him, and al-Azraq has all three (al-Nashr 1/259). By the path of al-Shāṭibiyyah and al-Durrah, the basmalah for Ibn ʿĀmir is what al-Dānī read by the routes of al-Taysīr, while the book itself chooses the sakt.",
+   "ways": [
+    {
+     "id": "basmalah",
+     "description": "The basmalah is said between the two surahs"
+    },
+    {
+     "id": "sakt",
+     "description": "A short silence without a breath between the two surahs, and no basmalah"
+    },
+    {
+     "id": "wasl",
+     "description": "The end of the one surah is joined to the start of the other, without a basmalah"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "127",
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "quote": "فكان ابن كثير وقالون وعاصم والكسائي يبسلمون بين كل سورتين في جميع القرآن، ما خلا الأنفال وبراءة",
+     "gives": [
+      {
+       "way": "basmalah",
+       "readers": [
+        "ibn-kathir",
+        "nafi.qalun",
+        "asim",
+        "kisai"
+       ]
+      }
+     ],
+     "note": "The print has يبسلمون, a slip for يبسملون."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "127",
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "quote": "وكان الباقون فيما قرأنا لهم لا يبسلمون بين السور، وأصحاب حمزة يصلون آخر السورة بأول الأخرى، ويُختار في مذهب ورش وأبي عمرو وابن عامر السكت بين السورتين من غير قطع",
+     "gives": [
+      {
+       "way": "wasl",
+       "readers": [
+        "hamzah"
+       ]
+      },
+      {
+       "way": "sakt",
+       "readers": [
+        "nafi.warsh",
+        "abu-amr",
+        "ibn-amir"
+       ]
+      }
+     ],
+     "note": "The author says that the sakt is what is chosen for Warsh, Abū ʿAmr and Ibn ʿĀmir. The print has يبسلمون, a slip for يبسملون."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "127",
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "quote": "وابن مجاهد يرى وصل السورة بالسورة، ويبيّن الإعراب، ويرى السكت أيضا",
+     "gives": [],
+     "note": "The view of Ibn Mujāhid. The sentence does not say for which readers. Al-Nashr 1/260 says that for Abū ʿAmr and Ibn ʿĀmir only the sakt is taken from this book, so nothing is counted from it."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "184",
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "quote": "فكان ابن كثير وقالون وعاصم والكسائي وأبو جعفر يبسملون بين كل سورتين في جميع القرآن ما خلا الأنفال وبراءة",
+     "gives": [
+      {
+       "way": "basmalah",
+       "readers": [
+        "ibn-kathir",
+        "nafi.qalun",
+        "asim",
+        "kisai",
+        "abu-jafar"
+       ]
+      }
+     ]
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "184",
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "quote": "وأصحاب حمزة وخلف يصلون آخر السورة بأول الأخرى، ويُختار في مذهب ورش وأبي عمرو وابن عامر [ويعقوب] السكت بين السورتين من غير قطع",
+     "gives": [
+      {
+       "way": "wasl",
+       "readers": [
+        "hamzah",
+        "khalaf"
+       ]
+      },
+      {
+       "way": "sakt",
+       "readers": [
+        "nafi.warsh",
+        "abu-amr",
+        "ibn-amir",
+        "yaqub"
+       ]
+      }
+     ],
+     "note": "Khalaf here is the tenth imam: the transmitter Khalaf is already among the companions of Ḥamzah. The editor supplied the name of Yaʿqūb from other manuscripts."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "184",
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "quote": "وبكل من السكت والوصل قطع جماعة من الأئمة لورش وأبي عمرو وابن عامر ويعقوب",
+     "gives": [
+      {
+       "way": "sakt",
+       "readers": [
+        "nafi.warsh",
+        "abu-amr",
+        "ibn-amir",
+        "yaqub"
+       ]
+      },
+      {
+       "way": "wasl",
+       "readers": [
+        "nafi.warsh",
+        "abu-amr",
+        "ibn-amir",
+        "yaqub"
+       ]
+      }
+     ],
+     "note": "Ibn al-Jazarī's own addition to the text of al-Taysīr."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "184",
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "quote": "وبالبسملة قرأ لابن عامر على الفارسي وأبي الفتح فهذا من [المواضع] التي خرج فيها عن [طرق] الكتاب",
+     "gives": [
+      {
+       "way": "basmalah",
+       "readers": [
+        "ibn-amir"
+       ]
+      }
+     ],
+     "note": "These two teachers are the book's own routes for Ibn ʿĀmir: al-Fārisī for Ibn Dhakwān (al-Taysīr p. 115) and Abū al-Fatḥ for Hishām (p. 116). So the basmalah is what al-Dānī read by the routes of his book, and Ibn al-Jazarī remarks that he left them here, where the book chooses the sakt. Al-Nashr 1/260 says that for Ibn ʿĀmir only the sakt is taken from al-Taysīr. It is counted here as what was read by these routes, and not as the choice of the book."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "115",
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "quote": "وقرأتُ بها القرآن كله على عبد العزيز بن جعفر الفارسي المقرئ",
+     "gives": [],
+     "note": "The route by which al-Dānī recited the reading of Ibn Dhakwān. Quoted to show who al-Fārisī is in the record before."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "116",
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "quote": "وقرأت بها القرآن كله على أبي الفتح شيخنا",
+     "gives": [],
+     "note": "The route by which al-Dānī recited the reading of Hishām. Quoted to show who Abū al-Fatḥ is in the same record."
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "9",
+     "verse": "100",
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "quote": "وبسمل بين السورتين بسنة رجال نموها درية وتحملا",
+     "gives": [
+      {
+       "way": "basmalah",
+       "readers": [
+        "nafi.qalun",
+        "kisai",
+        "asim",
+        "ibn-kathir"
+       ]
+      }
+     ],
+     "note": "The letter bāʾ stands for Qālūn, rāʾ for al-Kisāʾī, nūn for ʿĀṣim and dāl for Ibn Kathīr."
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "9",
+     "verse": "101",
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "quote": "ووصلك بين السورتين فصاحة وصل واسكتن كل جلاياه حصلا",
+     "gives": [
+      {
+       "way": "wasl",
+       "readers": [
+        "hamzah",
+        "ibn-amir",
+        "nafi.warsh",
+        "abu-amr"
+       ]
+      },
+      {
+       "way": "sakt",
+       "readers": [
+        "ibn-amir",
+        "nafi.warsh",
+        "abu-amr"
+       ]
+      }
+     ],
+     "note": "The letter fāʾ stands for Ḥamzah, kāf for Ibn ʿĀmir, jīm for Warsh and ḥāʾ for Abū ʿAmr."
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "9",
+     "verse": "102",
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "quote": "ولا نص كلا حب وجه ذكرته وفيها خلاف جيده واضح الطلى",
+     "gives": [
+      {
+       "way": "basmalah",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "note": "This edition marks jīm as the letter of Warsh, and kāf and ḥāʾ as the letters of Ibn ʿĀmir and Abū ʿAmr. Al-Nashr 1/261 calls the basmalah for Warsh the third way in this poem. For Ibn ʿĀmir and Abū ʿAmr al-Nashr 1/260 names two ways in it, joining and the sakt."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/260",
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "quote": "وهو ظاهر عبارة الكافى وأحد الوجهين فى الشاطبية",
+     "gives": [
+      {
+       "way": "wasl",
+       "readers": [
+        "abu-amr"
+       ]
+      }
+     ],
+     "note": "Said of joining, for Abū ʿAmr. It speaks of al-Shāṭibiyyah."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/260",
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "quote": "ولا يؤخذ من التيسير بسواه عند التحقيق وهو الوجه الآخر فى الشاطبية",
+     "gives": [
+      {
+       "way": "sakt",
+       "readers": [
+        "abu-amr"
+       ]
+      }
+     ],
+     "note": "Said of the sakt, for Abū ʿAmr. It speaks of al-Taysīr and al-Shāṭibiyyah."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/260",
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "quote": "فقطع له بالوصل صاحب الهداية. وهو أحد الوجهين فى الكافى والشاطبية",
+     "gives": [
+      {
+       "way": "wasl",
+       "readers": [
+        "ibn-amir"
+       ]
+      }
+     ],
+     "note": "Said of Ibn ʿĀmir. It speaks of al-Shāṭibiyyah."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/260",
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "quote": "ولا يؤخذ من التيسير بسواه وهو الوجه الآخر فى الشاطبية",
+     "gives": [
+      {
+       "way": "sakt",
+       "readers": [
+        "ibn-amir"
+       ]
+      }
+     ],
+     "note": "Said of the sakt, for Ibn ʿĀmir. It speaks of al-Taysīr and al-Shāṭibiyyah."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/261",
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "quote": "وهو ظاهر عبارة الكافى وأحد الوجوه الثلاثة فى الشاطبية",
+     "gives": [
+      {
+       "way": "wasl",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "note": "Said of joining, for Warsh by the route of al-Azraq. It speaks of al-Shāṭibiyyah."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/261",
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "quote": "وهو الذى فى التيسير وبه قرأ الدانى على جميع شيوخه وهو الوجه الثانى فى الشاطبية",
+     "gives": [
+      {
+       "way": "sakt",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "note": "Said of the sakt, for Warsh by the route of al-Azraq. It speaks of al-Taysīr and al-Shāṭibiyyah."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/261",
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "quote": "وهو اخييار صاحب الكافى وهو الوجه الثالث فى الشاطبية",
+     "gives": [
+      {
+       "way": "basmalah",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "note": "The print has اخييار, a slip for اختيار. Said of the basmalah, for Warsh by the route of al-Azraq. It speaks of al-Shāṭibiyyah."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "14",
+     "verse": "10",
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "quote": "وبسمل بين السورتين أئمة",
+     "gives": [
+      {
+       "way": "basmalah",
+       "readers": [
+        "abu-jafar"
+       ]
+      }
+     ],
+     "note": "The letter alif stands for Abū Jaʿfar."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "13",
+     "verse": "7",
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "quote": "لثان أبو عمرو والاول نافع وثالثهم مع أصله قد تأصلا",
+     "gives": [],
+     "note": "The poem bases Abū Jaʿfar on Nāfiʿ, Yaʿqūb on Abū ʿAmr, and Khalaf, the third, on his own source, Ḥamzah, whom the verse does not name. The next verse gives the rule."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "13",
+     "verse": "8",
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "quote": "ورمزهم ثم الرواة كأصلهم فإن خالفوا أذكر وإلا فأهملا",
+     "gives": [
+      {
+       "way": "wasl",
+       "readers": [
+        "khalaf",
+        "yaqub"
+       ]
+      },
+      {
+       "way": "sakt",
+       "readers": [
+        "yaqub"
+       ]
+      }
+     ],
+     "note": "The poem's own rule: it names a reader only where he differs from the one he is based on. On what is said between two surahs it names only Abū Jaʿfar (verse 10), so Yaʿqūb follows Abū ʿAmr (verse 7) and Khalaf follows Ḥamzah, whose letter he shares. This is worked out by us, with the two ways that Taḥbīr al-Taysīr p. 184 gives for Abū ʿAmr. The same page names Yaʿqūb for both ways, and Khalaf for joining."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/259",
+     "paths": [
+      "tayyibah"
+     ],
+     "quote": "ففصل بالبسملة بين كل سورتين إلا بين الإنفال وبراءة ابن كثير وعاصم والكسائى وأبو جعفر وقالون والاصبهانى عن ورش، ووصل بين كل سورتين حمزة",
+     "gives": [
+      {
+       "way": "basmalah",
+       "readers": [
+        "ibn-kathir",
+        "asim",
+        "kisai",
+        "abu-jafar",
+        "nafi.qalun",
+        "nafi.warsh"
+       ]
+      },
+      {
+       "way": "wasl",
+       "readers": [
+        "hamzah"
+       ]
+      }
+     ],
+     "note": "For Warsh this is the route of al-Aṣbahānī. The print has الإنفال with the hamzah below, a slip for الأنفال."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/259",
+     "paths": [
+      "tayyibah"
+     ],
+     "quote": "واختلف عن خلف فى اختياره بين الوصل والسكت",
+     "gives": [
+      {
+       "way": "wasl",
+       "readers": [
+        "khalaf"
+       ]
+      },
+      {
+       "way": "sakt",
+       "readers": [
+        "khalaf"
+       ]
+      }
+     ],
+     "note": "Khalaf in his own choice, that is, the tenth imam. The page goes on that most of the early imams state joining for him, and most of the later ones hold to the sakt."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/259-260",
+     "paths": [
+      "tayyibah"
+     ],
+     "quote": "واختلف أيضاً عن الباقين. وهم أبو عمرو وابن عامر ويعقوب وورش من طريق الأزرق بين الوصل والسكت والبسملة",
+     "gives": [
+      {
+       "way": "wasl",
+       "readers": [
+        "abu-amr",
+        "ibn-amir",
+        "yaqub",
+        "nafi.warsh"
+       ]
+      },
+      {
+       "way": "sakt",
+       "readers": [
+        "abu-amr",
+        "ibn-amir",
+        "yaqub",
+        "nafi.warsh"
+       ]
+      },
+      {
+       "way": "basmalah",
+       "readers": [
+        "abu-amr",
+        "ibn-amir",
+        "yaqub",
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "note": "For Warsh this is the route of al-Azraq. Pages 260-261 name the books that have each way."
+    }
+   ],
+   "why": [
+    {
+     "way": "wasl",
+     "book": "nashr-dabba",
+     "page": "1/264",
+     "quote": "فان كلام حمزة يحمل على حالة الوصل لا الابتداء",
+     "says": "Ḥamzah said that the Quran was to him like a single surah (quoted on the same page). Ibn al-Jazarī says that these words are about joining surahs, and not about beginning one."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  {
+   "scope": "Where to stop when the basmalah is said between two surahs",
+   "book": "nashr-dabba",
+   "page": "1/267",
+   "quote": "الأول أولاها قطعها عن الماضية ووصلها بالآتية. والثانى وصلها بالماضية وبالآتية",
+   "says": "Two ways that are allowed: to stop before the basmalah and join it to the next surah, which is the best, or to join it to both. In the print one dot of الآتية cannot be seen."
+  },
+  {
+   "scope": "Where to stop when the basmalah is said between two surahs",
+   "book": "nashr-dabba",
+   "page": "1/267",
+   "quote": "والثالث قطعها عن الماضية وعن الآتية وهو مما لا نعلم خلافا بين أهل الاداء فى جوازه إلا ما انفرد به مكى",
+   "says": "Cutting the basmalah from both surahs is allowed too. Only Makkī differs: he passes over it in one book, and his words in another rule it out."
+  },
+  {
+   "scope": "The sakt",
+   "book": "nashr-dabba",
+   "page": "1/240",
+   "quote": "هو عبارة عن قطع الصوت زمناً هو دون زمن الوقف عادة من غير تنفس",
+   "says": "The voice is cut for a time shorter than that of a stop, without a breath."
+  },
+  {
+   "scope": "The sakt",
+   "book": "shatibiyyah-zubi-1431",
+   "page": "9",
+   "verse": "103",
+   "quote": "وسكتهم المختار دون تنفس",
+   "says": "The silence that is chosen for them is without a breath."
+  },
+  {
+   "scope": "Before the surahs al-Qiyāmah, al-Muṭaffifīn, al-Balad and al-Humazah, for those who do not say the basmalah between surahs",
+   "book": "taysir-shaghdali-1436",
+   "page": "128",
+   "quote": "وكان بعض شيوخنا يَفْصِل في مذهب هؤلاء بالتسمية بين (المدثر) و(القيامة) و(الانفطار) و(المطففين) و(الفجر) و(البلد) و(العصر) و(الهمزة)؛ ويسكتُ بينهنَّ سكتةً في مذهب حمزة",
+   "says": "Some of the author's teachers said the basmalah at these four for those who otherwise do not, and kept a short silence there for Ḥamzah."
+  },
+  {
+   "scope": "Before the surahs al-Qiyāmah, al-Muṭaffifīn, al-Balad and al-Humazah, for those who do not say the basmalah between surahs",
+   "book": "taysir-shaghdali-1436",
+   "page": "128",
+   "quote": "وليس في ذلك أثرٌ يروى عنهم، وإنما هو استحباب من الشيوخ",
+   "says": "Nothing is transmitted from the readers about it. It is a preference of the teachers."
+  },
+  {
+   "scope": "Before the surahs al-Qiyāmah, al-Muṭaffifīn, al-Balad and al-Humazah, for those who do not say the basmalah between surahs",
+   "book": "shatibiyyah-zubi-1431",
+   "page": "9",
+   "verse": "103-104",
+   "quote": "وبعضهم في الأربع الزهر بسملا لهم دون نص وهو فيهن ساكت لحمزة",
+   "says": "Some said the basmalah for them at the four, without a text for it, and kept a silence there for Ḥamzah."
+  },
+  {
+   "scope": "Before the surahs al-Qiyāmah, al-Muṭaffifīn, al-Balad and al-Humazah, for those who do not say the basmalah between surahs",
+   "book": "nashr-dabba",
+   "page": "1/261",
+   "quote": "اختار كثير منهم لهم السكت",
+   "says": "Many of those who join for Ḥamzah, Abū ʿAmr, Ibn ʿĀmir, Yaʿqūb or Warsh chose the sakt at these four."
+  },
+  {
+   "scope": "Before the surahs al-Qiyāmah, al-Muṭaffifīn, al-Balad and al-Humazah, for those who do not say the basmalah between surahs",
+   "book": "nashr-dabba",
+   "page": "1/261",
+   "quote": "اختار كثير منهم لهم البسملة فى هذه الأربعة المواضع",
+   "says": "Many of those who keep the sakt for Abū ʿAmr, Ibn ʿĀmir, Yaʿqūb and Warsh chose the basmalah there."
+  },
+  {
+   "scope": "Before the surahs al-Qiyāmah, al-Muṭaffifīn, al-Balad and al-Humazah, for those who do not say the basmalah between surahs",
+   "book": "tahbir-qudah-1421",
+   "page": "185",
+   "quote": "ويسكت [فيهن] سكتة خفيفة في مذهب حمزة والواصلين",
+   "says": "Some of al-Dānī's teachers kept a light silence at the four, for Ḥamzah and for all who join. The page adds that nothing is transmitted from the readers about it, and that it is only a preference of the teachers."
+  },
+  {
+   "scope": "Before the surahs al-Qiyāmah, al-Muṭaffifīn, al-Balad and al-Humazah, for those who do not say the basmalah between surahs",
+   "book": "nashr-dabba",
+   "page": "1/262",
+   "quote": "والأكثرون على عدم التفرقة بين الأربعة وغيرها",
+   "says": "Most make no difference between these four and the other surahs."
+  },
+  {
+   "scope": "Beginning al-Tawbah",
+   "book": "nashr-dabba",
+   "page": "1/265",
+   "quote": "وما رواه الأهوازى فى كتابه الإيضاح عن أبى بكر من البسملة أولها فلا يصح",
+   "says": "A report from Shuʿbah of the basmalah at its beginning is not sound."
+  },
+  {
+   "scope": "Beginning in the middle of a surah",
+   "book": "taysir-shaghdali-1436",
+   "page": "128-129",
+   "quote": "فأما الابتداء برؤوس الأجزاء التي في بعض السور فأصحابنا يخيرون القارئ بين التسمية وتركها في ذلك، في مذهب الجميع",
+   "says": "The reader may say it or leave it, by every reading."
+  },
+  {
+   "scope": "Beginning in the middle of a surah",
+   "book": "nashr-dabba",
+   "page": "1/265",
+   "quote": "يجوز فى الابتداء بأوساط السور مطلقا سوى (براءة) البسملة وعدمها لكل من القراء تخيراً",
+   "says": "The same, except in al-Tawbah, of which page 266 speaks."
+  },
+  {
+   "scope": "Beginning a surah",
+   "book": "nashr-dabba",
+   "page": "1/263",
+   "quote": "وانفرد صاحب الكافى بعدم البسملة لحمزة فى ابتداء السور سوى الفاتحة",
+   "says": "Only the author of al-Kāfī says that Ḥamzah does not say it when beginning a surah other than al-Fātiḥah. The page adds that his son followed him."
+  },
+  {
+   "scope": "Al-Fātiḥah, for Warsh",
+   "book": "nashr-dabba",
+   "page": "1/263",
+   "quote": "وأما ما رواه الخرقى عن ابن سيف عن الأزرق عن ورش أنه ترك البسملة أول الفاتحة فالخرقى هو شيخ الأهوازى وهو محمد بن عبد الله بن القاسم مجهول لا يعرف إلا من جهة الاهوازى ولا يصح ذلك عن ورش",
+   "says": "A report that Warsh left it at the start of al-Fātiḥah is not sound: the man who transmits it is unknown."
+  }
+ ],
+ "left": [
+  "Whether al-Shāṭibiyyah itself gives the basmalah as a third way for Abū ʿAmr and Ibn ʿĀmir too. Al-Nashr names two ways for them in it. The editor of Taḥbīr al-Taysīr (p. 184, note 4) gives three, and allows them for Yaʿqūb as well, from commentaries that have not been read yet.",
+  "Which books have each way for each reader in al-Nashr, pages 1/259-261, apart from the books of the first path.",
+  "The reasons the scholars give for the basmalah and for the sakt between two surahs.",
+  "The words of Ṭayyibat al-Nashr itself. For its path, al-Nashr is cited."
+ ]
+}

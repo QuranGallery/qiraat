@@ -75,7 +75,7 @@ def page_error(text, book):
 
 def text_error(text):
     # the two signs are newer than the tables of Python 3.9, which would call them unassigned
-    if any(unicodedata.category(c) in ("Cc", "Cf", "Co", "Cn") and c not in "\ufd41\ufdff" for c in text):
+    if any(unicodedata.category(c) in ("Cc", "Cf", "Co", "Cn", "Cs") and c not in "\ufd41\ufdff" for c in text):
         return "has a hidden character"
     return None if text == text.strip() else "begins or ends with a space"
 
@@ -191,16 +191,19 @@ def check(folder):
         return required <= item.keys()
 
     for path in sorted(Path(folder).glob("*")):
-        if path.name != "surahs" and (path.suffix != ".json" or path.stem not in FIELDS):
+        if path.name not in ("surahs", "rules") and (path.suffix != ".json" or path.stem not in FIELDS):
             errors.append(f"{path.name}: unexpected file")
-    for path in sorted((Path(folder) / "surahs").glob("*")):
-        if not re.fullmatch(r"[0-9]{3}\.json", path.name):
-            errors.append(f"surahs/{path.name}: unexpected file")
-            continue
-        try:
-            data.setdefault("surahs", {})[path.name] = json.loads(path.read_text(encoding="utf-8"), object_pairs_hook=no_repeated_keys)
-        except (OSError, ValueError, RecursionError) as e:
-            errors.append(f"surahs/{path.name}: {e}")
+    for kind, form in (("surahs", r"[0-9]{3}\.json"), ("rules", r"[0-9]{2}-[a-z][a-z-]*\.json")):
+        if (Path(folder) / kind).exists() and not (Path(folder) / kind).is_dir():
+            errors.append(f"{kind}: not a folder")
+        for path in sorted((Path(folder) / kind).glob("*")):
+            if not re.fullmatch(form, path.name):
+                errors.append(f"{kind}/{path.name}: unexpected file")
+                continue
+            try:
+                data.setdefault(kind, {})[path.name] = json.loads(path.read_text(encoding="utf-8"), object_pairs_hook=no_repeated_keys)
+            except (OSError, ValueError, RecursionError) as e:
+                errors.append(f"{kind}/{path.name}: {e}")
     for name, (required, optional) in FIELDS.items():
         path = Path(folder) / f"{name}.json"
         try:
@@ -218,6 +221,8 @@ def check(folder):
             for i, link in enumerate(doc[name]):
                 for j, e in enumerate(link["evidence"] if isinstance(link, dict) and isinstance(link.get("evidence"), list) else []):
                     fields(f"links[{i}].evidence[{j}]", e, *EVIDENCE)
+    chapters = [name[3:] for name in data.get("rules", {})]
+    errors += [f"rules: '{x}' is there twice" for x in sorted({x for x in chapters if chapters.count(x) > 1})]
     if errors:
         return errors  # the checks below need well-formed records
 
@@ -309,8 +314,9 @@ def check(folder):
         errors.append("a person is his own teacher: " + " -> ".join(cycle))
     for b in data["books"]:
         errors.extend(f"book '{b['id']}': unknown path '{x}'" for x in b["paths"] if x not in surahs.PATHS)
-    for name, doc in data.get("surahs", {}).items():
-        errors += surahs.check_surah(name, doc, books, list(READINGS), data["mistakes"], sys.modules[__name__])
+    for kind in ("surahs", "rules"):
+        for name, doc in data.get(kind, {}).items():
+            errors += surahs.check_doc(name, doc, books, list(READINGS), data["mistakes"], sys.modules[__name__], rule=kind == "rules")
     return errors
 
 

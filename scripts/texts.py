@@ -12,6 +12,10 @@ import surahs
 ROOT = Path(__file__).parent.parent
 LABEL = ("**A draft. Not for recitation, teaching or printing.** No scholar has reviewed this text. The general rules, such as the length of the madd "
          "and how to stop, are not entered yet, and the text has not been compared with a printed muṣḥaf of its reading.")
+RULE_LABEL = "**A draft.** No scholar has reviewed this page."
+KEY = ("**bold**: verified. *(d)*: disputed. No mark: unverified, which is every reading that rests on one family of books. **?**: not known yet. "
+       "⁺ after a way: a book of another route, which does not depend on the books of this path, gives it too. "
+       "Ways in square brackets are not of this path: a book of another route gives them to this reader, or (*wrong*) mentions them and calls them wrong.")
 NAMES = {
     "nafi": "Nāfiʿ", "ibn-kathir": "Ibn Kathīr", "abu-amr": "Abū ʿAmr", "ibn-amir": "Ibn ʿĀmir", "asim": "ʿĀṣim", "hamzah": "Ḥamzah",
     "kisai": "al-Kisāʾī", "abu-jafar": "Abū Jaʿfar", "yaqub": "Yaʿqūb", "khalaf": "Khalaf (one of the ten)",
@@ -71,6 +75,53 @@ def lines(doc, forms, numbers):
     return "\n\n".join(out)
 
 
+def shown(cell):
+    """One cell of a table: the ways, their status, and what books of other routes say."""
+    show = lambda w, c: (f"**{w}**" if c["status"] == "verified" else w + (" *(d)*" if c["status"] == "disputed" else "")) + ("⁺" if c["agrees"] else "")
+    return (" / ".join(show(w, c) for w, c in cell["ways"].items()) or "**?**") + "".join(f" [{w}]" for w in cell["elsewhere"]) + "".join(
+        f" [{w} *wrong*]" for w in cell["rejected"])
+
+
+def quoted(x):
+    return f"\n  <br><span dir=\"rtl\" lang=\"ar\">{x['quote']}</span>"
+
+
+def evidence_rows(e, books):
+    rows = []
+    for x in e["evidence"]:
+        says = []
+        for g in x["gives"]:
+            if "rest_of" in g:
+                named = [t for t, way, _, ours in surahs.given(x, list(check.READINGS)) if ours and way == g["way"]]
+                whole = [i for i in surahs.TEN if set(surahs.expand(i, check.READINGS)) <= set(named)]
+                single = [t for t in named if t.split(".")[0] not in whole]
+                says.append(f"{g['way']}: the rest of the {g['rest_of']}, worked out by us as {', '.join(map(name, whole + single))}")
+            else:
+                says.append(f"{g['way']}{' (rejected)' if g.get('rejects') else ''}: {', '.join(map(name, g['readers']))}")
+        route = ", ".join(surahs.PATHS[p] for p in x.get("paths", ())) or "its own route"
+        rows.append(f"- {cite(x, books)} ({route}). {'; '.join(says) + '. ' if says else ''}{x.get('note', '')}".rstrip() + quoted(x))
+    return "\n".join(rows)
+
+
+def rule_page(doc, result, books):
+    """A general rule: who follows which way, and what the books say."""
+    listed = lambda items: "\n".join(f"- {x['scope']}: {x['says']} {cite(x, books)}{quoted(x)}" for x in items)
+    page = [f"# General rule: {doc['title']}", RULE_LABEL, "Made by `scripts/texts.py` from `data/`.", KEY]
+    for e in doc["entries"]:
+        page += [f"## {e['title']}", f"Where: {e['scope']}.", "\n".join(f"- **{w['id']}**: {w['description']}." for w in e["ways"])]
+        if "note" in e:
+            page.append(e["note"])
+        page.append("\n".join(["| Reader | " + " | ".join(f"By the path of {title}" for title in surahs.PATHS.values()) + " |", "|---" * (len(surahs.PATHS) + 1) + "|"] + [
+            f"| {name(t)} | " + " | ".join(shown(result[e["id"]][path][t]) for path in surahs.PATHS) + " |" for t in surahs.transmitters(check.READINGS)]))
+        page += ["### What the books say", evidence_rows(e, books)]
+        if e["why"]:
+            page += ["### Why, as the scholars explain it", "\n".join(f"- **{x['way']}**: {x['says']} {cite(x, books)}{quoted(x)}" for x in e["why"])]
+    for title, items in (("What the books say is agreed", doc["agreed"]), ("What else the books say", doc["notes"])):
+        if items:
+            page += [f"## {title}", listed(items)]
+    return "\n\n".join(page + ["## Not entered yet", "\n".join(f"- {x}" for x in doc["left"])]) + "\n"
+
+
 def build(folder=ROOT / "data"):
     """{file name: content}"""
     read = lambda n: json.loads((Path(folder) / f"{n}.json").read_text(encoding="utf-8"))[n]
@@ -79,6 +130,10 @@ def build(folder=ROOT / "data"):
     against = lambda e: any(check.carries(m, e) for m in author)
     readers = surahs.transmitters(check.READINGS)
     files = {}
+    for doc in surahs.load(folder, "rules").values():
+        result = {e["id"]: surahs.readings_of(e, books, check.independent, list(check.READINGS), against) for e in doc["entries"]}
+        files[f"rules/{doc['rule']}.md"] = rule_page(doc, result, books)
+        files[f"rules/{doc['rule']}.json"] = json.dumps({"rule": doc["rule"], "label": RULE_LABEL.replace("**", ""), "readings": result}, ensure_ascii=False, indent=1) + "\n"
     for doc in surahs.load(folder).values():
         number, entries = f"{doc['surah']:03d}", doc["entries"]
         result = {e["id"]: surahs.readings_of(e, books, check.independent, list(check.READINGS), against) for e in entries}
@@ -92,20 +147,13 @@ def build(folder=ROOT / "data"):
 
         both = [f"# Surah {doc['surah']}: the readings side by side", LABEL,
                 "Made by `scripts/texts.py` from `data/`. Places are surah:verse:word, on the text of Ḥafṣ with the Kufan count.",
-                "**bold**: verified. *(d)*: disputed. No mark: unverified, which is every reading that rests on one family of books. **?**: not known yet. "
-                "⁺ after a way: a book of another route, which does not depend on the books of this path, gives it too. "
-                "Ways in square brackets are not of this path: a book of another route gives them to this reader, or (*wrong*) mentions them and calls them wrong."]
+                KEY]
         for path, title in surahs.PATHS.items():
             both.append(f"## By the path of {title}")
             head = "| Reader | " + " | ".join(f"{word(e)}<br>{e['title']}<br>{places(e)}" for e in entries) + " |"
             rows = [head, "|---" * (len(entries) + 1) + "|"]
             for t in readers:
-                cells = []
-                for e in entries:
-                    cell = result[e["id"]][path][t]
-                    show = lambda w, c: (f"**{w}**" if c["status"] == "verified" else w + (" *(d)*" if c["status"] == "disputed" else "")) + ("⁺" if c["agrees"] else "")
-                    cells.append(" / ".join(show(w, c) for w, c in cell["ways"].items()) or "**?**")
-                    cells[-1] += "".join(f" [{w}]" for w in cell["elsewhere"]) + "".join(f" [{w} *wrong*]" for w in cell["rejected"])
+                cells = [shown(result[e["id"]][path][t]) for e in entries]
                 whole = all(result[e["id"]][path][t]["ways"] for e in entries)
                 rows.append(f"| {f'[{name(t)}]({path}/{t}.md)' if whole else name(t)} | " + " | ".join(cells) + " |")
             both.append("\n".join(rows))
@@ -114,20 +162,7 @@ def build(folder=ROOT / "data"):
             both += [f"### {n}. {word(e)} ({places(e)}): {e['title']}", "\n".join(f"- **{w['id']}**: {w['description']}." for w in e["ways"])]
             if "note" in e:
                 both.append(e["note"])
-            rows = []
-            for x in e["evidence"]:
-                says = []
-                for g in x["gives"]:
-                    if "rest_of" in g:
-                        named = [t for t, way, _, ours in surahs.given(x, list(check.READINGS)) if ours and way == g["way"]]
-                        whole = [i for i in surahs.TEN if set(surahs.expand(i, check.READINGS)) <= set(named)]
-                        single = [t for t in named if t.split(".")[0] not in whole]
-                        says.append(f"{g['way']}: the rest of the {g['rest_of']}, worked out by us as {', '.join(map(name, whole + single))}")
-                    else:
-                        says.append(f"{g['way']}{' (rejected)' if g.get('rejects') else ''}: {', '.join(map(name, g['readers']))}")
-                route = ", ".join(surahs.PATHS[p] for p in x.get("paths", ())) or "its own route"
-                rows.append(f"- {cite(x, books)} ({route}). {'; '.join(says) + '. ' if says else ''}{x.get('note', '')}".rstrip() + f"\n  <br><span dir=\"rtl\" lang=\"ar\">{x['quote']}</span>")
-            both.append("\n".join(rows))
+            both.append(evidence_rows(e, books))
             both += ["Why, as the scholars explain it:", "\n".join(f"- **{x['way']}**: {x['says']} {cite(x, books)}\n  <br><span dir=\"rtl\" lang=\"ar\">{x['quote']}</span>" for x in e["why"])]
         listed = lambda items: "\n".join(f"- {', '.join(x['places'])}: {x['says']} {cite(x, books)}\n  <br><span dir=\"rtl\" lang=\"ar\">{x['quote']}</span>" for x in items)
         both += ["## What the books say is agreed", listed(doc["agreed"]),

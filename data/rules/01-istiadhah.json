@@ -1,0 +1,416 @@
+{
+ "format": 1,
+ "rule": "istiadhah",
+ "title": "The words said before reciting (al-istiʿādhah)",
+ "agreed": [
+  {
+   "scope": "When it is said",
+   "book": "nashr-dabba",
+   "page": "1/254",
+   "quote": "وهو قبل القراءة إجماعاً ولا يصح قول بخلافه عن أحد ممن يعتبر قوله",
+   "says": "Before the recitation. No other view is soundly reported from anyone whose word counts."
+  },
+  {
+   "scope": "The words",
+   "book": "nashr-dabba",
+   "page": "1/243",
+   "quote": "أن المختار لجميع القراء من حيث الرواية (أعوذ بالله من الشيطان الرجيم) كما ورد فى سورة النحل",
+   "says": "The wording chosen for all the readers is that of al-Naḥl (16:98)."
+  },
+  {
+   "scope": "Stopping on it or joining it",
+   "book": "nashr-dabba",
+   "page": "1/257",
+   "quote": "ويجوز الوقف على الاستعاذة والابتداء بما بعدها بسملة كان أو غيرها ويجوز وصله بما بعدها والوجهان صحيحان",
+   "says": "One may stop on it, or join it to what follows, the basmalah or something else. Both are sound."
+  }
+ ],
+ "entries": [
+  {
+   "id": "istiadhah.voice",
+   "scope": "Whenever a recitation begins, outside the prayer",
+   "title": "Aloud or quietly",
+   "note": "It is not a part of the Quran. Saying it aloud is what is chosen for every reader. The other ways are reported beside it.",
+   "ways": [
+    {
+     "id": "aloud",
+     "description": "It is said aloud"
+    },
+    {
+     "id": "aloud-at-fatihah",
+     "description": "It is said aloud at the start of al-Fātiḥah only, and quietly elsewhere"
+    },
+    {
+     "id": "quiet",
+     "description": "It is said quietly everywhere"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "125",
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "quote": "ولا أعلم خلافا بين أهل الأداء في الجهر بها عند افتتاح القرآن، وعند الابتداء برؤوس الأجزاء وغيرها في مذهب الجماعة اتباعا للنص واقتداء بالسنة",
+     "gives": [
+      {
+       "way": "aloud",
+       "readers": [
+        "nafi",
+        "ibn-kathir",
+        "abu-amr",
+        "ibn-amir",
+        "asim",
+        "hamzah",
+        "kisai"
+       ]
+      }
+     ],
+     "note": "\"The group\" is the seven imams of the book."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "126",
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "quote": "وروى سليم عن حمزة أنه كان يجهر بها في أول أم القرآن خاصة، ويخفيها بعد ذلك في سائر القرآن، كذا قال خلف عنه، وقال خلّاد عنه: إنه كان يجيز الجهر والإخفاء جميعا، [ولا ينكر على من جهر ولا من أخفى]",
+     "gives": [
+      {
+       "way": "aloud-at-fatihah",
+       "readers": [
+        "hamzah.khalaf"
+       ]
+      },
+      {
+       "way": "aloud",
+       "readers": [
+        "hamzah.khallad"
+       ]
+      },
+      {
+       "way": "quiet",
+       "readers": [
+        "hamzah.khallad"
+       ]
+      }
+     ],
+     "note": "Reported from Sulaym, from Ḥamzah. Khallād says that he allowed both."
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "8",
+     "verse": "95",
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "quote": "إذا ما أردت الدهر تقرأ فاستعذ جهارا من الشيطان بالله مسجلا",
+     "gives": [
+      {
+       "way": "aloud",
+       "readers": [
+        "nafi",
+        "ibn-kathir",
+        "abu-amr",
+        "ibn-amir",
+        "asim",
+        "hamzah",
+        "kisai"
+       ]
+      }
+     ],
+     "note": "Said without naming a reader, so it is for all seven."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "182",
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "quote": "ولا اعلم خلافاً بين أهل الأداء في الجهر بها عند افتتاح القرآن وعند الابتداء برءوس الأجزاءِ وغيرها في مذهب الجماعة اتباعاً للنص واقتداءً بالسنة",
+     "gives": [
+      {
+       "way": "aloud",
+       "readers": [
+        "nafi",
+        "ibn-kathir",
+        "abu-amr",
+        "ibn-amir",
+        "asim",
+        "hamzah",
+        "kisai",
+        "abu-jafar",
+        "yaqub",
+        "khalaf"
+       ]
+      }
+     ],
+     "note": "The sentence is al-Dānī's, on the seven. Ibn al-Jazarī, who adds the three wherever they differ, keeps it unchanged in his book of the ten."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "183",
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "quote": "وروى سليم عن حمزة أنه كان يجهر بها في أول أم القرآن خاصة ويخفيها بعد ذلك في سائر القرآن. كذا قال خلف عنه، وقال خلاد عنه: إنه كان يجيز الجهر والإخفاءَ جميعاً",
+     "gives": [
+      {
+       "way": "aloud-at-fatihah",
+       "readers": [
+        "hamzah.khalaf"
+       ]
+      },
+      {
+       "way": "aloud",
+       "readers": [
+        "hamzah.khallad"
+       ]
+      },
+      {
+       "way": "quiet",
+       "readers": [
+        "hamzah.khallad"
+       ]
+      }
+     ],
+     "note": "Reported from Sulaym, from Ḥamzah."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/252",
+     "paths": [
+      "tayyibah"
+     ],
+     "quote": "أن المختار عند الائمة القراء هو الجهر بها عن جميع القراء لا نعلم فى ذلك خلافاً عن أحد منهم إلا ما جاء عن حمزة وغيره مما نذكره",
+     "gives": [
+      {
+       "way": "aloud",
+       "readers": [
+        "nafi",
+        "ibn-kathir",
+        "abu-amr",
+        "ibn-amir",
+        "asim",
+        "hamzah",
+        "kisai",
+        "abu-jafar",
+        "yaqub",
+        "khalaf"
+       ]
+      }
+     ]
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/252",
+     "paths": [
+      "tayyibah"
+     ],
+     "quote": "وقد ورد من طرق كتابنا عن حمزة على وجهين: أحدهما إخفاؤه حيث قرأ القارئ مطلقا أى فى أول الفاتحة وغيرها",
+     "gives": [
+      {
+       "way": "quiet",
+       "readers": [
+        "hamzah"
+       ]
+      }
+     ],
+     "note": "The page goes on that al-Mahdawī mentions no other way for Ḥamzah by Khalaf or Khallād."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/252",
+     "paths": [
+      "tayyibah"
+     ],
+     "quote": "كنا نقرأ على سليم فنخفى التعوذ ونجهر بالبسملة فى الحمد خاصة ونخفى التعوذ والبسملة فى سائر القرآن",
+     "gives": [
+      {
+       "way": "quiet",
+       "readers": [
+        "hamzah.khalaf"
+       ]
+      }
+     ],
+     "note": "Khalaf's own words, from al-Ḥulwānī. At al-Fātiḥah only the basmalah was said aloud. Al-Ḥulwānī's words on Khallād come next."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/252",
+     "paths": [
+      "tayyibah"
+     ],
+     "quote": "قال الحلوانى: وقرأت على خلاد ففعلت ذلك",
+     "gives": [
+      {
+       "way": "quiet",
+       "readers": [
+        "hamzah.khallad"
+       ]
+      }
+     ],
+     "note": "\"That\" is what Khalaf has just described: the words said quietly at al-Fātiḥah and everywhere else."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/253",
+     "paths": [
+      "tayyibah"
+     ],
+     "quote": "وقال لى كان سليم يجهر فيهما جميعا ولا ينكر على من جهر ولا على من أخفى",
+     "gives": [
+      {
+       "way": "aloud",
+       "readers": [
+        "hamzah.khallad"
+       ]
+      },
+      {
+       "way": "quiet",
+       "readers": [
+        "hamzah.khallad"
+       ]
+      }
+     ],
+     "note": "Khallād to al-Ḥulwānī: Sulaym, the student of Ḥamzah, said it aloud \"in both\", and objected to neither way. \"Both\" may be al-Fātiḥah and the rest of the Quran, or these words and the basmalah."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/253",
+     "paths": [
+      "tayyibah"
+     ],
+     "quote": "الجهر بالتعوذ فى أول الفاتحة فقط وإخفاؤه فى سائر القرآن، وهو الذى نص عليه فى المبهج عن خلف عن سليم وفى اختياره",
+     "gives": [
+      {
+       "way": "aloud-at-fatihah",
+       "readers": [
+        "hamzah.khalaf",
+        "khalaf"
+       ]
+      }
+     ],
+     "note": "The second of the two ways from Ḥamzah. The page has it from Khalaf and others from Sulaym. It does not name Khallād for it, so it is not counted for him. We understand the words \"and in his own choice\" as Khalaf's, as the tenth imam."
+    }
+   ],
+   "why": [
+    {
+     "way": "aloud",
+     "book": "nashr-dabba",
+     "page": "1/253",
+     "quote": "لأن الجهر بالتعوذ إظهار لشعائر القراءة كالجهر بالتلبية وتكبيرات العيد، ومن فوائده أن السامع ينصت للقراءة من أولها لا يفوته منها شىء",
+     "says": "Abū Shāmah, who limits saying it aloud to when someone is there to hear, and the author agrees: it announces the recitation, as the calls of the pilgrim and of the feast are said aloud, and the listener misses nothing of it."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  {
+   "scope": "The words",
+   "book": "taysir-shaghdali-1436",
+   "page": "123",
+   "quote": "أن المستعمل عند الحذّاق من أهل الأداء في لفظها: ﴿أعوذ بالله من الشيطان الرجيم﴾ دون غيره",
+   "says": "Al-Dānī: this is what the skilled among the teachers use, and no other. In another book, quoted below from al-Nashr 1/249, he says that most teachers of several regions use a longer wording."
+  },
+  {
+   "scope": "The words",
+   "book": "nashr-dabba",
+   "page": "1/246",
+   "quote": "دعوى الاجماع على هذا اللفظ بعينه مشكلة والظاهر أن المراد على أنه المختار فقد ورد تغيير هذا اللفظ والزيادة عليه والنقص منه",
+   "says": "Ibn al-Jazarī: to claim that all agree on this very wording is difficult. What is apparently meant is that it is the one chosen, since changed, longer and shorter wordings are transmitted."
+  },
+  {
+   "scope": "Aloud or quietly",
+   "book": "taysir-shaghdali-1436",
+   "page": "125",
+   "quote": "فأما الرواية بذلك؛ فوردت عن أبي عمرو أداءً من طريق أبي حمدون عن اليزيدي [عنه]، ومن طريق محمد بن غالب",
+   "says": "For saying it aloud there is a report from Abū ʿAmr, by Abū Ḥamdūn from al-Yazīdī, and by Muḥammad b. Ghālib from Shujāʿ (whom page 126 names). Neither is one of the twenty transmitters."
+  },
+  {
+   "scope": "Aloud or quietly",
+   "book": "taysir-shaghdali-1436",
+   "page": "126",
+   "quote": "والباقون لم يأت عنهم في ذلك شيء منصوص",
+   "says": "From the others of the seven, apart from Abū ʿAmr, Nāfiʿ and Ḥamzah, nothing is transmitted in words about it."
+  },
+  {
+   "scope": "Aloud or quietly, from Warsh",
+   "book": "nashr-dabba",
+   "page": "1/252",
+   "quote": "وكذلك الأهوازى عن يونس عن ورش",
+   "says": "Al-Ahwāzī reports it quietly from Warsh by Yūnus. The page mentions it beside another report that one man alone has."
+  },
+  {
+   "scope": "Aloud or quietly, from Nāfiʿ",
+   "book": "taysir-shaghdali-1436",
+   "page": "126",
+   "quote": "وروى إسحاق المسيبي عن نافع أنه كان يخفيها في جميع القرآن",
+   "says": "A report that Nāfiʿ said it quietly, by a transmitter who is not one of the twenty."
+  },
+  {
+   "scope": "Aloud or quietly, from Nāfiʿ",
+   "book": "nashr-dabba",
+   "page": "1/252",
+   "quote": "صح إخفاء التعوذ من رواية المسيبى عن نافع",
+   "says": "The same report. It is called sound."
+  },
+  {
+   "scope": "Aloud or quietly, from Qālūn",
+   "book": "nashr-dabba",
+   "page": "1/253",
+   "quote": "وقد انفرد أبو إسحاق إبراهيم ابن أحمد الطبرى عن الحلوانى عن قالون بإخفائها فى جميع القرآن",
+   "says": "One man alone reports it quietly from Qālūn."
+  },
+  {
+   "scope": "Aloud or quietly, from Ḥamzah and Nāfiʿ",
+   "book": "shatibiyyah-zubi-1431",
+   "page": "8",
+   "verse": "99",
+   "quote": "وإخفاؤه فصل أباه وعاتنا وكم من فتى كالمهدوي فيه أعملا",
+   "says": "The poem speaks of saying it quietly as something that \"our custodians\" refused, and adds that some, such as al-Mahdawī, practised it. What the first words mean is explained in commentaries that have not been read yet."
+  },
+  {
+   "scope": "Where quietly is better, for everyone",
+   "book": "nashr-dabba",
+   "page": "1/254",
+   "quote": "ومن المواضع التى يستحب فيها الإخفاء إذا قرأ خالياً سواء قرأ جهراً أو سراً ومنها إذا قرأ سرا فإنه يسر أيضاً ومنها إذا قرأ فى الدور ولم يكن فى قراءته مبتدئاً يسر بالتعوذ لتتصل القراءة",
+   "says": "When reciting alone, reciting quietly, or taking turns in a circle and not being the one who begins."
+  },
+  {
+   "scope": "In the prayer",
+   "book": "nashr-dabba",
+   "page": "1/253",
+   "quote": "فإن المختار فى الصلاة الاخفاء",
+   "says": "In the prayer it is chosen to say it quietly. The page goes on to the views of the jurists."
+  },
+  {
+   "scope": "What quietly means",
+   "book": "nashr-dabba",
+   "page": "1/254",
+   "quote": "وقال الجمهور: المراد به الاسرار",
+   "says": "To say it in a low voice that one hears oneself. Many said that thinking it is enough. The author calls the first right."
+  },
+  {
+   "scope": "The words: additions",
+   "book": "nashr-dabba",
+   "page": "1/249",
+   "quote": "«أعوذ بالله السميع العليم من الشيطان الرجيم» نص عليها الحافظ أبو عمرو الدانى فى جامعه وقال إن على استعماله عامة أهل الأداء من أهل الحرمين والعراقين والشام",
+   "says": "The first of eight longer wordings that pages 249-251 list with those who report them."
+  },
+  {
+   "scope": "The words: additions",
+   "book": "shatibiyyah-zubi-1431",
+   "page": "8",
+   "verse": "96",
+   "quote": "على ما أتى في النحل يسرا وإن تزد لربك تنزيها فلست مجهلا",
+   "says": "The wording of al-Naḥl is the easy one. Whoever adds words that glorify God is not called ignorant."
+  }
+ ],
+ "left": [
+  "Who reports each of the eight longer wordings, in al-Nashr, pages 1/249-251.",
+  "What the commentaries say on verse 99 of al-Shāṭibiyyah.",
+  "The words of Ṭayyibat al-Nashr itself. For its path, al-Nashr is cited."
+ ]
+}
