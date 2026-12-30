@@ -1,0 +1,350 @@
+{
+ "format": 1,
+ "rule": "ha-al-kinayah",
+ "title": "The hāʾ that means \"him\" or \"it\" (hāʾ al-kināyah)",
+ "agreed": [
+  {
+   "scope": "After a letter that has a vowel, and before one that has a vowel",
+   "book": "taysir-shaghdali-1436",
+   "page": "157",
+   "quote": "وكلهم يصل المكسورة بياء، والمضمومة بواو إذا تحرّك ما قبلها حيث وقع",
+   "says": "All join it: with a yāʾ after a kasrah, and with a wāw after a ḍammah. The words that leave this rule are listed below."
+  },
+  {
+   "scope": "After a letter that has a vowel, and before one that has a vowel",
+   "book": "mabsut-hakimi-1401",
+   "page": "90",
+   "quote": "فإذا تحرك ما قبله فهم مجمعون على إشباعه",
+   "says": "All agree on joining it."
+  },
+  {
+   "scope": "After a letter that has a vowel, and before one that has a vowel",
+   "book": "shatibiyyah-zubi-1431",
+   "page": "13",
+   "verse": "158",
+   "quote": "وما قبله التحريك للكل وصلا",
+   "says": "All join it."
+  },
+  {
+   "scope": "Before a letter without a vowel",
+   "book": "shatibiyyah-zubi-1431",
+   "page": "13",
+   "verse": "158",
+   "quote": "ولم يصلوا ها مضمر قبل ساكن",
+   "says": "None joins it. The one exception, from al-Bazzī at 80:10, is given below."
+  },
+  {
+   "scope": "Before a letter without a vowel",
+   "book": "nashr-dabba",
+   "page": "1/305",
+   "quote": "فالأصل ضمه من غير صلة عن كل القراء",
+   "says": "After a fatḥah, a ḍammah, or a letter without a vowel other than yāʾ, the rule for all is a ḍammah that is not joined. Page 1/304 gives the same rule for the hāʾ with a kasrah. The words that leave the rule are listed below."
+  }
+ ],
+ "entries": [
+  {
+   "id": "ha-al-kinayah.after-sukun",
+   "scope": "When the hāʾ comes after a letter without a vowel and before a letter that has one, when reading on, as in فيه هدى and منه آيات, apart from the words listed below",
+   "title": "The hāʾ after a letter without a vowel",
+   "note": "When stopping, nothing is added by anyone.",
+   "ways": [
+    {
+     "id": "not-joined",
+     "description": "The hāʾ has its short vowel and nothing is added"
+    },
+    {
+     "id": "joined",
+     "description": "The vowel of the hāʾ is joined to a long vowel: a yāʾ after a kasrah, a wāw after a ḍammah"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "155",
+     "quote": "كان ابن كثير يصل هاء الكناية عن الواحد المذكّر؛ إذا انضمت وسكن ما قبلها بواو، وإذا انكسرت وسكن ما قبلها بياء",
+     "gives": [
+      {
+       "way": "joined",
+       "readers": [
+        "ibn-kathir"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "157",
+     "quote": "والباقون يختلسون الضمة والكسرة في حال الوصل فيما تقدم",
+     "gives": [
+      {
+       "way": "not-joined",
+       "rest_of": "seven",
+       "except": [
+        "ibn-kathir"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The short vowel is said without the added letter. The word yakhtalisūn here means only that, not that the vowel itself is cut short."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "206",
+     "quote": "ابن كثير يصل هاء الكناية [عن] الواحد المذكر إذا انضمت وسكن ما قبلها [بواو وإذا انكسرت وسكن ما قبلها] بياء",
+     "gives": [
+      {
+       "way": "joined",
+       "readers": [
+        "ibn-kathir"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "207",
+     "quote": "والباقون يختلسون الضمة والكسرة في حال الوصل فيما تقدم",
+     "gives": [
+      {
+       "way": "not-joined",
+       "rest_of": "ten",
+       "except": [
+        "ibn-kathir"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "This book adds the three readers to al-Taysīr, and names none of them here, so they are counted among the rest."
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "13",
+     "verse": "159",
+     "quote": "وما قبله التسكين لابن كثيرهم وفيه مهانا معه حفص أخو ولا",
+     "gives": [
+      {
+       "way": "joined",
+       "readers": [
+        "ibn-kathir"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The verse before it speaks of joining the hāʾ. Ḥafṣ is with Ibn Kathīr in فيه مهانا (25:69) only."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/305",
+     "quote": "فإن كان ياء فإن ابن كثير يصل الهاء بياء فى الوصل وان كان غير ياء وصلها ابن كثير أيضا بواو",
+     "gives": [
+      {
+       "way": "joined",
+       "readers": [
+        "ibn-kathir"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ]
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/305",
+     "quote": "والباقون يكسرونها بعد الياء ويضمونها بعد غيرها من غير صلة",
+     "gives": [
+      {
+       "way": "not-joined",
+       "rest_of": "ten",
+       "except": [
+        "ibn-kathir"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "The page goes on with three places in which Ḥafṣ differs. They are given below."
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "90",
+     "quote": "وكذلك جميع ما أشبهها من هاءات الكناية فإنه يشبعها كل القرآن وإن سكن ما قبلها",
+     "gives": [
+      {
+       "way": "joined",
+       "readers": [
+        "ibn-kathir"
+       ]
+      }
+     ],
+     "note": "The sentence is about Ibn Kathīr, who is named at the beginning of the paragraph."
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "90",
+     "quote": "الباقون لا يشبعون إذا سكن ما قبل الهاء",
+     "gives": [
+      {
+       "way": "not-joined",
+       "rest_of": "ten",
+       "except": [
+        "ibn-kathir"
+       ]
+      }
+     ]
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "128",
+     "quote": "إذا كان قبل الهاء ياء ساكنة حركها حركة مختلسة ، من غير أن يبلغ بها الياء",
+     "gives": [
+      {
+       "way": "not-joined",
+       "readers": [
+        "nafi"
+       ]
+      }
+     ],
+     "note": "On Nāfiʿ. The page says the same of the hāʾ after a wāw, an alif and any other letter without a vowel. It then gives reports of joining in certain words from al-Musayyabī, and from Ismāʿīl b. Jaʿfar through al-Kisāʾī, who are not among his two transmitters here."
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "129",
+     "quote": "وكذلك مذهب أبى عمرو وعاصم",
+     "gives": [
+      {
+       "way": "not-joined",
+       "readers": [
+        "abu-amr",
+        "asim"
+       ]
+      }
+     ],
+     "note": "\"So too\" refers to what was said of Nāfiʿ. The page goes straight on with an exception: the words in which the two transmitters of ʿĀṣim differ."
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "130",
+     "quote": "وهو مذهب حمزة والكسائى وابن عامر",
+     "gives": [
+      {
+       "way": "not-joined",
+       "readers": [
+        "hamzah",
+        "kisai",
+        "ibn-amir"
+       ]
+      }
+     ],
+     "note": "It refers to the reading without joining, which the page has just given from ʿĀṣim through Abū Bakr. The page goes on that Ḥafṣ differs in three places."
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "130",
+     "quote": "وأما ابن كثير فكان يصل الهاء فى ذلك كله ، كان قبلها ياء أو واو أو ألف أو حرف ساكن أو متحرك",
+     "gives": [
+      {
+       "way": "joined",
+       "readers": [
+        "ibn-kathir"
+       ]
+      }
+     ]
+    }
+   ],
+   "why": []
+  }
+ ],
+ "notes": [
+  {
+   "scope": "When stopping",
+   "book": "taysir-shaghdali-1436",
+   "page": "155",
+   "quote": "فإذا وقف حذف تلك الصلة؛ لأنها زيادة",
+   "says": "Ibn Kathīr leaves out the added letter when he stops, since it is an addition."
+  },
+  {
+   "scope": "فيه مهانا (25:69)",
+   "book": "nashr-dabba",
+   "page": "1/305",
+   "quote": "وافقه حفص على الصلة فى حرف واحد وهو قوله تعالى (فيه مهاناً) فى الفرقان",
+   "says": "Ḥafṣ joins it with Ibn Kathīr in this one place."
+  },
+  {
+   "scope": "فيه مهانا (25:69)",
+   "book": "mabsut-hakimi-1401",
+   "page": "90",
+   "quote": "فأشبع كسرة الهاء في هذا الحرف فقط",
+   "says": "ʿĀṣim, by the transmission of Ḥafṣ, joins it in this place only."
+  },
+  {
+   "scope": "وما أنسانيه إلا (18:63) and عليه الله (48:10)",
+   "book": "sabah-dayf-1972",
+   "page": "129",
+   "quote": "وروى حفص عن عاصم : (أنسٰنيه إلا) بضم الهاء من غير واو",
+   "says": "Ḥafṣ reads the hāʾ with a ḍammah and does not join it. The page says the same of 48:10."
+  },
+  {
+   "scope": "عنه تلهى (80:10)",
+   "book": "taysir-shaghdali-1436",
+   "page": "156",
+   "quote": "فإنه يصل الهاء بواو مع تشديد التاء بعدها؛ لأن التشديد عارض",
+   "says": "Al-Bazzī joins the hāʾ although the tāʾ after it is doubled, since the doubling is not original."
+  },
+  {
+   "scope": "عنه تلهى (80:10)",
+   "book": "nashr-dabba",
+   "page": "1/313",
+   "quote": "فإنه يثبت واو الصلة بعد الهاء قبل التاء",
+   "says": "The same, for al-Bazzī. The page adds that he also lengthens it, since two letters without a vowel meet."
+  },
+  {
+   "scope": "Words that leave the rule: after a vowel, before a vowel",
+   "book": "nashr-dabba",
+   "page": "1/305",
+   "quote": "وعدته اثنا عشر حرفاً فى عشرين موضعاً",
+   "says": "Twelve words in twenty places: يؤده, نؤته, نوله, نصله, يأته, يتقه, فألقه, يرضه, يره, أرجه, بيده and ترزقانه. Pages 1/305-312 say how each is read and by whom. Counted one by one they are 21, because نؤته منها stands twice in 3:145, and the book names it once for that surah."
+  },
+  {
+   "scope": "Words that leave the rule: after a vowel, before a vowel",
+   "book": "nashr-dabba",
+   "page": "1/312",
+   "quote": "وبقى من المتحرك الذى قبله متحرك حرف واحد وهو (ذلك لمن خشى ربه)",
+   "says": "One more word, at 98:8. Abū Bakr al-Khayyāṭ is singled out for transmitting from al-Faraḍī, by the path of Abū Nashīṭ from Qālūn, that it is not joined when reading on into the basmalah, and Ibn Siwār reports the same from al-Faraḍī. All others join it."
+  },
+  {
+   "scope": "Words that leave the rule: after a vowel, before a letter without one",
+   "book": "nashr-dabba",
+   "page": "1/312",
+   "quote": "فحرفان فى ثلاثة مواضع وهو (يأتيكم به. انظر كيف) فى الانعام (ولأهله امكثوا) فى طه والقصص",
+   "says": "Two words in three places: 6:46, 20:10 and 28:29."
+  },
+  {
+   "scope": "Words that leave the rule: after a vowel, before a letter without one",
+   "book": "nashr-dabba",
+   "page": "1/313",
+   "quote": "فضم الهاء من (به انظر) الأصبهانى عن ورش وكسرها الباقون. وضم الهاء من (لأهله امكثوا) حمزة وكسرها الباقون",
+   "says": "Al-Aṣbahānī from Warsh reads the first with a ḍammah, and Ḥamzah the second. The rest read a kasrah."
+  }
+ ],
+ "left": [
+  "The twelve words in twenty places, and the places of Ḥafṣ, al-Bazzī, al-Aṣbahānī and Ḥamzah. They will be entered at their own verses, with the word differences.",
+  "Why Ibn Kathīr joins it and the rest do not. The pages read for this chapter do not say.",
+  "The words of Ṭayyibat al-Nashr itself. For its path, al-Nashr is cited."
+ ]
+}

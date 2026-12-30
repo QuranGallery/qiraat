@@ -7,8 +7,8 @@ qirāʾāt.
 > **Status: just started.** The first data is the chain from the Prophet ﷺ to the ten imams and their twenty transmitters. Every link has
 > its page. A link is `verified` when two independent books state it in the same way; the rest are `unverified` or `disputed`. The
 > first surah, *al-Fātiḥah*, is entered with its word differences, as a draft: read it [side by side](texts/001/compare.md) or in each transmitter's
-> own text. The general rules are being entered chapter by chapter; two are here as drafts, [the words said before reciting](texts/rules/istiadhah.md) and
-> [the basmalah](texts/rules/basmalah.md). Nothing in this repository should be used for recitation, teaching or printing until a qualified scholar of
+> own text. The general rules are being entered chapter by chapter; four are here as drafts, [the words said before reciting](texts/rules/istiadhah.md),
+> [the basmalah](texts/rules/basmalah.md), [merging a letter that has a vowel](texts/rules/idgham-kabir.md) and [the hāʾ of the pronoun](texts/rules/ha-al-kinayah.md). Nothing in this repository should be used for recitation, teaching or printing until a qualified scholar of
 > qirāʾāt has reviewed it and the release says so.
 
 ## Why

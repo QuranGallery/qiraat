@@ -1,0 +1,680 @@
+{
+ "format": 1,
+ "rule": "idgham-kabir",
+ "title": "Merging a letter that has a vowel into the next (al-idghām al-kabīr)",
+ "agreed": [],
+ "entries": [
+  {
+   "id": "idgham-kabir.two-words",
+   "scope": "When a letter that has a vowel ends one word, and the next word begins with the same letter or with one near it, when reading on, apart from the words listed below",
+   "title": "Two like or near letters across two words",
+   "note": "By the path of al-Shāṭibiyyah and al-Durrah only al-Sūsī merges. Al-Nashr also finds in al-Taysīr a way for him without merging, and says that merging is what is practised. By the path of Ṭayyibat al-Nashr, al-Dūrī, al-Sūsī, Ruways and Rawḥ have both ways. In al-Fātiḥah the rule applies once, where the third verse is joined to the fourth.",
+   "ways": [
+    {
+     "id": "separate",
+     "description": "Both letters are said, each with its own vowel"
+    },
+    {
+     "id": "merged",
+     "description": "The first letter loses its vowel and is merged into the second, so that one doubled letter is heard"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/275",
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "quote": "فالمشهور به والمنسوب اليه والمختص به من الأئمة العشرة هو أبو عمرو بن العلاء وليس بمنفرد به",
+     "gives": [
+      {
+       "way": "separate",
+       "rest_of": "ten",
+       "except": [
+        "abu-amr",
+        "yaqub"
+       ]
+      }
+     ],
+     "note": "The page calls the rule special to Abū ʿAmr among the ten. It adds that he is not alone in it, and names others from whom it is reported. Of these only Yaʿqūb is one of the ten, so he is treated separately. That the other eight keep the letters apart is worked out from this."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/300",
+     "paths": [
+      "tayyibah"
+     ],
+     "quote": "ووافقه يعقوب على إدغام الباء فى موضع واحد وهو والصاحب بالجنب",
+     "gives": [
+      {
+       "way": "separate",
+       "readers": [
+        "yaqub"
+       ]
+      }
+     ],
+     "note": "Yaʿqūb agrees with Abū ʿAmr in this one word. The page and the next two list the words in which he or Ruways merges, so elsewhere he keeps the letters apart. That is worked out from the list. The general report of al-Miṣbāḥ at the end of 1/302 is given separately below."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "14",
+     "verse": "14",
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "quote": "وبا الصاحب ادغم حط",
+     "gives": [
+      {
+       "way": "separate",
+       "readers": [
+        "yaqub"
+       ]
+      }
+     ],
+     "note": "The letter ḥāʾ stands for Yaʿqūb. Verses 14-16 list the words in which he or Ruways merges, so elsewhere he keeps the letters apart. That is worked out from the list."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "132",
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "quote": "فأما المثلان إذا كانا من كلمتين فإنه كان يدغم الأول في الثاني منهما سواء سكن ما قبله أو تحرّك في جميع القرآن",
+     "gives": [
+      {
+       "way": "merged",
+       "readers": [
+        "abu-amr.susi"
+       ]
+      }
+     ],
+     "note": "The page speaks of Abū ʿAmr. It is given to al-Sūsī only because al-Nashr 1/276 says that this book keeps the rule to him, and Taḥbīr al-Taysīr p. 189 says the same. Al-Nashr also finds a second way for al-Sūsī in this book, without merging."
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "10",
+     "verse": "118",
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "quote": "وما كان من مثلين فى كلمتيهما فلا بد من إدغام ما كان أولا",
+     "gives": [
+      {
+       "way": "merged",
+       "readers": [
+        "abu-amr.susi"
+       ]
+      }
+     ],
+     "note": "The poem speaks of Abū ʿAmr (verse 116). It is given to al-Sūsī only because al-Nashr 1/276 says that al-Shāṭibī kept the rule to him."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "189",
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "quote": "فلهذا [آخذ] بالإدغام من رواية السوسي لأنه لم يذكر فيما تقدم من [إسناد] قراءة أبي عمرو أنه أخذ عليه بالإدغام إلا في رواية السوسي",
+     "gives": [
+      {
+       "way": "merged",
+       "readers": [
+        "abu-amr.susi"
+       ]
+      }
+     ]
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/276",
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "quote": "ومنهم من خص به السوسى وحده كصاحب التيسير وشيخه أبى الحسن طاهر بن غلبون والشاطبى ومن تبعهم",
+     "gives": [
+      {
+       "way": "merged",
+       "readers": [
+        "abu-amr.susi"
+       ]
+      },
+      {
+       "way": "separate",
+       "readers": [
+        "abu-amr.duri"
+       ]
+      }
+     ]
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/276",
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "quote": "وأحد الوجهين فى التيسير المصرح به فى أسانيده من قراءته على فارس بن أحمد",
+     "gives": [
+      {
+       "way": "separate",
+       "readers": [
+        "abu-amr.susi"
+       ]
+      }
+     ],
+     "note": "The page is speaking of keeping the letters apart, for al-Sūsī. It adds that merging is what is practised by this path."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/276",
+     "paths": [
+      "tayyibah"
+     ],
+     "quote": "وهو أحد الأوجه الثلاثة عند جمهور العراقيين عن أبى عمرو بكماله",
+     "gives": [
+      {
+       "way": "separate",
+       "readers": [
+        "abu-amr"
+       ]
+      }
+     ],
+     "note": "The page is speaking of keeping the letters apart."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/276",
+     "paths": [
+      "tayyibah"
+     ],
+     "quote": "وهو الذى فى جميع كتب أصحاب الإدغام من روايتى الدورى والسوسى جميعاً",
+     "gives": [
+      {
+       "way": "merged",
+       "readers": [
+        "abu-amr.duri",
+        "abu-amr.susi"
+       ]
+      }
+     ],
+     "note": "The page is speaking of merging."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/302",
+     "paths": [
+      "tayyibah"
+     ],
+     "quote": "وذكر صاحب المصباح عن رويس وروح وغيرهما وجميع رواة يعقوب إدغام كل ما ادغمه أبو عمرو من حروف المعجم",
+     "gives": [
+      {
+       "way": "merged",
+       "readers": [
+        "yaqub.ruways",
+        "yaqub.rawh"
+       ]
+      }
+     ],
+     "note": "Reported from al-Miṣbāḥ. The page goes on that Abū Ḥayyān has it too, and 1/303 adds \"and so we read to his students from him, and sometimes we took it from him\", and that it is what al-Zubayrī transmits from Rawḥ, Ruways and the other companions of Yaʿqūb."
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "91",
+     "quote": "وأما المتحركة فربما أدغم وربما أظهر",
+     "gives": [
+      {
+       "way": "merged",
+       "readers": [
+        "abu-amr"
+       ]
+      },
+      {
+       "way": "separate",
+       "readers": [
+        "abu-amr"
+       ]
+      }
+     ],
+     "note": "The sentence is about Abū ʿAmr and two like or near letters that meet when the first has a vowel."
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "95",
+     "quote": "وأما الحروف المتحركة فقد قرأنا بإدغامها في رواية اليزيدي وشجاع جميعاً إلا أنه على ما وصفته عنه، ولم يوافقه عليه أحد من هؤلاء الأئمة أعني على إدغام الحروف المتحركة إلا حمزة رحمه الله فانه وافقه على ادغام قوله ( بيت طائفة )",
+     "gives": [
+      {
+       "way": "merged",
+       "readers": [
+        "abu-amr"
+       ]
+      },
+      {
+       "way": "separate",
+       "rest_of": "ten",
+       "except": [
+        "abu-amr"
+       ]
+      }
+     ],
+     "note": "\"With him\" is with Abū ʿAmr. Ḥamzah agrees only in the few words that the page names, so by the rule itself he keeps the letters apart."
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "116",
+     "quote": "وكان أبو عمرو إذا التقى الحرفان وهما من كلمتين على مثال واحد متحركين أسكن الأول وأدغمه فى الثانى",
+     "gives": [
+      {
+       "way": "merged",
+       "readers": [
+        "abu-amr"
+       ]
+      }
+     ],
+     "note": "On two like letters. Pages 117-118 go on to near letters. Al-Nashr 1/275 counts this book among those that do not mention the great idghām, but this edition has it."
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "116",
+     "quote": "وكان عاصم لا يدغم ولا يرى الإدغام إلا فيما لا يجوز إظهاره",
+     "gives": [
+      {
+       "way": "separate",
+       "readers": [
+        "asim"
+       ]
+      }
+     ]
+    }
+   ],
+   "why": [
+    {
+     "way": "merged",
+     "book": "nashr-dabba",
+     "page": "1/275",
+     "quote": "ووجهه طلب التخفيف",
+     "says": "Merging is for lightness."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  {
+   "scope": "The merging and the hamzah without a vowel",
+   "book": "nashr-dabba",
+   "page": "1/277",
+   "quote": "الإدغام مع الهمز ممنوع منها عند أئمة القراءة لم يجزها أحد من المحققين",
+   "says": "Whoever merges for Abū ʿAmr also changes the hamzah that has no vowel into a long vowel. Merging and keeping that hamzah is not allowed. The page says that al-Hudhalī alone mentions it and was mistaken, then gives one more such report, through Ibn Jubayr from al-Yazīdī, which page 1/278 does not follow either."
+  },
+  {
+   "scope": "The merging and the hamzah without a vowel",
+   "book": "nashr-dabba",
+   "page": "1/276",
+   "quote": "فثبت حينئذ عن أبى عمرو مع الادغام وعدمه ثلاث طرق",
+   "says": "Three combinations are established from him: apart with the hamzah changed, merged with the hamzah changed, and apart with the hamzah kept."
+  },
+  {
+   "scope": "Two letters within one word",
+   "book": "taysir-shaghdali-1436",
+   "page": "132",
+   "quote": "أنا أبا عمرو لم يدغم من المثلين في كلمة إلا موضعين لا غير",
+   "says": "Two like letters in one word are merged in two places only: مناسككم (2:200) and سلككم (74:42). The print has أنا, a slip for أن."
+  },
+  {
+   "scope": "Two letters within one word",
+   "book": "nashr-dabba",
+   "page": "1/280",
+   "quote": "ولم يدغم من المثلين فى كلمة واحدة إلا قوله تعالى (مناسككم) فى البقرة (وما سلككم) فى المدثر",
+   "says": "The same two places."
+  },
+  {
+   "scope": "Two letters within one word",
+   "book": "shatibiyyah-zubi-1431",
+   "page": "10",
+   "verse": "117",
+   "quote": "ففى كلمة عنه مناسككم وما سلككم وباقى الباب ليس معولا",
+   "says": "The same two places."
+  },
+  {
+   "scope": "Two letters within one word",
+   "book": "nashr-dabba",
+   "page": "1/286",
+   "quote": "فإنه لم يدغم الا القاف فى الكاف إذا تحرك ما قبل القاف وكان بعد الكاف ميم جمع",
+   "says": "Of two near letters in one word only qāf is merged into kāf, when the letter before the qāf has a vowel and the kāf is followed by the mīm of the plural, as in خلقكم."
+  },
+  {
+   "scope": "What prevents the merging",
+   "book": "nashr-dabba",
+   "page": "1/279",
+   "quote": "وموانعه المتفق عليها ثلاثة: كون الأول تاء ضمير أو مشدداً أو منونا",
+   "says": "Three things prevent it by agreement: the first letter is the tāʾ of \"I\" or \"you\", or is doubled, or has a tanwīn."
+  },
+  {
+   "scope": "What prevents the merging",
+   "book": "taysir-shaghdali-1436",
+   "page": "134",
+   "quote": "وإذا كان الأول من المثلين مشددا أو منونا أو كان تاء الخطاب أو تاء المتكلم",
+   "says": "The same three."
+  },
+  {
+   "scope": "What prevents the merging",
+   "book": "shatibiyyah-zubi-1431",
+   "page": "10",
+   "verse": "120",
+   "quote": "إذا لم يكن تا مخبر أو مخاطب أو المكتسى تنوينه أو مثقلا",
+   "says": "The same three."
+  },
+  {
+   "scope": "فلا يحزنك كفره (31:23)",
+   "book": "taysir-shaghdali-1436",
+   "page": "133-134",
+   "quote": "فإنه لم يدغمه لكون النون ساكنة قبل الكاف؛ فهي تخفى عندها",
+   "says": "It is not merged, because the nūn before the kāf is already hidden."
+  },
+  {
+   "scope": "فلا يحزنك كفره (31:23)",
+   "book": "nashr-dabba",
+   "page": "1/281",
+   "quote": "قال الدانى: والأخذ والعمل بخلافه",
+   "says": "Some reports merge it, one of them from al-Dūrī by one man alone. What is practised is the opposite."
+  },
+  {
+   "scope": "Disputed among those who merge: words that have lost their last letter, as يبتغ غير (3:85), يخل لكم (12:9) and يك كاذبا (40:28)",
+   "book": "taysir-shaghdali-1436",
+   "page": "134-135",
+   "quote": "فأهل الأداء مختلفون فيه: فمذهب ابن مجاهد وأصحابه: الإظهار، ومذهب أبي بكر الداجوني وغيره: الإدغام، وقرأته أنا بالوجهين",
+   "says": "Ibn Mujāhid and his companions keep them apart, al-Dājūnī and others merge, and al-Dānī read both. The page adds that ويا قوم من ينصرني (11:30) and ويا قوم ما لي (40:41) are merged without any difference that he knows."
+  },
+  {
+   "scope": "Disputed among those who merge: words that have lost their last letter, as يبتغ غير (3:85), يخل لكم (12:9) and يك كاذبا (40:28)",
+   "book": "nashr-dabba",
+   "page": "1/281",
+   "quote": "والوجهان صحيحان فيه وفيما هو مثله",
+   "says": "Both are sound."
+  },
+  {
+   "scope": "Disputed among those who merge: words that have lost their last letter, as يبتغ غير (3:85), يخل لكم (12:9) and يك كاذبا (40:28)",
+   "book": "shatibiyyah-zubi-1431",
+   "page": "10",
+   "verse": "123",
+   "quote": "وعندهم الوجهان فى كل موضع تسمى لأجل الحذف فيه معللا",
+   "says": "Both ways."
+  },
+  {
+   "scope": "Disputed among those who merge: آل لوط",
+   "book": "taysir-shaghdali-1436",
+   "page": "135",
+   "quote": "فعامة البغداديين يأخذون فيه بالإظهار، وبذلك كان يأخذ ابن مجاهد، ويعتل بقلة حروف الكلمة، وكان غيره يأخذ الإدغام، وبه قرأت",
+   "says": "Most of the teachers of Baghdad keep it apart. Others merge, and so al-Dānī read."
+  },
+  {
+   "scope": "Disputed among those who merge: the wāw of هو when its hāʾ has a ḍammah, as هو والملائكة (3:18)",
+   "book": "taysir-shaghdali-1436",
+   "page": "136",
+   "quote": "فكان ابن مجاهد يأخذ بالإظهار، وكان غيره يأخذ بالإدغام، وبذلك قرأت، وهو القياس",
+   "says": "Ibn Mujāhid keeps it apart. Others merge, and so al-Dānī read. When the hāʾ has no vowel, as in وهو وليهم, the page knows of no difference: it is merged."
+  },
+  {
+   "scope": "Disputed among those who merge: the wāw of هو when its hāʾ has a ḍammah, as هو والملائكة (3:18)",
+   "book": "nashr-dabba",
+   "page": "1/283",
+   "quote": "وبالوجهين قرأت ذلك واختار الادغام لاطراده وجريه على قياس نظائره",
+   "says": "Al-Dānī in his Jāmiʿ al-Bayān, as the page quotes him: he read both, and chooses merging. Ibn al-Jazarī says before it that the two reasons against merging, taken together, do count."
+  },
+  {
+   "scope": "واللائي يئسن (65:4)",
+   "book": "taysir-shaghdali-1436",
+   "page": "137",
+   "quote": "فلا يجوز إدغامها؛ لأن البدل عارض",
+   "says": "Not merged, since the yāʾ stands for a hamzah."
+  },
+  {
+   "scope": "واللائي يئسن (65:4)",
+   "book": "nashr-dabba",
+   "page": "1/285",
+   "quote": "وكل من وجهئ الاظهار والادغام ظاهر مأخوذ به وبهما قرأت على أصحاب أبى حيان عن قراءتهم بذلك عليه",
+   "says": "Both ways are taken. The print has وجهئ, a slip for وجهي. Before this, the page quotes Abū Shāmah (named on 1/284), who says that the word does not belong to this chapter, since the yāʾ has no vowel, and that for that reason it must be merged."
+  },
+  {
+   "scope": "Which near letters are merged",
+   "book": "taysir-shaghdali-1436",
+   "page": "138",
+   "quote": "فأما ما كان من المتقاربين من كلمتين؛ فإنه أدغم من ذلك ستة عشر حرفا لا غير",
+   "says": "Sixteen letters are merged into letters near them. Pages 139-153 say into which, and when."
+  },
+  {
+   "scope": "Which near letters are merged",
+   "book": "nashr-dabba",
+   "page": "1/287",
+   "quote": "فكان يدغم هذه الستة عشر فيما جانسها أو قاربها إلا الميم إذا تقدمت الياء فإنه يحذف حركتها فقط ويخفيها",
+   "says": "The same sixteen, except that the mīm before a bāʾ only loses its vowel and is hidden, not merged. The print has الياء, a slip for الباء."
+  },
+  {
+   "scope": "Which near letters are merged",
+   "book": "taysir-shaghdali-1436",
+   "page": "152",
+   "quote": "والقراء يعبرون عن هذا بالإدغام، وليس كذلك لامتناع القلب فيه، وإنما تذهب الحركة فتخفى الميم",
+   "says": "On the mīm before a bāʾ: the readers call it merging, but it is not. The vowel goes and the mīm is hidden. This is only when the letter before the mīm has a vowel. If it has none, the page says, the mīm is not hidden."
+  },
+  {
+   "scope": "Disputed among those who merge: طلقكن (66:5)",
+   "book": "taysir-shaghdali-1436",
+   "page": "138",
+   "quote": "وقرأته أنا بالإدغام، وهو القياس لثقل الجمع والتأنيث",
+   "says": "Ibn Mujāhid kept it apart. Al-Dānī read it merged."
+  },
+  {
+   "scope": "Disputed among those who merge: طلقكن (66:5)",
+   "book": "nashr-dabba",
+   "page": "1/286",
+   "quote": "وعلى اطلاق الوجهين فيها من علمناه من القراء بالأمصار",
+   "says": "Both ways are taken. The page quotes al-Dānī that he read both and chose merging."
+  },
+  {
+   "scope": "Disputed among those who merge: ولتأت طائفة (4:102)",
+   "book": "taysir-shaghdali-1436",
+   "page": "145",
+   "quote": "فقرأته بالوجهين، وابن مجاهد يرى الإظهار",
+   "says": "Al-Dānī read both ways. Ibn Mujāhid keeps it apart, and the page adds that others merge it."
+  },
+  {
+   "scope": "Disputed among those who merge: وآت ذا القربى (17:26) and فآت ذا القربى (30:38)",
+   "book": "nashr-dabba",
+   "page": "1/288",
+   "quote": "وبالوجهين قرأ الدانى وبهما أخذ الشاطبى وأكثر المقرئين",
+   "says": "Both ways."
+  },
+  {
+   "scope": "Disputed among those who merge: الزكاة ثم (2:83) and التوراة ثم (62:5)",
+   "book": "taysir-shaghdali-1436",
+   "page": "146",
+   "quote": "فابن مجاهد لا يرى إدغامه لخفة الفتحة، وقرأته بالوجهين",
+   "says": "Al-Dānī read both ways. Ibn Mujāhid does not merge."
+  },
+  {
+   "scope": "Disputed among those who merge: جئت شيئا فريا (19:27)",
+   "book": "nashr-dabba",
+   "page": "1/288",
+   "quote": "وبالوجهين قرأ الدانى وابن الفحام الصقلى. وبهما أخذ الشاطبى وسائر المتأخرين",
+   "says": "Both ways."
+  },
+  {
+   "scope": "Disputed among those who merge: أخرج شطأه (48:29)",
+   "book": "nashr-dabba",
+   "page": "1/290",
+   "quote": "والوجهان صحيحان نص عليهما سبط الخياط",
+   "says": "Both ways. Al-Dānī read it merged."
+  },
+  {
+   "scope": "Disputed among those who merge: زحزح عن النار (3:185)",
+   "book": "nashr-dabba",
+   "page": "1/290",
+   "quote": "والوجهان صحيحان مأخوذ بهما",
+   "says": "Both ways. Al-Dānī read it merged."
+  },
+  {
+   "scope": "Disputed among those who merge: ذي العرش سبيلا (17:42)",
+   "book": "nashr-dabba",
+   "page": "1/293",
+   "quote": "والوجهان صحيحان قرأت بهما وبهما آخذ",
+   "says": "Both ways."
+  },
+  {
+   "scope": "Disputed among those who merge: الرأس شيبا (19:4)",
+   "book": "taysir-shaghdali-1436",
+   "page": "142",
+   "quote": "وفي الشين: بخلاف عنه في قوله [تعالى]: ﴿الرأس شيبا﴾ وبالإدغام قرأته",
+   "says": "There is a difference from him. Al-Dānī read it merged."
+  },
+  {
+   "scope": "Disputed among those who merge: لبعض شأنهم (24:62)",
+   "book": "nashr-dabba",
+   "page": "1/293",
+   "quote": "فروى إدغامه منصوصا أبو شعيب السوسى عن اليزيدى",
+   "says": "Al-Sūsī transmits the merging in an explicit text, and he is alone only in that. The page names others who pass it on by practice, among them some from al-Dūrī, then says that the remaining transmitters of the merging keep it apart, and that al-Dānī read it merged."
+  },
+  {
+   "scope": "When a consonant without a vowel stands before the merged letter, as in شهر رمضان",
+   "book": "nashr-dabba",
+   "page": "1/299",
+   "quote": "وكلاهما ثابت صحيح مأخوذ به",
+   "says": "A full merging, or a light trace of the vowel instead of it. Both are sound. The page says that most of the later scholars hold to the second, and that the first is what is established from the early imams."
+  },
+  {
+   "scope": "When a consonant without a vowel stands before the merged letter, as in شهر رمضان",
+   "book": "shatibiyyah-zubi-1431",
+   "page": "13",
+   "verse": "156",
+   "quote": "وإدغام حرف قبله صح ساكن عسير وبالإخفاء طبق مفصلا",
+   "says": "A full merging is difficult there. The poem prefers the trace of the vowel."
+  },
+  {
+   "scope": "When a long vowel stands before the merged letter, as in الرحيم ملك",
+   "book": "nashr-dabba",
+   "page": "1/298",
+   "quote": "ويجوز فيه ثلاثة أوجه وهى المد والتوسط والقصر كجوازها فى الوقف",
+   "says": "It may be long, middle or short, as when one stops. The page adds that the same holds for a wāw or yāʾ after a fatḥah, as in قوم موسى, and that long is weightier than short."
+  },
+  {
+   "scope": "Pointing to the vowel that is lost (al-ishārah)",
+   "book": "taysir-shaghdali-1436",
+   "page": "154",
+   "quote": "وكان مخفوضا أو مرفوعا؛ أشار إلى حركته تلك دلالة عليها",
+   "says": "When the vowel that is lost is a kasrah or a ḍammah, Abū ʿAmr points to it. There is no pointing for a fatḥah."
+  },
+  {
+   "scope": "Pointing to the vowel that is lost (al-ishārah)",
+   "book": "taysir-shaghdali-1436",
+   "page": "154",
+   "quote": "غير أن الإدغام الصحيح يمتنع معه، ويصح معه الإشمام",
+   "says": "With a trace of the vowel (rawm) the merging is not full. With the rounding of the lips alone (ishmām) it is, but that is not possible for a kasrah. The page calls the trace of the vowel the stronger of the two."
+  },
+  {
+   "scope": "Pointing to the vowel that is lost (al-ishārah)",
+   "book": "nashr-dabba",
+   "page": "1/297",
+   "quote": "وهو الأصل المقروء به والمأخوذ عند عامة أهل الأداء",
+   "says": "Leaving the pointing out is what is generally read and practised. The page says that only a skilled teacher used it, to explain and to teach."
+  },
+  {
+   "scope": "Pointing to the vowel that is lost (al-ishārah)",
+   "book": "nashr-dabba",
+   "page": "1/297",
+   "quote": "ثم إن الآخذين بالاشارة عن أبى عمرو أجمعوا على استثناء الميم عند مثلها وعند الباء وعلى استثناء الباء عند مثلها وعند الميم",
+   "says": "Those who point make an exception: there is no pointing for mīm and bāʾ when they meet each other or themselves. Ibn al-Jazarī adds that the reason given for this holds only if the rounding of the lips is meant, and page 1/298 has a teacher who did point for a mīm before a mīm."
+  },
+  {
+   "scope": "Pointing to the vowel that is lost (al-ishārah)",
+   "book": "shatibiyyah-zubi-1431",
+   "page": "13",
+   "verse": "155",
+   "quote": "وأشمم ورم فى غير باء وميمها مع الباء أو ميم وكن متأملا",
+   "says": "The same exception."
+  },
+  {
+   "scope": "Other readers: Ḥamzah",
+   "book": "nashr-dabba",
+   "page": "1/300",
+   "quote": "فوافقه حمزة على إدغام التاء فى أربعة مواضع من غير إشارة: (والصافات صفا فالزاجرات زجراً فالتاليات ذكراً)، (والذاريات ذرواً)",
+   "says": "Ḥamzah merges the tāʾ in four places: three at 37:1-3 and one at 51:1."
+  },
+  {
+   "scope": "Other readers: Khallād from Ḥamzah",
+   "book": "nashr-dabba",
+   "page": "1/300",
+   "quote": "واختلف عن خلاد عنه فى: (فالملقيات ذكراً؛ فالمغيرات صبحاً)",
+   "says": "From Khallād there are two ways at 77:5 and 100:3. By one route he merges only the first, and the remaining transmitters from him keep both apart."
+  },
+  {
+   "scope": "Other readers: Ḥamzah and Khallād",
+   "book": "mabsut-hakimi-1401",
+   "page": "95",
+   "quote": "وزاد خلاد عن سليم في روايته ( فالملقيات ذكرا )",
+   "says": "This book gives Ḥamzah the four places too, after بيت طائفة (4:81), and adds 77:5 and 100:3 from Khallād."
+  },
+  {
+   "scope": "Other readers: Yaʿqūb",
+   "book": "nashr-dabba",
+   "page": "1/300",
+   "quote": "ووافقه يعقوب على إدغام الباء فى موضع واحد وهو والصاحب بالجنب",
+   "says": "Yaʿqūb merges at 4:36. The page adds تتمارى at 53:55, in which he differs from Abū ʿAmr."
+  },
+  {
+   "scope": "Other readers: Ruways from Yaʿqūb",
+   "book": "nashr-dabba",
+   "page": "1/300",
+   "quote": "ووافقه رويس على إدغام أربعة أحرف بلا خلاف",
+   "says": "Without any difference: three at 20:33-35 and أنساب بينهم at 23:101. The page adds تتفكروا at 34:46."
+  },
+  {
+   "scope": "Other readers: Ruways from Yaʿqūb",
+   "book": "nashr-dabba",
+   "page": "1/300",
+   "quote": "وزاد الجمهور عنه إدغام اثنى عشر حرفا",
+   "says": "Most add twelve places: لذهب بسمعهم (2:20), جعل لكم eight times in al-Naḥl, لا قبل لهم (27:37), and the last two of وأنه هو in al-Najm (53:48 and 53:49). Page 1/301 names two who keep them apart."
+  },
+  {
+   "scope": "Other readers: Ruways from Yaʿqūb",
+   "book": "nashr-dabba",
+   "page": "1/301",
+   "quote": "واختلف عنه أيضا فى أربعة عشر حرفا",
+   "says": "There are two ways from him in fourteen more places, which the page lists. In one of them, نزل الكتاب بالحق (2:176), it calls keeping apart, by one route, the correct one."
+  },
+  {
+   "scope": "Other readers: Yaʿqūb and Ruways",
+   "book": "durrah-zubi-1414",
+   "page": "14",
+   "verse": "14",
+   "quote": "وبا الصاحب ادغم حط وأنساب طب نسبحك نذكرك إنك جعل خلف ذا ولا",
+   "says": "The letter ḥāʾ stands for Yaʿqūb and ṭāʾ for Ruways. From جعل on, the poem gives two ways: جعل in al-Naḥl, قبل, أنه in al-Najm (it does not say which), ذهب, كتاب بأيديهم (2:79) and the first بالحق, in verses 14-15. Apart from these, it names none of the disputed places of al-Nashr 1/301. Verse 16 has the words تتمارى and تتفكروا, printed in their merged form."
+  },
+  {
+   "scope": "How many places there are",
+   "book": "taysir-shaghdali-1436",
+   "page": "153",
+   "quote": "فوجدناها على مذهب ابن مجاهد وأصحابه ألف حرف ومائتي حرف وثلاثة وسبعين حرفا، وعلى ما أقرأناه ألف حرف وثلاث مائة وخمسة أحرف",
+   "says": "1,273 places by Ibn Mujāhid, and 1,305 as al-Dānī was taught. The print has no vowels on the verb, which could also mean \"as we taught\"."
+  },
+  {
+   "scope": "How many places there are",
+   "book": "nashr-dabba",
+   "page": "1/295",
+   "quote": "كذا قال فى التيسير وجامع البيان وغيرهما وفيه نظر ظاهر. والصواب أن يقال على مذهب ابن مجاهد ألف حرف ومائتين وسبعة وسبعين حرفاً",
+   "says": "Ibn al-Jazarī corrects the first number to 1,277."
+  },
+  {
+   "scope": "How many places there are",
+   "book": "nashr-dabba",
+   "page": "1/295",
+   "quote": "وجميع ما أدغمه على مذهب غير ابن مجاهد إذا وصل السورة بالسورة ألف حرف وثلاثمائة وأربعة أحرف",
+   "says": "By others than Ibn Mujāhid he counts 1,304 when one surah is read on into the next. The page goes on with 1,305 when the basmalah is said and joined to the end of the surah, and 1,303 when the two are parted by a pause without it."
+  }
+ ],
+ "left": [
+  "Each single place. The disputed words, the places of Ḥamzah, Khallād, Yaʿqūb and Ruways, and the five words that al-Nashr adds at 1/303-304 will be entered at their own verses, with the word differences.",
+  "Into which letters each of the sixteen is merged, and when. Al-Taysīr has it on pages 139-153, and al-Nashr at 1/287-295.",
+  "Who among the teachers has each way in each disputed word.",
+  "Why al-Nashr 1/275 says that Ibn Mujāhid does not mention this chapter in al-Sabʿah, when our edition has it on pages 116-118.",
+  "The words of Ṭayyibat al-Nashr itself. For its path, al-Nashr is cited."
+ ]
+}

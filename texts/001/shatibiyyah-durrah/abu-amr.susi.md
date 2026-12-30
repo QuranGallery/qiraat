@@ -45,7 +45,7 @@ By the path of al-Shāṭibiyyah and al-Durrah. A stroke separates two ways of t
    - The two mīms kept apart (read together: ٱلرَّحِيمِ … مَلِكِ). *unverified*: *al-Nashr* 1/276.
    - The first mīm loses its vowel and is merged into the second, when reading on (read together: ٱلرَّحِيم … مَّلِكِ). *unverified*: *al-Taysīr* p. 132; *al-Shāṭibiyyah* p. 10, verse 118; *Taḥbīr al-Taysīr* p. 189; *al-Nashr* 1/276.
 
-   The merging is heard only when the two verses are read without a stop between them. It follows from a general rule, which will be entered in full with the general rules.
+   The merging is heard only when the two verses are read without a stop between them. It follows from the general rule on merging a letter that has a vowel, which has its own page: texts/rules/idgham-kabir.md.
 
    > The page is speaking of keeping the letters apart, for al-Sūsī. It adds that merging is what is practised by this path.
    > The page speaks of Abū ʿAmr. It is given to al-Sūsī only because al-Nashr 1/276 says that this book keeps the rule to him, and Taḥbīr al-Taysīr p. 189 says the same. Al-Nashr also finds a second way for al-Sūsī in this book, without merging.

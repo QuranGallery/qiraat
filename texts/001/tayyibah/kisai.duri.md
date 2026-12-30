@@ -45,6 +45,6 @@ By the path of Ṭayyibat al-Nashr. A stroke separates two ways of the same read
 6. 1:3:2, 1:4:1
    - The two mīms kept apart. *unverified*: *al-Nashr* 1/275.
 
-   The merging is heard only when the two verses are read without a stop between them. It follows from a general rule, which will be entered in full with the general rules.
+   The merging is heard only when the two verses are read without a stop between them. It follows from the general rule on merging a letter that has a vowel, which has its own page: texts/rules/idgham-kabir.md.
 
 The words without a number are those of the ruler. We have entered no difference among the twenty in them. The evidence, the reasons and what is not entered yet are in [the comparison](../compare.md).

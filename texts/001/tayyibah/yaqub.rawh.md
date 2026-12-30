@@ -45,7 +45,7 @@ By the path of Ṭayyibat al-Nashr. A stroke separates two ways of the same read
    - The two mīms kept apart (read together: ٱلرَّحِيمِ … مَٰلِكِ). *unverified*: *al-Nashr* 1/300.
    - The first mīm loses its vowel and is merged into the second, when reading on (read together: ٱلرَّحِيم … مَّٰلِكِ). *unverified*: *al-Nashr* 1/302.
 
-   The merging is heard only when the two verses are read without a stop between them. It follows from a general rule, which will be entered in full with the general rules.
+   The merging is heard only when the two verses are read without a stop between them. It follows from the general rule on merging a letter that has a vowel, which has its own page: texts/rules/idgham-kabir.md.
 
    > The page and the next two list the words in which Yaʿqūb or Ruways merges. This place is not among them, apart from the general report of al-Miṣbāḥ at the end of 1/302, which is given separately below. That he keeps the letters apart here is worked out from that.
    > Reported from al-Miṣbāḥ. The page goes on that Abū Ḥayyān has it too, and 1/303 adds "and so we read to his students from him, and sometimes we took it from him", and that it is what al-Zubayrī transmits from Rawḥ, Ruways and the other companions of Yaʿqūb.

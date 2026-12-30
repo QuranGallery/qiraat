@@ -280,7 +280,7 @@ Why, as the scholars explain it:
 - **separate**: The two mīms kept apart.
 - **merged**: The first mīm loses its vowel and is merged into the second, when reading on.
 
-The merging is heard only when the two verses are read without a stop between them. It follows from a general rule, which will be entered in full with the general rules.
+The merging is heard only when the two verses are read without a stop between them. It follows from the general rule on merging a letter that has a vowel, which has its own page: texts/rules/idgham-kabir.md.
 
 - *al-Nashr* 1/282 (al-Shāṭibiyyah and al-Durrah, Ṭayyibat al-Nashr). This names the place among those that the rule covers.
   <br><span dir="rtl" lang="ar">«والميم» نحو (الرحيم ملك، آدم من ربه) وجملته مائة وتسعة وثلاثون حرفا</span>
