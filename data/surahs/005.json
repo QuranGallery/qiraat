@@ -7326,11 +7326,11 @@
        "way": "between",
        "readers": [
         "hamzah",
-        "nafi"
+        "nafi.qalun"
        ]
       }
      ],
-     "note": "The page also has the open rāʾ from Nāfiʿ, by al-Musayyabī. It tells of Warsh apart, with the kasrah."
+     "note": "The page names Nāfiʿ, then tells of Warsh apart, with the kasrah. So what it says of Nāfiʿ is entered for Qālūn. It also has the open rāʾ from Nāfiʿ, by al-Musayyabī."
     },
     {
      "book": "sabah-dayf-1972",
@@ -11784,7 +11784,23 @@
        ]
       }
      ],
-     "note": "The page calls it a ḍammah on the qāf. It gives the kasrah to Ibn ʿĀmir, with no word on Hishām apart, and to the rest."
+     "note": "The page calls it a ḍammah on the qāf."
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "127",
+     "quote": "وقرأ أبو جعفر ونافع منها (سىء) و (سيئت) بضم السين فقط. وقرأ ابن عامر (سىء) و (سيئت) و (سيق) و (حيل) بضم أوائلها والباقي بالكسر. الباقون يكسرون جميع ذلك",
+     "gives": [
+      {
+       "way": "kasrah",
+       "rest_of": "ten",
+       "except": [
+        "kisai",
+        "yaqub.ruways"
+       ]
+      }
+     ],
+     "note": "\"Of these\" are قيل and the words like it. The page names Ibn ʿĀmir as a whole, with no word on Hishām apart."
     },
     {
      "book": "tahbir-qudah-1421",

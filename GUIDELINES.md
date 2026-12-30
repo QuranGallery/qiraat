@@ -49,6 +49,7 @@ What the books say about themselves and each other so far (editions in SOURCES.m
 | *al-Kanz* (al-Wāsiṭī) | *al-Irshād* and *al-Taysīr*, with additions | *al-Nashr*, ed. al-Ḍabbāʿ, 1/94 |
 | *al-Shāṭibiyyah* (al-Shāṭibī) | *al-Taysīr*, abridged | its introduction, verse 68 |
 | *al-Durrah* (Ibn al-Jazarī) | *Taḥbīr al-Taysīr* | its introduction, verse 4 |
+| *Ṭayyibat al-Nashr* (Ibn al-Jazarī) | *al-Nashr*, put into verse | its introduction, verse 58 |
 | *Taḥbīr al-Taysīr* (Ibn al-Jazarī) | *al-Taysīr* | its introduction, p. 93 |
 | *Itḥāf* (al-Bannāʾ) | *al-Nashr*, *al-Ṭayyibah* and others | its introduction, p. 5 |
 | *al-Budūr al-Zāhirah* (al-Qāḍī) | *al-Shāṭibiyyah*, *al-Durrah*, *al-Taysīr*, *al-Taḥbīr* | its introduction, 1/5 |
@@ -86,7 +87,7 @@ comes first.
   allow a reading to match no word, one word or several, and a place to lie between two words. In 9:100 Ibn Kathīr reads `من تحتها`
   where the rest of the seven read `تحتها` (*al-Taysīr*, ed. Pretzl, edition not yet confirmed, p. 119).
   A place between two words is checked by the words on either side of it.
-- **The ruler.** Positions are counted on the text of Ḥafṣ in the Madinah muṣḥaf, with the Kufan verse count. For *al-Fātiḥah*, *al-Baqarah*, *Āl ʿImrān*, *al-Nisāʾ*, *al-Māʾidah* and *al-Anʿām* the words were read from the printed page and typed by us. If a file is used for another surah, its version and its checksum are fixed when it is added.
+- **The ruler.** Positions are counted on the text of Ḥafṣ in the Madinah muṣḥaf, with the Kufan verse count. For *al-Fātiḥah*, *al-Baqarah*, *Āl ʿImrān*, *al-Nisāʾ*, *al-Māʾidah*, *al-Anʿām* and *al-Aʿrāf* the words were read from the printed page and typed by us. If a file is used for another surah, its version and its checksum are fixed when it is added.
 - **No reading is the "normal" one.** The ruler only measures. The other readings are not described as departures from it.
 - **Two different counts.** The counting system a reader is associated with, and the one a printed muṣḥaf of his reading uses, are
   recorded separately. One is never worked out from the other.

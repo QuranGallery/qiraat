@@ -135,6 +135,23 @@
    ]
   },
   {
+   "id": "tayyibah-zubi-1414",
+   "title": "Ṭayyibat al-Nashr",
+   "author": "ibn-al-jazari",
+   "editor": "Muḥammad Tamīm al-Zuʿbī",
+   "publisher": "Maktabat Dār al-Hudā, Jeddah",
+   "edition": "1st, 1414/1994",
+   "confirmed": "title page",
+   "examined": true,
+   "built_on": [
+    "nashr-dabba"
+   ],
+   "volumes": 1,
+   "paths": [
+    "tayyibah"
+   ]
+  },
+  {
    "id": "shatibiyyah-zubi-1431",
    "title": "al-Shāṭibiyyah",
    "author": "al-shatibi",

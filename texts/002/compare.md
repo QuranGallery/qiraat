@@ -73,7 +73,7 @@ Only the second word is meant. The first one in the verse, يخادعون الل
 
 | Way | By the path of al-Shāṭibiyyah and al-Durrah | By the path of Ṭayyibat al-Nashr |
 |---|---|---|
-| kasrah | Nāfiʿ, Ibn Kathīr, Abū ʿAmr, Ibn Dhakwān from Ibn ʿĀmir, ʿĀṣim, Ḥamzah, Abū Jaʿfar, Rawḥ from Yaʿqūb, Khalaf (one of the ten) | Nāfiʿ, Ibn Kathīr, Abū ʿAmr, Ibn Dhakwān from Ibn ʿĀmir, ʿĀṣim, Ḥamzah, Abū Jaʿfar, Rawḥ from Yaʿqūb, Khalaf (one of the ten) |
+| kasrah | Nāfiʿ, Ibn Kathīr, Abū ʿAmr, [Hishām from Ibn ʿĀmir], Ibn Dhakwān from Ibn ʿĀmir, ʿĀṣim, Ḥamzah, Abū Jaʿfar, Rawḥ from Yaʿqūb, Khalaf (one of the ten) | Nāfiʿ, Ibn Kathīr, Abū ʿAmr, [Hishām from Ibn ʿĀmir], Ibn Dhakwān from Ibn ʿĀmir, ʿĀṣim, Ḥamzah, Abū Jaʿfar, Rawḥ from Yaʿqūb, Khalaf (one of the ten) |
 | ishmam | Hishām from Ibn ʿĀmir, al-Kisāʾī, Ruways from Yaʿqūb | Hishām from Ibn ʿĀmir, al-Kisāʾī, Ruways from Yaʿqūb |
 
 The books give one rule for قيل and its sisters in the whole Quran: غيض, جيء, حيل, سيق, سيء and سيئت. Ibn Dhakwān, Nāfiʿ and Abū Jaʿfar have the ishmām in some of the sisters, which are entered in their own surahs.
@@ -94,8 +94,10 @@ The books give one rule for قيل and its sisters in the whole Quran: غيض, �
   <br><span dir="rtl" lang="ar">ويكسر (غيض) و (وجائ) و (قيل) فى كل القرآن. هذه رواية ابن ذكوان بكسر القاف والغين والجيم. وقال الحلوانى، عن هشام بن عمار بإسناده عنه فى كلهن مثل الكسائى</span>
 - *al-Sabʿah* p. 142 (its own route). kasrah: Ibn Kathīr, ʿĀṣim, Abū ʿAmr, Ḥamzah.
   <br><span dir="rtl" lang="ar">وكان ابن كثير وعاصم وأبو عمرو وحمزة يكسرون أوائل هذه الحروف كلها</span>
-- *al-Mabsūṭ* p. 127 (its own route). ishmam: al-Kisāʾī, Ruways from Yaʿqūb. The page calls it a ḍammah on the qāf. It gives the kasrah to Ibn ʿĀmir, with no word on Hishām apart, and to the rest.
+- *al-Mabsūṭ* p. 127 (its own route). ishmam: al-Kisāʾī, Ruways from Yaʿqūb. The page calls it a ḍammah on the qāf.
   <br><span dir="rtl" lang="ar">وقرأ الكسائي، ويعقوب برواية رويس، (قيل) بضم القاف</span>
+- *al-Mabsūṭ* p. 127 (its own route). kasrah: the rest of the ten, worked out by us as Nāfiʿ, Ibn Kathīr, Abū ʿAmr, Ibn ʿĀmir, ʿĀṣim, Ḥamzah, Abū Jaʿfar, Khalaf (one of the ten), Rawḥ from Yaʿqūb. "Of these" are قيل and the words like it. The page names Ibn ʿĀmir as a whole, with no word on Hishām apart.
+  <br><span dir="rtl" lang="ar">وقرأ أبو جعفر ونافع منها (سىء) و (سيئت) بضم السين فقط. وقرأ ابن عامر (سىء) و (سيئت) و (سيق) و (حيل) بضم أوائلها والباقي بالكسر. الباقون يكسرون جميع ذلك</span>
 - *Taḥbīr al-Taysīr* p. 283 (al-Shāṭibiyyah and al-Durrah). kasrah: the rest of the ten, worked out by us as Nāfiʿ, Ibn Kathīr, Abū ʿAmr, ʿĀṣim, Ḥamzah, Abū Jaʿfar, Khalaf (one of the ten), Ibn Dhakwān from Ibn ʿĀmir, Rawḥ from Yaʿqūb. The rest are those other than al-Kisāʾī, Hishām and Ruways, named on page 282.
   <br><span dir="rtl" lang="ar">والباقون بإخلاص [الكسرة]</span>
 - *al-Sabʿah* p. 141 (its own route). kasrah: Nāfiʿ. "He says the kasrah in what is left": this word is among the rest.
@@ -1720,7 +1722,7 @@ So in three places of the Quran: here, 4:165 and 57:29.
 | many | Nāfiʿ, Ibn Kathīr, Abū ʿAmr, Ibn ʿĀmir, ʿĀṣim, Abū Jaʿfar, Yaʿqūb | Nāfiʿ, Ibn Kathīr, Abū ʿAmr, Ibn ʿĀmir, ʿĀṣim, Abū Jaʿfar, Yaʿqūb |
 | one | Ḥamzah, al-Kisāʾī, Khalaf (one of the ten) | Ḥamzah, al-Kisāʾī, Khalaf (one of the ten) |
 
-The books give the word in fifteen places of the Quran together, and the readers differ from place to place.
+Al-Nashr, 2/223, counts fifteen places in the Quran where the readers differ in this word, and the names change from place to place.
 
 - *al-Taysīr* p. 288-289 (al-Shāṭibiyyah and al-Durrah). one: Ḥamzah, al-Kisāʾī; many: the rest of the seven, worked out by us as Nāfiʿ, Ibn Kathīr, Abū ʿAmr, Ibn ʿĀmir, ʿĀṣim. The sentence takes in other surahs, where Ibn Kathīr too has the one wind.
   <br><span dir="rtl" lang="ar">حمزة والكسائي: ﴿وتصريف الرياح﴾ هنا وفي الكهف والجاثية بالتوحيد، وابن كثير وحمزة والكسائي في الأعراف والنمل، والثاني من الروم وفاطر بالتوحيد، والباقون بالجمع</span>

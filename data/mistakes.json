@@ -220,6 +220,16 @@
    "correction": "وفي الغرفات آمنون",
    "state": "confirmed",
    "evidence": "The word is from 34:37, not from the surah al-Furqān. The King Fahd edition of al-Nashr (1435), p. 1424, has الغرفات آمنون, and its note 4 names the misprint."
+  },
+  {
+   "id": "m0023",
+   "kind": "copyist",
+   "book": "nashr-dabba",
+   "page": "2/273",
+   "as_it_stands": "فقرأ المدنيان وابن كثير وأبو عمرو وابن عامر بالنون",
+   "correction": "فقرأ المدنيان وابن كثير وابن عامر بالنون",
+   "state": "suspected",
+   "evidence": "On ويذرهم (7:186). The same author gives Abū ʿAmr the yāʾ in Taḥbīr al-Taysīr, p. 381, and in Ṭayyibat al-Nashr, p. 76, verse 652. So do al-Taysīr p. 365, al-Shāṭibiyyah p. 56, al-Sabʿah p. 298 and al-Mabsūṭ p. 217. The King Fahd edition of al-Nashr (1435), p. 1713, names Abū ʿAmr too, without a note. So it is not a mistake of the print alone. No manuscript has been compared, so it is not known whether it comes from a copyist or from the author."
   }
  ]
 }

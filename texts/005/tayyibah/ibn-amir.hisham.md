@@ -428,6 +428,7 @@ By the path of Ṭayyibat al-Nashr. A stroke separates two ways of the same read
 
 43. 5:104:2
    - qīla with ishmām: the kasrah of the qāf is mixed with a ḍammah. *unverified*: *al-Nashr* 2/208.
+   - Not of this path: qīla with a pure kasrah. A book of another route has it for this reader: *al-Mabsūṭ* p. 127.
 
    The books give one rule for قيل and its sisters in the whole Quran. See al-Baqarah.
 

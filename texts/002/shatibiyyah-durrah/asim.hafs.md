@@ -792,7 +792,7 @@ By the path of al-Shāṭibiyyah and al-Durrah. A stroke separates two ways of t
 56. 2:164:35
    - al-riyāḥ: "the winds". *unverified*: *al-Taysīr* p. 288-289; *Taḥbīr al-Taysīr* p. 297; *al-Nashr* 2/223.
 
-   The books give the word in fifteen places of the Quran together, and the readers differ from place to place.
+   Al-Nashr, 2/223, counts fifteen places in the Quran where the readers differ in this word, and the names change from place to place.
 
 57. 2:165:18
    - wa-law yarā: "if they who do wrong saw". *unverified*: *al-Taysīr* p. 289; *Taḥbīr al-Taysīr* p. 298; *al-Nashr* 2/224.

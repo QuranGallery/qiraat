@@ -7372,7 +7372,23 @@
        ]
       }
      ],
-     "note": "The page calls it a ḍammah on the qāf. It gives the kasrah to Ibn ʿĀmir, with no word on Hishām apart, and to the rest."
+     "note": "The page calls it a ḍammah on the qāf."
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "127",
+     "quote": "وقرأ أبو جعفر ونافع منها (سىء) و (سيئت) بضم السين فقط. وقرأ ابن عامر (سىء) و (سيئت) و (سيق) و (حيل) بضم أوائلها والباقي بالكسر. الباقون يكسرون جميع ذلك",
+     "gives": [
+      {
+       "way": "kasrah",
+       "rest_of": "ten",
+       "except": [
+        "kisai",
+        "yaqub.ruways"
+       ]
+      }
+     ],
+     "note": "\"Of these\" are قيل and the words like it. The page names Ibn ʿĀmir as a whole, with no word on Hishām apart."
     },
     {
      "book": "tahbir-qudah-1421",
@@ -18751,7 +18767,7 @@
     }
    ],
    "why": [],
-   "note": "The books give the word in fifteen places of the Quran together, and the readers differ from place to place."
+   "note": "Al-Nashr, 2/223, counts fifteen places in the Quran where the readers differ in this word, and the names change from place to place."
   },
   {
    "id": "2.yara",

@@ -592,6 +592,7 @@ By the path of al-Shāṭibiyyah and al-Durrah. A stroke separates two ways of t
 
 3. 2:11:2, 2:13:2, 2:59:7, 2:91:2, 2:170:2, 2:206:2
    - qīla with ishmām: the kasrah of the qāf is mixed with a ḍammah. *unverified*: *al-Taysīr* p. 276-277; *al-Shāṭibiyyah* p. 36, verse 447; *Taḥbīr al-Taysīr* p. 282-283; *al-Nashr* 2/208.
+   - Not of this path: qīla with a pure kasrah. A book of another route has it for this reader: *al-Mabsūṭ* p. 127.
 
    The books give one rule for قيل and its sisters in the whole Quran: غيض, جيء, حيل, سيق, سيء and سيئت. Ibn Dhakwān, Nāfiʿ and Abū Jaʿfar have the ishmām in some of the sisters, which are entered in their own surahs.
 
@@ -792,7 +793,7 @@ By the path of al-Shāṭibiyyah and al-Durrah. A stroke separates two ways of t
 56. 2:164:35
    - al-riyāḥ: "the winds". *unverified*: *al-Taysīr* p. 288-289; *Taḥbīr al-Taysīr* p. 297; *al-Nashr* 2/223.
 
-   The books give the word in fifteen places of the Quran together, and the readers differ from place to place.
+   Al-Nashr, 2/223, counts fifteen places in the Quran where the readers differ in this word, and the names change from place to place.
 
 57. 2:165:18
    - wa-law tarā: "if you saw those who do wrong". *unverified*: *al-Taysīr* p. 289; *al-Shāṭibiyyah* p. 40, verse 493; *Taḥbīr al-Taysīr* p. 298; *al-Nashr* 2/224.

@@ -15860,16 +15860,8 @@
      "book": "mabsut-hakimi-1401",
      "page": "129",
      "quote": "وروي عنه الجزم فيها وفي أحرف غيرها، ولا يصح ذلك في القراءة",
-     "gives": [
-      {
-       "way": "sukun",
-       "readers": [
-        "abu-amr"
-       ],
-       "rejects": true
-      }
-     ],
-     "note": "On Abū ʿAmr. The page names three words, بارئكم and يأمركم and ينصركم, in which he says the vowel quickly. This word is not named there. It may be among the others of which the page speaks."
+     "gives": [],
+     "note": "On Abū ʿAmr. The page names three words, بارئكم and يأمركم and ينصركم, in which he says the vowel quickly. This word is not named there. It may be among the others of which the page speaks. So nothing is counted from it here."
     },
     {
      "book": "nashr-dabba",

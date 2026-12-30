@@ -507,6 +507,107 @@ class Checks(unittest.TestCase):
         ):
             self.assertEqual(written(entry, way), expected)
 
+    def test_al_araf(self):
+        """The same for al-Aʿrāf: 206 verses in Kufah, Madinah and Makkah, 205 in Basrah and Syria."""
+        doc = json.loads((DATA / "surahs" / "007.json").read_text(encoding="utf-8"))
+        size = {c: 206 + sum((c in d["counted_by"]) - ("kufi" in d["counted_by"]) for d in doc["verse_ends"]["differences"]) for c in surahs.COUNTS}
+        self.assertEqual(size, {"madani-first": 206, "madani-last": 206, "makki": 206, "basri": 205, "shami": 205, "kufi": 206})
+        read = json.loads(texts.build()["007/readings.json"])["readings"]
+        of = lambda *imams: {t for i in imams for t in surahs.expand(i, READINGS)}
+        kufah = ("asim", "hamzah", "kisai", "khalaf")
+        known = {
+            ("7.yatadhakkarun", "yata"): of("ibn-amir"),
+            ("7.tukhrajun", "active"): of("ibn-amir.ibn-dhakwan", "hamzah", "kisai", "yaqub", "khalaf"),
+            ("7.libas", "nasb"): of("nafi", "ibn-amir", "kisai", "abu-jafar"),
+            ("7.khalisah", "raf"): of("nafi"),
+            ("7.talamun", "ya"): of("asim.shubah"),
+            ("7.tufattah", "light-ta"): of("abu-amr"),
+            ("7.tufattah", "light-ya"): of("hamzah", "kisai", "khalaf"),
+            ("7.wa-ma-kunna", "no-waw"): of("ibn-amir"),
+            ("7.naam", "kasr"): of("kisai"),
+            ("7.yughshi", "shaddah"): of("asim.shubah", "hamzah", "kisai", "yaqub", "khalaf"),
+            ("7.wa-al-shams", "raf"): of("ibn-amir"),
+            ("7.al-riyah", "one"): of("ibn-kathir", "hamzah", "kisai", "khalaf"),
+            ("7.bushran", "nushuran"): of("nafi", "ibn-kathir", "abu-amr", "abu-jafar", "yaqub"),
+            ("7.bushran", "nushran"): of("ibn-amir"),
+            ("7.bushran", "nashran"): of("hamzah", "kisai", "khalaf"),
+            ("7.nakidan", "fath"): of("abu-jafar"),
+            ("7.ghayruhu", "khafd"): of("kisai", "abu-jafar"),
+            ("7.uballighukum", "light"): of("abu-amr"),
+            ("7.qala-al-malau", "with"): of("ibn-amir"),
+            ("7.innakum", "khabar"): of("nafi", "asim.hafs", "abu-jafar"),
+            ("7.aw-amina", "sukun"): of("nafi", "ibn-kathir", "ibn-amir", "abu-jafar"),
+            ("7.ala", "alayya"): of("nafi"),
+            ("7.sahir", "sahhar"): of("hamzah", "kisai", "khalaf"),
+            ("7.inna-lana", "khabar"): of("nafi", "ibn-kathir", "asim.hafs", "abu-jafar"),
+            ("7.sa-nuqattilu", "light"): of("nafi", "ibn-kathir", "abu-jafar"),
+            ("7.yarishun", "damm"): of("ibn-amir", "asim.shubah"),
+            ("7.anjaynakum", "anja"): of("ibn-amir"),
+            ("7.yuqattiluna", "light"): of("nafi"),
+            ("7.waadna", "qasr"): of("abu-amr", "abu-jafar", "yaqub"),
+            ("7.dakkan", "madd"): of("hamzah", "kisai", "khalaf"),
+            ("7.bi-risalati", "one"): of("nafi", "ibn-kathir", "abu-jafar", "yaqub.rawh"),
+            ("7.al-rushd", "fath"): of("hamzah", "kisai", "khalaf"),
+            ("7.huliyyihim", "kasr"): of("hamzah", "kisai"),
+            ("7.huliyyihim", "haly"): of("yaqub"),
+            ("7.yarhamna-rabbuna", "ta"): of("hamzah", "kisai", "khalaf"),
+            ("7.ibna-umma", "kasr"): of("ibn-amir", "asim.shubah", "hamzah", "kisai", "khalaf"),
+            ("7.israhum", "many"): of("ibn-amir"),
+            ("7.naghfir", "ta"): of("nafi", "ibn-amir", "abu-jafar", "yaqub"),
+            ("7.khatiatikum", "many-damm"): of("nafi", "abu-jafar", "yaqub"),
+            ("7.khatiatikum", "one-damm"): of("ibn-amir"),
+            ("7.khatiatikum", "khataya"): of("abu-amr"),
+            ("7.was-alhum", "naql"): of("ibn-kathir", "kisai", "khalaf"),
+            ("7.taqilun", "ya"): of("ibn-kathir", "abu-amr", "asim.shubah", "hamzah", "kisai", "khalaf"),
+            ("7.yumassikuna", "light"): of("asim.shubah"),
+            ("7.dhurriyyatahum", "many"): of("nafi", "abu-amr", "ibn-amir", "abu-jafar", "yaqub"),
+            ("7.an-taqulu", "ya"): of("abu-amr"),
+            ("7.yulhiduna", "fath"): of("hamzah"),
+            ("7.yadharuhum", "ya-jazm"): of("hamzah", "kisai", "khalaf"),
+            ("7.yadharuhum", "nun-raf"): of("nafi", "ibn-kathir", "abu-amr", "ibn-amir", "abu-jafar"),  # abu-amr: disputed, m0023
+            ("7.yadharuhum", "ya-raf"): of("asim", "abu-amr", "yaqub"),
+            ("7.shuraka", "shirkan"): of("nafi", "asim.shubah", "abu-jafar"),
+            ("7.yattabiukum", "light"): of("nafi"),
+            ("7.yabtishuna", "damm"): of("abu-jafar"),
+            ("7.taif", "tayf"): of("ibn-kathir", "abu-amr", "kisai", "yaqub"),
+            ("7.yamuddunahum", "damm"): of("nafi", "abu-jafar"),
+            ("7.al-quran", "naql"): of("ibn-kathir"),
+        }
+        for path in surahs.PATHS:
+            for (entry, way), readers in known.items():
+                with self.subTest(path=path, entry=entry, way=way):
+                    self.assertEqual({t for t, c in read[entry][path].items() if way in c["ways"]}, readers)
+            # Idrīs has the ḍammah too, on the second path alone
+            kasr = of("hamzah", "kisai", "khalaf")
+            self.assertEqual({t for t, c in read["7.yakufun"][path].items() if "kasr" in c["ways"]}, kasr)
+            self.assertEqual("damm" in read["7.yakufun"][path]["khalaf.idris"]["ways"], path == "tayyibah")
+            self.assertTrue(all(c["ways"] for e in read.values() for c in e[path].values()))
+        # the words as they are then written, to the last letter
+        words = {w["id"]: {way["id"]: way["edits"] for way in w["ways"]} for w in doc["entries"]}
+
+        def written(entry, way):
+            verse = {}
+            for edit in words[entry][way]:
+                surah, v, w = edit["place"].split(":")
+                word = verse.get(edit["place"], doc["ruler"]["verses"][int(v) - 1][int(w) - 1])
+                self.assertIn(edit["from"], word)
+                verse[edit["place"]] = word.replace(edit["from"], edit["to"])
+            return list(verse.values())
+
+        for entry, way, expected in (
+            ("7.wa-al-shams", "raf", ["وَٱلشَّمْسُ", "وَٱلْقَمَرُ", "وَٱلنُّجُومُ", "مُسَخَّرَٰتٌ"]),
+            ("7.yarhamna-rabbuna", "ta", ["تَرْحَمْنَا", "رَبَّنَا", "وَتَغْفِرْ"]),
+            ("7.an-lanatu", "shaddah", ["أَنَّ", "لَعْنَةَ"]),
+            ("7.libas", "nasb", ["وَلِبَاسَ"]),
+            ("7.huliyyihim", "haly", ["حَلْيِهِمْ"]),
+            ("7.israhum", "many", ["ءَاصَٰرَهُمْ"]),
+            ("7.khatiatikum", "khataya", ["خَطَٰيَٰكُمْ"]),
+            ("7.dhurriyyatahum", "many", ["ذُرِّيَّٰتِهِمْ"]),
+            ("7.yadharuhum", "nun-raf", ["وَنَذَرُهُمْ"]),
+            ("7.bais", "bay-as", ["بَيْـَٔسٍ"]),
+        ):
+            self.assertEqual(written(entry, way), expected)
+
     def test_readers_table(self):
         """A way that is held and also called wrong shows both, and the pair of an imam is then not merged."""
         way = {"yes": {"ways": {"a": {"status": "disputed", "agrees": [1]}}, "elsewhere": {}, "rejected": {"a": [2]}},

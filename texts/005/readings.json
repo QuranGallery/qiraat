@@ -23863,7 +23863,7 @@
        "evidence": [
         0,
         4,
-        9
+        10
        ],
        "agrees": []
       }
@@ -23878,7 +23878,7 @@
        "evidence": [
         0,
         4,
-        9
+        10
        ],
        "agrees": []
       }
@@ -23893,7 +23893,7 @@
        "evidence": [
         0,
         4,
-        9
+        10
        ],
        "agrees": []
       }
@@ -23908,7 +23908,7 @@
        "evidence": [
         0,
         4,
-        9
+        10
        ],
        "agrees": []
       }
@@ -23923,7 +23923,7 @@
        "evidence": [
         0,
         4,
-        9
+        10
        ],
        "agrees": []
       }
@@ -23938,7 +23938,7 @@
        "evidence": [
         0,
         4,
-        9
+        10
        ],
        "agrees": []
       }
@@ -23959,7 +23959,11 @@
        "agrees": []
       }
      },
-     "elsewhere": {},
+     "elsewhere": {
+      "kasrah": [
+       9
+      ]
+     },
      "rejected": {}
     },
     "ibn-amir.ibn-dhakwan": {
@@ -23969,7 +23973,7 @@
        "evidence": [
         0,
         4,
-        9
+        10
        ],
        "agrees": []
       }
@@ -23984,7 +23988,7 @@
        "evidence": [
         0,
         4,
-        9
+        10
        ],
        "agrees": []
       }
@@ -23999,7 +24003,7 @@
        "evidence": [
         0,
         4,
-        9
+        10
        ],
        "agrees": []
       }
@@ -24014,7 +24018,7 @@
        "evidence": [
         0,
         4,
-        9
+        10
        ],
        "agrees": []
       }
@@ -24029,7 +24033,7 @@
        "evidence": [
         0,
         4,
-        9
+        10
        ],
        "agrees": []
       }
@@ -24075,7 +24079,7 @@
        "status": "unverified",
        "evidence": [
         4,
-        9
+        10
        ],
        "agrees": []
       }
@@ -24089,7 +24093,7 @@
        "status": "unverified",
        "evidence": [
         4,
-        9
+        10
        ],
        "agrees": []
       }
@@ -24118,7 +24122,7 @@
        "status": "unverified",
        "evidence": [
         4,
-        9
+        10
        ],
        "agrees": []
       }
@@ -24132,7 +24136,7 @@
        "status": "unverified",
        "evidence": [
         4,
-        9
+        10
        ],
        "agrees": []
       }
@@ -24146,7 +24150,7 @@
        "status": "unverified",
        "evidence": [
         4,
-        9
+        10
        ],
        "agrees": []
       }
@@ -24244,7 +24248,11 @@
        "agrees": []
       }
      },
-     "elsewhere": {},
+     "elsewhere": {
+      "kasrah": [
+       9
+      ]
+     },
      "rejected": {}
     },
     "ibn-amir.ibn-dhakwan": {

@@ -1781,7 +1781,7 @@ The same in 36:35.
 |---|---|---|
 | full | Nāfiʿ, Ibn Kathīr, Ibn ʿĀmir, ʿĀṣim, Ḥamzah, al-Kisāʾī, Abū Jaʿfar, Yaʿqūb, Khalaf (one of the ten) | Nāfiʿ, Ibn Kathīr, Abū ʿAmr, Ibn ʿĀmir, ʿĀṣim, Ḥamzah, al-Kisāʾī, Abū Jaʿfar, Yaʿqūb, Khalaf (one of the ten) |
 | ikhtilas | al-Dūrī from Abū ʿAmr, [al-Sūsī from Abū ʿAmr] | Abū ʿAmr |
-| sukun | Abū ʿAmr [Abū ʿAmr *wrong*] | Abū ʿAmr [Abū ʿAmr *wrong*] |
+| sukun | Abū ʿAmr | Abū ʿAmr |
 
 Those who say the vowel of the rāʾ quickly, or leave it out, do so in يأمركم, يأمرهم, تأمرهم, ينصركم and يشعركم wherever they come. The books differ on which of these words belong to the list (al-Nashr 2/213).
 
@@ -1807,7 +1807,7 @@ Those who say the vowel of the rāʾ quickly, or leave it out, do so in يأمر
   <br><span dir="rtl" lang="ar">وقال سيبويه: كان أبو عمرو يختلس الحركة من (بارئكم) و (يأمركم) وما أشبه ذلك مما تتوالى فيه الحركات</span>
 - *al-Sabʿah* p. 156 (its own route). sukun: Abū ʿAmr. On Abū ʿAmr. "The lām of the verb" is its last letter. The page goes on that ʿAlī ibn Naṣr reported the full ḍammah from Abū ʿAmr in ولا يأمركم (3:80).
   <br><span dir="rtl" lang="ar">وقال اليزيدى فى ذلك كله: إنه كان يسكن اللام من الفعل فى جميعه</span>
-- *al-Mabsūṭ* p. 129 (its own route). sukun (rejected): Abū ʿAmr. On Abū ʿAmr. The page names three words, بارئكم and يأمركم and ينصركم, in which he says the vowel quickly. This word is not named there. It may be among the others of which the page speaks.
+- *al-Mabsūṭ* p. 129 (its own route). On Abū ʿAmr. The page names three words, بارئكم and يأمركم and ينصركم, in which he says the vowel quickly. This word is not named there. It may be among the others of which the page speaks. So nothing is counted from it here.
   <br><span dir="rtl" lang="ar">وروي عنه الجزم فيها وفي أحرف غيرها، ولا يصح ذلك في القراءة</span>
 - *al-Nashr* 2/213 (Ṭayyibat al-Nashr). full: Abū ʿAmr; sukun: Abū ʿAmr; ikhtilas: Abū ʿAmr. From both of his transmitters. The page has it in the middle of what it says on these words.
   <br><span dir="rtl" lang="ar">وأطلق أبو القاسم الصفراوى الخلاف فى الاتمام والاسكان والاختلاس عن أبى عمرو بكماله</span>

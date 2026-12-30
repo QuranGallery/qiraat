@@ -52,7 +52,7 @@ The books give one rule for the word wherever it comes. For Ibn ʿĀmir al-Sabʿ
   <br><span dir="rtl" lang="ar">وروى عنه بين بين الأزرق والباقون بالفتح</span>
 - *al-Sabʿah* p. 201 (its own route). open: Ibn Kathīr, ʿĀṣim, Ibn ʿĀmir. By "made heavy" the page means the open alif. It names Ibn ʿĀmir as a whole.
   <br><span dir="rtl" lang="ar">فقرأ ابن كثير وعاصم وابن عامر: (التورية) مفخماً</span>
-- *al-Sabʿah* p. 201 (its own route). between: Ḥamzah, Nāfiʿ. The page also has the open rāʾ from Nāfiʿ, by al-Musayyabī. It tells of Warsh apart, with the kasrah.
+- *al-Sabʿah* p. 201 (its own route). between: Ḥamzah, Qālūn from Nāfiʿ. The page names Nāfiʿ, then tells of Warsh apart, with the kasrah. So what it says of Nāfiʿ is entered for Qālūn. It also has the open rāʾ from Nāfiʿ, by al-Musayyabī.
   <br><span dir="rtl" lang="ar">وكان حمزة ونافع يلفظان الراء بين الفتح والكسر</span>
 - *al-Sabʿah* p. 201 (its own route). tilted: Warsh from Nāfiʿ.
   <br><span dir="rtl" lang="ar">وقال ورش عن نافع: (التورىة) بكسر الراء</span>
@@ -1942,7 +1942,7 @@ Al-Sabʿah gives no line of its own here to the readers with the kasrah.
 
 | Way | By the path of al-Shāṭibiyyah and al-Durrah | By the path of Ṭayyibat al-Nashr |
 |---|---|---|
-| kasrah | Nāfiʿ, Ibn Kathīr, Abū ʿAmr, Ibn Dhakwān from Ibn ʿĀmir, ʿĀṣim, Ḥamzah, Abū Jaʿfar, Rawḥ from Yaʿqūb, Khalaf (one of the ten) | Nāfiʿ, Ibn Kathīr, Abū ʿAmr, Ibn Dhakwān from Ibn ʿĀmir, ʿĀṣim, Ḥamzah, Abū Jaʿfar, Rawḥ from Yaʿqūb, Khalaf (one of the ten) |
+| kasrah | Nāfiʿ, Ibn Kathīr, Abū ʿAmr, [Hishām from Ibn ʿĀmir], Ibn Dhakwān from Ibn ʿĀmir, ʿĀṣim, Ḥamzah, Abū Jaʿfar, Rawḥ from Yaʿqūb, Khalaf (one of the ten) | Nāfiʿ, Ibn Kathīr, Abū ʿAmr, [Hishām from Ibn ʿĀmir], Ibn Dhakwān from Ibn ʿĀmir, ʿĀṣim, Ḥamzah, Abū Jaʿfar, Rawḥ from Yaʿqūb, Khalaf (one of the ten) |
 | ishmam | Hishām from Ibn ʿĀmir, al-Kisāʾī, Ruways from Yaʿqūb | Hishām from Ibn ʿĀmir, al-Kisāʾī, Ruways from Yaʿqūb |
 
 The books give one rule for قيل and its sisters in the whole Quran. See al-Baqarah.
@@ -1963,8 +1963,10 @@ The books give one rule for قيل and its sisters in the whole Quran. See al-Ba
   <br><span dir="rtl" lang="ar">ويكسر (غيض) و (وجائ) و (قيل) فى كل القرآن. هذه رواية ابن ذكوان بكسر القاف والغين والجيم. وقال الحلوانى، عن هشام بن عمار بإسناده عنه فى كلهن مثل الكسائى</span>
 - *al-Sabʿah* p. 142 (its own route). kasrah: Ibn Kathīr, ʿĀṣim, Abū ʿAmr, Ḥamzah.
   <br><span dir="rtl" lang="ar">وكان ابن كثير وعاصم وأبو عمرو وحمزة يكسرون أوائل هذه الحروف كلها</span>
-- *al-Mabsūṭ* p. 127 (its own route). ishmam: al-Kisāʾī, Ruways from Yaʿqūb. The page calls it a ḍammah on the qāf. It gives the kasrah to Ibn ʿĀmir, with no word on Hishām apart, and to the rest.
+- *al-Mabsūṭ* p. 127 (its own route). ishmam: al-Kisāʾī, Ruways from Yaʿqūb. The page calls it a ḍammah on the qāf.
   <br><span dir="rtl" lang="ar">وقرأ الكسائي، ويعقوب برواية رويس، (قيل) بضم القاف</span>
+- *al-Mabsūṭ* p. 127 (its own route). kasrah: the rest of the ten, worked out by us as Nāfiʿ, Ibn Kathīr, Abū ʿAmr, Ibn ʿĀmir, ʿĀṣim, Ḥamzah, Abū Jaʿfar, Khalaf (one of the ten), Rawḥ from Yaʿqūb. "Of these" are قيل and the words like it. The page names Ibn ʿĀmir as a whole, with no word on Hishām apart.
+  <br><span dir="rtl" lang="ar">وقرأ أبو جعفر ونافع منها (سىء) و (سيئت) بضم السين فقط. وقرأ ابن عامر (سىء) و (سيئت) و (سيق) و (حيل) بضم أوائلها والباقي بالكسر. الباقون يكسرون جميع ذلك</span>
 - *Taḥbīr al-Taysīr* p. 283 (al-Shāṭibiyyah and al-Durrah). kasrah: the rest of the ten, worked out by us as Nāfiʿ, Ibn Kathīr, Abū ʿAmr, ʿĀṣim, Ḥamzah, Abū Jaʿfar, Khalaf (one of the ten), Ibn Dhakwān from Ibn ʿĀmir, Rawḥ from Yaʿqūb. The rest are those other than al-Kisāʾī, Hishām and Ruways, named on page 282.
   <br><span dir="rtl" lang="ar">والباقون بإخلاص [الكسرة]</span>
 - *al-Sabʿah* p. 141 (its own route). kasrah: Nāfiʿ. "He says the kasrah in what is left": this word is among the rest.

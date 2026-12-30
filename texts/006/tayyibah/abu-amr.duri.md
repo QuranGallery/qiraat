@@ -572,7 +572,6 @@ By the path of Ṭayyibat al-Nashr. A stroke separates two ways of the same read
    - yushʿirukum with the full vowel. *unverified*: *al-Nashr* 2/212; *al-Nashr* 2/213.
    - The vowel is said quickly, about two thirds of it (ikhtilās). *unverified*: *al-Nashr* 2/212; *al-Nashr* 2/213.
    - yushʿirkum with no vowel. *unverified*: *al-Nashr* 2/212; *al-Nashr* 2/213.
-   - Called wrong: yushʿirkum with no vowel. A book of another route mentions this way and calls it wrong: *al-Mabsūṭ* p. 129.
 
    Those who say the vowel of the rāʾ quickly, or leave it out, do so in يأمركم, يأمرهم, تأمرهم, ينصركم and يشعركم wherever they come. The books differ on which of these words belong to the list (al-Nashr 2/213).
 

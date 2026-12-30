@@ -568,7 +568,6 @@ By the path of al-Shāṭibiyyah and al-Durrah. A stroke separates two ways of t
 59. 6:109:16
    - The vowel is said quickly, about two thirds of it (ikhtilās). *unverified*: *al-Taysīr* p. 278-279; *al-Shāṭibiyyah* p. 37, verse 454-455; *Taḥbīr al-Taysīr* p. 287; *al-Nashr* 2/212.
    - yushʿirkum with no vowel. *unverified*: *al-Taysīr* p. 278-279; *al-Shāṭibiyyah* p. 37, verse 454-455; *Taḥbīr al-Taysīr* p. 287; *al-Nashr* 2/212.
-   - Called wrong: yushʿirkum with no vowel. A book of another route mentions this way and calls it wrong: *al-Mabsūṭ* p. 129.
 
    Those who say the vowel of the rāʾ quickly, or leave it out, do so in يأمركم, يأمرهم, تأمرهم, ينصركم and يشعركم wherever they come. The books differ on which of these words belong to the list (al-Nashr 2/213).
 
