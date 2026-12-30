@@ -117,6 +117,7 @@ leaves; of the others only the first and last leaves and the title leaves, unles
 | 39 (65) | *al-Rawḍah* of Abū ʿAlī al-Mālikī; the volume names no title, its opening is the text of the edition | Muḥarram 1148 |
 | 40 (66) | *Rawḍat al-Ḥuffāẓ* (*al-Rawḍah*) of al-Muʿaddil | middle of Ramaḍān 1151 |
 | King Saud University, Riyadh, 6643, 105 openings | commentary on *al-Durrah*, by al-Nuwayrī (857) in the library's card; from the start to the end | 1197 |
+| Walters Art Museum, Baltimore, W.563, 1107 pictures | a muṣḥaf from al-Fātiḥah to al-Nās with the seven readings in the margins, letters for the seven and their fourteen transmitters, the number of ways to join each surah to the next, and Persian between the lines; the first and last leaves and one in the middle were looked at | no date seen |
 
 ## Books on spelling, stops, verse counts, chains and reasons
 
@@ -397,11 +398,12 @@ edition is recorded there.
 
 | Book | Author | Covers | Our copy |
 |---|---|---|---|
-| *al-Budūr al-Zāhirah* | al-Qāḍī | the ten, verse by verse | whole book |
+| *al-Budūr al-Zāhirah* | al-Qāḍī | the ten, verse by verse | whole book, also in the printing of Maktabat Anas ibn Mālik, Makkah, 1st, 1423/2002 |
 | *Itḥāf Fuḍalāʾ al-Bashar* | al-Bannāʾ | the fourteen | whole book |
 | *al-Ḥujjah lil-Qurrāʾ al-Sabʿah* | Abū ʿAlī al-Fārisī | the seven, with reasons | whole book |
 | *Ḥujjat al-Qirāʾāt* | Ibn Zanjalah | the seven, with reasons | whole book |
 | *al-Kashf ʿan Wujūh al-Qirāʾāt al-Sabʿ* | Makkī ibn Abī Ṭālib | the seven, with reasons | whole book |
+| *al-Muyassar fī al-Qirāʾāt al-Arbaʿ ʿAshrah*, Dār al-Kalim al-Ṭayyib, Damascus and Beirut, 1st, 1420/2000 | Muḥammad Fahd Khārūf | the fourteen, in the margin of a muṣḥaf | whole book |
 
 Modern works are also used to find places. What they point to is confirmed in a classical book, and that is cited.
 Modern works, *al-Budūr* among them, are not cited for a reading or a link. One may be cited only for what it says about its own
@@ -411,7 +413,7 @@ sources.
 
 The first list comes from *al-Nashr* 1/58-98, where Ibn al-Jazarī names the books he transmits from: 57 headings. The titles are
 as our copy gives them, and different books share a title, so the author is given. 41 are in hand,
-1 is in hand in part, 6 are known to us only as manuscripts we have not seen, and for 9 no trace was found. "No trace found" means that no copy, edition, thesis or listed manuscript turned up in our search. It does not mean that the book
+1 is in hand in part, 1 is printed but we found no copy, 6 are known to us only as manuscripts we have not seen, and for 8 no trace was found. "No trace found" means that no copy, edition, thesis or listed manuscript turned up in our search. It does not mean that the book
 is lost.
 
 | Title in *al-Nashr* | Author | Page | State |
@@ -431,7 +433,7 @@ is lost.
 | تلخيص العبارات | Ibn Ballīmah | 1/72 | in hand |
 | التذكرة في القراءات الثمان | Ṭāhir ibn Ghalbūn | 1/73 | in hand |
 | الروضة في القراءات الإحدى عشرة | Abū ʿAlī al-Mālikī | 1/74 | in hand |
-| الجامع | Naṣr ibn ʿAbd al-ʿAzīz al-Fārisī | 1/75 | in hand (manuscript; the copyist left the opening and many words blank, and two passages in al-Baqarah and Āl ʿImrān are missing; another copy is listed in Tehran, not seen) |
+| الجامع | Naṣr ibn ʿAbd al-ʿAzīz al-Fārisī | 1/75 | in hand (manuscript; the copyist left the opening and many words blank, and two passages in al-Baqarah and Āl ʿImrān are missing; another copy is listed in Tehran, not seen; an edition by Khālid Abū al-Jūd, Maktabat Awlād al-Shaykh, 2018, is listed, no copy found) |
 | التجريد | Ibn al-Faḥḥām | 1/75 | in hand |
 | مفردة يعقوب | Ibn al-Faḥḥām | 1/77 | in hand |
 | التلخيص | Abū Maʿshar al-Ṭabarī | 1/77 | in hand |
@@ -444,7 +446,7 @@ is lost.
 | المبهج | Sibṭ al-Khayyāṭ | 1/83 | in hand |
 | الإيجاز | Sibṭ al-Khayyāṭ | 1/83 | in hand (manuscript; the edition of Ayman Rushdī Suwayd, Dār al-Ghawthānī, 2021, is not in hand) |
 | إرادة الطالب | Sibṭ al-Khayyāṭ | 1/84 | no trace found |
-| تبصرة المبتدي | Sibṭ al-Khayyāṭ | 1/84 | manuscript only (a copy with this title is listed in Damascus under the name of al-Dānī, not seen) |
+| تبصرة المبتدي | Sibṭ al-Khayyāṭ | 1/84 | manuscript only (a copy is listed in the Ambrosiana, Milan, A 68, and one with this title in Damascus under the name of al-Dānī; neither seen) |
 | المهذب في العشر | Abū Manṣūr al-Khayyāṭ | 1/84 | no trace found |
 | الجامع في القراءات العشر | Ibn Fāris al-Khayyāṭ | 1/84 | in hand |
 | التذكار في القراءات العشر | Ibn Shīṭā | 1/84 | no trace found |
@@ -459,20 +461,20 @@ is lost.
 | المصباح | al-Shahrazūrī | 1/90 | in hand |
 | الكامل | al-Hudhalī | 1/91 | in hand |
 | المنتهى في القراءات العشر | al-Khuzāʿī | 1/93 | in hand |
-| الإشارة في القراءات العشر | Abū Naṣr al-ʿIrāqī | 1/93 | in hand (manuscript copied in 1143; two parts also edited as theses) |
-| المفيد في القراءات الثمان | Muḥammad al-Ḥaḍramī | 1/93 | manuscript only (copies are listed in Ṣanʿāʾ and Istanbul, not seen; a thesis is reported, no copy found) |
+| الإشارة في القراءات العشر | Abū Naṣr al-ʿIrāqī | 1/93 | in hand (manuscript copied in 1143; two parts also edited as theses; an edition by Khālid Abū al-Jūd, Dār al-Luʾluʾah, 2022, is listed, no copy found) |
+| المفيد في القراءات الثمان | Muḥammad al-Ḥaḍramī | 1/93 | printed, no copy found (ed. Muḥammad Aḥmad Yūsuf al-Ṣamātī, Maktabat Ibn ʿAbbās, al-Manṣūrah, 1431/2010, as listed; manuscripts are listed in Ṣanʿāʾ and Istanbul, not seen) |
 | الكنز في القراءات العشر | al-Wāsiṭī | 1/94 | in hand |
 | الكفاية في القراءات العشر | al-Wāsiṭī | 1/94 | manuscript only (edited as a thesis, Umm al-Qurā University, 1442, no copy found) |
 | الشفعة في القراءات السبعة | Shuʿlah | 1/94 | manuscript only (a copy is reported in Istanbul, not seen; edited as a thesis, Umm al-Qurā University, 1442, no copy found) |
 | جمع الأصول في مشهور المنقول | al-Dīwānī | 1/95 | in hand |
 | روضة القرير في الخلف بين الإرشاد والتيسير | al-Dīwānī | 1/95 | in hand |
-| عقد اللآلي في القراءات السبع العوالي | Abū Ḥayyān | 1/95 | manuscript only (copies are listed in Cairo and Patna, not seen; a thesis is reported, no copy found) |
+| عقد اللآلي في القراءات السبع العوالي | Abū Ḥayyān | 1/95 | manuscript only (copies are listed in Cairo and Patna, not seen; a doctoral thesis on the part to the end of al-Baqarah, Islamic University of Madinah, 1433, is listed, no copy found) |
 | القصيدة الحصرية | al-Ḥuṣrī | 1/96 | in hand |
 | الشرعة في القراءات السبعة | al-Bārizī | 1/96 | in hand |
-| التكملة المفيدة لحافظ القصيدة | al-Qayjāṭī | 1/97 | in hand |
+| التكملة المفيدة لحافظ القصيدة | al-Qayjāṭī | 1/97 | in hand (printed in the book of Ḥamītū on Nāfiʿ, vol. 2, pp. 268-274; the author's own commentary, edited as a thesis at Umm al-Qurā University, 1440, is not open to readers) |
 | البستان في القراءات الثلاث عشر | Ibn al-Jundī | 1/97 | in hand |
 | جمال القراء وكمال الإقراء | al-Sakhāwī | 1/97 | in hand |
-| مفردة يعقوب | Ibn ʿAbd al-Bārī al-Ṣaʿīdī | 1/98 | no trace found |
+| مفردة يعقوب | Ibn ʿAbd al-Bārī al-Ṣaʿīdī | 1/98 | manuscript only (a copy is listed in the Awqāf library of Mosul, al-Jalīlī collection, 4/2, not seen) |
 
 Two of the titles, *al-Muwaḍḍiḥ* and *al-Miftāḥ*, share one heading. Under these headings Ibn al-Jazarī also names other books, most of
 them commentaries on *al-Taysīr* and *al-Shāṭibiyyah* that he received through their authors:
@@ -486,7 +488,7 @@ them commentaries on *al-Taysīr* and *al-Shāṭibiyyah* that he received throu
 | commentary on *al-Shāṭibiyyah* (*al-Laʾāliʾ al-Farīdah*) | al-Fāsī | 1/64 | in hand |
 | commentary on *al-Shāṭibiyyah* (*Kanz al-Maʿānī*) | al-Jaʿbarī | 1/64 | in hand |
 | commentary on al-Jaʿbarī's commentary (*al-Jawhar al-Naḍīd*) | Ibn al-Jundī | 1/64 | part (al-Baqarah to al-Anfāl; eight more parts are listed as theses of the Islamic University of Madinah, no copy found) |
-| commentary on *al-Shāṭibiyyah* (*al-Mufīd*) | Ibn Jubārah | 1/64 | part (first volume, to the end of the greater *idghām*) |
+| commentary on *al-Shāṭibiyyah* (*al-Mufīd*) | Ibn Jubārah | 1/64 | part (first volume, to the end of the greater *idghām*; two theses on later parts are listed, Qassim University 2019 and Umm al-Qurā University 1442, no copy found) |
 | *al-Qaṣīdah al-Munjidah* | Sibṭ al-Khayyāṭ | 1/84 | no trace found |
 | *Ṭabaqāt al-Qurrāʾ* (*Maʿrifat al-Qurrāʾ al-Kibār*) | al-Dhahabī | 1/95 | in hand |
 | *Ghāyat al-Maṭlūb* and *al-Maṭlūb*, on the reading of Yaʿqūb | Abū Ḥayyān | 1/95 | no trace found |
