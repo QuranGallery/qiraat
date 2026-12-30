@@ -6,8 +6,8 @@ qirāʾāt.
 
 > **Status: just started.** The first data is the chain from the Prophet ﷺ to the ten imams and their twenty transmitters. Every link has
 > its page. A link is `verified` when two independent books state it in the same way; the rest are `unverified` or `disputed`. The
-> first four surahs, *al-Fātiḥah*, *al-Baqarah*, *Āl ʿImrān* and *al-Nisāʾ*, are entered with their word differences, as drafts: read them side by side
-> ([al-Fātiḥah](texts/001/compare.md), [al-Baqarah](texts/002/compare.md), [Āl ʿImrān](texts/003/compare.md), [al-Nisāʾ](texts/004/compare.md)) or in each transmitter's own text. The general rules are being entered chapter by chapter; twenty-three are here as drafts, [the words said before reciting](texts/rules/istiadhah.md),
+> first five surahs, *al-Fātiḥah*, *al-Baqarah*, *Āl ʿImrān*, *al-Nisāʾ* and *al-Māʾidah*, are entered with their word differences, as drafts: read them side by side
+> ([al-Fātiḥah](texts/001/compare.md), [al-Baqarah](texts/002/compare.md), [Āl ʿImrān](texts/003/compare.md), [al-Nisāʾ](texts/004/compare.md), [al-Māʾidah](texts/005/compare.md)) or in each transmitter's own text. The general rules are being entered chapter by chapter; twenty-three are here as drafts, [the words said before reciting](texts/rules/istiadhah.md),
 > [the basmalah](texts/rules/basmalah.md), [merging a letter that has a vowel](texts/rules/idgham-kabir.md), [the hāʾ of the pronoun](texts/rules/ha-al-kinayah.md), [lengthening a long vowel](texts/rules/madd.md), [two hamzahs in one word](texts/rules/hamzatan-kalimah.md), [two hamzahs in two words](texts/rules/hamzatan-kalimatayn.md),
 > [a hamzah on its own](texts/rules/hamz-mufrad.md), [moving the vowel of the hamzah](texts/rules/naql.md), [the short pause before a hamzah](texts/rules/sakt.md), [stopping on a word with a hamzah](texts/rules/waqf-hamz.md),
 > [merging a letter that has no vowel](texts/rules/idgham-saghir.md), [the nūn that has no vowel, and the tanwīn](texts/rules/nun-sakinah.md),

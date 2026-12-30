@@ -346,6 +346,64 @@ class Checks(unittest.TestCase):
             self.assertEqual(ways(baqarah, entry, "yaqub.ruways"), {"merged", "separate"})
             self.assertEqual(ways(baqarah, entry, "yaqub.rawh"), {"separate"})
 
+    def test_al_maidah(self):
+        """The same for al-Māʾidah, whose counts differ: 120 verses in Kufah, 123 in Basrah and 122 elsewhere."""
+        doc = json.loads((DATA / "surahs" / "005.json").read_text(encoding="utf-8"))
+        size = {c: 120 + sum((c in d["counted_by"]) - ("kufi" in d["counted_by"]) for d in doc["verse_ends"]["differences"]) for c in surahs.COUNTS}
+        self.assertEqual(size, {"madani-first": 122, "madani-last": 122, "makki": 122, "basri": 123, "shami": 122, "kufi": 120})
+        read = json.loads(texts.build()["005/readings.json"])["readings"]
+        of = lambda *imams: {t for i in imams for t in surahs.expand(i, READINGS)}
+        kufah = ("asim", "hamzah", "kisai", "khalaf")
+        known = {
+            ("5.an-saddukum", "kasr"): of("ibn-kathir", "abu-amr"),
+            ("5.arjulakum", "khafd"): of("ibn-kathir", "abu-amr", "asim.shubah", "hamzah", "abu-jafar", "khalaf"),
+            ("5.qasiyah", "shaddah"): of("hamzah", "kisai"),
+            ("5.min-ajli", "kasr"): of("abu-jafar"),
+            ("5.rusuluna", "sukun"): of("abu-amr"),
+            ("5.yahzunka", "damm"): of("nafi"),
+            ("5.suht", "damm"): of("ibn-kathir", "abu-amr", "kisai", "abu-jafar", "yaqub"),
+            ("5.wal-ayn", "raf"): of("kisai"),
+            ("5.al-udhun", "sukun"): of("nafi"),
+            ("5.al-juruh", "raf"): of("ibn-kathir", "abu-amr", "ibn-amir", "kisai", "abu-jafar"),
+            ("5.wal-yahkum", "nasb"): of("hamzah"),
+            ("5.yabghun", "ta"): of("ibn-amir"),
+            ("5.wa-yaqulu", "raf"): of("nafi", "ibn-kathir", "ibn-amir", "abu-jafar"),
+            ("5.wa-yaqulu", "waw-nasb"): of("abu-amr", "yaqub"),
+            ("5.yartadda", "two"): of("nafi", "ibn-amir", "abu-jafar"),
+            ("5.al-kuffar", "khafd"): of("abu-amr", "kisai", "yaqub"),
+            ("5.abada-al-taghut", "damm"): of("hamzah"),
+            ("5.risalatahu", "plural"): of("nafi", "abu-jafar", "ibn-amir", "yaqub", "asim.shubah"),
+            ("5.al-sabiun", "hadhf"): of("nafi", "abu-jafar"),
+            ("5.alla-takuna", "raf"): of("abu-amr", "yaqub", "hamzah", "kisai", "khalaf"),
+            ("5.aqqadtum", "light"): of("hamzah", "kisai", "khalaf", "asim.shubah"),
+            ("5.aqqadtum", "alif"): of("ibn-amir.ibn-dhakwan"),
+            ("5.jaza-mithl", "tanwin"): of(*kufah, "yaqub"),
+            ("5.kaffarah-taam", "idafah"): of("nafi", "ibn-amir", "abu-jafar"),
+            ("5.qiyaman", "short"): of("ibn-amir"),
+            ("5.istahaqqa", "active"): of("asim.hafs"),
+            ("5.al-awlayan", "plural"): of("hamzah", "khalaf", "yaqub", "asim.shubah"),
+            ("5.al-ghuyub", "kasr"): of("hamzah", "asim.shubah"),
+            ("5.tayran", "ifrad"): of("nafi", "abu-jafar", "yaqub"),
+            ("5.sihr", "sahir"): of("hamzah", "kisai", "khalaf"),
+            ("5.yastatiu-rabbuka", "ta"): of("kisai"),
+            ("5.munazziluha", "light"): of("ibn-kathir", "abu-amr", "yaqub", "hamzah", "kisai", "khalaf"),
+            ("5.yawm", "nasb"): of("nafi"),
+        }
+        for path in surahs.PATHS:
+            for (entry, way), readers in known.items():
+                with self.subTest(path=path, entry=entry, way=way):
+                    self.assertEqual({t for t, c in read[entry][path].items() if way in c["ways"]}, readers)
+            self.assertTrue(all(c["ways"] for e in read.values() for c in e[path].values()))
+        # the words as they are then written: an edit has to reach the last letter too
+        words = {w["id"]: {way["id"]: way["edits"] for way in w["ways"]} for w in doc["entries"]}
+        verse = lambda place: doc["ruler"]["verses"][int(place.split(":")[1]) - 1][int(place.split(":")[2]) - 1]
+        for entry, way, word in (("5.wal-yahkum", "nasb", "وَلِيَحْكُمَ"), ("5.risalatahu", "plural", "رِسَالَٰتِهِۦ")):
+            edit = words[entry][way][0]
+            self.assertEqual(verse(edit["place"]).replace(edit["from"], edit["to"]), word)
+        # Ibn Jammāz leaves the vowel of the nūn out by the first path, and has both ways by the second
+        ways = {path: set(read["5.shanaan"][path]["abu-jafar.ibn-jammaz"]["ways"]) for path in surahs.PATHS}
+        self.assertEqual(ways, {"shatibiyyah-durrah": {"sukun"}, "tayyibah": {"sukun", "fath"}})
+
     def test_readers_table(self):
         """A way that is held and also called wrong shows both, and the pair of an imam is then not merged."""
         way = {"yes": {"ways": {"a": {"status": "disputed", "agrees": [1]}}, "elsewhere": {}, "rejected": {"a": [2]}},
