@@ -38,7 +38,7 @@ EVIDENCE = ({"book", "page", "quote", "says"}, {"note", "denies", "reported"})
 PAGE = re.compile(r"([1-9][0-9]?/)?[1-9][0-9]{0,3}(-[1-9][0-9]{0,3})?")
 MARKS = re.compile(r"[\u064b-\u065f\u0670\u0640]")
 # Arabic letters and vowel marks, a plain space, the punctuation and brackets of our books, and their three signs for praise and blessings
-QUOTE = re.compile(r"[\u0621-\u063a\u0641-\u0652\u0670\u0671\u06e5\u06e6 ().:\[\]\u00ab\u00bb\u060c\u061b\u061f\ufd3e\ufd3f\ufd41\ufdfa\ufdff-]+")
+QUOTE = re.compile(r"[\u0621-\u063a\u0641-\u0652\u0670\u0671\u06e5\u06e6 \"().:\[\]\u00ab\u00bb\u060c\u061b\u061f\ufd3e\ufd3f\ufd41\ufdfa\ufdff-]+")
 WORD = re.compile(r"[\u0621-\u063a\u0641-\u064a]{2,}")
 
 

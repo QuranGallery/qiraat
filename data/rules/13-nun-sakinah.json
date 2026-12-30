@@ -1,0 +1,1203 @@
+{
+ "format": 1,
+ "rule": "nun-sakinah",
+ "title": "The nūn that has no vowel, and the tanwīn",
+ "agreed": [
+  {
+   "scope": "Before a hamzah, a hāʾ, an ʿayn or a ḥāʾ, as in من آمن (2:62) and من هاد (13:33)",
+   "book": "nashr-dabba",
+   "page": "2/22",
+   "quote": "منها أربعة بلا خلاف وهى : الهمزة، والهاء، والعين، والحاء",
+   "says": "The nūn is clear. Moving the vowel of the hamzah onto it is another matter, and has its own chapter."
+  },
+  {
+   "scope": "Before a nūn or a mīm, as in عن نفس (2:48) and من مال (23:55)",
+   "book": "tahbir-qudah-1421",
+   "page": "237",
+   "quote": "وأجمعوا على إدغامهما في الميم والنون بغنة",
+   "says": "It merges, and the nasal sound stays."
+  },
+  {
+   "scope": "Before a bāʾ, as in من بعد (2:27) and أنبئهم (2:33)",
+   "book": "tahbir-qudah-1421",
+   "page": "237",
+   "quote": "وكذا أجمعوا على قلبهما ميما عند الباء خاصة",
+   "says": "It turns into a mīm."
+  },
+  {
+   "scope": "Before a bāʾ",
+   "book": "shatibiyyah-zubi-1431",
+   "page": "24",
+   "verse": "290",
+   "quote": "وقلبهما ميما لدى البا",
+   "says": "It turns into a mīm."
+  },
+  {
+   "scope": "Before the other fifteen letters, as in كنتم (2:23) and من ثمرة (2:25)",
+   "book": "taysir-shaghdali-1436",
+   "page": "201",
+   "quote": "وعلى إخفائها عند باقي حروف المعجم",
+   "says": "It is hidden."
+  },
+  {
+   "scope": "Before the other fifteen letters",
+   "book": "nashr-dabba",
+   "page": "2/26",
+   "quote": "وهو عند باقى حروف المعجم وجملتها خمسة عشر حرفاً",
+   "says": "It is hidden. The page names the letters: tāʾ, thāʾ, jīm, dāl, dhāl, zāy, sīn, shīn, ṣād, ḍād, ṭāʾ, ẓāʾ, fāʾ, qāf, kāf."
+  },
+  {
+   "scope": "Inside one word before a wāw or a yāʾ, as in صنوان (13:4) and الدنيا (2:85)",
+   "book": "nashr-dabba",
+   "page": "2/25",
+   "quote": "وأجمعوا على إظهار النون الساكنة عند الواو والياء إذا اجتمعا فى كلمة واحدة",
+   "says": "The nūn is clear, so that the word is not taken for one with a doubled letter."
+  },
+  {
+   "scope": "Inside one word before a wāw or a yāʾ",
+   "book": "shatibiyyah-zubi-1431",
+   "page": "24",
+   "verse": "288",
+   "quote": "وعندهما للكل أظهر بكلمة",
+   "says": "The nūn is clear for all."
+  }
+ ],
+ "entries": [
+  {
+   "id": "nun-sakinah.ghayn-kha",
+   "title": "The nūn before a ghayn or a khāʾ",
+   "scope": "When a nūn without a vowel or a tanwīn comes before a ghayn or a khāʾ, as in من غل (7:43) and من خير (2:105), but not in the three words of the next part",
+   "ways": [
+    {
+     "id": "clear",
+     "description": "The nūn is said clearly"
+    },
+    {
+     "id": "hidden",
+     "description": "The nūn is hidden: it is not said on the tongue, and its nasal sound stays"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "201",
+     "quote": "على إظهارهما عند حروف الحلق الستة",
+     "gives": [
+      {
+       "way": "clear",
+       "readers": [
+        "nafi",
+        "ibn-kathir",
+        "abu-amr",
+        "ibn-amir",
+        "asim",
+        "hamzah",
+        "kisai"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "\"They agree\" on this. The six letters are then named, among them these two."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "237",
+     "quote": "وأجمعوا أيضاً على إظهارهما عند حروف الحلق الستة",
+     "gives": [
+      {
+       "way": "clear",
+       "rest_of": "ten",
+       "except": [
+        "abu-jafar"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The page then leaves out Abū Jaʿfar."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "237",
+     "quote": "وإلا ما كان من مذهب أبي جعفر من إخفائهما عند الغين والخاء",
+     "gives": [
+      {
+       "way": "hidden",
+       "readers": [
+        "abu-jafar"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "An exception from what all agree on."
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "24",
+     "verse": "289",
+     "quote": "وعند حروف الحلق للكل أظهرا",
+     "gives": [
+      {
+       "way": "clear",
+       "readers": [
+        "nafi",
+        "ibn-kathir",
+        "abu-amr",
+        "ibn-amir",
+        "asim",
+        "hamzah",
+        "kisai"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "\"For all\" the seven. The first letters of the next words are the six letters."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "18",
+     "verse": "42",
+     "quote": "وبخا وغين الإخفا سوى ينغض يكن منخنق ألا",
+     "gives": [
+      {
+       "way": "hidden",
+       "readers": [
+        "abu-jafar"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "This poem gives only what differs from the reader it starts from: Nāfiʿ for Abū Jaʿfar, Abū ʿAmr for Yaʿqūb, Ḥamzah for Khalaf."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/22",
+     "quote": "فقرأ أبو جعفر بالاخفاء عندهما",
+     "gives": [
+      {
+       "way": "hidden",
+       "readers": [
+        "abu-jafar"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ]
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/22",
+     "quote": "وقرأ الباقون بالاظهار",
+     "gives": [
+      {
+       "way": "clear",
+       "rest_of": "ten",
+       "except": [
+        "abu-jafar"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ]
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "103",
+     "quote": "ويخفيهما أبو جعفر عند الخاء والغين",
+     "gives": [
+      {
+       "way": "hidden",
+       "readers": [
+        "abu-jafar"
+       ]
+      }
+     ]
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "103",
+     "quote": "أبو نشيط عن قالون والمسيبي عن نافع",
+     "gives": [
+      {
+       "way": "hidden",
+       "readers": [
+        "nafi.qalun"
+       ]
+      }
+     ],
+     "note": "\"And so\" these. Al-Nashr 2/22-23 calls this a single report of the author of al-Mabsūṭ by the way of Ibn Buyān, and tells of others who also have it from Abū Nashīṭ, one of them leaving out يكن غنيا and فسينغضون."
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "125",
+     "quote": "وكلهم يظهر النون الساكنة والتنوين عند الهمزة والهاء والحاء والخاء والعين والغين",
+     "gives": [
+      {
+       "way": "clear",
+       "readers": [
+        "nafi",
+        "ibn-kathir",
+        "abu-amr",
+        "ibn-amir",
+        "asim",
+        "hamzah",
+        "kisai"
+       ]
+      }
+     ],
+     "note": "The page adds that al-Musayyabī reports from Nāfiʿ that he does not. Al-Musayyabī is not among the transmitters counted here."
+    }
+   ],
+   "why": [
+    {
+     "way": "hidden",
+     "book": "nashr-dabba",
+     "page": "2/23",
+     "quote": "ووجه الاخفاء عند الغين والخاء قربهما من حرفى أقصى اللسان القاف والكاف",
+     "says": "These two letters are near the qāf and the kāf, the letters from the back of the tongue, before which all the readers hide the nūn."
+    },
+    {
+     "way": "clear",
+     "book": "nashr-dabba",
+     "page": "2/23",
+     "quote": "ووجه الاظهار بعد مخرج حروف الحلق من مخرج النون والتنوين وإجراء الحروف الحلقية مجرى واحداً",
+     "says": "The throat is far from the place of the nūn, and all the throat letters are treated alike."
+    }
+   ]
+  },
+  {
+   "id": "nun-sakinah.three-words",
+   "title": "المنخنقة (5:3), يكن غنيا (4:135), فسينغضون (17:51)",
+   "scope": "In المنخنقة (5:3), إن يكن غنيا (4:135) and فسينغضون (17:51)",
+   "ways": [
+    {
+     "id": "clear",
+     "description": "The nūn is said clearly"
+    },
+    {
+     "id": "hidden",
+     "description": "The nūn is hidden: it is not said on the tongue, and its nasal sound stays"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "201",
+     "quote": "على إظهارهما عند حروف الحلق الستة",
+     "gives": [
+      {
+       "way": "clear",
+       "readers": [
+        "nafi",
+        "ibn-kathir",
+        "abu-amr",
+        "ibn-amir",
+        "asim",
+        "hamzah",
+        "kisai"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "\"They agree\" on this. The six letters are then named, among them these two."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "237",
+     "quote": "وأجمعوا أيضاً على إظهارهما عند حروف الحلق الستة",
+     "gives": [
+      {
+       "way": "clear",
+       "rest_of": "ten",
+       "except": [
+        "abu-jafar"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The page then leaves out Abū Jaʿfar."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "237",
+     "quote": "واستثنى له من ذلك (المنخنقة، وإن يكن غنياً وفسينغضون) فأظهر النون فيها",
+     "gives": [
+      {
+       "way": "clear",
+       "readers": [
+        "abu-jafar"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On Abū Jaʿfar."
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "24",
+     "verse": "289",
+     "quote": "وعند حروف الحلق للكل أظهرا",
+     "gives": [
+      {
+       "way": "clear",
+       "readers": [
+        "nafi",
+        "ibn-kathir",
+        "abu-amr",
+        "ibn-amir",
+        "asim",
+        "hamzah",
+        "kisai"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "\"For all\" the seven. The first letters of the next words are the six letters."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "18",
+     "verse": "42",
+     "quote": "وبخا وغين الإخفا سوى ينغض يكن منخنق ألا",
+     "gives": [
+      {
+       "way": "clear",
+       "readers": [
+        "abu-jafar"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "\"Except\" these three words. This poem gives only what differs from the reader it starts from: Nāfiʿ for Abū Jaʿfar, Abū ʿAmr for Yaʿqūb, Ḥamzah for Khalaf."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/22",
+     "quote": "واستثنى بعض أهل الاداء عن أبى جعفر (فسينغضون، و : إن يكن غنياً، و : المنخنقة )",
+     "gives": [
+      {
+       "way": "clear",
+       "readers": [
+        "abu-jafar"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "The page calls this the better known."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/22",
+     "quote": "وبالاخفاء وعدمه قرأنا لأبى جعفر من روايتيه",
+     "gives": [
+      {
+       "way": "hidden",
+       "readers": [
+        "abu-jafar"
+       ]
+      },
+      {
+       "way": "clear",
+       "readers": [
+        "abu-jafar"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "\"With hiding and without it we read.\" The page calls hiding here closer to the rule."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/22",
+     "quote": "وقرأ الباقون بالاظهار",
+     "gives": [
+      {
+       "way": "clear",
+       "rest_of": "ten",
+       "except": [
+        "abu-jafar"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ]
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "103",
+     "quote": "ويخفيهما أبو جعفر عند الخاء والغين",
+     "gives": [
+      {
+       "way": "hidden",
+       "readers": [
+        "abu-jafar"
+       ]
+      }
+     ],
+     "note": "The page leaves out no word. Al-Nashr 2/22 says the same of this author."
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "103",
+     "quote": "أبو نشيط عن قالون والمسيبي عن نافع",
+     "gives": [
+      {
+       "way": "hidden",
+       "readers": [
+        "nafi.qalun"
+       ]
+      }
+     ],
+     "note": "\"And so\" these. Al-Nashr 2/22-23 calls this a single report of the author of al-Mabsūṭ by the way of Ibn Buyān, and tells of others who also have it from Abū Nashīṭ, one of them leaving out يكن غنيا and فسينغضون."
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "125",
+     "quote": "وكلهم يظهر النون الساكنة والتنوين عند الهمزة والهاء والحاء والخاء والعين والغين",
+     "gives": [
+      {
+       "way": "clear",
+       "readers": [
+        "nafi",
+        "ibn-kathir",
+        "abu-amr",
+        "ibn-amir",
+        "asim",
+        "hamzah",
+        "kisai"
+       ]
+      }
+     ],
+     "note": "The page adds that al-Musayyabī reports from Nāfiʿ that he does not. Al-Musayyabī is not among the transmitters counted here."
+    }
+   ],
+   "why": [
+    {
+     "way": "hidden",
+     "book": "nashr-dabba",
+     "page": "2/23",
+     "quote": "ووجه الاخفاء عند الغين والخاء قربهما من حرفى أقصى اللسان القاف والكاف",
+     "says": "These two letters are near the qāf and the kāf, the letters from the back of the tongue, before which all the readers hide the nūn."
+    },
+    {
+     "way": "clear",
+     "book": "nashr-dabba",
+     "page": "2/23",
+     "quote": "ووجه الاظهار بعد مخرج حروف الحلق من مخرج النون والتنوين وإجراء الحروف الحلقية مجرى واحداً",
+     "says": "The throat is far from the place of the nūn, and all the throat letters are treated alike."
+    }
+   ]
+  },
+  {
+   "id": "nun-sakinah.lam-ra",
+   "title": "The nūn before a lām or a rāʾ",
+   "scope": "When a nūn without a vowel or a tanwīn comes before a lām or a rāʾ, as in فإن لم تفعلوا (2:24) and من ربهم (2:5)",
+   "note": "On whether al-Azraq from Warsh is among those who keep the nasal sound, the page of al-Nashr is not of one voice: the closing words name the people of the Ḥijāz as a whole.",
+   "ways": [
+    {
+     "id": "without",
+     "description": "It merges, and no nasal sound stays"
+    },
+    {
+     "id": "with",
+     "description": "It merges, and the nasal sound (ghunnah) stays"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "200",
+     "quote": "وأجمعوا على إدغام النون الساكنة والتنوين في الراء واللام بغير غنة",
+     "gives": [
+      {
+       "way": "without",
+       "readers": [
+        "nafi",
+        "ibn-kathir",
+        "abu-amr",
+        "ibn-amir",
+        "asim",
+        "hamzah",
+        "kisai"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "237",
+     "quote": "وأجمعوا على إدغام النون الساكنة والتنوين في [اللام والراء] بغير غنه",
+     "gives": [
+      {
+       "way": "without",
+       "readers": [
+        "nafi",
+        "ibn-kathir",
+        "abu-amr",
+        "ibn-amir",
+        "asim",
+        "hamzah",
+        "kisai",
+        "abu-jafar",
+        "yaqub",
+        "khalaf"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The last word is printed so, for غنة."
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "24",
+     "verse": "286",
+     "quote": "وكلهم التنوين والنون أدغموا بلا غنة فى اللام والرا ليجملا",
+     "gives": [
+      {
+       "way": "without",
+       "readers": [
+        "nafi",
+        "ibn-kathir",
+        "abu-amr",
+        "ibn-amir",
+        "asim",
+        "hamzah",
+        "kisai"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/23",
+     "quote": "هذا هو مذهب الجمهور من أهل الاداء",
+     "gives": [
+      {
+       "way": "without",
+       "readers": [
+        "nafi",
+        "ibn-kathir",
+        "abu-amr",
+        "ibn-amir",
+        "asim",
+        "hamzah",
+        "kisai",
+        "abu-jafar",
+        "yaqub",
+        "khalaf"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "On merging without the nasal sound. The page says that al-Taysīr and al-Shāṭibiyyah have nothing else."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/24",
+     "quote": "وصحت من طريق كتابنا نصاً وأداء عن أهل الحجاز والشام والبصرة وحفص",
+     "gives": [
+      {
+       "way": "with",
+       "readers": [
+        "nafi",
+        "ibn-kathir",
+        "abu-jafar",
+        "ibn-amir",
+        "abu-amr",
+        "yaqub",
+        "asim.hafs"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "On the nasal sound with the lām and the rāʾ. The people of the Ḥijāz are Nāfiʿ, Ibn Kathīr and Abū Jaʿfar; of Shām, Ibn ʿĀmir; of Baṣrah, Abū ʿAmr and Yaʿqūb. From Warsh the page names it by other ways than al-Azraq."
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "103",
+     "quote": "يدغم أبو جعفر وابن كثير ، برواية الهاشمي ، وخلف النون والتنوين عند اللام والراء بغير غنة",
+     "gives": [
+      {
+       "way": "without",
+       "readers": [
+        "abu-jafar",
+        "khalaf"
+       ]
+      }
+     ],
+     "note": "Al-Hāshimī is a reporter who is not counted here, so we do not count this for Ibn Kathīr."
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "103",
+     "quote": "والصحيح عنه إظهار الغنة",
+     "gives": [
+      {
+       "way": "with",
+       "readers": [
+        "abu-amr"
+       ]
+      }
+     ],
+     "note": "On Abū ʿAmr. The page says that the other way is also told of him, with a difference."
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "103",
+     "quote": "ويدغم حمزة والكسائي والبخاري لورش عند اللام والراء والياء",
+     "gives": [
+      {
+       "way": "without",
+       "readers": [
+        "hamzah",
+        "kisai"
+       ]
+      }
+     ],
+     "note": "Without the nasal sound, as the lines around show. Al-Bukhārī is one way from Warsh, and the page does not say what the others have from him, so we do not count it."
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "103",
+     "quote": "وأما الآخرون فإنهم يدغمون ويظهرون الغنة",
+     "gives": [
+      {
+       "way": "with",
+       "readers": [
+        "nafi.qalun",
+        "ibn-amir",
+        "asim",
+        "yaqub"
+       ]
+      }
+     ],
+     "note": "\"The others\": those not named in the lines before. Ibn Kathīr and Warsh are named there by one way only, so they are left out here."
+    }
+   ],
+   "why": []
+  },
+  {
+   "id": "nun-sakinah.waw",
+   "title": "The nūn before a wāw",
+   "scope": "When a nūn without a vowel at the end of a word, or a tanwīn, comes before a wāw, as in من وال (13:11)",
+   "ways": [
+    {
+     "id": "without",
+     "description": "It merges, and no nasal sound stays"
+    },
+    {
+     "id": "with",
+     "description": "It merges, and the nasal sound (ghunnah) stays"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "200",
+     "quote": "فقرأ خلف بإدغامهما فيهما بغير غنة",
+     "gives": [
+      {
+       "way": "without",
+       "readers": [
+        "hamzah.khalaf"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "Khalaf from Ḥamzah."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "200",
+     "quote": "والباقون يدغمونهما فيهما، ويبقون الغنة",
+     "gives": [
+      {
+       "way": "with",
+       "rest_of": "seven",
+       "except": [
+        "hamzah.khalaf"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "237",
+     "quote": "فقرأ خلف عن حمزة بإدغامهما فيهما بغير غنة",
+     "gives": [
+      {
+       "way": "without",
+       "readers": [
+        "hamzah.khalaf"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "237",
+     "quote": "والباقون يدغمونهما فيهما ويبقون الغنة",
+     "gives": [
+      {
+       "way": "with",
+       "rest_of": "ten",
+       "except": [
+        "hamzah.khalaf"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "24",
+     "verse": "287",
+     "quote": "وكل بينمو أدغموا مع غنة",
+     "gives": [
+      {
+       "way": "with",
+       "rest_of": "seven",
+       "except": [
+        "hamzah.khalaf"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "ينمو is a word made of the four letters. The verse then leaves out Khalaf from Ḥamzah for the wāw and the yāʾ."
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "24",
+     "verse": "287",
+     "quote": "وفى الواو واليا دونها خلف تلا",
+     "gives": [
+      {
+       "way": "without",
+       "readers": [
+        "hamzah.khalaf"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "18",
+     "verse": "42",
+     "quote": "وغنة يا والواو فز",
+     "gives": [
+      {
+       "way": "with",
+       "readers": [
+        "khalaf"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "This poem gives only what differs from the reader it starts from: Nāfiʿ for Abū Jaʿfar, Abū ʿAmr for Yaʿqūb, Ḥamzah for Khalaf."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/24",
+     "quote": "فأدغم خلف عن حمزة فيهما النون والتنوين بلا غنة",
+     "gives": [
+      {
+       "way": "without",
+       "readers": [
+        "hamzah.khalaf"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ]
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/24",
+     "quote": "تدغم فيها النون الساكنة والتنوين بغنة",
+     "gives": [
+      {
+       "way": "with",
+       "rest_of": "ten",
+       "except": [
+        "hamzah.khalaf"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "Said of the four letters nūn, mīm, wāw and yāʾ. The page then names who differs at the wāw and the yāʾ. A single report on Qunbul before the yāʾ (2/25) is not counted."
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "103",
+     "quote": "وزاد خلف وابن سعدان عن سليم عن حمزة عند الواو أيضاً",
+     "gives": [
+      {
+       "way": "without",
+       "readers": [
+        "hamzah.khalaf"
+       ]
+      }
+     ],
+     "note": "Without the nasal sound."
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "103",
+     "quote": "وأما الآخرون فإنهم يدغمون ويظهرون الغنة",
+     "gives": [
+      {
+       "way": "with",
+       "rest_of": "ten",
+       "except": [
+        "hamzah.khalaf"
+       ]
+      }
+     ],
+     "note": "\"The others.\""
+    }
+   ],
+   "why": []
+  },
+  {
+   "id": "nun-sakinah.ya",
+   "title": "The nūn before a yāʾ",
+   "scope": "When a nūn without a vowel at the end of a word, or a tanwīn, comes before a yāʾ, as in من يقول (2:8)",
+   "ways": [
+    {
+     "id": "without",
+     "description": "It merges, and no nasal sound stays"
+    },
+    {
+     "id": "with",
+     "description": "It merges, and the nasal sound (ghunnah) stays"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "200",
+     "quote": "فقرأ خلف بإدغامهما فيهما بغير غنة",
+     "gives": [
+      {
+       "way": "without",
+       "readers": [
+        "hamzah.khalaf"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "Khalaf from Ḥamzah."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "200",
+     "quote": "والباقون يدغمونهما فيهما، ويبقون الغنة",
+     "gives": [
+      {
+       "way": "with",
+       "rest_of": "seven",
+       "except": [
+        "hamzah.khalaf"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "237",
+     "quote": "فقرأ خلف عن حمزة بإدغامهما فيهما بغير غنة",
+     "gives": [
+      {
+       "way": "without",
+       "readers": [
+        "hamzah.khalaf"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "237",
+     "quote": "والباقون يدغمونهما فيهما ويبقون الغنة",
+     "gives": [
+      {
+       "way": "with",
+       "rest_of": "ten",
+       "except": [
+        "hamzah.khalaf"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "24",
+     "verse": "287",
+     "quote": "وكل بينمو أدغموا مع غنة",
+     "gives": [
+      {
+       "way": "with",
+       "rest_of": "seven",
+       "except": [
+        "hamzah.khalaf"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "ينمو is a word made of the four letters. The verse then leaves out Khalaf from Ḥamzah for the wāw and the yāʾ."
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "24",
+     "verse": "287",
+     "quote": "وفى الواو واليا دونها خلف تلا",
+     "gives": [
+      {
+       "way": "without",
+       "readers": [
+        "hamzah.khalaf"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "18",
+     "verse": "42",
+     "quote": "وغنة يا والواو فز",
+     "gives": [
+      {
+       "way": "with",
+       "readers": [
+        "khalaf"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "This poem gives only what differs from the reader it starts from: Nāfiʿ for Abū Jaʿfar, Abū ʿAmr for Yaʿqūb, Ḥamzah for Khalaf."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/24",
+     "quote": "فأدغم خلف عن حمزة فيهما النون والتنوين بلا غنة",
+     "gives": [
+      {
+       "way": "without",
+       "readers": [
+        "hamzah.khalaf"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ]
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/24",
+     "quote": "فروى عنه أبو عثمان الضرير الإدغام بغير غنة",
+     "gives": [
+      {
+       "way": "without",
+       "readers": [
+        "kisai.duri"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "On al-Dūrī from al-Kisāʾī."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/25",
+     "quote": "وروى عنه جعفر بن محمد : تبقية الغنة كالباقين",
+     "gives": [
+      {
+       "way": "with",
+       "readers": [
+        "kisai.duri"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "On al-Dūrī from al-Kisāʾī. The page calls both ways sound."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/24",
+     "quote": "تدغم فيها النون الساكنة والتنوين بغنة",
+     "gives": [
+      {
+       "way": "with",
+       "rest_of": "ten",
+       "except": [
+        "hamzah.khalaf",
+        "kisai.duri"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "Said of the four letters nūn, mīm, wāw and yāʾ. The page then names who differs at the wāw and the yāʾ. A single report on Qunbul before the yāʾ (2/25) is not counted."
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "103",
+     "quote": "ويدغم حمزة والكسائي والبخاري لورش عند اللام والراء والياء",
+     "gives": [
+      {
+       "way": "without",
+       "readers": [
+        "hamzah",
+        "kisai"
+       ]
+      }
+     ],
+     "note": "Without the nasal sound, as the lines around show. Al-Bukhārī is one way from Warsh, so we do not count this for Warsh."
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "103",
+     "quote": "وأما الآخرون فإنهم يدغمون ويظهرون الغنة",
+     "gives": [
+      {
+       "way": "with",
+       "readers": [
+        "nafi.qalun",
+        "ibn-kathir",
+        "abu-amr",
+        "ibn-amir",
+        "asim",
+        "abu-jafar",
+        "yaqub",
+        "khalaf"
+       ]
+      }
+     ],
+     "note": "\"The others.\" Warsh is named before by one way only, so he is left out here."
+    }
+   ],
+   "why": []
+  }
+ ],
+ "notes": [
+  {
+   "scope": "What hiding is",
+   "book": "taysir-shaghdali-1436",
+   "page": "202",
+   "quote": "والإخفاء حال بين الإظهار والإدغام، وهو عار من التشديد",
+   "says": "Hiding is between saying the nūn clearly and merging it, and nothing is doubled."
+  },
+  {
+   "scope": "What hiding is",
+   "book": "nashr-dabba",
+   "page": "2/27",
+   "quote": "من الخيشوم فقط ولا حظ لهما معهن فى الفم",
+   "says": "\"From the nose only, and they have no share in the mouth.\" Said of the nūn and the tanwīn before the fifteen letters."
+  },
+  {
+   "scope": "Before a mīm, in al-Mabsūṭ",
+   "book": "mabsut-hakimi-1401",
+   "page": "103",
+   "quote": "وأجمعوا على ادغامهما عند الميم بغير غنة",
+   "says": "\"Without a nasal sound.\" The editor notes that the manuscript has it so, and that there must be one. Al-Nashr 2/26 says that the like of this is not sound and goes against what all the readers agree on."
+  }
+ ],
+ "left": [
+  "من راق (75:27), where Ḥafṣ stops lightly after the nūn, is in the chapter on the pause.",
+  "The nūn at the end of a letter name that opens a surah, as in يس and ن, is left for its surah.",
+  "A longer text of al-Sabʿah on the nūn before the rāʾ, lām, yāʾ, mīm and wāw is not in the 1972 printing that we cite. Al-Nashr 2/25 quotes al-Dānī that the book has them merge into these five.",
+  "The words of Ṭayyibat al-Nashr itself. For its path, al-Nashr is cited."
+ ]
+}
