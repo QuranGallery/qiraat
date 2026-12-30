@@ -16,7 +16,7 @@ field that is not named here is an error.
 | `confirmed` | `title page`, `title page only`, `stated in the copy` or `catalogue`, as SOURCES.md explains |
 | `examined` | `true` once we have looked for what the book was built on (GUIDELINES.md, section 2) |
 | `built_on` | Identifiers of the books it was built on |
-| `volumes` | How many volumes it has. When there is more than one, every page carries its volume |
+| `volumes` | How many volumes it has, or 1 when its pages are numbered straight through all the volumes. When there is more than one, every page carries its volume |
 | `paths` | The paths it speaks for (see below). Empty when it has only its own routes, or gives no readings |
 
 **`people.json`**: `id`, the Arabic name `ar` and the transliterated name `en`. Dates are added when they have a page.

@@ -52,6 +52,26 @@
    ]
   },
   {
+   "id": "nashr-shinqiti-1435",
+   "title": "al-Nashr, King Fahd edition",
+   "author": "ibn-al-jazari",
+   "editor": "al-Sālim Muḥammad Maḥmūd al-Shinqīṭī",
+   "publisher": "King Fahd Complex, Medina",
+   "edition": "1435",
+   "confirmed": "title page",
+   "examined": true,
+   "built_on": [
+    "sabah-dayf-1972",
+    "taysir-shaghdali-1436",
+    "mabsut-hakimi-1401"
+   ],
+   "volumes": 1,
+   "paths": [
+    "shatibiyyah-durrah",
+    "tayyibah"
+   ]
+  },
+  {
    "id": "ghayah-sharaf-1429",
    "title": "Ghāyat al-Nihāyah",
    "author": "ibn-al-jazari",

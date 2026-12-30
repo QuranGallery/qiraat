@@ -1,0 +1,1796 @@
+{
+ "format": 1,
+ "rule": "lam",
+ "title": "The thick and the light lām",
+ "agreed": [
+  {
+   "scope": "The name of God after a fatḥah or a ḍammah, as in قال الله (5:119) and رسل الله (6:124)",
+   "book": "nashr-dabba",
+   "page": "2/115",
+   "quote": "أجمع القراء وأئمة أهل الأداء على تغليظ اللام من اسم الله تعالى اذا كان بعد فتحة أو ضمة",
+   "says": "The lām is thick for all."
+  },
+  {
+   "scope": "The name of God after a fatḥah or a ḍammah, as in قال الله (5:119) and رسل الله (6:124)",
+   "book": "shatibiyyah-zubi-1431",
+   "page": "30",
+   "verse": "364",
+   "quote": "كما فخموه بعد فتح وضمة",
+   "says": "The lām is thick for all."
+  },
+  {
+   "scope": "The name of God after a kasrah, as in بسم الله (1:1) and الحمد لله (1:2)",
+   "book": "taysir-shaghdali-1436",
+   "page": "245",
+   "quote": "وعلى ترقيقها مع الكسر في الوصل",
+   "says": "The lām is light for all."
+  },
+  {
+   "scope": "The name of God after a kasrah, as in بسم الله (1:1) and الحمد لله (1:2)",
+   "book": "shatibiyyah-zubi-1431",
+   "page": "30",
+   "verse": "363",
+   "quote": "وكل لدى اسم الله من بعد كسرة يرققها",
+   "says": "The lām is light for all."
+  },
+  {
+   "scope": "The name of God when one begins with it",
+   "book": "nashr-dabba",
+   "page": "2/115",
+   "quote": "فتحت همزة الوصل وغلظت اللام من أجل الفتحة",
+   "says": "The lām is thick, whatever came before."
+  },
+  {
+   "scope": "The name of God after a light rāʾ, as in أفغير الله (6:114) and ولذكر الله (29:45), by al-Azraq from Warsh",
+   "book": "nashr-dabba",
+   "page": "2/117",
+   "quote": "وجب تفخيم اللام من اسم الله تعالى بعدها بلا نظر",
+   "says": "The lām is thick: the vowel of the rāʾ is a true fatḥah or ḍammah."
+  },
+  {
+   "scope": "All other lāms",
+   "book": "taysir-shaghdali-1436",
+   "page": "245",
+   "quote": "لا خلاف في ترقيقهن سواء تحركن أو سكن",
+   "says": "They are light for all. This is the word of al-Taysīr for its own path. Al-Nashr tells of some who have a few other lāms thick from Warsh: see صلصال above and the notes below."
+  }
+ ],
+ "entries": [
+  {
+   "id": "lam.sad",
+   "title": "A lām after a ṣād",
+   "scope": "When a lām with a fatḥah comes after a ṣād that has a fatḥah or no vowel, as in الصلاة (2:3) and أصلح (2:182), and in مصلى (2:125) when going on",
+   "note": "The words with an alif from a yāʾ said after the lām, with an alif before it, and with the lām at the end when stopping have parts of their own.",
+   "ways": [
+    {
+     "id": "thick",
+     "description": "The lām is thick (taghlīẓ)"
+    },
+    {
+     "id": "light",
+     "description": "The lām is light (tarqīq)"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "243",
+     "quote": "اعلم: أن ورشا كان يغلظ اللام إذا تحركت بالفتح",
+     "gives": [
+      {
+       "way": "thick",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "After a ṣād, ẓāʾ or ṭāʾ that has a fatḥah or no vowel."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "259",
+     "quote": "اعلم أن ورشاً كان يغلظ اللام إذا تحركت بالفتح",
+     "gives": [
+      {
+       "way": "thick",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "After a ṣād, ṭāʾ or ẓāʾ that has a fatḥah or no vowel."
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "29",
+     "verse": "359",
+     "quote": "وغلظ ورش فتح لام لصادها أو الطاء أو للظاء قبل تنزلا",
+     "gives": [
+      {
+       "way": "thick",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The next verse adds: when these letters have a fatḥah or no vowel."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/112",
+     "quote": "فغلظ ورش من طريق الازرق اللام فى ذلك كله",
+     "gives": [
+      {
+       "way": "thick",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "On Warsh by al-Azraq."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/116",
+     "quote": "ففيه التغليظ فى الوصل لأنه منون",
+     "gives": [
+      {
+       "way": "thick",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "On مصلى (2:125) when going on, in the words of Abū Shāmah. On Warsh by al-Azraq."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "244",
+     "quote": "وقرأ الباقون بفتح هذه اللام من غير إشباع حيث وقعت",
+     "gives": [
+      {
+       "way": "light",
+       "rest_of": "seven",
+       "except": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "\"Without making it full\": not thick."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "260",
+     "quote": "وقرأ الباقون بفتح هذه اللام من غير إشباع حيث وقعت",
+     "gives": [
+      {
+       "way": "light",
+       "rest_of": "ten",
+       "except": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "\"Without making it full\": not thick."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "18",
+     "verse": "46",
+     "quote": "كقالون راءات ولامات اتلها",
+     "gives": [
+      {
+       "way": "light",
+       "readers": [
+        "abu-jafar"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "Abū Jaʿfar has the lām as Qālūn has it."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/111",
+     "quote": "وقد اختص المصريون بمذهب عن ورش فى اللام لم يشاركهم فيها سواهم",
+     "gives": [
+      {
+       "way": "light",
+       "rest_of": "ten",
+       "except": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "The thick lām is Warsh's alone, by way of the Egyptians."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/111",
+     "quote": "وقد اختص المصريون بمذهب عن ورش فى اللام لم يشاركهم فيها سواهم",
+     "gives": [
+      {
+       "way": "light",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "On Warsh by al-Aṣbahānī, whose way is not that of the Egyptians. This follows from the words; the page does not name him."
+    }
+   ],
+   "why": []
+  },
+  {
+   "id": "lam.ta",
+   "title": "A lām after a ṭāʾ",
+   "scope": "When a lām with a fatḥah comes after a ṭāʾ that has a fatḥah or no vowel, as in الطلاق (2:227), بطل (7:118) and مطلع (97:5)",
+   "ways": [
+    {
+     "id": "thick",
+     "description": "The lām is thick (taghlīẓ)"
+    },
+    {
+     "id": "light",
+     "description": "The lām is light (tarqīq)"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "243",
+     "quote": "اعلم: أن ورشا كان يغلظ اللام إذا تحركت بالفتح",
+     "gives": [
+      {
+       "way": "thick",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "After a ṣād, ẓāʾ or ṭāʾ that has a fatḥah or no vowel."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "259",
+     "quote": "اعلم أن ورشاً كان يغلظ اللام إذا تحركت بالفتح",
+     "gives": [
+      {
+       "way": "thick",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "After a ṣād, ṭāʾ or ẓāʾ that has a fatḥah or no vowel."
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "29",
+     "verse": "359",
+     "quote": "وغلظ ورش فتح لام لصادها أو الطاء أو للظاء قبل تنزلا",
+     "gives": [
+      {
+       "way": "thick",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The next verse adds: when these letters have a fatḥah or no vowel."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/112",
+     "quote": "فغلظ ورش من طريق الازرق اللام فى ذلك كله",
+     "gives": [
+      {
+       "way": "thick",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "On Warsh by al-Azraq."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/112",
+     "quote": "وروى بعضهم ترقيقها مع الطاء عنه كالجماعة وهو الذى فى العنوان والمجتبى والتذكرة",
+     "gives": [
+      {
+       "way": "light",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "On Warsh by al-Azraq. The page adds that al-Tajrīd leaves out الطلاق (2:227) and طلقتم (2:231) in one of its readings."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "244",
+     "quote": "وقرأ الباقون بفتح هذه اللام من غير إشباع حيث وقعت",
+     "gives": [
+      {
+       "way": "light",
+       "rest_of": "seven",
+       "except": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "\"Without making it full\": not thick."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "260",
+     "quote": "وقرأ الباقون بفتح هذه اللام من غير إشباع حيث وقعت",
+     "gives": [
+      {
+       "way": "light",
+       "rest_of": "ten",
+       "except": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "\"Without making it full\": not thick."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "18",
+     "verse": "46",
+     "quote": "كقالون راءات ولامات اتلها",
+     "gives": [
+      {
+       "way": "light",
+       "readers": [
+        "abu-jafar"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "Abū Jaʿfar has the lām as Qālūn has it."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/111",
+     "quote": "وقد اختص المصريون بمذهب عن ورش فى اللام لم يشاركهم فيها سواهم",
+     "gives": [
+      {
+       "way": "light",
+       "rest_of": "ten",
+       "except": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "The thick lām is Warsh's alone, by way of the Egyptians."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/111",
+     "quote": "وقد اختص المصريون بمذهب عن ورش فى اللام لم يشاركهم فيها سواهم",
+     "gives": [
+      {
+       "way": "light",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "On Warsh by al-Aṣbahānī, whose way is not that of the Egyptians. This follows from the words; the page does not name him."
+    }
+   ],
+   "why": []
+  },
+  {
+   "id": "lam.za",
+   "title": "A lām after a ẓāʾ",
+   "scope": "When a lām with a fatḥah comes after a ẓāʾ that has a fatḥah or no vowel, as in ظلم (2:231), ظلوا (15:14) and أظلم (2:20)",
+   "ways": [
+    {
+     "id": "thick",
+     "description": "The lām is thick (taghlīẓ)"
+    },
+    {
+     "id": "light",
+     "description": "The lām is light (tarqīq)"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "243",
+     "quote": "اعلم: أن ورشا كان يغلظ اللام إذا تحركت بالفتح",
+     "gives": [
+      {
+       "way": "thick",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "After a ṣād, ẓāʾ or ṭāʾ that has a fatḥah or no vowel."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "259",
+     "quote": "اعلم أن ورشاً كان يغلظ اللام إذا تحركت بالفتح",
+     "gives": [
+      {
+       "way": "thick",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "After a ṣād, ṭāʾ or ẓāʾ that has a fatḥah or no vowel."
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "29",
+     "verse": "359",
+     "quote": "وغلظ ورش فتح لام لصادها أو الطاء أو للظاء قبل تنزلا",
+     "gives": [
+      {
+       "way": "thick",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The next verse adds: when these letters have a fatḥah or no vowel."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/112",
+     "quote": "فغلظ ورش من طريق الازرق اللام فى ذلك كله",
+     "gives": [
+      {
+       "way": "thick",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "On Warsh by al-Azraq."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/113",
+     "quote": "الظاء وهو الذى فى التجريد وأحد الوجهين فى الكافى",
+     "gives": [
+      {
+       "way": "light",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "On Warsh by al-Azraq. The sentence begins on page 112: some have the lām light after a ẓāʾ. One book has it light only when the ẓāʾ has a fatḥah, and Makkī tells of a light lām when the lām is doubled, as in ظلام."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "244",
+     "quote": "وقرأ الباقون بفتح هذه اللام من غير إشباع حيث وقعت",
+     "gives": [
+      {
+       "way": "light",
+       "rest_of": "seven",
+       "except": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "\"Without making it full\": not thick."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "260",
+     "quote": "وقرأ الباقون بفتح هذه اللام من غير إشباع حيث وقعت",
+     "gives": [
+      {
+       "way": "light",
+       "rest_of": "ten",
+       "except": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "\"Without making it full\": not thick."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "18",
+     "verse": "46",
+     "quote": "كقالون راءات ولامات اتلها",
+     "gives": [
+      {
+       "way": "light",
+       "readers": [
+        "abu-jafar"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "Abū Jaʿfar has the lām as Qālūn has it."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/111",
+     "quote": "وقد اختص المصريون بمذهب عن ورش فى اللام لم يشاركهم فيها سواهم",
+     "gives": [
+      {
+       "way": "light",
+       "rest_of": "ten",
+       "except": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "The thick lām is Warsh's alone, by way of the Egyptians."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/111",
+     "quote": "وقد اختص المصريون بمذهب عن ورش فى اللام لم يشاركهم فيها سواهم",
+     "gives": [
+      {
+       "way": "light",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "On Warsh by al-Aṣbahānī, whose way is not that of the Egyptians. This follows from the words; the page does not name him."
+    }
+   ],
+   "why": []
+  },
+  {
+   "id": "lam.salla",
+   "title": "صلى at the end of a verse",
+   "scope": "In صلى (75:31, 96:10) and فصلى (87:15), at the end of a verse",
+   "ways": [
+    {
+     "id": "thick",
+     "description": "The lām is thick (taghlīẓ)"
+    },
+    {
+     "id": "light",
+     "description": "The lām is light (tarqīq)"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "244",
+     "quote": "احتملت التغليظ والترقيق، والترقيق أقيس لتأتي الآي بلفظ واحد",
+     "gives": [
+      {
+       "way": "thick",
+       "readers": [
+        "nafi.warsh"
+       ]
+      },
+      {
+       "way": "light",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On Warsh. The light lām is called the closer to the rule, so that the verses end alike."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "259",
+     "quote": "احتملت التغليظ والترقيق والترقيق أقيس",
+     "gives": [
+      {
+       "way": "thick",
+       "readers": [
+        "nafi.warsh"
+       ]
+      },
+      {
+       "way": "light",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On Warsh. The light lām is called the closer to the rule."
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "29",
+     "verse": "362",
+     "quote": "وحكم ذوات الياء منها كهذه وعند رءوس الآى ترقيقها اعتلى",
+     "gives": [
+      {
+       "way": "thick",
+       "readers": [
+        "nafi.warsh"
+       ]
+      },
+      {
+       "way": "light",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On Warsh: both ways, and the light one is the higher at the ends of verses."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/113",
+     "quote": "فروى بعضهم تغليظها من أجل الحرف قبلها",
+     "gives": [
+      {
+       "way": "thick",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "On Warsh by al-Azraq."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/113",
+     "quote": "وروى بعضهم ترقيقها من أجل الإمالة",
+     "gives": [
+      {
+       "way": "light",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "On Warsh by al-Azraq. The page has both ways for al-Shāṭibiyyah, and the light one as the better one at the ends of verses."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "244",
+     "quote": "وقرأ الباقون بفتح هذه اللام من غير إشباع حيث وقعت",
+     "gives": [
+      {
+       "way": "light",
+       "rest_of": "seven",
+       "except": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "\"Without making it full\": not thick."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "260",
+     "quote": "وقرأ الباقون بفتح هذه اللام من غير إشباع حيث وقعت",
+     "gives": [
+      {
+       "way": "light",
+       "rest_of": "ten",
+       "except": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "\"Without making it full\": not thick."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "18",
+     "verse": "46",
+     "quote": "كقالون راءات ولامات اتلها",
+     "gives": [
+      {
+       "way": "light",
+       "readers": [
+        "abu-jafar"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "Abū Jaʿfar has the lām as Qālūn has it."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/111",
+     "quote": "وقد اختص المصريون بمذهب عن ورش فى اللام لم يشاركهم فيها سواهم",
+     "gives": [
+      {
+       "way": "light",
+       "rest_of": "ten",
+       "except": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "The thick lām is Warsh's alone, by way of the Egyptians."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/111",
+     "quote": "وقد اختص المصريون بمذهب عن ورش فى اللام لم يشاركهم فيها سواهم",
+     "gives": [
+      {
+       "way": "light",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "On Warsh by al-Aṣbahānī, whose way is not that of the Egyptians. This follows from the words; the page does not name him."
+    }
+   ],
+   "why": [
+    {
+     "way": "light",
+     "book": "nashr-dabba",
+     "page": "2/113",
+     "quote": "فرققوها فى رؤوس الآى للتناسب",
+     "says": "So that the ends of the verses go together."
+    },
+    {
+     "way": "light",
+     "book": "nashr-dabba",
+     "page": "2/116",
+     "quote": "إذ الإمالة والتغليظ ضدان لايجتمعان",
+     "says": "A tilt and a thick lām cannot go together: with the open alif the lām is thick, and with the tilt light."
+    }
+   ]
+  },
+  {
+   "id": "lam.yasla",
+   "title": "يصلى and the like, not at the end of a verse",
+   "scope": "In يصلاها (17:18, 92:15), يصلى (84:12, 87:12), تصلى (88:4) and سيصلى (111:3), and in مصلى (2:125) when stopping",
+   "ways": [
+    {
+     "id": "thick",
+     "description": "The lām is thick (taghlīẓ)"
+    },
+    {
+     "id": "light",
+     "description": "The lām is light (tarqīq)"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "243",
+     "quote": "اعلم: أن ورشا كان يغلظ اللام إذا تحركت بالفتح",
+     "gives": [
+      {
+       "way": "thick",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The page names مصلى among the examples. It has two ways only for words at the end of a verse, so these words stay under the rule."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "259",
+     "quote": "اعلم أن ورشاً كان يغلظ اللام إذا تحركت بالفتح",
+     "gives": [
+      {
+       "way": "thick",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The page names مصلى and يصلى among the examples. It has two ways only for words at the end of a verse."
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "29",
+     "verse": "362",
+     "quote": "وحكم ذوات الياء منها كهذه وعند رءوس الآى ترقيقها اعتلى",
+     "gives": [
+      {
+       "way": "thick",
+       "readers": [
+        "nafi.warsh"
+       ]
+      },
+      {
+       "way": "light",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On Warsh: \"as these\", the words of the verse before, which have both ways. The thick lām is preferred there."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/113",
+     "quote": "فروى بعضهم تغليظها من أجل الحرف قبلها",
+     "gives": [
+      {
+       "way": "thick",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "On Warsh by al-Azraq."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/113",
+     "quote": "وروى بعضهم ترقيقها من أجل الإمالة",
+     "gives": [
+      {
+       "way": "light",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "On Warsh by al-Azraq. The page says that the light lām is what al-Taysīr calls for, and just after, that a thick lām away from the ends of verses is the closer to the rule in al-Taysīr. It has both ways for al-Shāṭibiyyah."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "244",
+     "quote": "وقرأ الباقون بفتح هذه اللام من غير إشباع حيث وقعت",
+     "gives": [
+      {
+       "way": "light",
+       "rest_of": "seven",
+       "except": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "\"Without making it full\": not thick."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "260",
+     "quote": "وقرأ الباقون بفتح هذه اللام من غير إشباع حيث وقعت",
+     "gives": [
+      {
+       "way": "light",
+       "rest_of": "ten",
+       "except": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "\"Without making it full\": not thick."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "18",
+     "verse": "46",
+     "quote": "كقالون راءات ولامات اتلها",
+     "gives": [
+      {
+       "way": "light",
+       "readers": [
+        "abu-jafar"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "Abū Jaʿfar has the lām as Qālūn has it."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/111",
+     "quote": "وقد اختص المصريون بمذهب عن ورش فى اللام لم يشاركهم فيها سواهم",
+     "gives": [
+      {
+       "way": "light",
+       "rest_of": "ten",
+       "except": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "The thick lām is Warsh's alone, by way of the Egyptians."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/111",
+     "quote": "وقد اختص المصريون بمذهب عن ورش فى اللام لم يشاركهم فيها سواهم",
+     "gives": [
+      {
+       "way": "light",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "On Warsh by al-Aṣbahānī, whose way is not that of the Egyptians. This follows from the words; the page does not name him."
+    }
+   ],
+   "why": [
+    {
+     "way": "thick",
+     "book": "nashr-dabba",
+     "page": "2/113",
+     "quote": "وغلظوها فى غيرها لوجود الموجب قبلها",
+     "says": "Those who go by the ends of verses have it thick elsewhere, for the letter before it."
+    },
+    {
+     "way": "light",
+     "book": "nashr-dabba",
+     "page": "2/116",
+     "quote": "إذ الإمالة والتغليظ ضدان لايجتمعان",
+     "says": "A tilt and a thick lām cannot go together: with the open alif the lām is thick, and with the tilt light."
+    }
+   ]
+  },
+  {
+   "id": "lam.alif",
+   "title": "فصالا, يصالحا and طال",
+   "scope": "In فصالا (2:233), يصالحا (4:128) and طال (20:86, 21:44, 57:16), where an alif is between the letter and the lām",
+   "note": "يصالحا is so in the reading of Warsh. Other readers say this word in another way.",
+   "ways": [
+    {
+     "id": "thick",
+     "description": "The lām is thick (taghlīẓ)"
+    },
+    {
+     "id": "light",
+     "description": "The lām is light (tarqīq)"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "29",
+     "verse": "361",
+     "quote": "وفى طال خلف مع فصالا",
+     "gives": [
+      {
+       "way": "thick",
+       "readers": [
+        "nafi.warsh"
+       ]
+      },
+      {
+       "way": "light",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On Warsh."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/113",
+     "quote": "كثير منهم ترقيقها من أجل الفاصل بينهما وهو الذى فى التيسير",
+     "gives": [
+      {
+       "way": "light",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "On Warsh by al-Azraq."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/114",
+     "quote": "الآخرون تغليظها اعتداداً بقوة الحرف المستعلى",
+     "gives": [
+      {
+       "way": "thick",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "On Warsh by al-Azraq. The page has both ways for al-Shāṭibiyyah, and the thick lām as al-Dānī's choice outside al-Taysīr. The author calls both sound and the thick one the stronger."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "245",
+     "quote": "لا خلاف في ترقيقهن سواء تحركن أو سكن",
+     "gives": [
+      {
+       "way": "light",
+       "rest_of": "seven",
+       "except": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "A general statement on all the other lāms. For Warsh in these words, see al-Nashr 2/113."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "260",
+     "quote": "وكذلك سائر اللامات لا خلاف في ترقيقهن سواء تحركن أو سكن",
+     "gives": [
+      {
+       "way": "light",
+       "rest_of": "ten",
+       "except": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "A general statement on all the other lāms. For Warsh in these words, see al-Nashr 2/113."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "18",
+     "verse": "46",
+     "quote": "كقالون راءات ولامات اتلها",
+     "gives": [
+      {
+       "way": "light",
+       "readers": [
+        "abu-jafar"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "Abū Jaʿfar has the lām as Qālūn has it."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/111",
+     "quote": "وقد اختص المصريون بمذهب عن ورش فى اللام لم يشاركهم فيها سواهم",
+     "gives": [
+      {
+       "way": "light",
+       "rest_of": "ten",
+       "except": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "The thick lām is Warsh's alone, by way of the Egyptians."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/111",
+     "quote": "وقد اختص المصريون بمذهب عن ورش فى اللام لم يشاركهم فيها سواهم",
+     "gives": [
+      {
+       "way": "light",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "On Warsh by al-Aṣbahānī, whose way is not that of the Egyptians. This follows from the words; the page does not name him."
+    }
+   ],
+   "why": [
+    {
+     "way": "light",
+     "book": "nashr-dabba",
+     "page": "2/113",
+     "quote": "ترقيقها من أجل الفاصل بينهما",
+     "says": "Because of the alif that stands between the letter and the lām."
+    },
+    {
+     "way": "thick",
+     "book": "nashr-dabba",
+     "page": "2/114",
+     "quote": "لأن الحاجز فى الأول ألف وليس بحصين",
+     "says": "What stands between them is an alif, and that is no strong barrier."
+    }
+   ]
+  },
+  {
+   "id": "lam.stop",
+   "title": "A last lām, when stopping",
+   "scope": "When one stops on the lām of يوصل (2:27, 13:21, 13:25), فصل (2:249, 6:119, 38:20), بطل (7:118) or ظل (16:58, 43:17)",
+   "ways": [
+    {
+     "id": "thick",
+     "description": "The lām is thick (taghlīẓ)"
+    },
+    {
+     "id": "light",
+     "description": "The lām is light (tarqīq)"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "244",
+     "quote": "فالوقف عليها يحتمل التغليظ والترقيق والتغليظ أقيس",
+     "gives": [
+      {
+       "way": "thick",
+       "readers": [
+        "nafi.warsh"
+       ]
+      },
+      {
+       "way": "light",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On Warsh. The thick lām is called the closer to the rule."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "259",
+     "quote": "فالوقف عليها يحتمل التغليظ والترقيق والتغليظ أقيس",
+     "gives": [
+      {
+       "way": "thick",
+       "readers": [
+        "nafi.warsh"
+       ]
+      },
+      {
+       "way": "light",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On Warsh. The thick lām is called the closer to the rule."
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "29",
+     "verse": "361",
+     "quote": "وعندما يسكن وقفا والمفخم فضلا",
+     "gives": [
+      {
+       "way": "thick",
+       "readers": [
+        "nafi.warsh"
+       ]
+      },
+      {
+       "way": "light",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On Warsh: there is a difference here too, and the thick lām is preferred."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/114",
+     "quote": "فروى جماعة الترقيق فى الوقف",
+     "gives": [
+      {
+       "way": "light",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "On Warsh by al-Azraq."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/114",
+     "quote": "وروى آخرون التغليظ",
+     "gives": [
+      {
+       "way": "thick",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "On Warsh by al-Azraq. The page has both ways for al-Taysīr and al-Shāṭibiyyah. The author calls both sound and the thick one the stronger."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "244",
+     "quote": "وقرأ الباقون بفتح هذه اللام من غير إشباع حيث وقعت",
+     "gives": [
+      {
+       "way": "light",
+       "rest_of": "seven",
+       "except": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "\"Without making it full\": not thick."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "260",
+     "quote": "وقرأ الباقون بفتح هذه اللام من غير إشباع حيث وقعت",
+     "gives": [
+      {
+       "way": "light",
+       "rest_of": "ten",
+       "except": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "\"Without making it full\": not thick."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "18",
+     "verse": "46",
+     "quote": "كقالون راءات ولامات اتلها",
+     "gives": [
+      {
+       "way": "light",
+       "readers": [
+        "abu-jafar"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "Abū Jaʿfar has the lām as Qālūn has it."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/111",
+     "quote": "وقد اختص المصريون بمذهب عن ورش فى اللام لم يشاركهم فيها سواهم",
+     "gives": [
+      {
+       "way": "light",
+       "rest_of": "ten",
+       "except": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "The thick lām is Warsh's alone, by way of the Egyptians."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/111",
+     "quote": "وقد اختص المصريون بمذهب عن ورش فى اللام لم يشاركهم فيها سواهم",
+     "gives": [
+      {
+       "way": "light",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "On Warsh by al-Aṣbahānī, whose way is not that of the Egyptians. This follows from the words; the page does not name him."
+    }
+   ],
+   "why": [
+    {
+     "way": "thick",
+     "book": "nashr-dabba",
+     "page": "2/114",
+     "quote": "السكون عارض وفى التغليظ دلالة على حكم الوصل",
+     "says": "The lām is without a vowel only for the stop, and the thick lām shows how it is when going on."
+    }
+   ]
+  },
+  {
+   "id": "lam.salsal",
+   "title": "صلصال",
+   "scope": "In صلصال (15:26, 15:28, 15:33, 55:14)",
+   "ways": [
+    {
+     "id": "thick",
+     "description": "The lām is thick (taghlīẓ)"
+    },
+    {
+     "id": "light",
+     "description": "The lām is light (tarqīq)"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "245",
+     "quote": "لا خلاف في ترقيقهن سواء تحركن أو سكن",
+     "gives": [
+      {
+       "way": "light",
+       "readers": [
+        "nafi",
+        "ibn-kathir",
+        "abu-amr",
+        "ibn-amir",
+        "asim",
+        "hamzah",
+        "kisai"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "A general statement on all the other lāms. The word is not named, and al-Nashr 2/114 has it so for al-Taysīr."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/114",
+     "quote": "وقطع بالترقيق صاحب التيسير والعنوان والتذكرة والمجتبى وغيرها",
+     "gives": [
+      {
+       "way": "light",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "On Warsh by al-Azraq. The page calls this the sounder one."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/114",
+     "quote": "فقطع بتفخيم اللام فيهما صاحب الهداية وتلخيص العبارات والهادى",
+     "gives": [
+      {
+       "way": "thick",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "On Warsh by al-Azraq. \"In both\": in the two surahs."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "260",
+     "quote": "وكذلك سائر اللامات لا خلاف في ترقيقهن سواء تحركن أو سكن",
+     "gives": [
+      {
+       "way": "light",
+       "readers": [
+        "nafi",
+        "ibn-kathir",
+        "abu-amr",
+        "ibn-amir",
+        "asim",
+        "hamzah",
+        "kisai",
+        "abu-jafar",
+        "yaqub",
+        "khalaf"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "A general statement on all the other lāms. The word is not named."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "18",
+     "verse": "46",
+     "quote": "كقالون راءات ولامات اتلها",
+     "gives": [
+      {
+       "way": "light",
+       "readers": [
+        "abu-jafar"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "Abū Jaʿfar has the lām as Qālūn has it."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/111",
+     "quote": "وقد اختص المصريون بمذهب عن ورش فى اللام لم يشاركهم فيها سواهم",
+     "gives": [
+      {
+       "way": "light",
+       "rest_of": "ten",
+       "except": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "The thick lām is Warsh's alone, by way of the Egyptians."
+    }
+   ],
+   "why": [
+    {
+     "way": "thick",
+     "book": "nashr-dabba",
+     "page": "2/114",
+     "quote": "وإن كانت ساكنة لوقوعها بين الصادين",
+     "says": "It has no vowel, and yet it is thick with them because it is between two ṣāds."
+    }
+   ]
+  },
+  {
+   "id": "lam.nara-allah",
+   "title": "The name of God after a tilted rāʾ",
+   "scope": "In the lām of the name of God in نرى الله (2:55) and سيرى الله (9:94, 9:105), when going on",
+   "note": "Whether al-Sūsī tilts this rāʾ is in the chapter on imālah.",
+   "ways": [
+    {
+     "id": "thick",
+     "description": "The lām is thick (taghlīẓ)"
+    },
+    {
+     "id": "light",
+     "description": "The lām is light (tarqīq)"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "2/116",
+     "quote": "جاز فى اللام التفخيم والترقيق",
+     "gives": [
+      {
+       "way": "thick",
+       "readers": [
+        "abu-amr.susi"
+       ]
+      },
+      {
+       "way": "light",
+       "readers": [
+        "abu-amr.susi"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "On al-Sūsī when he tilts the rāʾ. The page names the thick lām as al-Shāṭibī's choice, and as what al-Dānī read to Abū al-Fatḥ by the way of al-Sāmarrī. The light one is what al-Dānī read to him by the way of ʿAbd al-Bāqī, and he calls it the rule."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/115",
+     "quote": "أجمع القراء وأئمة أهل الأداء على تغليظ اللام من اسم الله تعالى اذا كان بعد فتحة أو ضمة",
+     "gives": [
+      {
+       "way": "thick",
+       "rest_of": "ten",
+       "except": [
+        "abu-amr.susi"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "All agree on a thick lām in the name of God after a fatḥah or a ḍammah, and the others are named here as those who have an open fatḥah: see the chapter on imālah."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/115",
+     "quote": "أجمع القراء وأئمة أهل الأداء على تغليظ اللام من اسم الله تعالى اذا كان بعد فتحة أو ضمة",
+     "gives": [
+      {
+       "way": "thick",
+       "readers": [
+        "abu-amr.susi"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "On al-Sūsī when he leaves the rāʾ open."
+    }
+   ],
+   "why": [
+    {
+     "way": "thick",
+     "book": "nashr-dabba",
+     "page": "2/116",
+     "quote": "فوجه التفخيم عدم وجود الكسر الخالص قبلها",
+     "says": "There is no true kasrah before it."
+    },
+    {
+     "way": "light",
+     "book": "nashr-dabba",
+     "page": "2/116",
+     "quote": "ووجه الترقيق عدم وجود الفتح الخالص قبلها",
+     "says": "There is no true fatḥah before it."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  {
+   "scope": "Which of the two is the root",
+   "book": "nashr-dabba",
+   "page": "2/111",
+   "quote": "الأصل فى اللام الترقيق",
+   "says": "A lām is light unless something makes it thick."
+  },
+  {
+   "scope": "Those who tell the thick lām from Warsh",
+   "book": "nashr-dabba",
+   "page": "2/111",
+   "quote": "من طريق الأزرق وغيره عن ورش تغليظ اللام إذا جاورها حرف تفخيم",
+   "says": "The page names al-Azraq \"and others\", and calls it the way of the Egyptians. It does not say how al-Aṣbahānī has it."
+  },
+  {
+   "scope": "One opinion on Warsh",
+   "book": "nashr-dabba",
+   "page": "2/113",
+   "quote": "لا يفخمها إلا مع الصاد المهملة",
+   "says": "The words of al-Dānī on some of those who follow Ibn Hilāl: they have the lām thick after a ṣād only."
+  },
+  {
+   "scope": "Other words that some have thick, as خلطوا (9:102), فاختلط (10:24), تلظى (92:14) and ثلاثة (2:196)",
+   "book": "nashr-dabba",
+   "page": "2/114",
+   "quote": "وقد شذ بعض المغاربة والمصريين فرووا تغليظ اللام فى غير ماذكرنا",
+   "says": "The author calls this rare. The words are listed on page 115."
+  },
+  {
+   "scope": "A light lām in the name of God after a fatḥah or a ḍammah",
+   "book": "nashr-dabba",
+   "page": "2/115",
+   "quote": "وقد شذ أبو على الأهوازى",
+   "says": "Al-Ahwāzī tells this from al-Sūsī and Rawḥ. The next page says that it is not sound in recitation."
+  },
+  {
+   "scope": "A doubled lām, as in طلقتم (2:231) and ظل (16:58)",
+   "book": "nashr-dabba",
+   "page": "2/119",
+   "quote": "لايقال فيها إنه فصل بينها وبين حرف الاستعلاء فاصل",
+   "says": "The first of the two lāms does not count as a barrier. The page adds that some, against the rest, count it as one."
+  },
+  {
+   "scope": "A light lām in the name of God after a light rāʾ, as in أفغير الله (6:114)",
+   "book": "nashr-dabba",
+   "page": "2/117",
+   "quote": "وجب تفخيم اللام من اسم الله تعالى بعدها بلا نظر",
+   "says": "Some hold that the lām should be light here for al-Azraq from Warsh. The author answers them on pages 117 and 118: it must be thick."
+  }
+ ],
+ "left": [
+  "We did not look for this chapter in al-Mabsūṭ and al-Sabʿah.",
+  "The words of Ṭayyibat al-Nashr itself. For its path, al-Nashr is cited."
+ ]
+}

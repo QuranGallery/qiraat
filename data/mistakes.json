@@ -23,13 +23,13 @@
   },
   {
    "id": "m0003",
-   "kind": "print",
+   "kind": "copyist",
    "book": "nashr-dabba",
    "page": "1/155",
    "as_it_stands": "أبى عمرو حفص بن سليمان",
    "correction": "أبى عمر حفص بن سليمان",
    "state": "suspected",
-   "evidence": "al-Sabʿah (1972), p. 96: أبى عمر البزاز وهو حفص بن سليمان. Another edition of al-Nashr has not been compared yet."
+   "evidence": "al-Sabʿah (1972), p. 96: أبى عمر البزاز وهو حفص بن سليمان. The King Fahd edition of al-Nashr (1435), p. 413, has عمرو too, and its note 6 says that all the manuscripts have it, while the books on his life have أبو عمر. So it is not a mistake of the print."
   },
   {
    "id": "m0004",
@@ -58,8 +58,8 @@
    "page": "1/144",
    "as_it_stands": "أبى عمر ويحيى ابن الحارث الذمارى",
    "correction": "أبى عمرو يحيى ابن الحارث الذمارى",
-   "state": "suspected",
-   "evidence": "As printed it reads as two men, but the next words, وقرأ الذمارى, speak of one. The same author in Ghāyat al-Nihāyah (Dār al-Ṣaḥābah) 3/1367: يحيى بن الحارث … أبو عمرو ويقال: أبو عمر. Another edition of al-Nashr has not been compared yet."
+   "state": "confirmed",
+   "evidence": "As printed it reads as two men, but the next words, وقرأ الذمارى, speak of one. The same author in Ghāyat al-Nihāyah (Dār al-Ṣaḥābah) 3/1367: يحيى بن الحارث … أبو عمرو ويقال: أبو عمر. The King Fahd edition of al-Nashr (1435), p. 382, has أبي عمرو يحيى بن الحارث الذماري, and its note 4 says that the print looks as if it had عمر ويحيى."
   },
   {
    "id": "m0007",
@@ -88,8 +88,8 @@
    "page": "1/186",
    "as_it_stands": "شعيب ابن الحجاب",
    "correction": "شعيب ابن الحبحاب",
-   "state": "suspected",
-   "evidence": "The same author in Ghāyat al-Nihāyah (Dār al-Ṣaḥābah) 1/495, on the same link: شعيب بن الحبحاب الأزدي … عرض على أبي العالية الرياحي، روى القراءة عنه مهدي بن ميمون. Another edition of al-Nashr has not been compared yet."
+   "state": "confirmed",
+   "evidence": "The same author in Ghāyat al-Nihāyah (Dār al-Ṣaḥābah) 1/495, on the same link: شعيب بن الحبحاب الأزدي … عرض على أبي العالية الرياحي، روى القراءة عنه مهدي بن ميمون. The King Fahd edition of al-Nashr (1435), p. 495, has شعيب بن الحبحاب, and its note 3 names the misprint."
   },
   {
    "id": "m0010",
@@ -98,18 +98,18 @@
    "page": "1/185",
    "as_it_stands": "شهاب بن شريفة",
    "correction": "شهاب بن شرنفة",
-   "state": "suspected",
-   "evidence": "The same author in Ghāyat al-Nihāyah (Dār al-Ṣaḥābah) 1/496-497 spells it out: بضم الشين وسكون الراء وفتح النون وضمها, and adds that some misread it as شريفة. Another edition of al-Nashr has not been compared yet."
+   "state": "confirmed",
+   "evidence": "The same author in Ghāyat al-Nihāyah (Dār al-Ṣaḥābah) 1/496-497 spells it out: بضم الشين وسكون الراء وفتح النون وضمها, and adds that some misread it as شريفة. The King Fahd edition of al-Nashr (1435), p. 493, has شرنفة, and its note 5 names the misprint."
   },
   {
    "id": "m0011",
-   "kind": "print",
+   "kind": "copyist",
    "book": "nashr-dabba",
    "page": "1/165",
    "as_it_stands": "الحارث بن عبد الله الهمذانى",
    "correction": "الحارث بن عبد الله الهمدانى",
    "state": "suspected",
-   "evidence": "The same author in Ghāyat al-Nihāyah (Dār al-Ṣaḥābah) 1/311: الحارث بن عبد الله الهمداني الكوفي الأعور. Another edition of al-Nashr has not been compared yet."
+   "evidence": "The same author in Ghāyat al-Nihāyah (Dār al-Ṣaḥābah) 1/311: الحارث بن عبد الله الهمداني الكوفي الأعور. The King Fahd edition of al-Nashr (1435), p. 443, has الهمذاني too, without a note. So it is not a mistake of the print alone."
   },
   {
    "id": "m0012",
@@ -118,8 +118,8 @@
    "page": "1/172",
    "as_it_stands": "عيسى بن عمر الهمذانى",
    "correction": "عيسى بن عمر الهمدانى",
-   "state": "suspected",
-   "evidence": "The same author in Ghāyat al-Nihāyah (Dār al-Ṣaḥābah) 2/878: عيسى بن عمر أبو عمر الهمداني الكوفي. Al-Taysīr (ed. al-Shaghdalī) p. 104 also prints الهمداني. Another edition of al-Nashr has not been compared yet."
+   "state": "confirmed",
+   "evidence": "The same author in Ghāyat al-Nihāyah (Dār al-Ṣaḥābah) 2/878: عيسى بن عمر أبو عمر الهمداني الكوفي. Al-Taysīr (ed. al-Shaghdalī) p. 104 also prints الهمداني. The King Fahd edition of al-Nashr (1435), p. 460, has الهمداني."
   },
   {
    "id": "m0013",
@@ -158,8 +158,8 @@
    "page": "1/407",
    "as_it_stands": "خففت فى مذهب من يبدلها ولم تبدل لحركتها",
    "correction": "حققت فى مذهب من يبدلها ولم تبدل لحركتها",
-   "state": "suspected",
-   "evidence": "On a vowelless hamzah that takes a vowel from the next word. The sentence goes on: \"and is not turned, because of its vowel\", which asks for \"said in full\" and not for \"made light\". No other edition and no manuscript has been compared yet."
+   "state": "confirmed",
+   "evidence": "On a vowelless hamzah that takes a vowel from the next word. The sentence goes on: \"and is not turned, because of its vowel\", which asks for \"said in full\" and not for \"made light\". The King Fahd edition of al-Nashr (1435), p. 977, has حققت, and its note 5 names the misprint."
   },
   {
    "id": "m0017",
@@ -168,8 +168,38 @@
    "page": "1/421",
    "as_it_stands": "وروى آخرون السكت عن حمزة من الروايتين غلى حرف المد أيضا",
    "correction": "وروى آخرون السكت عن حمزة من الروايتين على حرف المد أيضا",
-   "state": "suspected",
-   "evidence": "On the pause on a long vowel. The word غلى gives no sense here, and the sentence asks for على, \"on\". No other edition and no manuscript has been compared yet."
+   "state": "confirmed",
+   "evidence": "On the pause on a long vowel. The word غلى gives no sense here, and the sentence asks for على, \"on\". The King Fahd edition of al-Nashr (1435), p. 1009, has على حرف المد أيضا."
+  },
+  {
+   "id": "m0018",
+   "kind": "print",
+   "book": "nashr-dabba",
+   "page": "2/97",
+   "as_it_stands": "وصاحب التجريد وأبو القاسم خلف بن خاقان",
+   "correction": "وصاحب التجريد وأحسبه من أجل الضمة، وذكر الوجهين أبو محمد مكي، وأبو عبد الله بن شريح، والآخرون على الترقيق فقط من أجل الياء الساكنة. سادسها: حيران فخمها من أجل عدم الصرف صاحب التجريد وأبو القاسم خلف بن خاقان",
+   "state": "confirmed",
+   "evidence": "The print skips from one صاحب التجريد to the next, and so gives to عشيرتكم (9:24) what is said of حيران (6:71). The King Fahd edition of al-Nashr (1435), p. 1357, has the lost words, and its note 2 names the loss."
+  },
+  {
+   "id": "m0019",
+   "kind": "print",
+   "book": "nashr-dabba",
+   "page": "2/137",
+   "as_it_stands": "ووال. وبان",
+   "correction": "ووال وباق",
+   "state": "confirmed",
+   "evidence": "Ibn Kathīr's four words with a yāʾ in stopping. The fourth is باق (16:96), named on page 136. The King Fahd edition of al-Nashr (1435), p. 1440, has باق, and its note 1 names the misprint."
+  },
+  {
+   "id": "m0020",
+   "kind": "print",
+   "book": "nashr-dabba",
+   "page": "2/98",
+   "as_it_stands": "وانفرد بتفخيم (حذركم)",
+   "correction": "وانفرد بتفخيم حذرهم",
+   "state": "confirmed",
+   "evidence": "The print names the same word twice. The King Fahd edition of al-Nashr (1435), p. 1359, has حذرهم (4:102), and its note 2 names the misprint."
   }
  ]
 }

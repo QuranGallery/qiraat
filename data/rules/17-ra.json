@@ -1,0 +1,3946 @@
+{
+ "format": 1,
+ "rule": "ra",
+ "title": "The thick and the light rāʾ",
+ "agreed": [
+  {
+   "scope": "When a raised letter comes after the rāʾ in the same word, as in صراط (1:7), فراق (18:78) and إعراضا (4:128)",
+   "book": "nashr-dabba",
+   "page": "2/93",
+   "quote": "فمتى وقع بعد الراء حرف استعلاء فإنه يفخمها كسائر القراء",
+   "says": "On al-Azraq from Warsh: the rāʾ is thick for him as it is for the others. الإشراق (38:18) has a part of its own. A raised letter that begins the next word does not count (al-Nashr 2/98)."
+  },
+  {
+   "scope": "When a raised letter comes after the rāʾ in the same word, as in صراط (1:7), فراق (18:78) and إعراضا (4:128)",
+   "book": "shatibiyyah-zubi-1431",
+   "page": "29",
+   "verse": "350",
+   "quote": "وما حرف الاستعلاء بعد فراؤه لكلهم التفخيم فيها تذللا",
+   "says": "The rāʾ is thick for all."
+  },
+  {
+   "scope": "When the rāʾ is said twice, as in ضرارا (2:231), فرارا (18:18), الفرار (33:16), مدرارا (6:6) and إسرارا (71:9)",
+   "book": "nashr-dabba",
+   "page": "2/93",
+   "quote": "فان تكرر فانه يفخمها",
+   "says": "On al-Azraq from Warsh: the first rāʾ is thick, as with the others."
+  },
+  {
+   "scope": "When a ṣād, ṭāʾ or qāf without a vowel is between the kasrah and the rāʾ, as in إصرا (2:286), مصرا (2:61), قطرا (18:96), فطرت (30:30) and وقرا (51:2)",
+   "book": "nashr-dabba",
+   "page": "2/93",
+   "quote": "وقد فخمها الأزرق عند هذه الثلاثة الأحرف فى المواضع المذكورة بلا خلاف",
+   "says": "The rāʾ is thick for al-Azraq from Warsh too."
+  },
+  {
+   "scope": "إخراج (2:240) and its like",
+   "book": "nashr-dabba",
+   "page": "2/93",
+   "quote": "فرقق الراء عنده من غير خلاف",
+   "says": "The khāʾ is no barrier for al-Azraq from Warsh: he has the rāʾ light."
+  },
+  {
+   "scope": "إبراهيم (2:124), عمران (3:33) and إسرائيل (2:40)",
+   "book": "nashr-dabba",
+   "page": "2/94",
+   "quote": "ولم يختلف فى تفخيم الراء من هذه الألفاظ المذكورة",
+   "says": "The rāʾ of these foreign names is thick for all."
+  },
+  {
+   "scope": "When the kasrah is that of a letter that can be left out, as in برسول (61:6) and لربك (108:2)",
+   "book": "taysir-shaghdali-1436",
+   "page": "238",
+   "quote": "ولا خلاف عنه في إخلاص فتحة الراء إذا كانت الكسرة غير لازمة",
+   "says": "The rāʾ is thick for Warsh too."
+  },
+  {
+   "scope": "A rāʾ with a fatḥah, with a ḍammah or without a vowel, after a fatḥah or a ḍammah, as in حذر (2:19), العسر (2:185) and كرسيه (2:255)",
+   "book": "taysir-shaghdali-1436",
+   "page": "239",
+   "quote": "فهي مفخمة بإجماع",
+   "says": "The rāʾ is thick for all. بشرر (77:32) has a part of its own above, as Warsh has it light."
+  },
+  {
+   "scope": "A rāʾ with a kasrah, as in رزق (2:60) and الفجر (89:1), when going on",
+   "book": "nashr-dabba",
+   "page": "2/100",
+   "quote": "وأما الراء المكسورة فإنها مرققة لجميع القراء من غير خلف عن أحد منهم",
+   "says": "The rāʾ is light for all."
+  },
+  {
+   "scope": "A rāʾ without a vowel after a kasrah, as in فرعون (2:49) and مرية (11:17)",
+   "book": "nashr-dabba",
+   "page": "2/103",
+   "quote": "لوقوعها ساكنة بعد كسر",
+   "says": "The rāʾ is light for all."
+  },
+  {
+   "scope": "A rāʾ without a vowel after a kasrah, with a raised letter after it, as in قرطاس (6:7), فرقة (9:122), إرصادا (9:107), مرصادا (78:21) and لبالمرصاد (89:14)",
+   "book": "nashr-dabba",
+   "page": "2/103",
+   "quote": "فلا خلاف فى تفخيمها من أجل حرف الاستعلاء",
+   "says": "The rāʾ is thick for all. The page rejects a report of a light rāʾ here. فرق (26:63) has a part of its own, and a raised letter that begins the next word does not count."
+  },
+  {
+   "scope": "A rāʾ without a vowel after a kasrah that is not of the word itself, as in أم ارتابوا (24:50)",
+   "book": "taysir-shaghdali-1436",
+   "page": "240",
+   "quote": "وكذلك إن ولي الراء الساكنة كسرة عارضة",
+   "says": "It too is thick for all."
+  }
+ ],
+ "entries": [
+  {
+   "id": "ra.fathah",
+   "title": "A rāʾ with a fatḥah after a kasrah or a yāʾ",
+   "scope": "When a rāʾ with a fatḥah comes in the middle or at the end of a word, and before it in the same word comes a kasrah, a kasrah and then a letter without a vowel, or a yāʾ without a vowel, as in الآخرة (2:94), السحر (2:102) and الخيرات (2:148)",
+   "note": "The words that are taken out are under \"What the books say is agreed\", and the words that the books differ on have parts of their own.",
+   "ways": [
+    {
+     "id": "thick",
+     "description": "The rāʾ is thick (tafkhīm)"
+    },
+    {
+     "id": "light",
+     "description": "The rāʾ is light (tarqīq)"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "233",
+     "quote": "اعلم أن ورشا كان يميل فتحة الراء قليلا",
+     "gives": [
+      {
+       "way": "light",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "By a slight tilt al-Dānī means the light rāʾ, as the editor and al-Nashr 2/90 to 91 explain. He has it so after a kasrah or a yāʾ, also with a letter without a vowel after the kasrah, and with or without tanwīn."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "254",
+     "quote": "اعلم أن ورشاً كان يميل فتحة الراء قليلاً بين اللفظين",
+     "gives": [
+      {
+       "way": "light",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "By this the book means the light rāʾ. He has it so after a kasrah or a yāʾ, also with a letter without a vowel after the kasrah, and with or without tanwīn."
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "28",
+     "verse": "343",
+     "quote": "ورقق ورش كل راء وقبلها مسكنة ياء أو الكسر موصلا",
+     "gives": [
+      {
+       "way": "light",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/93",
+     "quote": "فإن الأزرق له فيها مذهب خالف سائر القراء وهو الترقيق مطلقا",
+     "gives": [
+      {
+       "way": "light",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "On al-Azraq: when the rāʾ with a fatḥah comes in the middle or at the end of a word, after a kasrah or a yāʾ without a vowel."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "239",
+     "quote": "وقرأ الباقون بإخلاص الفتح للراء في جميع ما تقدم",
+     "gives": [
+      {
+       "way": "thick",
+       "rest_of": "seven",
+       "except": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "256",
+     "quote": "وقرأ الباقون بإخلاص الفتح للراء في جميع ما تقدم",
+     "gives": [
+      {
+       "way": "thick",
+       "rest_of": "ten",
+       "except": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "18",
+     "verse": "46",
+     "quote": "كقالون راءات ولامات اتلها",
+     "gives": [
+      {
+       "way": "thick",
+       "readers": [
+        "abu-jafar"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "Abū Jaʿfar has the rāʾ as Qālūn has it."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/93",
+     "quote": "فإن الأزرق له فيها مذهب خالف سائر القراء وهو الترقيق مطلقا",
+     "gives": [
+      {
+       "way": "thick",
+       "rest_of": "ten",
+       "except": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "The page has all agree on the thick rāʾ, and al-Azraq from Warsh alone go against them."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/93",
+     "quote": "فإن الأزرق له فيها مذهب خالف سائر القراء وهو الترقيق مطلقا",
+     "gives": [
+      {
+       "way": "thick",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "On Warsh by al-Aṣbahānī: he is among \"the others\" from whom al-Azraq differs."
+    }
+   ],
+   "why": []
+  },
+  {
+   "id": "ra.dhikra",
+   "title": "ذكرا, سترا, وزرا, إمرا, حجرا, صهرا",
+   "scope": "In ذكرا (2:200), سترا (18:90), وزرا (20:100), إمرا (18:71), حجرا (25:22) and صهرا (25:54), wherever they come with tanwīn",
+   "note": "In صهرا some of those who have the other five thick have it light, as the hāʾ is a hidden letter (al-Nashr 2/95). Al-Dānī and al-Shāṭibī do not.",
+   "ways": [
+    {
+     "id": "thick",
+     "description": "The rāʾ is thick (tafkhīm)"
+    },
+    {
+     "id": "light",
+     "description": "The rāʾ is light (tarqīq)"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "237",
+     "quote": "وما كان من نحو هذا فأخلص الفتح للراء في ذلك كله",
+     "gives": [
+      {
+       "way": "thick",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The words are listed on pages 236 and 237. These six are among them."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "255",
+     "quote": "فأخلص الفتح للراء في ذلك كله من أجل حرف الاستعلاء والعجمة وتكرير الراء",
+     "gives": [
+      {
+       "way": "thick",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The words are listed just before. These six are among them."
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "28",
+     "verse": "346",
+     "quote": "وتفخيمه ذكرا وسترا وبابه لدى جلة الأصحاب أعمر أرحلا",
+     "gives": [
+      {
+       "way": "thick",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "\"With the great ones of the companions\" the thick way is the better kept. The verse lets one understand that there is another way."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/95",
+     "quote": "وذهب الجمهور إلى التفصيل فاستثنوا ما كان بعد ساكن صحيح مظهر وهو الكلمات الست",
+     "gives": [
+      {
+       "way": "thick",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "On Warsh by al-Azraq. The page names al-Dānī and al-Shāṭibī for it."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/94",
+     "quote": "فذهب بعضهم إلى عدم استثنائه مطلقا على أى وزن كان",
+     "gives": [
+      {
+       "way": "light",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "On Warsh by al-Azraq: some take no word with tanwīn out, and have all of them light, in going on and in stopping."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "239",
+     "quote": "وقرأ الباقون بإخلاص الفتح للراء في جميع ما تقدم",
+     "gives": [
+      {
+       "way": "thick",
+       "rest_of": "seven",
+       "except": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "256",
+     "quote": "وقرأ الباقون بإخلاص الفتح للراء في جميع ما تقدم",
+     "gives": [
+      {
+       "way": "thick",
+       "rest_of": "ten",
+       "except": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "18",
+     "verse": "46",
+     "quote": "كقالون راءات ولامات اتلها",
+     "gives": [
+      {
+       "way": "thick",
+       "readers": [
+        "abu-jafar"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "Abū Jaʿfar has the rāʾ as Qālūn has it."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/93",
+     "quote": "فإن الأزرق له فيها مذهب خالف سائر القراء وهو الترقيق مطلقا",
+     "gives": [
+      {
+       "way": "thick",
+       "rest_of": "ten",
+       "except": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "The page has all agree on the thick rāʾ, and al-Azraq from Warsh alone go against them."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/93",
+     "quote": "فإن الأزرق له فيها مذهب خالف سائر القراء وهو الترقيق مطلقا",
+     "gives": [
+      {
+       "way": "thick",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "On Warsh by al-Aṣbahānī: he is among \"the others\" from whom al-Azraq differs."
+    }
+   ],
+   "why": []
+  },
+  {
+   "id": "ra.tanwin",
+   "title": "شاكرا, خبيرا, خيرا, سرا and other words with tanwīn",
+   "scope": "In the other words that end in a rāʾ with tanwīn of fatḥah after a kasrah or a yāʾ, as in شاكرا (4:147), خبيرا (4:35), خيرا (2:158), and in سرا (2:235) and مستقرا (25:24)",
+   "note": "Makkī alone, in his second way, has words like خبيرا light when stopping and thick when going on, and no others (al-Nashr 2/96). After a doubled letter, as in سرا and مستقرا, most have the rāʾ light, since the two letters are said as one (al-Nashr 2/95).",
+   "ways": [
+    {
+     "id": "thick",
+     "description": "The rāʾ is thick (tafkhīm)"
+    },
+    {
+     "id": "light",
+     "description": "The rāʾ is light (tarqīq)"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "233",
+     "quote": "اعلم أن ورشا كان يميل فتحة الراء قليلا",
+     "gives": [
+      {
+       "way": "light",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "By a slight tilt al-Dānī means the light rāʾ, as the editor and al-Nashr 2/90 to 91 explain. He has it so after a kasrah or a yāʾ, also with a letter without a vowel after the kasrah, and with or without tanwīn. Pages 234 and 235 name صابرا, خبيرا, خيرا and others."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "254",
+     "quote": "اعلم أن ورشاً كان يميل فتحة الراء قليلاً بين اللفظين",
+     "gives": [
+      {
+       "way": "light",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "By this the book means the light rāʾ. He has it so after a kasrah or a yāʾ, also with a letter without a vowel after the kasrah, and with or without tanwīn. The page names صابراً, خيراً and others."
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "28",
+     "verse": "343",
+     "quote": "ورقق ورش كل راء وقبلها مسكنة ياء أو الكسر موصلا",
+     "gives": [
+      {
+       "way": "light",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/96",
+     "quote": "فذهب بعضهم إلى ترقيقه فى الحالين",
+     "gives": [
+      {
+       "way": "light",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "On Warsh by al-Azraq, in going on and in stopping. The page names al-Dānī and al-Shāṭibī for it."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/94",
+     "quote": "وذهب آخرون إلى استثناء ذلك كله وتفخيمه من أجل التنوين",
+     "gives": [
+      {
+       "way": "thick",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "On Warsh by al-Azraq: they take out every word with tanwīn."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/96",
+     "quote": "تفخيم ذلك وصلا من أجل التنوين والوقف عليه بالترقيق",
+     "gives": [
+      {
+       "way": "thick",
+       "readers": [
+        "nafi.warsh"
+       ]
+      },
+      {
+       "way": "light",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "On Warsh by al-Azraq: others have it thick when going on and light when stopping."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "239",
+     "quote": "وقرأ الباقون بإخلاص الفتح للراء في جميع ما تقدم",
+     "gives": [
+      {
+       "way": "thick",
+       "rest_of": "seven",
+       "except": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "256",
+     "quote": "وقرأ الباقون بإخلاص الفتح للراء في جميع ما تقدم",
+     "gives": [
+      {
+       "way": "thick",
+       "rest_of": "ten",
+       "except": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "18",
+     "verse": "46",
+     "quote": "كقالون راءات ولامات اتلها",
+     "gives": [
+      {
+       "way": "thick",
+       "readers": [
+        "abu-jafar"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "Abū Jaʿfar has the rāʾ as Qālūn has it."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/93",
+     "quote": "فإن الأزرق له فيها مذهب خالف سائر القراء وهو الترقيق مطلقا",
+     "gives": [
+      {
+       "way": "thick",
+       "rest_of": "ten",
+       "except": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "The page has all agree on the thick rāʾ, and al-Azraq from Warsh alone go against them."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/93",
+     "quote": "فإن الأزرق له فيها مذهب خالف سائر القراء وهو الترقيق مطلقا",
+     "gives": [
+      {
+       "way": "thick",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "On Warsh by al-Aṣbahānī: he is among \"the others\" from whom al-Azraq differs."
+    }
+   ],
+   "why": []
+  },
+  {
+   "id": "ra.iram",
+   "title": "إرم (89:7)",
+   "scope": "In إرم ذات العماد (89:7)",
+   "ways": [
+    {
+     "id": "thick",
+     "description": "The rāʾ is thick (tafkhīm)"
+    },
+    {
+     "id": "light",
+     "description": "The rāʾ is light (tarqīq)"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "237",
+     "quote": "وما كان من نحو هذا فأخلص الفتح للراء في ذلك كله",
+     "gives": [
+      {
+       "way": "thick",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The words are listed on pages 236 and 237. إرم ذات العماد is among them."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "255",
+     "quote": "فأخلص الفتح للراء في ذلك كله من أجل حرف الاستعلاء والعجمة وتكرير الراء",
+     "gives": [
+      {
+       "way": "thick",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The words are listed just before. إرم ذات العماد is among them."
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "28",
+     "verse": "345",
+     "quote": "وفخمها فى الأعجمى وفى إرم",
+     "gives": [
+      {
+       "way": "thick",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/96",
+     "quote": "وذهب الباقون إلى تفخيمها من أجل العجمة وهو الذى فى التيسير",
+     "gives": [
+      {
+       "way": "thick",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "On Warsh by al-Azraq. The page calls both ways sound."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/96",
+     "quote": "ذهب إلى ترقيقها من أجل الكسرة قبلها أبو الحسن بن غلبون",
+     "gives": [
+      {
+       "way": "light",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "On Warsh by al-Azraq. The page names three more."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "239",
+     "quote": "وقرأ الباقون بإخلاص الفتح للراء في جميع ما تقدم",
+     "gives": [
+      {
+       "way": "thick",
+       "rest_of": "seven",
+       "except": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "256",
+     "quote": "وقرأ الباقون بإخلاص الفتح للراء في جميع ما تقدم",
+     "gives": [
+      {
+       "way": "thick",
+       "rest_of": "ten",
+       "except": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "18",
+     "verse": "46",
+     "quote": "كقالون راءات ولامات اتلها",
+     "gives": [
+      {
+       "way": "thick",
+       "readers": [
+        "abu-jafar"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "Abū Jaʿfar has the rāʾ as Qālūn has it."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/93",
+     "quote": "فإن الأزرق له فيها مذهب خالف سائر القراء وهو الترقيق مطلقا",
+     "gives": [
+      {
+       "way": "thick",
+       "rest_of": "ten",
+       "except": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "The page has all agree on the thick rāʾ, and al-Azraq from Warsh alone go against them."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/93",
+     "quote": "فإن الأزرق له فيها مذهب خالف سائر القراء وهو الترقيق مطلقا",
+     "gives": [
+      {
+       "way": "thick",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "On Warsh by al-Aṣbahānī: he is among \"the others\" from whom al-Azraq differs."
+    }
+   ],
+   "why": [
+    {
+     "way": "thick",
+     "book": "nashr-dabba",
+     "page": "2/96",
+     "quote": "والوجهان صحيحان من أجل الخلاف فى عجمتها",
+     "says": "The difference comes from this: whether the word is foreign or not."
+    }
+   ]
+  },
+  {
+   "id": "ra.siraan",
+   "title": "سراعا, ذراعا, ذراعيه",
+   "scope": "In سراعا (50:44, 70:43), ذراعا (69:32) and ذراعيه (18:18)",
+   "ways": [
+    {
+     "id": "thick",
+     "description": "The rāʾ is thick (tafkhīm)"
+    },
+    {
+     "id": "light",
+     "description": "The rāʾ is light (tarqīq)"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "233",
+     "quote": "اعلم أن ورشا كان يميل فتحة الراء قليلا",
+     "gives": [
+      {
+       "way": "light",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "By a slight tilt al-Dānī means the light rāʾ, as the editor and al-Nashr 2/90 to 91 explain. He has it so after a kasrah or a yāʾ, also with a letter without a vowel after the kasrah, and with or without tanwīn."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "254",
+     "quote": "اعلم أن ورشاً كان يميل فتحة الراء قليلاً بين اللفظين",
+     "gives": [
+      {
+       "way": "light",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "By this the book means the light rāʾ. He has it so after a kasrah or a yāʾ, also with a letter without a vowel after the kasrah, and with or without tanwīn."
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "28",
+     "verse": "343",
+     "quote": "ورقق ورش كل راء وقبلها مسكنة ياء أو الكسر موصلا",
+     "gives": [
+      {
+       "way": "light",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/96",
+     "quote": "ورققها الآخرون من أجل الكسرة وهو الذى فى التيسير",
+     "gives": [
+      {
+       "way": "light",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "On Warsh by al-Azraq. The page names al-Shāṭibiyyah too."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/96",
+     "quote": "ففخمها من أجل العين صاحب العنوان",
+     "gives": [
+      {
+       "way": "thick",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "On Warsh by al-Azraq. The page names four more."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "239",
+     "quote": "وقرأ الباقون بإخلاص الفتح للراء في جميع ما تقدم",
+     "gives": [
+      {
+       "way": "thick",
+       "rest_of": "seven",
+       "except": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "256",
+     "quote": "وقرأ الباقون بإخلاص الفتح للراء في جميع ما تقدم",
+     "gives": [
+      {
+       "way": "thick",
+       "rest_of": "ten",
+       "except": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "18",
+     "verse": "46",
+     "quote": "كقالون راءات ولامات اتلها",
+     "gives": [
+      {
+       "way": "thick",
+       "readers": [
+        "abu-jafar"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "Abū Jaʿfar has the rāʾ as Qālūn has it."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/93",
+     "quote": "فإن الأزرق له فيها مذهب خالف سائر القراء وهو الترقيق مطلقا",
+     "gives": [
+      {
+       "way": "thick",
+       "rest_of": "ten",
+       "except": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "The page has all agree on the thick rāʾ, and al-Azraq from Warsh alone go against them."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/93",
+     "quote": "فإن الأزرق له فيها مذهب خالف سائر القراء وهو الترقيق مطلقا",
+     "gives": [
+      {
+       "way": "thick",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "On Warsh by al-Aṣbahānī: he is among \"the others\" from whom al-Azraq differs."
+    }
+   ],
+   "why": [
+    {
+     "way": "thick",
+     "book": "nashr-dabba",
+     "page": "2/96",
+     "quote": "ففخمها من أجل العين صاحب العنوان",
+     "says": "Because of the letter ʿayn after it."
+    }
+   ]
+  },
+  {
+   "id": "ra.iftira",
+   "title": "افتراء and مراء",
+   "scope": "In افتراء (6:138, 6:140) and مراء (18:22)",
+   "ways": [
+    {
+     "id": "thick",
+     "description": "The rāʾ is thick (tafkhīm)"
+    },
+    {
+     "id": "light",
+     "description": "The rāʾ is light (tarqīq)"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "233",
+     "quote": "اعلم أن ورشا كان يميل فتحة الراء قليلا",
+     "gives": [
+      {
+       "way": "light",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "By a slight tilt al-Dānī means the light rāʾ, as the editor and al-Nashr 2/90 to 91 explain. He has it so after a kasrah or a yāʾ, also with a letter without a vowel after the kasrah, and with or without tanwīn."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "254",
+     "quote": "اعلم أن ورشاً كان يميل فتحة الراء قليلاً بين اللفظين",
+     "gives": [
+      {
+       "way": "light",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "By this the book means the light rāʾ. He has it so after a kasrah or a yāʾ, also with a letter without a vowel after the kasrah, and with or without tanwīn."
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "28",
+     "verse": "343",
+     "quote": "ورقق ورش كل راء وقبلها مسكنة ياء أو الكسر موصلا",
+     "gives": [
+      {
+       "way": "light",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/97",
+     "quote": "ورققها الآخرون من أجل الكسرة وذكر الدانى الوجهين فى جامع البيان",
+     "gives": [
+      {
+       "way": "light",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "On Warsh by al-Azraq."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/97",
+     "quote": "ففخمها من أجل الهمزة ابن غلبون صاحب التذكرة",
+     "gives": [
+      {
+       "way": "thick",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "On Warsh by al-Azraq. The page names two more."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "239",
+     "quote": "وقرأ الباقون بإخلاص الفتح للراء في جميع ما تقدم",
+     "gives": [
+      {
+       "way": "thick",
+       "rest_of": "seven",
+       "except": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "256",
+     "quote": "وقرأ الباقون بإخلاص الفتح للراء في جميع ما تقدم",
+     "gives": [
+      {
+       "way": "thick",
+       "rest_of": "ten",
+       "except": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "18",
+     "verse": "46",
+     "quote": "كقالون راءات ولامات اتلها",
+     "gives": [
+      {
+       "way": "thick",
+       "readers": [
+        "abu-jafar"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "Abū Jaʿfar has the rāʾ as Qālūn has it."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/93",
+     "quote": "فإن الأزرق له فيها مذهب خالف سائر القراء وهو الترقيق مطلقا",
+     "gives": [
+      {
+       "way": "thick",
+       "rest_of": "ten",
+       "except": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "The page has all agree on the thick rāʾ, and al-Azraq from Warsh alone go against them."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/93",
+     "quote": "فإن الأزرق له فيها مذهب خالف سائر القراء وهو الترقيق مطلقا",
+     "gives": [
+      {
+       "way": "thick",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "On Warsh by al-Aṣbahānī: he is among \"the others\" from whom al-Azraq differs."
+    }
+   ],
+   "why": [
+    {
+     "way": "thick",
+     "book": "nashr-dabba",
+     "page": "2/97",
+     "quote": "ففخمها من أجل الهمزة ابن غلبون صاحب التذكرة",
+     "says": "Because of the hamzah after the alif."
+    }
+   ]
+  },
+  {
+   "id": "ra.sahirani",
+   "title": "ساحران, تنتصران, طهرا",
+   "scope": "In ساحران (20:63, and 28:48 for those who read this word there), تنتصران (55:35) and طهرا (2:125)",
+   "ways": [
+    {
+     "id": "thick",
+     "description": "The rāʾ is thick (tafkhīm)"
+    },
+    {
+     "id": "light",
+     "description": "The rāʾ is light (tarqīq)"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "233",
+     "quote": "اعلم أن ورشا كان يميل فتحة الراء قليلا",
+     "gives": [
+      {
+       "way": "light",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "By a slight tilt al-Dānī means the light rāʾ, as the editor and al-Nashr 2/90 to 91 explain. He has it so after a kasrah or a yāʾ, also with a letter without a vowel after the kasrah, and with or without tanwīn. Page 234 names طهرا and ساحران."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "254",
+     "quote": "اعلم أن ورشاً كان يميل فتحة الراء قليلاً بين اللفظين",
+     "gives": [
+      {
+       "way": "light",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "By this the book means the light rāʾ. He has it so after a kasrah or a yāʾ, also with a letter without a vowel after the kasrah, and with or without tanwīn. The page names طهرا and ساحران."
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "28",
+     "verse": "343",
+     "quote": "ورقق ورش كل راء وقبلها مسكنة ياء أو الكسر موصلا",
+     "gives": [
+      {
+       "way": "light",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/97",
+     "quote": "ورققها الآخرون من أجل الكسرة والوجهان جميعا فى جامع البيان",
+     "gives": [
+      {
+       "way": "light",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "On Warsh by al-Azraq."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/97",
+     "quote": "ففخمها من أجل ألف التثنية أبو معشر الطبرى",
+     "gives": [
+      {
+       "way": "thick",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "On Warsh by al-Azraq. The page names two more."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "239",
+     "quote": "وقرأ الباقون بإخلاص الفتح للراء في جميع ما تقدم",
+     "gives": [
+      {
+       "way": "thick",
+       "rest_of": "seven",
+       "except": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "256",
+     "quote": "وقرأ الباقون بإخلاص الفتح للراء في جميع ما تقدم",
+     "gives": [
+      {
+       "way": "thick",
+       "rest_of": "ten",
+       "except": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "18",
+     "verse": "46",
+     "quote": "كقالون راءات ولامات اتلها",
+     "gives": [
+      {
+       "way": "thick",
+       "readers": [
+        "abu-jafar"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "Abū Jaʿfar has the rāʾ as Qālūn has it."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/93",
+     "quote": "فإن الأزرق له فيها مذهب خالف سائر القراء وهو الترقيق مطلقا",
+     "gives": [
+      {
+       "way": "thick",
+       "rest_of": "ten",
+       "except": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "The page has all agree on the thick rāʾ, and al-Azraq from Warsh alone go against them."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/93",
+     "quote": "فإن الأزرق له فيها مذهب خالف سائر القراء وهو الترقيق مطلقا",
+     "gives": [
+      {
+       "way": "thick",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "On Warsh by al-Aṣbahānī: he is among \"the others\" from whom al-Azraq differs."
+    }
+   ],
+   "why": [
+    {
+     "way": "thick",
+     "book": "nashr-dabba",
+     "page": "2/97",
+     "quote": "ففخمها من أجل ألف التثنية أبو معشر الطبرى",
+     "says": "Because of the alif that stands for two."
+    }
+   ]
+  },
+  {
+   "id": "ra.ashiratukum",
+   "title": "عشيرتكم (9:24)",
+   "scope": "In وعشيرتكم (9:24)",
+   "note": "In the print of al-Ḍabbāʿ (2/97) the end of the words on this word and the beginning of those on حيران are lost. They are cited here from the King Fahd edition.",
+   "ways": [
+    {
+     "id": "thick",
+     "description": "The rāʾ is thick (tafkhīm)"
+    },
+    {
+     "id": "light",
+     "description": "The rāʾ is light (tarqīq)"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "233",
+     "quote": "اعلم أن ورشا كان يميل فتحة الراء قليلا",
+     "gives": [
+      {
+       "way": "light",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "By a slight tilt al-Dānī means the light rāʾ, as the editor and al-Nashr 2/90 to 91 explain. He has it so after a kasrah or a yāʾ, also with a letter without a vowel after the kasrah, and with or without tanwīn."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "254",
+     "quote": "اعلم أن ورشاً كان يميل فتحة الراء قليلاً بين اللفظين",
+     "gives": [
+      {
+       "way": "light",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "By this the book means the light rāʾ. He has it so after a kasrah or a yāʾ, also with a letter without a vowel after the kasrah, and with or without tanwīn."
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "28",
+     "verse": "343",
+     "quote": "ورقق ورش كل راء وقبلها مسكنة ياء أو الكسر موصلا",
+     "gives": [
+      {
+       "way": "light",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/93",
+     "quote": "فإن الأزرق له فيها مذهب خالف سائر القراء وهو الترقيق مطلقا",
+     "gives": [
+      {
+       "way": "light",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "On al-Azraq: when the rāʾ with a fatḥah comes in the middle or at the end of a word, after a kasrah or a yāʾ without a vowel."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/97",
+     "quote": "فخمها أبو العباس المهدوى وأبو عبدالله بن سفيان وصاحب التجريد",
+     "gives": [
+      {
+       "way": "thick",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "On Warsh by al-Azraq."
+    },
+    {
+     "book": "nashr-shinqiti-1435",
+     "page": "1357",
+     "quote": "وذكر الوجهين أبو محمد مكي، وأبو عبد الله بن شريح",
+     "gives": [
+      {
+       "way": "thick",
+       "readers": [
+        "nafi.warsh"
+       ]
+      },
+      {
+       "way": "light",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "On Warsh by al-Azraq."
+    },
+    {
+     "book": "nashr-shinqiti-1435",
+     "page": "1357",
+     "quote": "والآخرون على الترقيق فقط من أجل الياء الساكنة",
+     "gives": [
+      {
+       "way": "light",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "On Warsh by al-Azraq."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "239",
+     "quote": "وقرأ الباقون بإخلاص الفتح للراء في جميع ما تقدم",
+     "gives": [
+      {
+       "way": "thick",
+       "rest_of": "seven",
+       "except": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "256",
+     "quote": "وقرأ الباقون بإخلاص الفتح للراء في جميع ما تقدم",
+     "gives": [
+      {
+       "way": "thick",
+       "rest_of": "ten",
+       "except": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "18",
+     "verse": "46",
+     "quote": "كقالون راءات ولامات اتلها",
+     "gives": [
+      {
+       "way": "thick",
+       "readers": [
+        "abu-jafar"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "Abū Jaʿfar has the rāʾ as Qālūn has it."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/93",
+     "quote": "فإن الأزرق له فيها مذهب خالف سائر القراء وهو الترقيق مطلقا",
+     "gives": [
+      {
+       "way": "thick",
+       "rest_of": "ten",
+       "except": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "The page has all agree on the thick rāʾ, and al-Azraq from Warsh alone go against them."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/93",
+     "quote": "فإن الأزرق له فيها مذهب خالف سائر القراء وهو الترقيق مطلقا",
+     "gives": [
+      {
+       "way": "thick",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "On Warsh by al-Aṣbahānī: he is among \"the others\" from whom al-Azraq differs."
+    }
+   ],
+   "why": [
+    {
+     "way": "light",
+     "book": "nashr-shinqiti-1435",
+     "page": "1357",
+     "quote": "من أجل الياء الساكنة",
+     "says": "Because of the yāʾ without a vowel."
+    },
+    {
+     "way": "thick",
+     "book": "nashr-shinqiti-1435",
+     "page": "1357",
+     "quote": "وأحسبه من أجل الضمة",
+     "says": "The author only thinks so: because of the ḍammah after it."
+    }
+   ]
+  },
+  {
+   "id": "ra.hayran",
+   "title": "حيران (6:71)",
+   "scope": "In حيران (6:71)",
+   "ways": [
+    {
+     "id": "thick",
+     "description": "The rāʾ is thick (tafkhīm)"
+    },
+    {
+     "id": "light",
+     "description": "The rāʾ is light (tarqīq)"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "233",
+     "quote": "اعلم أن ورشا كان يميل فتحة الراء قليلا",
+     "gives": [
+      {
+       "way": "light",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "By a slight tilt al-Dānī means the light rāʾ, as the editor and al-Nashr 2/90 to 91 explain. He has it so after a kasrah or a yāʾ, also with a letter without a vowel after the kasrah, and with or without tanwīn. Page 235 names حيران."
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "28",
+     "verse": "347",
+     "quote": "وحيران بالتفخيم بعض تقبلا",
+     "gives": [
+      {
+       "way": "thick",
+       "readers": [
+        "nafi.warsh"
+       ]
+      },
+      {
+       "way": "light",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "\"Some\" take it thick, so the others have it light by the rule."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "254",
+     "quote": "اعلم أن ورشاً كان يميل فتحة الراء قليلاً بين اللفظين",
+     "gives": [
+      {
+       "way": "light",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "By this the book means the light rāʾ. He has it so after a kasrah or a yāʾ, also with a letter without a vowel after the kasrah, and with or without tanwīn."
+    },
+    {
+     "book": "nashr-shinqiti-1435",
+     "page": "1357",
+     "quote": "فخمها من أجل عدم الصرف صاحب «التجريد»",
+     "gives": [
+      {
+       "way": "thick",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "On Warsh by al-Azraq. Al-Dānī read it so to Ibn Khāqān too, and light to his other teachers."
+    },
+    {
+     "book": "nashr-shinqiti-1435",
+     "page": "1357",
+     "quote": "وقطع به في «التيسير» فخرج عن طريقه فيه",
+     "gives": [
+      {
+       "way": "light",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On Warsh by al-Azraq. \"It\" is the light rāʾ. Al-Taysīr has it so and so leaves its own path, since al-Dānī takes that path from Ibn Khāqān, to whom he read it thick."
+    },
+    {
+     "book": "nashr-shinqiti-1435",
+     "page": "1358",
+     "quote": "والوجهان جميعا في «جامع البيان» و«الكافي» و«الهداية» و«التبصرة» و«تلخيص العبارات» و«الشاطبية»",
+     "gives": [
+      {
+       "way": "thick",
+       "readers": [
+        "nafi.warsh"
+       ]
+      },
+      {
+       "way": "light",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "On Warsh by al-Azraq."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "239",
+     "quote": "وقرأ الباقون بإخلاص الفتح للراء في جميع ما تقدم",
+     "gives": [
+      {
+       "way": "thick",
+       "rest_of": "seven",
+       "except": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "256",
+     "quote": "وقرأ الباقون بإخلاص الفتح للراء في جميع ما تقدم",
+     "gives": [
+      {
+       "way": "thick",
+       "rest_of": "ten",
+       "except": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "18",
+     "verse": "46",
+     "quote": "كقالون راءات ولامات اتلها",
+     "gives": [
+      {
+       "way": "thick",
+       "readers": [
+        "abu-jafar"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "Abū Jaʿfar has the rāʾ as Qālūn has it."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/93",
+     "quote": "فإن الأزرق له فيها مذهب خالف سائر القراء وهو الترقيق مطلقا",
+     "gives": [
+      {
+       "way": "thick",
+       "rest_of": "ten",
+       "except": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "The page has all agree on the thick rāʾ, and al-Azraq from Warsh alone go against them."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/93",
+     "quote": "فإن الأزرق له فيها مذهب خالف سائر القراء وهو الترقيق مطلقا",
+     "gives": [
+      {
+       "way": "thick",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "On Warsh by al-Aṣbahānī: he is among \"the others\" from whom al-Azraq differs."
+    }
+   ],
+   "why": [
+    {
+     "way": "thick",
+     "book": "nashr-shinqiti-1435",
+     "page": "1357",
+     "quote": "فخمها من أجل عدم الصرف",
+     "says": "Because the word does not take tanwīn."
+    }
+   ]
+  },
+  {
+   "id": "ra.wizrak",
+   "title": "وزرك (94:2) and ذكرك (94:4)",
+   "scope": "In وزرك (94:2) and ذكرك (94:4)",
+   "ways": [
+    {
+     "id": "thick",
+     "description": "The rāʾ is thick (tafkhīm)"
+    },
+    {
+     "id": "light",
+     "description": "The rāʾ is light (tarqīq)"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "233",
+     "quote": "اعلم أن ورشا كان يميل فتحة الراء قليلا",
+     "gives": [
+      {
+       "way": "light",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "By a slight tilt al-Dānī means the light rāʾ, as the editor and al-Nashr 2/90 to 91 explain. He has it so after a kasrah or a yāʾ, also with a letter without a vowel after the kasrah, and with or without tanwīn."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "254",
+     "quote": "اعلم أن ورشاً كان يميل فتحة الراء قليلاً بين اللفظين",
+     "gives": [
+      {
+       "way": "light",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "By this the book means the light rāʾ. He has it so after a kasrah or a yāʾ, also with a letter without a vowel after the kasrah, and with or without tanwīn."
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "28",
+     "verse": "344",
+     "quote": "ولم ير فصلا ساكنا بعد كسرة سوى حرف الاستعلا سوى الخا فكملا",
+     "gives": [
+      {
+       "way": "light",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On Warsh: a letter without a vowel after the kasrah is no barrier, unless it is a raised letter other than khāʾ."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/97",
+     "quote": "ورققها الآخرون على القياس",
+     "gives": [
+      {
+       "way": "light",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "On Warsh by al-Azraq."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/97",
+     "quote": "فخمها مكى وصاحب التجريد والمهدوى",
+     "gives": [
+      {
+       "way": "thick",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "On Warsh by al-Azraq. The page names others too."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "239",
+     "quote": "وقرأ الباقون بإخلاص الفتح للراء في جميع ما تقدم",
+     "gives": [
+      {
+       "way": "thick",
+       "rest_of": "seven",
+       "except": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "256",
+     "quote": "وقرأ الباقون بإخلاص الفتح للراء في جميع ما تقدم",
+     "gives": [
+      {
+       "way": "thick",
+       "rest_of": "ten",
+       "except": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "18",
+     "verse": "46",
+     "quote": "كقالون راءات ولامات اتلها",
+     "gives": [
+      {
+       "way": "thick",
+       "readers": [
+        "abu-jafar"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "Abū Jaʿfar has the rāʾ as Qālūn has it."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/93",
+     "quote": "فإن الأزرق له فيها مذهب خالف سائر القراء وهو الترقيق مطلقا",
+     "gives": [
+      {
+       "way": "thick",
+       "rest_of": "ten",
+       "except": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "The page has all agree on the thick rāʾ, and al-Azraq from Warsh alone go against them."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/93",
+     "quote": "فإن الأزرق له فيها مذهب خالف سائر القراء وهو الترقيق مطلقا",
+     "gives": [
+      {
+       "way": "thick",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "On Warsh by al-Aṣbahānī: he is among \"the others\" from whom al-Azraq differs."
+    }
+   ],
+   "why": [
+    {
+     "way": "thick",
+     "book": "nashr-dabba",
+     "page": "2/97",
+     "quote": "من أجل تناسب رؤوس الآى",
+     "says": "So that the ends of the verses go together."
+    }
+   ]
+  },
+  {
+   "id": "ra.wizra-ukhra",
+   "title": "وزر أخرى",
+   "scope": "In وزر أخرى (6:164, 17:15, 35:18, 39:7, 53:38)",
+   "ways": [
+    {
+     "id": "thick",
+     "description": "The rāʾ is thick (tafkhīm)"
+    },
+    {
+     "id": "light",
+     "description": "The rāʾ is light (tarqīq)"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "233",
+     "quote": "اعلم أن ورشا كان يميل فتحة الراء قليلا",
+     "gives": [
+      {
+       "way": "light",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "By a slight tilt al-Dānī means the light rāʾ, as the editor and al-Nashr 2/90 to 91 explain. He has it so after a kasrah or a yāʾ, also with a letter without a vowel after the kasrah, and with or without tanwīn."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "254",
+     "quote": "اعلم أن ورشاً كان يميل فتحة الراء قليلاً بين اللفظين",
+     "gives": [
+      {
+       "way": "light",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "By this the book means the light rāʾ. He has it so after a kasrah or a yāʾ, also with a letter without a vowel after the kasrah, and with or without tanwīn."
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "28",
+     "verse": "344",
+     "quote": "ولم ير فصلا ساكنا بعد كسرة سوى حرف الاستعلا سوى الخا فكملا",
+     "gives": [
+      {
+       "way": "light",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On Warsh: a letter without a vowel after the kasrah is no barrier, unless it is a raised letter other than khāʾ."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/97",
+     "quote": "ورققه الآخرون على القياس",
+     "gives": [
+      {
+       "way": "light",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "On Warsh by al-Azraq."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/97",
+     "quote": "فخمه مكى وفارس بن أحمد وصاحب الهداية والهادى والتجريد",
+     "gives": [
+      {
+       "way": "thick",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "On Warsh by al-Azraq."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "239",
+     "quote": "وقرأ الباقون بإخلاص الفتح للراء في جميع ما تقدم",
+     "gives": [
+      {
+       "way": "thick",
+       "rest_of": "seven",
+       "except": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "256",
+     "quote": "وقرأ الباقون بإخلاص الفتح للراء في جميع ما تقدم",
+     "gives": [
+      {
+       "way": "thick",
+       "rest_of": "ten",
+       "except": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "18",
+     "verse": "46",
+     "quote": "كقالون راءات ولامات اتلها",
+     "gives": [
+      {
+       "way": "thick",
+       "readers": [
+        "abu-jafar"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "Abū Jaʿfar has the rāʾ as Qālūn has it."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/93",
+     "quote": "فإن الأزرق له فيها مذهب خالف سائر القراء وهو الترقيق مطلقا",
+     "gives": [
+      {
+       "way": "thick",
+       "rest_of": "ten",
+       "except": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "The page has all agree on the thick rāʾ, and al-Azraq from Warsh alone go against them."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/93",
+     "quote": "فإن الأزرق له فيها مذهب خالف سائر القراء وهو الترقيق مطلقا",
+     "gives": [
+      {
+       "way": "thick",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "On Warsh by al-Aṣbahānī: he is among \"the others\" from whom al-Azraq differs."
+    }
+   ],
+   "why": []
+  },
+  {
+   "id": "ra.ijrami",
+   "title": "إجرامي (11:35)",
+   "scope": "In إجرامي (11:35)",
+   "ways": [
+    {
+     "id": "thick",
+     "description": "The rāʾ is thick (tafkhīm)"
+    },
+    {
+     "id": "light",
+     "description": "The rāʾ is light (tarqīq)"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "233",
+     "quote": "اعلم أن ورشا كان يميل فتحة الراء قليلا",
+     "gives": [
+      {
+       "way": "light",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "By a slight tilt al-Dānī means the light rāʾ, as the editor and al-Nashr 2/90 to 91 explain. He has it so after a kasrah or a yāʾ, also with a letter without a vowel after the kasrah, and with or without tanwīn."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "254",
+     "quote": "اعلم أن ورشاً كان يميل فتحة الراء قليلاً بين اللفظين",
+     "gives": [
+      {
+       "way": "light",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "By this the book means the light rāʾ. He has it so after a kasrah or a yāʾ, also with a letter without a vowel after the kasrah, and with or without tanwīn."
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "28",
+     "verse": "344",
+     "quote": "ولم ير فصلا ساكنا بعد كسرة سوى حرف الاستعلا سوى الخا فكملا",
+     "gives": [
+      {
+       "way": "light",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On Warsh: a letter without a vowel after the kasrah is no barrier, unless it is a raised letter other than khāʾ."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/97",
+     "quote": "ورققه الآخرون ومكى وابن شريح فى الوجه الآخر",
+     "gives": [
+      {
+       "way": "light",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "On Warsh by al-Azraq."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/97",
+     "quote": "فخمه صاحب التجريد وهو أحد الوجهين فى التبصرة والكافى",
+     "gives": [
+      {
+       "way": "thick",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "On Warsh by al-Azraq."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "239",
+     "quote": "وقرأ الباقون بإخلاص الفتح للراء في جميع ما تقدم",
+     "gives": [
+      {
+       "way": "thick",
+       "rest_of": "seven",
+       "except": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "256",
+     "quote": "وقرأ الباقون بإخلاص الفتح للراء في جميع ما تقدم",
+     "gives": [
+      {
+       "way": "thick",
+       "rest_of": "ten",
+       "except": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "18",
+     "verse": "46",
+     "quote": "كقالون راءات ولامات اتلها",
+     "gives": [
+      {
+       "way": "thick",
+       "readers": [
+        "abu-jafar"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "Abū Jaʿfar has the rāʾ as Qālūn has it."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/93",
+     "quote": "فإن الأزرق له فيها مذهب خالف سائر القراء وهو الترقيق مطلقا",
+     "gives": [
+      {
+       "way": "thick",
+       "rest_of": "ten",
+       "except": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "The page has all agree on the thick rāʾ, and al-Azraq from Warsh alone go against them."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/93",
+     "quote": "فإن الأزرق له فيها مذهب خالف سائر القراء وهو الترقيق مطلقا",
+     "gives": [
+      {
+       "way": "thick",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "On Warsh by al-Aṣbahānī: he is among \"the others\" from whom al-Azraq differs."
+    }
+   ],
+   "why": []
+  },
+  {
+   "id": "ra.hidhrakum",
+   "title": "حذركم",
+   "scope": "In حذركم (4:71, 4:102)",
+   "ways": [
+    {
+     "id": "thick",
+     "description": "The rāʾ is thick (tafkhīm)"
+    },
+    {
+     "id": "light",
+     "description": "The rāʾ is light (tarqīq)"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "233",
+     "quote": "اعلم أن ورشا كان يميل فتحة الراء قليلا",
+     "gives": [
+      {
+       "way": "light",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "By a slight tilt al-Dānī means the light rāʾ, as the editor and al-Nashr 2/90 to 91 explain. He has it so after a kasrah or a yāʾ, also with a letter without a vowel after the kasrah, and with or without tanwīn."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "254",
+     "quote": "اعلم أن ورشاً كان يميل فتحة الراء قليلاً بين اللفظين",
+     "gives": [
+      {
+       "way": "light",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "By this the book means the light rāʾ. He has it so after a kasrah or a yāʾ, also with a letter without a vowel after the kasrah, and with or without tanwīn."
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "28",
+     "verse": "344",
+     "quote": "ولم ير فصلا ساكنا بعد كسرة سوى حرف الاستعلا سوى الخا فكملا",
+     "gives": [
+      {
+       "way": "light",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On Warsh: a letter without a vowel after the kasrah is no barrier, unless it is a raised letter other than khāʾ."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/98",
+     "quote": "ورقق ذلك الآخرون وهو القياس",
+     "gives": [
+      {
+       "way": "light",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "On Warsh by al-Azraq."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/98",
+     "quote": "فخمه مكى وابن شريح والمهدوى وابن سفيان",
+     "gives": [
+      {
+       "way": "thick",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "On Warsh by al-Azraq. The page names one more book. The author of that book, al-Tajrīd, alone has حذرهم (4:102) thick too: so in the King Fahd edition p. 1359, where the print of al-Ḍabbāʿ has حذركم again."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "239",
+     "quote": "وقرأ الباقون بإخلاص الفتح للراء في جميع ما تقدم",
+     "gives": [
+      {
+       "way": "thick",
+       "rest_of": "seven",
+       "except": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "256",
+     "quote": "وقرأ الباقون بإخلاص الفتح للراء في جميع ما تقدم",
+     "gives": [
+      {
+       "way": "thick",
+       "rest_of": "ten",
+       "except": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "18",
+     "verse": "46",
+     "quote": "كقالون راءات ولامات اتلها",
+     "gives": [
+      {
+       "way": "thick",
+       "readers": [
+        "abu-jafar"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "Abū Jaʿfar has the rāʾ as Qālūn has it."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/93",
+     "quote": "فإن الأزرق له فيها مذهب خالف سائر القراء وهو الترقيق مطلقا",
+     "gives": [
+      {
+       "way": "thick",
+       "rest_of": "ten",
+       "except": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "The page has all agree on the thick rāʾ, and al-Azraq from Warsh alone go against them."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/93",
+     "quote": "فإن الأزرق له فيها مذهب خالف سائر القراء وهو الترقيق مطلقا",
+     "gives": [
+      {
+       "way": "thick",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "On Warsh by al-Aṣbahānī: he is among \"the others\" from whom al-Azraq differs."
+    }
+   ],
+   "why": []
+  },
+  {
+   "id": "ra.ibrah",
+   "title": "لعبرة and كبره",
+   "scope": "In لعبرة (3:13, 16:66, 23:21, 24:44, 79:26) and كبره (24:11)",
+   "ways": [
+    {
+     "id": "thick",
+     "description": "The rāʾ is thick (tafkhīm)"
+    },
+    {
+     "id": "light",
+     "description": "The rāʾ is light (tarqīq)"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "233",
+     "quote": "اعلم أن ورشا كان يميل فتحة الراء قليلا",
+     "gives": [
+      {
+       "way": "light",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "By a slight tilt al-Dānī means the light rāʾ, as the editor and al-Nashr 2/90 to 91 explain. He has it so after a kasrah or a yāʾ, also with a letter without a vowel after the kasrah, and with or without tanwīn. Page 234 names لعبرة."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "254",
+     "quote": "اعلم أن ورشاً كان يميل فتحة الراء قليلاً بين اللفظين",
+     "gives": [
+      {
+       "way": "light",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "By this the book means the light rāʾ. He has it so after a kasrah or a yāʾ, also with a letter without a vowel after the kasrah, and with or without tanwīn. The page names ولعبرة."
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "28",
+     "verse": "344",
+     "quote": "ولم ير فصلا ساكنا بعد كسرة سوى حرف الاستعلا سوى الخا فكملا",
+     "gives": [
+      {
+       "way": "light",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On Warsh: a letter without a vowel after the kasrah is no barrier, unless it is a raised letter other than khāʾ."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/98",
+     "quote": "ورققهما الآخرون",
+     "gives": [
+      {
+       "way": "light",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "On Warsh by al-Azraq."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/98",
+     "quote": "فخمهما صاحب التبصرة والتجريد والهداية والهادى",
+     "gives": [
+      {
+       "way": "thick",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "On Warsh by al-Azraq."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "239",
+     "quote": "وقرأ الباقون بإخلاص الفتح للراء في جميع ما تقدم",
+     "gives": [
+      {
+       "way": "thick",
+       "rest_of": "seven",
+       "except": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "256",
+     "quote": "وقرأ الباقون بإخلاص الفتح للراء في جميع ما تقدم",
+     "gives": [
+      {
+       "way": "thick",
+       "rest_of": "ten",
+       "except": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "18",
+     "verse": "46",
+     "quote": "كقالون راءات ولامات اتلها",
+     "gives": [
+      {
+       "way": "thick",
+       "readers": [
+        "abu-jafar"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "Abū Jaʿfar has the rāʾ as Qālūn has it."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/93",
+     "quote": "فإن الأزرق له فيها مذهب خالف سائر القراء وهو الترقيق مطلقا",
+     "gives": [
+      {
+       "way": "thick",
+       "rest_of": "ten",
+       "except": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "The page has all agree on the thick rāʾ, and al-Azraq from Warsh alone go against them."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/93",
+     "quote": "فإن الأزرق له فيها مذهب خالف سائر القراء وهو الترقيق مطلقا",
+     "gives": [
+      {
+       "way": "thick",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "On Warsh by al-Aṣbahānī: he is among \"the others\" from whom al-Azraq differs."
+    }
+   ],
+   "why": []
+  },
+  {
+   "id": "ra.ishraq",
+   "title": "الإشراق (38:18)",
+   "scope": "In والإشراق (38:18)",
+   "ways": [
+    {
+     "id": "thick",
+     "description": "The rāʾ is thick (tafkhīm)"
+    },
+    {
+     "id": "light",
+     "description": "The rāʾ is light (tarqīq)"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "237",
+     "quote": "وما كان من نحو هذا فأخلص الفتح للراء في ذلك كله",
+     "gives": [
+      {
+       "way": "thick",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The words are listed on pages 236 and 237. والإشراق is among them."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "255",
+     "quote": "فأخلص الفتح للراء في ذلك كله من أجل حرف الاستعلاء والعجمة وتكرير الراء",
+     "gives": [
+      {
+       "way": "thick",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The words are listed just before. والإشراق is among them."
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "29",
+     "verse": "350",
+     "quote": "وما حرف الاستعلاء بعد فراؤه لكلهم التفخيم فيها تذللا",
+     "gives": [
+      {
+       "way": "thick",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On all the readers: a rāʾ with a raised letter after it is thick. The verse after it tells of a difference in فرق only."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/98",
+     "quote": "وفخمه الآخرون وبه قرأ الدانى على أبى الفتح وابن خاقان",
+     "gives": [
+      {
+       "way": "thick",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "On Warsh by al-Azraq. It is al-Dānī's own choice too."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/98",
+     "quote": "رققه صاحب العنوان وشيخه عبد الجبار من أجل كسر حرف الاستعلاء بعد",
+     "gives": [
+      {
+       "way": "light",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "On Warsh by al-Azraq."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "239",
+     "quote": "وقرأ الباقون بإخلاص الفتح للراء في جميع ما تقدم",
+     "gives": [
+      {
+       "way": "thick",
+       "rest_of": "seven",
+       "except": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "256",
+     "quote": "وقرأ الباقون بإخلاص الفتح للراء في جميع ما تقدم",
+     "gives": [
+      {
+       "way": "thick",
+       "rest_of": "ten",
+       "except": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "18",
+     "verse": "46",
+     "quote": "كقالون راءات ولامات اتلها",
+     "gives": [
+      {
+       "way": "thick",
+       "readers": [
+        "abu-jafar"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "Abū Jaʿfar has the rāʾ as Qālūn has it."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/93",
+     "quote": "فإن الأزرق له فيها مذهب خالف سائر القراء وهو الترقيق مطلقا",
+     "gives": [
+      {
+       "way": "thick",
+       "rest_of": "ten",
+       "except": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "The page has all agree on the thick rāʾ, and al-Azraq from Warsh alone go against them."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/93",
+     "quote": "فإن الأزرق له فيها مذهب خالف سائر القراء وهو الترقيق مطلقا",
+     "gives": [
+      {
+       "way": "thick",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "On Warsh by al-Aṣbahānī: he is among \"the others\" from whom al-Azraq differs."
+    }
+   ],
+   "why": [
+    {
+     "way": "light",
+     "book": "nashr-dabba",
+     "page": "2/98",
+     "quote": "من أجل كسر حرف الاستعلاء بعد",
+     "says": "The raised letter after it has a kasrah, which makes it weaker."
+    }
+   ]
+  },
+  {
+   "id": "ra.hasirat",
+   "title": "حصرت (4:90)",
+   "scope": "In حصرت صدورهم (4:90), when going on",
+   "note": "When stopping it is light. One book has it thick there too, in one of its two ways, and the author holds to the light rāʾ in both (al-Nashr 2/98).",
+   "ways": [
+    {
+     "id": "thick",
+     "description": "The rāʾ is thick (tafkhīm)"
+    },
+    {
+     "id": "light",
+     "description": "The rāʾ is light (tarqīq)"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "233",
+     "quote": "اعلم أن ورشا كان يميل فتحة الراء قليلا",
+     "gives": [
+      {
+       "way": "light",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "By a slight tilt al-Dānī means the light rāʾ, as the editor and al-Nashr 2/90 to 91 explain. He has it so after a kasrah or a yāʾ, also with a letter without a vowel after the kasrah, and with or without tanwīn."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "254",
+     "quote": "اعلم أن ورشاً كان يميل فتحة الراء قليلاً بين اللفظين",
+     "gives": [
+      {
+       "way": "light",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "By this the book means the light rāʾ. He has it so after a kasrah or a yāʾ, also with a letter without a vowel after the kasrah, and with or without tanwīn."
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "28",
+     "verse": "343",
+     "quote": "ورقق ورش كل راء وقبلها مسكنة ياء أو الكسر موصلا",
+     "gives": [
+      {
+       "way": "light",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/98",
+     "quote": "ورققه الآخرون فى الحالين",
+     "gives": [
+      {
+       "way": "light",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "On Warsh by al-Azraq, in going on and in stopping."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/98",
+     "quote": "فخمه وصلا من أجل حرف الاستعلاء بعده صاحب التجريد والهداية والهادى",
+     "gives": [
+      {
+       "way": "thick",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "On Warsh by al-Azraq."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "239",
+     "quote": "وقرأ الباقون بإخلاص الفتح للراء في جميع ما تقدم",
+     "gives": [
+      {
+       "way": "thick",
+       "rest_of": "seven",
+       "except": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "256",
+     "quote": "وقرأ الباقون بإخلاص الفتح للراء في جميع ما تقدم",
+     "gives": [
+      {
+       "way": "thick",
+       "rest_of": "ten",
+       "except": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "18",
+     "verse": "46",
+     "quote": "كقالون راءات ولامات اتلها",
+     "gives": [
+      {
+       "way": "thick",
+       "readers": [
+        "abu-jafar"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "Abū Jaʿfar has the rāʾ as Qālūn has it."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/93",
+     "quote": "فإن الأزرق له فيها مذهب خالف سائر القراء وهو الترقيق مطلقا",
+     "gives": [
+      {
+       "way": "thick",
+       "rest_of": "ten",
+       "except": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "The page has all agree on the thick rāʾ, and al-Azraq from Warsh alone go against them."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/93",
+     "quote": "فإن الأزرق له فيها مذهب خالف سائر القراء وهو الترقيق مطلقا",
+     "gives": [
+      {
+       "way": "thick",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "On Warsh by al-Aṣbahānī: he is among \"the others\" from whom al-Azraq differs."
+    }
+   ],
+   "why": [
+    {
+     "way": "thick",
+     "book": "nashr-dabba",
+     "page": "2/98",
+     "quote": "فخمه وصلا من أجل حرف الاستعلاء بعده صاحب التجريد والهداية والهادى",
+     "says": "Because of the ṣād that begins the next word."
+    }
+   ]
+  },
+  {
+   "id": "ra.sharar",
+   "title": "بشرر (77:32)",
+   "scope": "In the first rāʾ of بشرر (77:32)",
+   "note": "In الضرر (4:95) the rāʾ is thick for all, for the ḍād before it (al-Taysīr 239, al-Nashr 2/98).",
+   "ways": [
+    {
+     "id": "thick",
+     "description": "The rāʾ is thick (tafkhīm)"
+    },
+    {
+     "id": "light",
+     "description": "The rāʾ is light (tarqīq)"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "239",
+     "quote": "وأمال أيضا فتحة الراء في قوله [تعالى] في (والمرسلات)",
+     "gives": [
+      {
+       "way": "light",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On Warsh. The word بشرر follows. By a tilt al-Dānī means the light rāʾ."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "256",
+     "quote": "من أجل جرة الراء الثانية بعدها",
+     "gives": [
+      {
+       "way": "light",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On Warsh: the page has him tilt the first rāʾ of بشرر too, which here means the light rāʾ."
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "28",
+     "verse": "347",
+     "quote": "وفى شرر عنه يرقق كلهم",
+     "gives": [
+      {
+       "way": "light",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "\"All of them\" tell this from Warsh."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/98",
+     "quote": "وقد ذهب الجمهور إلى ترقيقه فى الحالين وهو الذى قطع به فى التيسير والشاطبية",
+     "gives": [
+      {
+       "way": "light",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "On Warsh by al-Azraq, in going on and in stopping."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/98",
+     "quote": "ولا خلاف فى تفخيمه من طريق صاحب العنوان والمهدوى وابن سفيان وابن بليمة",
+     "gives": [
+      {
+       "way": "thick",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "On Warsh by al-Azraq."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "239",
+     "quote": "وقرأ الباقون بإخلاص الفتح للراء في جميع ما تقدم",
+     "gives": [
+      {
+       "way": "thick",
+       "rest_of": "seven",
+       "except": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "256",
+     "quote": "وقرأ الباقون بإخلاص الفتح للراء في جميع ما تقدم",
+     "gives": [
+      {
+       "way": "thick",
+       "rest_of": "ten",
+       "except": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "18",
+     "verse": "46",
+     "quote": "كقالون راءات ولامات اتلها",
+     "gives": [
+      {
+       "way": "thick",
+       "readers": [
+        "abu-jafar"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "Abū Jaʿfar has the rāʾ as Qālūn has it."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/98",
+     "quote": "وبقى من الراآت المفتوحة مما اختص الأزرق بترقيقه حرف واحد وهو (بشرر)",
+     "gives": [
+      {
+       "way": "thick",
+       "rest_of": "ten",
+       "except": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "The light rāʾ is al-Azraq's alone."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/98",
+     "quote": "وبقى من الراآت المفتوحة مما اختص الأزرق بترقيقه حرف واحد وهو (بشرر)",
+     "gives": [
+      {
+       "way": "thick",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "On Warsh by al-Aṣbahānī: the light rāʾ is al-Azraq's alone."
+    }
+   ],
+   "why": [
+    {
+     "way": "light",
+     "book": "nashr-dabba",
+     "page": "2/98",
+     "quote": "فانه رقق من أجل الكسرة المتأخرة",
+     "says": "Because of the kasrah that comes after it."
+    }
+   ]
+  },
+  {
+   "id": "ra.dammah",
+   "title": "A rāʾ with a ḍammah after a kasrah or a yāʾ",
+   "scope": "When a rāʾ with a ḍammah comes in the middle or at the end of a word, and before it comes a kasrah, a kasrah and then a letter without a vowel, or a yāʾ without a vowel, as in يسرون (2:77), قدير (2:20) and ذكر (7:63)",
+   "note": "In عشرون (8:65) and كبر (40:56) some of those who have this rāʾ light have it thick. Al-Dānī and al-Shāṭibī have it light (al-Nashr 2/100).",
+   "ways": [
+    {
+     "id": "thick",
+     "description": "The rāʾ is thick (tafkhīm)"
+    },
+    {
+     "id": "light",
+     "description": "The rāʾ is light (tarqīq)"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "238",
+     "quote": "وحكم الراء المضمومة مع الكسرة والياء في مذهبه حكم المفتوحة سواء",
+     "gives": [
+      {
+       "way": "light",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On Warsh."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "255",
+     "quote": "المضمومة مع الكسرة والياء الساكنة في مذهبه حكم المفتوحة سواء",
+     "gives": [
+      {
+       "way": "light",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On Warsh and the rāʾ with a ḍammah."
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "28",
+     "verse": "343",
+     "quote": "ورقق ورش كل راء وقبلها مسكنة ياء أو الكسر موصلا",
+     "gives": [
+      {
+       "way": "light",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "\"Every rāʾ\"."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/100",
+     "quote": "ترقيقها وهو الذى فى التيسير والهادى والكافى والتلخيصين والهداية والتبصرة والتجريد والشاطبية",
+     "gives": [
+      {
+       "way": "light",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "On Warsh by al-Azraq: most of them tell this. The author holds it to be the sounder one."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/100",
+     "quote": "ولم يجروها مجرى المفتوحة",
+     "gives": [
+      {
+       "way": "thick",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "On Warsh by al-Azraq: some keep it thick, and do not treat it as they treat the rāʾ with a fatḥah."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "239",
+     "quote": "وقرأ الباقون بإخلاص الفتح للراء في جميع ما تقدم",
+     "gives": [
+      {
+       "way": "thick",
+       "rest_of": "seven",
+       "except": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "256",
+     "quote": "وقرأ الباقون بإخلاص الفتح للراء في جميع ما تقدم",
+     "gives": [
+      {
+       "way": "thick",
+       "rest_of": "ten",
+       "except": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "18",
+     "verse": "46",
+     "quote": "كقالون راءات ولامات اتلها",
+     "gives": [
+      {
+       "way": "thick",
+       "readers": [
+        "abu-jafar"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "Abū Jaʿfar has the rāʾ as Qālūn has it."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/99",
+     "quote": "فان الأزرق عن ورش رققها فى ذلك على اختلاف بين الرواة عنه",
+     "gives": [
+      {
+       "way": "thick",
+       "rest_of": "ten",
+       "except": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "The page has all agree on the thick rāʾ, and names al-Azraq alone against it."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/99",
+     "quote": "فان الأزرق عن ورش رققها فى ذلك على اختلاف بين الرواة عنه",
+     "gives": [
+      {
+       "way": "thick",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "On Warsh by al-Aṣbahānī: the page names al-Azraq alone for the light rāʾ."
+    }
+   ],
+   "why": []
+  },
+  {
+   "id": "ra.firq",
+   "title": "فرق (26:63)",
+   "scope": "In فرق (26:63), when going on",
+   "ways": [
+    {
+     "id": "thick",
+     "description": "The rāʾ is thick (tafkhīm)"
+    },
+    {
+     "id": "light",
+     "description": "The rāʾ is light (tarqīq)"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "29",
+     "verse": "351",
+     "quote": "وخلفهم بفرق جرى بين المشايخ سلسلا",
+     "gives": [
+      {
+       "way": "thick",
+       "readers": [
+        "nafi",
+        "ibn-kathir",
+        "abu-amr",
+        "ibn-amir",
+        "asim",
+        "hamzah",
+        "kisai"
+       ]
+      },
+      {
+       "way": "light",
+       "readers": [
+        "nafi",
+        "ibn-kathir",
+        "abu-amr",
+        "ibn-amir",
+        "asim",
+        "hamzah",
+        "kisai"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The difference is among the teachers, and for all the readers."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/103",
+     "quote": "فذهب جمهور المغاربة والمصريين إلى ترقيقه",
+     "gives": [
+      {
+       "way": "light",
+       "readers": [
+        "nafi",
+        "ibn-kathir",
+        "abu-amr",
+        "ibn-amir",
+        "asim",
+        "hamzah",
+        "kisai",
+        "abu-jafar",
+        "yaqub",
+        "khalaf"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "For all the readers. The page says that al-Shāṭibiyyah has both ways, and that the texts for the light rāʾ are many."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/103",
+     "quote": "وذهب سائر أهل الأداء إلى التفخيم وهو الذى يظهر من نص التيسير",
+     "gives": [
+      {
+       "way": "thick",
+       "readers": [
+        "nafi",
+        "ibn-kathir",
+        "abu-amr",
+        "ibn-amir",
+        "asim",
+        "hamzah",
+        "kisai",
+        "abu-jafar",
+        "yaqub",
+        "khalaf"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "For all the readers. The page calls both ways sound."
+    }
+   ],
+   "why": [
+    {
+     "way": "light",
+     "book": "nashr-dabba",
+     "page": "2/103",
+     "quote": "لأن حرف الاستعلاء قد انكسرت صولته لتحركه بالكسر",
+     "says": "The words of al-Dānī: the raised letter has lost its force, as it has a kasrah."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  {
+   "scope": "What a light rāʾ is",
+   "book": "nashr-dabba",
+   "page": "2/91",
+   "quote": "الترقيق فى الحرف دون الحركة إذا كان صيغته والامالة فى الحركة دون الحرف",
+   "says": "The words of al-Dānī in another book: a light rāʾ is a matter of the letter, and a tilt a matter of the vowel."
+  },
+  {
+   "scope": "A rāʾ that has a tilt on it, as in ذكرى (6:69), and النار (2:39) when stopping without rawm",
+   "book": "nashr-dabba",
+   "page": "2/91",
+   "quote": "من قرأها بالامالة أو بين اللفظين يرققها ومن قرأها بالفتح يفخمها",
+   "says": "Who reads it tilted or between the two has the rāʾ light, and who reads it open has it thick. The page names النار too. When going on, its rāʾ has a kasrah and is light for all. ذكرى الدار has a note of its own."
+  },
+  {
+   "scope": "ذكرى الدار (38:46), when going on",
+   "book": "nashr-dabba",
+   "page": "2/107",
+   "quote": "رققت الراء من أجل كسرة الذال فإذا وقفت رققتها من أجل ألف التأنيث",
+   "says": "On Warsh by al-Azraq: the rāʾ is light in both, but not for the same reason. In going on the alif is dropped, and it is the kasrah before that makes it light."
+  },
+  {
+   "scope": "Other opinions on the rāʾ for Warsh",
+   "book": "shatibiyyah-zubi-1431",
+   "page": "28",
+   "verse": "348",
+   "quote": "وفى الراء عن ورش سوى ما ذكرته مذاهب شذت فى الأداء توقلا",
+   "says": "There are other opinions, which the poem calls rare."
+  },
+  {
+   "scope": "قرية (2:259) and مريم (2:87)",
+   "book": "nashr-dabba",
+   "page": "2/102",
+   "quote": "المأخوذ به هو التفخيم للجميع",
+   "says": "Some teachers have the rāʾ light here for all, and some for Warsh only. The author holds to the thick rāʾ for all."
+  },
+  {
+   "scope": "المرء (2:102, 8:24)",
+   "book": "nashr-dabba",
+   "page": "2/102",
+   "quote": "والتفخيم هو الأصح والقياس لورش وجميع القراء",
+   "says": "Some have the rāʾ light here for all, and many in the west for Warsh. The author holds to the thick rāʾ."
+  },
+  {
+   "scope": "مرفقا (18:16), for those who read it with a kasrah on the mīm",
+   "book": "nashr-dabba",
+   "page": "2/104",
+   "quote": "والصواب فيه الترقيق",
+   "says": "Some have the rāʾ thick. The author holds to the light one."
+  },
+  {
+   "scope": "Stopping without a vowel on a word that ends in a rāʾ",
+   "book": "nashr-dabba",
+   "page": "2/105",
+   "quote": "وان كان قبلها غير ذلك فخمتها",
+   "says": "After a kasrah, a kasrah and a letter without a vowel, a yāʾ without a vowel, or a tilted or light fatḥah it is light, and otherwise thick. The page calls this the known opinion, and tells of some who have it light when the rāʾ has a kasrah in going on."
+  },
+  {
+   "scope": "Stopping with a part of the vowel (rawm) on a rāʾ with a ḍammah, after a kasrah, a kasrah and a letter without a vowel, or a yāʾ without a vowel",
+   "book": "nashr-dabba",
+   "page": "2/105",
+   "quote": "رققتها لورش وحده من طريق الأزرق وفخمتها للباقين",
+   "says": "It is light for Warsh by al-Azraq alone, and thick for the others."
+  },
+  {
+   "scope": "Stopping with a part of the vowel (rawm) on a rāʾ with a kasrah",
+   "book": "nashr-dabba",
+   "page": "2/105",
+   "quote": "فإن كانت كسرة رققتها للكل",
+   "says": "It is light for all."
+  },
+  {
+   "scope": "Stopping without a vowel on a rāʾ that has a passing kasrah, as in واذكر اسم (73:8) and فليحذر الذين (24:63)",
+   "book": "nashr-dabba",
+   "page": "2/110",
+   "quote": "القول بالتفخيم حالة السكون هو المقبول المنصور وهو الذى عليه عمل أهل الأداء",
+   "says": "Some stop here with a light rāʾ for Warsh, as in going on, and some of them leave out a kasrah moved from a hamzah, as in وانحر إن (108:2-3). The author holds to the thick rāʾ."
+  },
+  {
+   "scope": "Stopping on a rāʾ with a kasrah",
+   "book": "shatibiyyah-zubi-1431",
+   "page": "29",
+   "verse": "355",
+   "quote": "وترقيقها مكسورة عند وصلهم وتفخيمها فى الوقف أجمع أشملا",
+   "says": "It is light when going on. In stopping the thick rāʾ is what most hold to. The next two verses take out what comes after a kasrah, a tilt or a yāʾ."
+  },
+  {
+   "scope": "Stopping on مصر (12:21) and القطر (34:12)",
+   "book": "nashr-dabba",
+   "page": "2/106",
+   "quote": "لكنى أختار فى (مصر) التفخيم، وفى (قطر) الترقيق نظرا للوصل وعملا بالأصل",
+   "says": "There are two opinions on both words. This is the author's own choice."
+  }
+ ],
+ "left": [
+  "Stopping on أن أسر, فأسر, يسر (89:4) and والفجر (89:1), on which al-Nashr 2/110 and 111 has more to say.",
+  "We did not look for this chapter in al-Mabsūṭ and al-Sabʿah beyond their chapters on imālah.",
+  "The words of Ṭayyibat al-Nashr itself. For its path, al-Nashr is cited."
+ ]
+}

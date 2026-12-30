@@ -18,6 +18,7 @@ section 2, no entry that needs an edition can be `verified` until its title page
 | *al-Shāṭibiyyah* | al-Shāṭibī (590) | Muḥammad Tamīm al-Zuʿbī | Dār al-Hudā and Dār al-Ghawthānī | 4th, 1426/2005 | catalogue |
 | *al-Kanz* | al-Wāsiṭī (741) | Khālid al-Mashhadānī | Maktabat al-Thaqāfah al-Dīniyyah, Cairo | 1st, 1425/2004 | catalogue |
 | *al-Nashr* | Ibn al-Jazarī (833) | ʿAlī Muḥammad al-Ḍabbāʿ | Dār al-Kutub al-ʿIlmiyyah, Beirut (photo-reprint; the copy names al-Maṭbaʿah al-Tijāriyyah al-Kubrā as the original) | no year given | title page of vol. 2 (the scan of vol. 1 begins at p. 1 without one); 20 pages compared |
+| *al-Nashr*, King Fahd edition | Ibn al-Jazarī (833) | al-Sālim Muḥammad Maḥmūd al-Shinqīṭī | King Fahd Complex, Medina | 1435 | title page; cited from the scan only, where the text of al-Ḍabbāʿ's edition is wrong or has a gap. Its margins give the pages of that edition |
 | *Ṭayyibat al-Nashr* | Ibn al-Jazarī (833) | Muḥammad Tamīm al-Zuʿbī | Maktabat Dār al-Hudā, Jeddah | 1st, 1414/1994 | title page; 11 pages compared, one differs |
 | *Taḥbīr al-Taysīr* | Ibn al-Jazarī (833) | Aḥmad Mufliḥ al-Quḍāh | Dār al-Furqān, Amman | 1st, 1421/2000 | title page; 9 pages compared |
 | *al-Durrah* | Ibn al-Jazarī (833) | Muḥammad Tamīm al-Zuʿbī | Maktabat Dār al-Hudā, Medina | 2nd, 1414/1993 (a catalogue gives 1421/2000 for our copy) | title page; 8 pages compared |
@@ -69,7 +70,6 @@ section 2), so no status rests on them. *Al-Bayān* is cited for the verse ends 
 | *Maʿrifat al-Qurrāʾ al-Kibār* | al-Dhahabī (748) | Ṭayyār Āltī Qūlāj | Istanbul | 1416/1995 |
 | *Maʿrifat al-Qurrāʾ al-Kibār* | al-Dhahabī (748) | Bashshār Maʿrūf, Shuʿayb al-Arnāʾūṭ, Ṣāliḥ ʿAbbās | Muʾassasat al-Risālah, Beirut | 2nd, 1408/1988 |
 | *al-Shāṭibiyyah* | al-Shāṭibī (590) | Muḥammad Tamīm al-Zuʿbī | Dār al-Ghawthānī | 5th, 1431/2010 |
-| *al-Nashr* | Ibn al-Jazarī (833) | al-Sālim al-Shinqīṭī | King Fahd Complex, Madinah | 1435 |
 | *Itḥāf Fuḍalāʾ al-Bashar* | al-Bannāʾ (1117) | Shaʿbān Muḥammad Ismāʿīl | ʿĀlam al-Kutub, Beirut, and Maktabat al-Kulliyyāt al-Azhariyyah, Cairo | 1st, 1407/1987 |
 | *al-Maṣāḥif* | Ibn Abī Dāwūd (316) | Muḥibb al-Dīn Wāʿiẓ | Dār al-Bashāʾir al-Islāmiyyah, Beirut | 2nd, 1423/2002 |
 

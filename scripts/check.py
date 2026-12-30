@@ -111,7 +111,7 @@ def independent(a, b, books):
     x, y = books[a], books[b]
     if not (x["examined"] and y["examined"]) or x["author"] == y["author"]:
         return False
-    # shortcut: works for editions of different books; add a `work` field when a second edition of one book is entered
+    # Two editions of one book have the same author, so they never count as two sources.
     up_a, up_b = ancestors(a, books) | {a}, ancestors(b, books) | {b}
     return not up_a & up_b
 
