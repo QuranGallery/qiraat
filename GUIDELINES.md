@@ -311,6 +311,22 @@ correct: only the books and the scholars can show that.
 Every word difference in it is recorded, all twenty transmitters are accounted for in each, the second reading (section 11) is done,
 the checks pass, and what is still `unknown`, `unverified` or `disputed` is listed. It is **final** only after scholar review.
 
+## 17. Keeping to the goal
+
+- **One step is open at a time** (GOAL.md, order of work). Work of a later step is not started, not even while waiting.
+- **A step is finished only with proof** for each of its points, confirmed by someone who did not do the work.
+- **What comes up in the middle is written down at once,** with the step it belongs to. That step cannot be finished while it is open.
+- **A correction is a new wording.** It is read twice again (section 11), and a changed file is reviewed again in its final form, by
+  two reviewers who work apart from each other.
+- **Nothing is overlooked.** Two readers who have not seen our data each list every point of every page: readings, single reports,
+  disagreements, reasons, people, and the remarks of author and editor. Each point is then entered or left out with a reason, and a third
+  person compares that with the page. The next surah waits until this is done.
+- **Every step ends with a blind test.** Someone who has not seen our answers gets only the questions, some of them with the right answer
+  "no" or "not there". Every difference is settled, and the test is repeated until two new people in a row have none.
+- **Every finding of a review is checked** before anything is changed: it can be a false alarm.
+- Automatic guards on our side refuse a change that belongs to another step, and a commit whose new or changed quotations have not had both
+  readings. What was entered before the guards existed is read again in the check of everything entered.
+
 ## Open questions for a scholar
 
 1. **The books of Ibn al-Jazarī as a second witness.** In *al-Nashr* he names *al-Taysīr* (1/58), *al-Sabʿah* (1/81), *al-Irshād* (1/86)

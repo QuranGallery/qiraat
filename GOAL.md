@@ -17,6 +17,11 @@ When the work is complete, anyone will be able to:
 **What "most authentic" means here.** It means the best supported wording of each book, the best supported chain, and the right reading
 given to the right reader. It does not mean choosing one of the ten readings over another, or merging them into one text.
 
+**The measure.** This is to be the work that others can be checked against. So nothing is taken over from existing data sets, apps or
+websites, and no earlier work is trusted because it is well known: every statement goes back to the page of a book. Where an established
+work and the older books differ, the difference is shown with its pages. That standing cannot be claimed; it has to be earned, by a
+check that anyone can repeat and by the review of scholars.
+
 This is long-term work. It grows book by book and surah by surah, and a small verified part is worth more than a large unverified one.
 
 ## Scope
@@ -33,6 +38,10 @@ The repository stands alone. It does not depend on any app or on another reposit
 
 Before any data: the editions of the first books, the format and the automatic checks.
 
+**One step is open at a time.** The next one starts only when the open one is finished, with proof for each of its points and a check by
+someone else. The chain (step 1) to the thirteenth surah (step 4) were entered before the books had been collected. So two steps come
+before the work goes on: **finding and collecting the books**, and then **checking again everything already entered**, every quotation of it.
+
 1. **The chain, first part:** from the Prophet ﷺ to the ten imams, their twenty transmitters and the main paths.
 2. **Sūrat al-Fātiḥah in full,** rules and word differences together, readable in each riwāyah and side by side, to prove the method.
 3. **The general rules** of each riwāyah.
@@ -43,7 +52,7 @@ Before any data: the editions of the first books, the format and the automatic c
 
 Steps 2 to 4 start from the books in which scholars have already compared the readings, and test them against the older books.
 
-Two things go on all the time: finding and digitizing books, and recording the mistakes found in them.
+Books found later are added when they turn up, and the mistakes found in books are recorded all the time.
 
 ## Rules for every entry
 
@@ -53,14 +62,15 @@ Two things go on all the time: finding and digitizing books, and recording the m
    one retelling the other: a poem, the prose book it puts into verse and their commentaries count as one source. So
    *al-Shāṭibiyyah* and *al-Taysīr* are one, and so are the books of Ibn al-Jazarī. A printed muṣḥaf of that riwāyah is an extra check, not one of the two.
 3. **Disagreement is recorded.** Where the books differ, each view is given with its source. None is dropped or chosen silently.
-4. **Nothing from memory.** Software and AI may find and extract passages. They never supply a reading, a name or a date without a page.
-5. **Doubt is shown.** An entry that has not passed these rules is marked `unverified`. A gap stays a visible gap.
-6. **Scholar review.** Word differences are called final only after a qualified scholar of qirāʾāt has reviewed them. Until then,
+4. **Nothing overlooked.** Every page of a book we have is gone through point by point. What it says about the readings is entered, or
+   left out with a written reason that someone else has accepted. "Not important" is not a reason.
+5. **Nothing from memory.** Software and AI may find and extract passages. They never supply a reading, a name or a date without a page.
+6. **Doubt is shown.** An entry that has not passed these rules is marked `unverified`. A gap stays a visible gap.
+7. **Scholar review.** Word differences are called final only after a qualified scholar of qirāʾāt has reviewed them. Until then,
    `verified` means checked against the books, and no more than that.
-
-7. **Every link has a source.** That one person read to another is a claim like any other: it needs a book and a page. A missing link is
+8. **Every link has a source.** That one person read to another is a claim like any other: it needs a book and a page. A missing link is
    shown as missing.
-8. **Mistakes are recorded, not hidden.** The words of a book are never changed silently. A mistake is recorded beside them, with the
+9. **Mistakes are recorded, not hidden.** The words of a book are never changed silently. A mistake is recorded beside them, with the
    evidence that it is one.
 
 ## The first books
