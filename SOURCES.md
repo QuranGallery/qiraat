@@ -103,8 +103,10 @@ sources.
 ## Books to find
 
 The first list comes from *al-Nashr* 1/58-98, where Ibn al-Jazarī names the books he transmits from: 57 headings. The titles are
-as our copy gives them, and different books share a title, so the author is given. 33 are in hand, 4 only in part or as a manuscript,
-2 are printed but not in hand, and 18 are still to be found. Some may survive only in manuscript, or not at all.
+as our copy gives them, and different books share a title, so the author is given. 34 are in hand, 4 only in part or as a manuscript,
+2 are printed but not in hand, 5 are known to us only as manuscripts we have not seen, for 10 no trace was found, and 2 are still to be
+found. "No trace found" means that no copy, edition, thesis or listed manuscript turned up in our search. It does not mean that the book
+is lost.
 
 | Title in *al-Nashr* | Author | Page | State |
 |---|---|---|---|
@@ -115,11 +117,11 @@ as our copy gives them, and different books share a title, so the author is give
 | العنوان | Ismāʿīl ibn Khalaf | 1/64 | in hand |
 | الهادي | Ibn Sufyān | 1/66 | in hand |
 | الكافي | Ibn Shurayḥ | 1/67 | in hand |
-| الهداية | al-Mahdawī | 1/69 | to be found |
+| الهداية | al-Mahdawī | 1/69 | manuscript only (a copy is listed in Rabat, not seen; it may be the author's commentary, which is printed) |
 | التبصرة | Makkī ibn Abī Ṭālib | 1/70 | in hand |
-| القاصد | ʿAbd al-Raḥmān al-Khazrajī | 1/71 | to be found |
-| الروضة | al-Ṭalamankī | 1/71 | to be found |
-| المجتبى | al-Ṭarsūsī | 1/71 | to be found |
+| القاصد | ʿAbd al-Raḥmān al-Khazrajī | 1/71 | no trace found |
+| الروضة | al-Ṭalamankī | 1/71 | no trace found |
+| المجتبى | al-Ṭarsūsī | 1/71 | no trace found |
 | تلخيص العبارات | Ibn Ballīmah | 1/72 | in hand |
 | التذكرة في القراءات الثمان | Ṭāhir ibn Ghalbūn | 1/73 | in hand |
 | الروضة في القراءات الإحدى عشرة | Abū ʿAlī al-Mālikī | 1/74 | part (general rules) |
@@ -135,14 +137,14 @@ as our copy gives them, and different books share a title, so the author is give
 | المستنير | Ibn Siwār | 1/82 | in hand |
 | المبهج | Sibṭ al-Khayyāṭ | 1/83 | in hand |
 | الإيجاز | Sibṭ al-Khayyāṭ | 1/83 | printed, no copy found (Ayman Rushdī Suwayd, Dār al-Ghawthānī, 2021) |
-| إرادة الطالب | Sibṭ al-Khayyāṭ | 1/84 | to be found |
-| تبصرة المبتدي | Sibṭ al-Khayyāṭ | 1/84 | to be found |
-| المهذب في العشر | Abū Manṣūr al-Khayyāṭ | 1/84 | to be found |
+| إرادة الطالب | Sibṭ al-Khayyāṭ | 1/84 | no trace found |
+| تبصرة المبتدي | Sibṭ al-Khayyāṭ | 1/84 | manuscript only (a copy with this title is listed in Damascus under the name of al-Dānī, not seen) |
+| المهذب في العشر | Abū Manṣūr al-Khayyāṭ | 1/84 | no trace found |
 | الجامع في القراءات العشر | Ibn Fāris al-Khayyāṭ | 1/84 | in hand |
-| التذكار في القراءات العشر | Ibn Shīṭā | 1/84 | to be found |
-| المفيد في القراءات العشر | Ibn Masrūr | 1/84 | to be found |
+| التذكار في القراءات العشر | Ibn Shīṭā | 1/84 | no trace found |
+| المفيد في القراءات العشر | Ibn Masrūr | 1/84 | no trace found |
 | الكفاية | Sibṭ al-Khayyāṭ | 1/85 | printed, no copy found (Aḥmad ibn Ḥammūd al-Ruwaynī, Muʾassasat al-Ḍuḥā, Beirut, 2021) |
-| الموضح والمفتاح | Ibn Khayrūn | 1/86 | to be found |
+| الموضح والمفتاح | Ibn Khayrūn | 1/86 | no trace found |
 | الإرشاد | al-Qalānisī | 1/86 | in hand |
 | الكفاية الكبرى | al-Qalānisī | 1/87 | in hand |
 | غاية الاختصار | Abū al-ʿAlāʾ al-ʿAṭṭār | 1/87 | in hand |
@@ -152,19 +154,19 @@ as our copy gives them, and different books share a title, so the author is give
 | الكامل | al-Hudhalī | 1/91 | in hand |
 | المنتهى في القراءات العشر | al-Khuzāʿī | 1/93 | in hand |
 | الإشارة في القراءات العشر | Abū Naṣr al-ʿIrāqī | 1/93 | to be found |
-| المفيد في القراءات الثمان | Muḥammad al-Ḥaḍramī | 1/93 | to be found |
+| المفيد في القراءات الثمان | Muḥammad al-Ḥaḍramī | 1/93 | manuscript only (copies are listed in Ṣanʿāʾ and Istanbul, not seen; a thesis is reported, no copy found) |
 | الكنز في القراءات العشر | al-Wāsiṭī | 1/94 | in hand |
-| الكفاية في القراءات العشر | al-Wāsiṭī | 1/94 | to be found |
-| الشفعة في القراءات السبعة | Shuʿlah | 1/94 | to be found |
+| الكفاية في القراءات العشر | al-Wāsiṭī | 1/94 | no trace found |
+| الشفعة في القراءات السبعة | Shuʿlah | 1/94 | manuscript only (a copy is reported in Istanbul, not seen; edited as a thesis, Umm al-Qurā University, 1442, no copy found) |
 | جمع الأصول في مشهور المنقول | al-Dīwānī | 1/95 | manuscript |
 | روضة القرير في الخلف بين الإرشاد والتيسير | al-Dīwānī | 1/95 | small part, with a commentary |
-| عقد اللآلي في القراءات السبع العوالي | Abū Ḥayyān | 1/95 | to be found |
+| عقد اللآلي في القراءات السبع العوالي | Abū Ḥayyān | 1/95 | manuscript only (copies are listed in Cairo and Patna, not seen; a thesis is reported, no copy found) |
 | القصيدة الحصرية | al-Ḥuṣrī | 1/96 | in hand |
 | الشرعة في القراءات السبعة | al-Bārizī | 1/96 | in hand |
-| التكملة المفيدة لحافظ القصيدة | al-Qayjāṭī | 1/97 | to be found |
+| التكملة المفيدة لحافظ القصيدة | al-Qayjāṭī | 1/97 | in hand |
 | البستان في القراءات الثلاث عشر | Ibn al-Jundī | 1/97 | part (pp. 806-807 missing) |
 | جمال القراء وكمال الإقراء | al-Sakhāwī | 1/97 | in hand |
-| مفردة يعقوب | Ibn ʿAbd al-Bārī al-Ṣaʿīdī | 1/98 | to be found |
+| مفردة يعقوب | Ibn ʿAbd al-Bārī al-Ṣaʿīdī | 1/98 | no trace found |
 
 **Still needed, and not covered by that list:**
 
