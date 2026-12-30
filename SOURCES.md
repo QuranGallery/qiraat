@@ -164,6 +164,7 @@ fortieth page, not on every page.
 | *al-Ḍabṭ al-Muṣḥafī: Nashʾatuh wa-Taṭawwuruh* | ʿAbd al-Tawwāb Mursī Ḥasan al-Akrat | none | Maktabat al-Ādāb, Cairo | 1429/2008; the first in this house, the second by its foreword |
 | *Istidrākāt al-Sakhāwī fī al-Wasīlah ʿalá al-Dānī* | Bāsim ibn Ḥimdī al-Sayyid | none | *Majallat Maʿhad al-Imām al-Shāṭibī*, no. 22 | Dhū al-Ḥijjah 1437, pp. 13-90 |
 | *Rasm al-Muṣḥaf wa-Naqṭuh* | ʿAbd al-Ḥayy al-Farmāwī | none | al-Maktabah al-Makkiyyah, Makkah, and Dār Nūr al-Maktabāt, Jeddah | 1st, 1425/2004 |
+| *Tanbīh al-ʿAṭshān*, on *Mawrid al-Ẓamʾān* | Ḥusayn ibn ʿAlī al-Rajrājī al-Shūshāwī (899) | Muḥammad Sālim Ḥarshah | master's thesis, al-Marqab University, Tarhuna | no year seen; from the start to the chapter on the omission of *yāʾ*; the rest is not in hand |
 
 ### Stops
 
@@ -226,6 +227,8 @@ fortieth page, not on every page.
 | *Funūn al-Afnān fī ʿUyūn ʿUlūm al-Qurʾān*, with verse counts and stops | Ibn al-Jawzī (597) | Ḥasan Ḍiyāʾ al-Dīn ʿItr | Dār al-Bashāʾir al-Islāmiyyah, Beirut | 1408/1987 by a library's catalogue |
 | *Funūn al-Afnān*, another edition | Ibn al-Jawzī (597) | Ṣalāḥ ibn Fatḥī Halal | Muʾassasat al-Kutub al-Thaqāfiyyah, Beirut | 1st, 1422/2001 |
 | *Baṣāʾir Dhawī al-Tamyīz*, whose first part goes surah by surah | al-Fīrūzābādī (817) | Muḥammad ʿAlī al-Najjār, parts 1-4; ʿAbd al-ʿAlīm al-Ṭaḥāwī, parts 5-6 | Supreme Council for Islamic Affairs, Cairo | parts 1-3 3rd, 1416/1996; parts 4-5 1412/1992; part 6 1393/1973 |
+| *Nāẓimat al-Zuhr* | al-Shāṭibī (590) | Ashraf Muḥammad Fuʾād Ṭalʿat | Maktabat al-Imām al-Bukhārī, Cairo | 2nd, 1434/2013 |
+| *al-Muḥṣī li-ʿAdd Āy al-Ḥimṣī*, a poem that adds the count of Ḥimṣ to *Nāẓimat al-Zuhr* | given as al-Samannūdī, but not named on the three pages in hand | not seen | in *Jāmiʿ al-Khayrāt*, pp. 311-313 | not seen |
 
 ### Chains and reciters
 
