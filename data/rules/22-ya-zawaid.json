@@ -1,0 +1,5156 @@
+{
+ "format": 1,
+ "rule": "ya-zawaid",
+ "title": "The added yāʾs, which are not written",
+ "agreed": [
+  {
+   "scope": "One who is called, as in يا قوم (2:54) and رب (2:126)",
+   "book": "nashr-dabba",
+   "page": "2/179",
+   "quote": "وهذا القسم مما لاخلاف فى حذف الياء منه فى الحالين",
+   "says": "The yāʾ is not said, for all. يا عباد (39:16) has a part of its own, and so has يا عباد (43:68) in the chapter before."
+  },
+  {
+   "scope": "يا عبادي (29:56, 39:53)",
+   "book": "nashr-dabba",
+   "page": "2/180",
+   "quote": "ولم يثبت فى المصاحف من ذلك سوى موضعين بلا خلاف",
+   "says": "In these two the yāʾ is written, in all the muṣḥafs."
+  },
+  {
+   "scope": "واخشوني (2:150), يأتي (2:258), فاتبعوني (3:31, 20:90), المهتدي (7:178), فكيدوني (11:55), نبغي (12:65), اتبعني (12:108), يهديني (28:22), يا عبادي (29:56, 39:53), اعبدوني (36:61), أخرتني (63:10) and دعائي (71:6)",
+   "book": "nashr-dabba",
+   "page": "2/193",
+   "quote": "وكذلك لم يختلف القراء فى إثباتها أيضا",
+   "says": "The yāʾ is written in all the muṣḥafs, and all say it. The fifteenth is تسألني (18:70), which has a part of its own."
+  }
+ ],
+ "entries": [
+  {
+   "id": "ya-zawaid.akhkhartani",
+   "title": "أخرتن, يهدين, يؤتين, تعلمن, الجوار, المناد, إلى الداع and يسر",
+   "scope": "In أخرتن (17:62), يهدين (18:24), يؤتين (18:40), تعلمن (18:66), الجوار (42:32), المناد (50:41), إلى الداع (54:8) and يسر (89:4)",
+   "ways": [
+    {
+     "id": "both",
+     "description": "The yāʾ is said when going on and when stopping"
+    },
+    {
+     "id": "going-on",
+     "description": "The yāʾ is said when going on, and not when stopping"
+    },
+    {
+     "id": "none",
+     "description": "No yāʾ is said, when going on or when stopping"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "275",
+     "quote": "وحذفهن كلهن عاصم في الحالين",
+     "gives": [
+      {
+       "way": "none",
+       "readers": [
+        "asim"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On ʿĀṣim, in all the places of the chapter but two, 27:36 and 43:68."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "280",
+     "quote": "وحذفهن كلهن عاصم في الحالين",
+     "gives": [
+      {
+       "way": "none",
+       "readers": [
+        "asim"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On ʿĀṣim, in all the places of the chapter but two, 27:36 and 43:68."
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "34-35",
+     "verse": "423-424",
+     "quote": "فيسرى إلى الداع الجوار المناد يهدين يؤتين مع أن تعلمنى ولا وأخرتنى الإسرا وتتبعن سما",
+     "gives": [
+      {
+       "way": "both",
+       "readers": [
+        "ibn-kathir"
+       ]
+      },
+      {
+       "way": "going-on",
+       "readers": [
+        "nafi",
+        "abu-amr"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The sign of Nāfiʿ, Ibn Kathīr and Abū ʿAmr. When each of them says the yāʾ is told in verses 421 and 422."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "20",
+     "verse": "56",
+     "quote": "وتثبت فى الحالين لا يتقى بيوسف حز كروس الآى والحبر موصلا",
+     "gives": [
+      {
+       "way": "both",
+       "readers": [
+        "yaqub"
+       ]
+      },
+      {
+       "way": "going-on",
+       "readers": [
+        "abu-jafar"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "Yaʿqūb says these yāʾs in both states. Abū Jaʿfar, \"the learned one\", says them when going on."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/182",
+     "quote": "إن نافعا وابن كثير وأبا عمرو وأبا جعفر ويعقوب هؤلاء الخمسة اتفقوا على إثبات",
+     "gives": [
+      {
+       "way": "both",
+       "readers": [
+        "ibn-kathir",
+        "yaqub"
+       ]
+      },
+      {
+       "way": "going-on",
+       "readers": [
+        "nafi",
+        "abu-amr",
+        "abu-jafar"
+       ]
+      },
+      {
+       "way": "none",
+       "rest_of": "ten",
+       "except": [
+        "ibn-kathir",
+        "yaqub",
+        "nafi",
+        "abu-amr",
+        "abu-jafar"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "The page names those who say the yāʾ. By the rule on 2/182, Ibn Kathīr and Yaʿqūb say it when going on and when stopping, and the others only when going on. The rest do not say it."
+    }
+   ],
+   "why": []
+  },
+  {
+   "id": "ya-zawaid.tattabian",
+   "title": "ألا تتبعن",
+   "scope": "In تتبعن (20:93)",
+   "ways": [
+    {
+     "id": "both",
+     "description": "The yāʾ is said when going on and when stopping"
+    },
+    {
+     "id": "going-on",
+     "description": "The yāʾ is said when going on, and not when stopping"
+    },
+    {
+     "id": "fath-ya",
+     "description": "The yāʾ has a fatḥah when going on, and is said without a vowel when stopping"
+    },
+    {
+     "id": "none",
+     "description": "No yāʾ is said, when going on or when stopping"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "275",
+     "quote": "وحذفهن كلهن عاصم في الحالين",
+     "gives": [
+      {
+       "way": "none",
+       "readers": [
+        "asim"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On ʿĀṣim, in all the places of the chapter but two, 27:36 and 43:68."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "280",
+     "quote": "وحذفهن كلهن عاصم في الحالين",
+     "gives": [
+      {
+       "way": "none",
+       "readers": [
+        "asim"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On ʿĀṣim, in all the places of the chapter but two, 27:36 and 43:68."
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "35",
+     "verse": "424",
+     "quote": "وأخرتنى الإسرا وتتبعن سما",
+     "gives": [
+      {
+       "way": "both",
+       "readers": [
+        "ibn-kathir"
+       ]
+      },
+      {
+       "way": "going-on",
+       "readers": [
+        "nafi",
+        "abu-amr"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The sign of Nāfiʿ, Ibn Kathīr and Abū ʿAmr. When each of them says the yāʾ is told in verses 421 and 422."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "20",
+     "verse": "56",
+     "quote": "وتثبت فى الحالين لا يتقى بيوسف حز كروس الآى",
+     "gives": [
+      {
+       "way": "both",
+       "readers": [
+        "yaqub"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The sign of Yaʿqūb."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "20",
+     "verse": "59",
+     "quote": "وقد زاد فاتحا يردن بحاليه وتتبعن ألا",
+     "gives": [
+      {
+       "way": "fath-ya",
+       "readers": [
+        "abu-jafar"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The sign of Abū Jaʿfar."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/182",
+     "quote": "إن نافعا وابن كثير وأبا عمرو وأبا جعفر ويعقوب هؤلاء الخمسة اتفقوا على إثبات",
+     "gives": [
+      {
+       "way": "both",
+       "readers": [
+        "ibn-kathir",
+        "yaqub"
+       ]
+      },
+      {
+       "way": "going-on",
+       "readers": [
+        "nafi",
+        "abu-amr"
+       ]
+      },
+      {
+       "way": "none",
+       "rest_of": "ten",
+       "except": [
+        "ibn-kathir",
+        "yaqub",
+        "nafi",
+        "abu-amr",
+        "abu-jafar"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "The page names those who say the yāʾ. By the rule on 2/182, Ibn Kathīr and Yaʿqūb say it when going on and when stopping, and the others only when going on. The rest do not say it. Abū Jaʿfar goes his own way here."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/182",
+     "quote": "إلا أن أبا جعفر فتح الياء وصلا",
+     "gives": [
+      {
+       "way": "fath-ya",
+       "readers": [
+        "abu-jafar"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "The page adds that he keeps it when stopping."
+    }
+   ],
+   "why": []
+  },
+  {
+   "id": "ya-zawaid.yati-nabghi",
+   "title": "يوم يأت and ما كنا نبغ",
+   "scope": "In يأت (11:105) and نبغ (18:64)",
+   "ways": [
+    {
+     "id": "both",
+     "description": "The yāʾ is said when going on and when stopping"
+    },
+    {
+     "id": "going-on",
+     "description": "The yāʾ is said when going on, and not when stopping"
+    },
+    {
+     "id": "none",
+     "description": "No yāʾ is said, when going on or when stopping"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "275",
+     "quote": "وحذفهن كلهن عاصم في الحالين",
+     "gives": [
+      {
+       "way": "none",
+       "readers": [
+        "asim"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On ʿĀṣim, in all the places of the chapter but two, 27:36 and 43:68."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "280",
+     "quote": "وحذفهن كلهن عاصم في الحالين",
+     "gives": [
+      {
+       "way": "none",
+       "readers": [
+        "asim"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On ʿĀṣim, in all the places of the chapter but two, 27:36 and 43:68."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "274",
+     "quote": "وأثبت الكسائي من ذلك في الوصل ياءين",
+     "gives": [
+      {
+       "way": "going-on",
+       "readers": [
+        "kisai"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The two are يأت and نبغ."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "278",
+     "quote": "وأثبت الكسائي من ذلك [في الوصل] ياءين",
+     "gives": [
+      {
+       "way": "going-on",
+       "readers": [
+        "kisai"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The two are يأت and نبغ."
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "35",
+     "verse": "424-425",
+     "quote": "وفى الكهف نبغى يأت فى هود رفلا سما",
+     "gives": [
+      {
+       "way": "both",
+       "readers": [
+        "ibn-kathir"
+       ]
+      },
+      {
+       "way": "going-on",
+       "readers": [
+        "kisai",
+        "nafi",
+        "abu-amr"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The signs of al-Kisāʾī, and of Nāfiʿ, Ibn Kathīr and Abū ʿAmr. When each of them says the yāʾ is told in verses 421 and 422."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "20",
+     "verse": "56",
+     "quote": "وتثبت فى الحالين لا يتقى بيوسف حز كروس الآى والحبر موصلا",
+     "gives": [
+      {
+       "way": "both",
+       "readers": [
+        "yaqub"
+       ]
+      },
+      {
+       "way": "going-on",
+       "readers": [
+        "abu-jafar"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "Yaʿqūb says these yāʾs in both states. Abū Jaʿfar, \"the learned one\", says them when going on."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/182",
+     "quote": "ووافقهم الكسائى فى الحرفين الأخيرين",
+     "gives": [
+      {
+       "way": "both",
+       "readers": [
+        "ibn-kathir",
+        "yaqub"
+       ]
+      },
+      {
+       "way": "going-on",
+       "readers": [
+        "nafi",
+        "abu-amr",
+        "abu-jafar",
+        "kisai"
+       ]
+      },
+      {
+       "way": "none",
+       "rest_of": "ten",
+       "except": [
+        "ibn-kathir",
+        "yaqub",
+        "nafi",
+        "abu-amr",
+        "abu-jafar",
+        "kisai"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "\"Them\" are Nāfiʿ, Ibn Kathīr, Abū ʿAmr, Abū Jaʿfar and Yaʿqūb. The page names those who say the yāʾ. By the rule on 2/182, Ibn Kathīr and Yaʿqūb say it when going on and when stopping, and the others only when going on. The rest do not say it."
+    }
+   ],
+   "why": []
+  },
+  {
+   "id": "ya-zawaid.atumiddunani",
+   "title": "أتمدونن بمال",
+   "scope": "In أتمدونن (27:36)",
+   "note": "Ḥamzah and Yaʿqūb make the two nūns one doubled nūn (al-Nashr 2/182).",
+   "ways": [
+    {
+     "id": "both",
+     "description": "The yāʾ is said when going on and when stopping"
+    },
+    {
+     "id": "going-on",
+     "description": "The yāʾ is said when going on, and not when stopping"
+    },
+    {
+     "id": "none",
+     "description": "No yāʾ is said, when going on or when stopping"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "275",
+     "quote": "وحذفهن كلهن عاصم في الحالين",
+     "gives": [
+      {
+       "way": "none",
+       "readers": [
+        "asim"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On ʿĀṣim, in all the places of the chapter but two, 27:36 and 43:68."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "280",
+     "quote": "وحذفهن كلهن عاصم في الحالين",
+     "gives": [
+      {
+       "way": "none",
+       "readers": [
+        "asim"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On ʿĀṣim, in all the places of the chapter but two, 27:36 and 43:68."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "274",
+     "quote": "وأثبتها في الحالين في قوله تعالى في النمل",
+     "gives": [
+      {
+       "way": "both",
+       "readers": [
+        "hamzah"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On Ḥamzah."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "278",
+     "quote": "وأثبتها في الحالين في قوله تعالى",
+     "gives": [
+      {
+       "way": "both",
+       "readers": [
+        "hamzah"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On Ḥamzah."
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "35",
+     "verse": "426",
+     "quote": "تمدوننى سما فريقا",
+     "gives": [
+      {
+       "way": "both",
+       "readers": [
+        "ibn-kathir"
+       ]
+      },
+      {
+       "way": "going-on",
+       "readers": [
+        "nafi",
+        "abu-amr"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The sign of Nāfiʿ, Ibn Kathīr and Abū ʿAmr. The verse names Ḥamzah too. When each of them says the yāʾ is told in verses 421 and 422."
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "34",
+     "verse": "421",
+     "quote": "وأولى النمل حمزة كملا",
+     "gives": [
+      {
+       "way": "both",
+       "readers": [
+        "hamzah"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The first of the two in al-Naml, in both states."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "20",
+     "verse": "56",
+     "quote": "وتثبت فى الحالين لا يتقى بيوسف حز كروس الآى والحبر موصلا",
+     "gives": [
+      {
+       "way": "both",
+       "readers": [
+        "yaqub"
+       ]
+      },
+      {
+       "way": "going-on",
+       "readers": [
+        "abu-jafar"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "Yaʿqūb says these yāʾs in both states. Abū Jaʿfar, \"the learned one\", says them when going on."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "20",
+     "verse": "60",
+     "quote": "واحذف مع تمدوننى فلا",
+     "gives": [
+      {
+       "way": "none",
+       "readers": [
+        "khalaf"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The sign of Khalaf."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/182",
+     "quote": "واتفق الخمسة المذكورون أولا ومعهم حمزة على إثبات الياء",
+     "gives": [
+      {
+       "way": "both",
+       "readers": [
+        "ibn-kathir",
+        "yaqub",
+        "hamzah"
+       ]
+      },
+      {
+       "way": "going-on",
+       "readers": [
+        "nafi",
+        "abu-amr",
+        "abu-jafar"
+       ]
+      },
+      {
+       "way": "none",
+       "rest_of": "ten",
+       "except": [
+        "ibn-kathir",
+        "yaqub",
+        "hamzah",
+        "nafi",
+        "abu-amr",
+        "abu-jafar"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "\"The five\" are Nāfiʿ, Ibn Kathīr, Abū ʿAmr, Abū Jaʿfar and Yaʿqūb. The page says that Ḥamzah leaves his rule here and says the yāʾ in both states. The rest do not say it."
+    }
+   ],
+   "why": []
+  },
+  {
+   "id": "ya-zawaid.tarani-ittabiuni",
+   "title": "إن ترن and اتبعون أهدكم",
+   "scope": "In ترن (18:39) and اتبعون (40:38)",
+   "ways": [
+    {
+     "id": "both",
+     "description": "The yāʾ is said when going on and when stopping"
+    },
+    {
+     "id": "going-on",
+     "description": "The yāʾ is said when going on, and not when stopping"
+    },
+    {
+     "id": "none",
+     "description": "No yāʾ is said, when going on or when stopping"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "275",
+     "quote": "وحذفهن كلهن عاصم في الحالين",
+     "gives": [
+      {
+       "way": "none",
+       "readers": [
+        "asim"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On ʿĀṣim, in all the places of the chapter but two, 27:36 and 43:68."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "280",
+     "quote": "وحذفهن كلهن عاصم في الحالين",
+     "gives": [
+      {
+       "way": "none",
+       "readers": [
+        "asim"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On ʿĀṣim, in all the places of the chapter but two, 27:36 and 43:68."
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "35",
+     "verse": "425-426",
+     "quote": "وفى اتبعونى أهدكم حقه بلا وإن ترنى عنهم",
+     "gives": [
+      {
+       "way": "both",
+       "readers": [
+        "ibn-kathir"
+       ]
+      },
+      {
+       "way": "going-on",
+       "readers": [
+        "abu-amr",
+        "nafi.qalun"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The signs of Ibn Kathīr, Abū ʿAmr and Qālūn, for both words. When each of them says the yāʾ is told in verses 421 and 422."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "20",
+     "verse": "56",
+     "quote": "وتثبت فى الحالين لا يتقى بيوسف حز كروس الآى والحبر موصلا",
+     "gives": [
+      {
+       "way": "both",
+       "readers": [
+        "yaqub"
+       ]
+      },
+      {
+       "way": "going-on",
+       "readers": [
+        "abu-jafar"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "Yaʿqūb says these yāʾs in both states. Abū Jaʿfar, \"the learned one\", says them when going on."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/182",
+     "quote": "واتفق الخمسة أيضاً سوى الأزرق عن ورش على الاثبات فى حرفين",
+     "gives": [
+      {
+       "way": "both",
+       "readers": [
+        "ibn-kathir",
+        "yaqub"
+       ]
+      },
+      {
+       "way": "going-on",
+       "readers": [
+        "nafi.qalun",
+        "abu-amr",
+        "abu-jafar"
+       ]
+      },
+      {
+       "way": "none",
+       "rest_of": "ten",
+       "except": [
+        "ibn-kathir",
+        "yaqub",
+        "nafi.qalun",
+        "abu-amr",
+        "abu-jafar"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "\"The five\" are Nāfiʿ, Ibn Kathīr, Abū ʿAmr, Abū Jaʿfar and Yaʿqūb. Warsh is counted with the rest by al-Azraq."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/182",
+     "quote": "واتفق الخمسة أيضاً سوى الأزرق عن ورش على الاثبات فى حرفين",
+     "gives": [
+      {
+       "way": "going-on",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "On Warsh by al-Aṣbahānī."
+    }
+   ],
+   "why": []
+  },
+  {
+   "id": "ya-zawaid.al-bad",
+   "title": "والباد",
+   "scope": "In الباد (22:25)",
+   "ways": [
+    {
+     "id": "both",
+     "description": "The yāʾ is said when going on and when stopping"
+    },
+    {
+     "id": "going-on",
+     "description": "The yāʾ is said when going on, and not when stopping"
+    },
+    {
+     "id": "none",
+     "description": "No yāʾ is said, when going on or when stopping"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "275",
+     "quote": "وحذفهن كلهن عاصم في الحالين",
+     "gives": [
+      {
+       "way": "none",
+       "readers": [
+        "asim"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On ʿĀṣim, in all the places of the chapter but two, 27:36 and 43:68."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "280",
+     "quote": "وحذفهن كلهن عاصم في الحالين",
+     "gives": [
+      {
+       "way": "none",
+       "readers": [
+        "asim"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On ʿĀṣim, in all the places of the chapter but two, 27:36 and 43:68."
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "35",
+     "verse": "430",
+     "quote": "ومع كالجواب الباد حق جناهما",
+     "gives": [
+      {
+       "way": "both",
+       "readers": [
+        "ibn-kathir"
+       ]
+      },
+      {
+       "way": "going-on",
+       "readers": [
+        "abu-amr",
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The signs of Ibn Kathīr, Abū ʿAmr and Warsh. When each of them says the yāʾ is told in verses 421 and 422."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "20",
+     "verse": "56",
+     "quote": "وتثبت فى الحالين لا يتقى بيوسف حز كروس الآى",
+     "gives": [
+      {
+       "way": "both",
+       "readers": [
+        "yaqub"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The sign of Yaʿqūb."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "20",
+     "verse": "57-58",
+     "quote": "يوافق ما فى الحرز فى الداع واتقون تسألن تؤتونى كذا اخشون مع ولا وأشركتمون الباد",
+     "gives": [
+      {
+       "way": "going-on",
+       "readers": [
+        "abu-jafar"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On Abū Jaʿfar."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/183",
+     "quote": "واتفق الخمسة أيضا سوى قالون على الياء فى موضع واحد",
+     "gives": [
+      {
+       "way": "both",
+       "readers": [
+        "ibn-kathir",
+        "yaqub"
+       ]
+      },
+      {
+       "way": "going-on",
+       "readers": [
+        "nafi.warsh",
+        "abu-amr",
+        "abu-jafar"
+       ]
+      },
+      {
+       "way": "none",
+       "rest_of": "ten",
+       "except": [
+        "ibn-kathir",
+        "yaqub",
+        "nafi.warsh",
+        "abu-amr",
+        "abu-jafar"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "\"The five\" are Nāfiʿ, Ibn Kathīr, Abū ʿAmr, Abū Jaʿfar and Yaʿqūb. The page names those who say the yāʾ. By the rule on 2/182, Ibn Kathīr and Yaʿqūb say it when going on and when stopping, and the others only when going on. The rest do not say it."
+    }
+   ],
+   "why": []
+  },
+  {
+   "id": "ya-zawaid.kal-jawab",
+   "title": "كالجواب",
+   "scope": "In كالجواب (34:13)",
+   "note": "Al-Nashr 2/183 tells of a yāʾ from Ibn Wardān when going on, as a report against the others.",
+   "ways": [
+    {
+     "id": "both",
+     "description": "The yāʾ is said when going on and when stopping"
+    },
+    {
+     "id": "going-on",
+     "description": "The yāʾ is said when going on, and not when stopping"
+    },
+    {
+     "id": "none",
+     "description": "No yāʾ is said, when going on or when stopping"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "275",
+     "quote": "وحذفهن كلهن عاصم في الحالين",
+     "gives": [
+      {
+       "way": "none",
+       "readers": [
+        "asim"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On ʿĀṣim, in all the places of the chapter but two, 27:36 and 43:68."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "280",
+     "quote": "وحذفهن كلهن عاصم في الحالين",
+     "gives": [
+      {
+       "way": "none",
+       "readers": [
+        "asim"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On ʿĀṣim, in all the places of the chapter but two, 27:36 and 43:68."
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "35",
+     "verse": "430",
+     "quote": "ومع كالجواب الباد حق جناهما",
+     "gives": [
+      {
+       "way": "both",
+       "readers": [
+        "ibn-kathir"
+       ]
+      },
+      {
+       "way": "going-on",
+       "readers": [
+        "abu-amr",
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The signs of Ibn Kathīr, Abū ʿAmr and Warsh. When each of them says the yāʾ is told in verses 421 and 422."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "20",
+     "verse": "56",
+     "quote": "وتثبت فى الحالين لا يتقى بيوسف حز كروس الآى",
+     "gives": [
+      {
+       "way": "both",
+       "readers": [
+        "yaqub"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The sign of Yaʿqūb."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/183",
+     "quote": "أعنى ابن كثير وأبا عمرو ويعقوب وورشا",
+     "gives": [
+      {
+       "way": "both",
+       "readers": [
+        "ibn-kathir",
+        "yaqub"
+       ]
+      },
+      {
+       "way": "going-on",
+       "readers": [
+        "abu-amr",
+        "nafi.warsh"
+       ]
+      },
+      {
+       "way": "none",
+       "rest_of": "ten",
+       "except": [
+        "ibn-kathir",
+        "yaqub",
+        "abu-amr",
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "The page names those who say the yāʾ. By the rule on 2/182, Ibn Kathīr and Yaʿqūb say it when going on and when stopping, and the others only when going on. The rest do not say it."
+    }
+   ],
+   "why": []
+  },
+  {
+   "id": "ya-zawaid.tutuni",
+   "title": "حتى تؤتون",
+   "scope": "In تؤتون (12:66)",
+   "ways": [
+    {
+     "id": "both",
+     "description": "The yāʾ is said when going on and when stopping"
+    },
+    {
+     "id": "going-on",
+     "description": "The yāʾ is said when going on, and not when stopping"
+    },
+    {
+     "id": "none",
+     "description": "No yāʾ is said, when going on or when stopping"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "275",
+     "quote": "وحذفهن كلهن عاصم في الحالين",
+     "gives": [
+      {
+       "way": "none",
+       "readers": [
+        "asim"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On ʿĀṣim, in all the places of the chapter but two, 27:36 and 43:68."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "280",
+     "quote": "وحذفهن كلهن عاصم في الحالين",
+     "gives": [
+      {
+       "way": "none",
+       "readers": [
+        "asim"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On ʿĀṣim, in all the places of the chapter but two, 27:36 and 43:68."
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "35",
+     "verse": "432",
+     "quote": "وتؤتونى بيوسف حقه",
+     "gives": [
+      {
+       "way": "both",
+       "readers": [
+        "ibn-kathir"
+       ]
+      },
+      {
+       "way": "going-on",
+       "readers": [
+        "abu-amr"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The sign of Ibn Kathīr and Abū ʿAmr. When each of them says the yāʾ is told in verses 421 and 422."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "20",
+     "verse": "56",
+     "quote": "وتثبت فى الحالين لا يتقى بيوسف حز كروس الآى",
+     "gives": [
+      {
+       "way": "both",
+       "readers": [
+        "yaqub"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The sign of Yaʿqūb."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "20",
+     "verse": "57",
+     "quote": "يوافق ما فى الحرز فى الداع واتقون تسألن تؤتونى",
+     "gives": [
+      {
+       "way": "going-on",
+       "readers": [
+        "abu-jafar"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On Abū Jaʿfar."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/183",
+     "quote": "واتفق ابن كثير وأبو عمرو وأبو جعفر ويعقوب على الإثبات",
+     "gives": [
+      {
+       "way": "both",
+       "readers": [
+        "ibn-kathir",
+        "yaqub"
+       ]
+      },
+      {
+       "way": "going-on",
+       "readers": [
+        "abu-amr",
+        "abu-jafar"
+       ]
+      },
+      {
+       "way": "none",
+       "rest_of": "ten",
+       "except": [
+        "ibn-kathir",
+        "yaqub",
+        "abu-amr",
+        "abu-jafar"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "The page names those who say the yāʾ. By the rule on 2/182, Ibn Kathīr and Yaʿqūb say it when going on and when stopping, and the others only when going on. The rest do not say it."
+    }
+   ],
+   "why": []
+  },
+  {
+   "id": "ya-zawaid.yadu-al-dai",
+   "title": "يدع الداع",
+   "scope": "In الداع (54:6)",
+   "ways": [
+    {
+     "id": "both",
+     "description": "The yāʾ is said when going on and when stopping"
+    },
+    {
+     "id": "going-on",
+     "description": "The yāʾ is said when going on, and not when stopping"
+    },
+    {
+     "id": "none",
+     "description": "No yāʾ is said, when going on or when stopping"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "275",
+     "quote": "وحذفهن كلهن عاصم في الحالين",
+     "gives": [
+      {
+       "way": "none",
+       "readers": [
+        "asim"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On ʿĀṣim, in all the places of the chapter but two, 27:36 and 43:68."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "280",
+     "quote": "وحذفهن كلهن عاصم في الحالين",
+     "gives": [
+      {
+       "way": "none",
+       "readers": [
+        "asim"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On ʿĀṣim, in all the places of the chapter but two, 27:36 and 43:68."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "273",
+     "quote": "وأثبت البزي الخمس في الحالين",
+     "gives": [
+      {
+       "way": "both",
+       "readers": [
+        "ibn-kathir.bazzi"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The five are دعاء (14:40), يدع الداع (54:6), بالواد (89:9), أكرمن (89:15) and أهانن (89:16)."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "278",
+     "quote": "فأثبت البزي (الخمس) في الحالين",
+     "gives": [
+      {
+       "way": "both",
+       "readers": [
+        "ibn-kathir.bazzi"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The five are دعاء (14:40), يدع الداع (54:6), بالواد (89:9), أكرمن (89:15) and أهانن (89:16)."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "274",
+     "quote": "وحذف الأربعة في الحالين",
+     "gives": [
+      {
+       "way": "none",
+       "readers": [
+        "ibn-kathir.qunbul"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On Qunbul: the five places but بالواد (89:9)."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "278",
+     "quote": "وحذف [الأربع] في الحالين",
+     "gives": [
+      {
+       "way": "none",
+       "readers": [
+        "ibn-kathir.qunbul"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On Qunbul: the five places but بالواد (89:9)."
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "35",
+     "verse": "426",
+     "quote": "ويدع الداع هاك جنا حلا",
+     "gives": [
+      {
+       "way": "both",
+       "readers": [
+        "ibn-kathir.bazzi"
+       ]
+      },
+      {
+       "way": "going-on",
+       "readers": [
+        "nafi.warsh",
+        "abu-amr"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The signs of al-Bazzī, Warsh and Abū ʿAmr. When each of them says the yāʾ is told in verses 421 and 422."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "20",
+     "verse": "56",
+     "quote": "وتثبت فى الحالين لا يتقى بيوسف حز كروس الآى",
+     "gives": [
+      {
+       "way": "both",
+       "readers": [
+        "yaqub"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The sign of Yaʿqūb."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "20",
+     "verse": "57",
+     "quote": "يوافق ما فى الحرز فى الداع",
+     "gives": [
+      {
+       "way": "going-on",
+       "readers": [
+        "abu-jafar"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On Abū Jaʿfar."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/183",
+     "quote": "واتفق أبو عمرو وأبو جعفر ويعقوب ورش والبزى على الإثبات",
+     "gives": [
+      {
+       "way": "both",
+       "readers": [
+        "yaqub",
+        "ibn-kathir.bazzi"
+       ]
+      },
+      {
+       "way": "going-on",
+       "readers": [
+        "abu-amr",
+        "abu-jafar",
+        "nafi.warsh"
+       ]
+      },
+      {
+       "way": "none",
+       "rest_of": "ten",
+       "except": [
+        "yaqub",
+        "ibn-kathir.bazzi",
+        "abu-amr",
+        "abu-jafar",
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "The page names those who say the yāʾ. By the rule on 2/182, Ibn Kathīr and Yaʿqūb say it when going on and when stopping, and the others only when going on. The rest do not say it."
+    }
+   ],
+   "why": []
+  },
+  {
+   "id": "ya-zawaid.al-dai-daani",
+   "title": "دعوة الداع إذا دعان",
+   "scope": "In الداع and دعان (2:186)",
+   "note": "Some hand down from Qālūn the yāʾ of the first word alone, and some that of the second alone (al-Nashr 2/183).",
+   "ways": [
+    {
+     "id": "both",
+     "description": "The yāʾ is said when going on and when stopping"
+    },
+    {
+     "id": "going-on",
+     "description": "The yāʾ is said when going on, and not when stopping"
+    },
+    {
+     "id": "none",
+     "description": "No yāʾ is said, when going on or when stopping"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "275",
+     "quote": "وحذفهن كلهن عاصم في الحالين",
+     "gives": [
+      {
+       "way": "none",
+       "readers": [
+        "asim"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On ʿĀṣim, in all the places of the chapter but two, 27:36 and 43:68."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "280",
+     "quote": "وحذفهن كلهن عاصم في الحالين",
+     "gives": [
+      {
+       "way": "none",
+       "readers": [
+        "asim"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On ʿĀṣim, in all the places of the chapter but two, 27:36 and 43:68."
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "35",
+     "verse": "436",
+     "quote": "ومع دعوة الداعى دعانى حلا جنى",
+     "gives": [
+      {
+       "way": "going-on",
+       "readers": [
+        "abu-amr",
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The signs of Abū ʿAmr and Warsh. When each of them says the yāʾ is told in verses 421 and 422."
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "35",
+     "verse": "436",
+     "quote": "وليسا لقالون عن الغر سبلا",
+     "gives": [
+      {
+       "way": "none",
+       "readers": [
+        "nafi.qalun"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The well-known narrators do not hand down the two from Qālūn."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "20",
+     "verse": "56",
+     "quote": "وتثبت فى الحالين لا يتقى بيوسف حز كروس الآى",
+     "gives": [
+      {
+       "way": "both",
+       "readers": [
+        "yaqub"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The sign of Yaʿqūb."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "20",
+     "verse": "57",
+     "quote": "يوافق ما فى الحرز فى الداع",
+     "gives": [
+      {
+       "way": "going-on",
+       "readers": [
+        "abu-jafar"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On Abū Jaʿfar, in الداع."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "20",
+     "verse": "59",
+     "quote": "دعانى وخافونى",
+     "gives": [
+      {
+       "way": "going-on",
+       "readers": [
+        "abu-jafar"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On Abū Jaʿfar, in دعان."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/183",
+     "quote": "واتفق أبو عمرو وأبو جعفر ويعقوب وورش على الإثبات",
+     "gives": [
+      {
+       "way": "both",
+       "readers": [
+        "yaqub"
+       ]
+      },
+      {
+       "way": "going-on",
+       "readers": [
+        "abu-amr",
+        "abu-jafar",
+        "nafi.warsh"
+       ]
+      },
+      {
+       "way": "none",
+       "rest_of": "ten",
+       "except": [
+        "yaqub",
+        "abu-amr",
+        "abu-jafar",
+        "nafi.warsh",
+        "nafi.qalun"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "The page names those who say the yāʾ. By the rule on 2/182, Ibn Kathīr and Yaʿqūb say it when going on and when stopping, and the others only when going on. The rest do not say it."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/183",
+     "quote": "فقطع له جمهور المغاربة وبعض العراقيين بالحذف فيهما",
+     "gives": [
+      {
+       "way": "none",
+       "readers": [
+        "nafi.qalun"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "On Qālūn."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/183",
+     "quote": "والوجهان صحيحان عن قالون إلا أن الحذف أكثر وأشهر",
+     "gives": [
+      {
+       "way": "going-on",
+       "readers": [
+        "nafi.qalun"
+       ]
+      },
+      {
+       "way": "none",
+       "readers": [
+        "nafi.qalun"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ]
+    }
+   ],
+   "why": []
+  },
+  {
+   "id": "ya-zawaid.al-muhtadi",
+   "title": "المهتد",
+   "scope": "In المهتد (17:97, 18:17)",
+   "ways": [
+    {
+     "id": "both",
+     "description": "The yāʾ is said when going on and when stopping"
+    },
+    {
+     "id": "going-on",
+     "description": "The yāʾ is said when going on, and not when stopping"
+    },
+    {
+     "id": "none",
+     "description": "No yāʾ is said, when going on or when stopping"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "275",
+     "quote": "وحذفهن كلهن عاصم في الحالين",
+     "gives": [
+      {
+       "way": "none",
+       "readers": [
+        "asim"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On ʿĀṣim, in all the places of the chapter but two, 27:36 and 43:68."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "280",
+     "quote": "وحذفهن كلهن عاصم في الحالين",
+     "gives": [
+      {
+       "way": "none",
+       "readers": [
+        "asim"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On ʿĀṣim, in all the places of the chapter but two, 27:36 and 43:68."
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "35",
+     "verse": "430",
+     "quote": "وفى المهتد الإسرا وتحت أخو حلى",
+     "gives": [
+      {
+       "way": "going-on",
+       "readers": [
+        "nafi",
+        "abu-amr"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The signs of Nāfiʿ and Abū ʿAmr. \"And below\" is al-Kahf. When each of them says the yāʾ is told in verses 421 and 422."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "20",
+     "verse": "56",
+     "quote": "وتثبت فى الحالين لا يتقى بيوسف حز كروس الآى والحبر موصلا",
+     "gives": [
+      {
+       "way": "both",
+       "readers": [
+        "yaqub"
+       ]
+      },
+      {
+       "way": "going-on",
+       "readers": [
+        "abu-jafar"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "Yaʿqūb says these yāʾs in both states. Abū Jaʿfar, \"the learned one\", says them when going on."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/184",
+     "quote": "واتفق نافع وأبو عمرو وأبو جعفر ويعقوب على الاثبات",
+     "gives": [
+      {
+       "way": "both",
+       "readers": [
+        "yaqub"
+       ]
+      },
+      {
+       "way": "going-on",
+       "readers": [
+        "nafi",
+        "abu-amr",
+        "abu-jafar"
+       ]
+      },
+      {
+       "way": "none",
+       "rest_of": "ten",
+       "except": [
+        "yaqub",
+        "nafi",
+        "abu-amr",
+        "abu-jafar"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "The page names those who say the yāʾ. By the rule on 2/182, Ibn Kathīr and Yaʿqūb say it when going on and when stopping, and the others only when going on. The rest do not say it."
+    }
+   ],
+   "why": []
+  },
+  {
+   "id": "ya-zawaid.tasalni-hud",
+   "title": "فلا تسألن in Hūd",
+   "scope": "In تسألن (11:46)",
+   "note": "The lām and the nūn of this word are read in more than one way too. That belongs to the surah.",
+   "ways": [
+    {
+     "id": "both",
+     "description": "The yāʾ is said when going on and when stopping"
+    },
+    {
+     "id": "going-on",
+     "description": "The yāʾ is said when going on, and not when stopping"
+    },
+    {
+     "id": "none",
+     "description": "No yāʾ is said, when going on or when stopping"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "275",
+     "quote": "وحذفهن كلهن عاصم في الحالين",
+     "gives": [
+      {
+       "way": "none",
+       "readers": [
+        "asim"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On ʿĀṣim, in all the places of the chapter but two, 27:36 and 43:68."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "280",
+     "quote": "وحذفهن كلهن عاصم في الحالين",
+     "gives": [
+      {
+       "way": "none",
+       "readers": [
+        "asim"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On ʿĀṣim, in all the places of the chapter but two, 27:36 and 43:68."
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "35",
+     "verse": "432",
+     "quote": "وفى هود تسألنى حواريه جملا",
+     "gives": [
+      {
+       "way": "going-on",
+       "readers": [
+        "abu-amr",
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The signs of Abū ʿAmr and Warsh. When each of them says the yāʾ is told in verses 421 and 422."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "20",
+     "verse": "56",
+     "quote": "وتثبت فى الحالين لا يتقى بيوسف حز كروس الآى",
+     "gives": [
+      {
+       "way": "both",
+       "readers": [
+        "yaqub"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The sign of Yaʿqūb."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "20",
+     "verse": "57",
+     "quote": "يوافق ما فى الحرز فى الداع واتقون تسألن",
+     "gives": [
+      {
+       "way": "going-on",
+       "readers": [
+        "abu-jafar"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On Abū Jaʿfar."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/184",
+     "quote": "واتفق أبو عمرو وأبو جعفر ويعقوب وورش على الاثبات",
+     "gives": [
+      {
+       "way": "both",
+       "readers": [
+        "yaqub"
+       ]
+      },
+      {
+       "way": "going-on",
+       "readers": [
+        "abu-amr",
+        "abu-jafar",
+        "nafi.warsh"
+       ]
+      },
+      {
+       "way": "none",
+       "rest_of": "ten",
+       "except": [
+        "yaqub",
+        "abu-amr",
+        "abu-jafar",
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "The page names those who say the yāʾ. By the rule on 2/182, Ibn Kathīr and Yaʿqūb say it when going on and when stopping, and the others only when going on. The rest do not say it."
+    }
+   ],
+   "why": []
+  },
+  {
+   "id": "ya-zawaid.ittabaani",
+   "title": "ومن اتبعن in Āl ʿImrān",
+   "scope": "In اتبعن (3:20)",
+   "note": "Al-Nashr counts this word among those inside the verses (2/180), but does not name its readers in the chapter. It names them at the end of the surah.",
+   "ways": [
+    {
+     "id": "both",
+     "description": "The yāʾ is said when going on and when stopping"
+    },
+    {
+     "id": "going-on",
+     "description": "The yāʾ is said when going on, and not when stopping"
+    },
+    {
+     "id": "none",
+     "description": "No yāʾ is said, when going on or when stopping"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "275",
+     "quote": "وحذفهن كلهن عاصم في الحالين",
+     "gives": [
+      {
+       "way": "none",
+       "readers": [
+        "asim"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On ʿĀṣim, in all the places of the chapter but two, 27:36 and 43:68."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "280",
+     "quote": "وحذفهن كلهن عاصم في الحالين",
+     "gives": [
+      {
+       "way": "none",
+       "readers": [
+        "asim"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On ʿĀṣim, in all the places of the chapter but two, 27:36 and 43:68."
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "35",
+     "verse": "430-431",
+     "quote": "أخو حلى وفى اتبعن فى آل عمران عنهما",
+     "gives": [
+      {
+       "way": "going-on",
+       "readers": [
+        "nafi",
+        "abu-amr"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "\"From the two\" are Nāfiʿ and Abū ʿAmr, whose signs end verse 430. When each of them says the yāʾ is told in verses 421 and 422."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "20",
+     "verse": "56",
+     "quote": "وتثبت فى الحالين لا يتقى بيوسف حز كروس الآى والحبر موصلا",
+     "gives": [
+      {
+       "way": "both",
+       "readers": [
+        "yaqub"
+       ]
+      },
+      {
+       "way": "going-on",
+       "readers": [
+        "abu-jafar"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "Yaʿqūb says these yāʾs in both states. Abū Jaʿfar, \"the learned one\", says them when going on."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/247",
+     "quote": "أثبتها فى الوصل المدنيان وأبو عمرو وأثبتها فى الحالين يعقوب",
+     "gives": [
+      {
+       "way": "both",
+       "readers": [
+        "yaqub"
+       ]
+      },
+      {
+       "way": "going-on",
+       "readers": [
+        "nafi",
+        "abu-jafar",
+        "abu-amr"
+       ]
+      },
+      {
+       "way": "none",
+       "rest_of": "ten",
+       "except": [
+        "yaqub",
+        "nafi",
+        "abu-jafar",
+        "abu-amr"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "\"The two of Medina\" are Nāfiʿ and Abū Jaʿfar. The rest do not say it."
+    }
+   ],
+   "why": []
+  },
+  {
+   "id": "ya-zawaid.seven",
+   "title": "اتقون, خافون, اخشون, هدان, تخزون, أشركتمون and اتبعون هذا",
+   "scope": "In اتقون (2:197), خافون (3:175), اخشون (5:44), هدان (6:80), تخزون (11:78), أشركتمون (14:22) and اتبعون (43:61)",
+   "ways": [
+    {
+     "id": "both",
+     "description": "The yāʾ is said when going on and when stopping"
+    },
+    {
+     "id": "going-on",
+     "description": "The yāʾ is said when going on, and not when stopping"
+    },
+    {
+     "id": "none",
+     "description": "No yāʾ is said, when going on or when stopping"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "275",
+     "quote": "وحذفهن كلهن عاصم في الحالين",
+     "gives": [
+      {
+       "way": "none",
+       "readers": [
+        "asim"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On ʿĀṣim, in all the places of the chapter but two, 27:36 and 43:68."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "280",
+     "quote": "وحذفهن كلهن عاصم في الحالين",
+     "gives": [
+      {
+       "way": "none",
+       "readers": [
+        "asim"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On ʿĀṣim, in all the places of the chapter but two, 27:36 and 43:68."
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "35",
+     "verse": "433-434",
+     "quote": "وتخزون فيها حج أشركتمون قد هدان اتقون يا أولى اخشون مع ولا وعنه وخافونى",
+     "gives": [
+      {
+       "way": "going-on",
+       "readers": [
+        "abu-amr"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The sign of Abū ʿAmr. \"From him\" is from Abū ʿAmr. When each of them says the yāʾ is told in verses 421 and 422."
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "36",
+     "verse": "439",
+     "quote": "وواتبعونى حج فى الزخرف العلى",
+     "gives": [
+      {
+       "way": "going-on",
+       "readers": [
+        "abu-amr"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The sign of Abū ʿAmr. When each of them says the yāʾ is told in verses 421 and 422."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "20",
+     "verse": "56",
+     "quote": "وتثبت فى الحالين لا يتقى بيوسف حز كروس الآى",
+     "gives": [
+      {
+       "way": "both",
+       "readers": [
+        "yaqub"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The sign of Yaʿqūb."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "20",
+     "verse": "57-59",
+     "quote": "واتقون تسألن تؤتونى كذا اخشون مع ولا وأشركتمون الباد تخزون قد هدان واتبعونى ثم كيدون وصلا دعانى وخافونى",
+     "gives": [
+      {
+       "way": "going-on",
+       "readers": [
+        "abu-jafar"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On Abū Jaʿfar."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/184",
+     "quote": "واتفق أبو عمرو وأبو جعفر ويعقوب على إثبات ثمانى ياآت",
+     "gives": [
+      {
+       "way": "both",
+       "readers": [
+        "yaqub"
+       ]
+      },
+      {
+       "way": "going-on",
+       "readers": [
+        "abu-amr",
+        "abu-jafar"
+       ]
+      },
+      {
+       "way": "none",
+       "rest_of": "ten",
+       "except": [
+        "yaqub",
+        "abu-amr",
+        "abu-jafar"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "The page names those who say the yāʾ. By the rule on 2/182, Ibn Kathīr and Yaʿqūb say it when going on and when stopping, and the others only when going on. The rest do not say it. The eighth is كيدون (7:195), of which Hishām has a part."
+    }
+   ],
+   "why": []
+  },
+  {
+   "id": "ya-zawaid.kiduni",
+   "title": "ثم كيدون",
+   "scope": "In كيدون (7:195)",
+   "note": "On Hishām, al-Nashr 2/184-185 says that by the path of al-Taysīr only a yāʾ in both states should be read. It takes the second way that al-Taysīr tells to be about stopping, and calls it very far that al-Shāṭibiyyah should have two ways at all. By its own ways it has both for him when stopping, and only the yāʾ when going on. A yāʾ when going on is also told from Ibn Dhakwān. Al-Nashr 2/185 says that what is in use from him is without one.",
+   "ways": [
+    {
+     "id": "both",
+     "description": "The yāʾ is said when going on and when stopping"
+    },
+    {
+     "id": "going-on",
+     "description": "The yāʾ is said when going on, and not when stopping"
+    },
+    {
+     "id": "none",
+     "description": "No yāʾ is said, when going on or when stopping"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "275",
+     "quote": "وحذفهن كلهن عاصم في الحالين",
+     "gives": [
+      {
+       "way": "none",
+       "readers": [
+        "asim"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On ʿĀṣim, in all the places of the chapter but two, 27:36 and 43:68."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "280",
+     "quote": "وحذفهن كلهن عاصم في الحالين",
+     "gives": [
+      {
+       "way": "none",
+       "readers": [
+        "asim"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On ʿĀṣim, in all the places of the chapter but two, 27:36 and 43:68."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "275",
+     "quote": "وأثبت ابن عامر في رواية هشام الياء في الحالين",
+     "gives": [
+      {
+       "way": "both",
+       "readers": [
+        "ibn-amir.hisham"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "280",
+     "quote": "وأثبت ابن عامر في رواية هشام الياء في الحالين",
+     "gives": [
+      {
+       "way": "both",
+       "readers": [
+        "ibn-amir.hisham"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "35",
+     "verse": "431-432",
+     "quote": "وكيدون فى الأعراف حج ليحملا بخلف",
+     "gives": [
+      {
+       "way": "going-on",
+       "readers": [
+        "abu-amr"
+       ]
+      },
+      {
+       "way": "both",
+       "readers": [
+        "ibn-amir.hisham"
+       ]
+      },
+      {
+       "way": "none",
+       "readers": [
+        "ibn-amir.hisham"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The signs of Abū ʿAmr and Hishām, the second with two ways. The verse does not say what the second way is. Taken with verse 421 it is to leave the yāʾ out."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "20",
+     "verse": "56",
+     "quote": "وتثبت فى الحالين لا يتقى بيوسف حز كروس الآى",
+     "gives": [
+      {
+       "way": "both",
+       "readers": [
+        "yaqub"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The sign of Yaʿqūb."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "20",
+     "verse": "58",
+     "quote": "واتبعونى ثم كيدون وصلا",
+     "gives": [
+      {
+       "way": "going-on",
+       "readers": [
+        "abu-jafar"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On Abū Jaʿfar."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/184",
+     "quote": "واتفق أبو عمرو وأبو جعفر ويعقوب على إثبات ثمانى ياآت",
+     "gives": [
+      {
+       "way": "both",
+       "readers": [
+        "yaqub"
+       ]
+      },
+      {
+       "way": "going-on",
+       "readers": [
+        "abu-amr",
+        "abu-jafar"
+       ]
+      },
+      {
+       "way": "none",
+       "rest_of": "ten",
+       "except": [
+        "yaqub",
+        "abu-amr",
+        "abu-jafar",
+        "ibn-amir.hisham"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "The page names those who say the yāʾ. By the rule on 2/182, Ibn Kathīr and Yaʿqūb say it when going on and when stopping, and the others only when going on. The rest do not say it."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/184",
+     "quote": "فقطع له الجمهور بالياء فى الحالين",
+     "gives": [
+      {
+       "way": "both",
+       "readers": [
+        "ibn-amir.hisham"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "On Hishām."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/184",
+     "quote": "وروى الآخرون عنه الإثبات فى الوصل دون الوقف",
+     "gives": [
+      {
+       "way": "going-on",
+       "readers": [
+        "ibn-amir.hisham"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "On Hishām."
+    }
+   ],
+   "why": []
+  },
+  {
+   "id": "ya-zawaid.ya-ibadi-fattaquni",
+   "title": "يا عباد فاتقون",
+   "scope": "In عباد (39:16)",
+   "ways": [
+    {
+     "id": "both",
+     "description": "The yāʾ is said when going on and when stopping"
+    },
+    {
+     "id": "none",
+     "description": "No yāʾ is said, when going on or when stopping"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "278",
+     "quote": "وأثبت رويس الياء من المنادي في يا عبادي فاتقون",
+     "gives": [
+      {
+       "way": "both",
+       "readers": [
+        "yaqub.ruways"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "20",
+     "verse": "60",
+     "quote": "عبادى اتقو طما",
+     "gives": [
+      {
+       "way": "both",
+       "readers": [
+        "yaqub.ruways"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The sign of Ruways."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/180",
+     "quote": "والقراء مجمعون على حذف سائر ذلك إلا موضعاً اختص به رويس",
+     "gives": [
+      {
+       "way": "none",
+       "rest_of": "ten",
+       "except": [
+        "yaqub.ruways"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "On the yāʾ of the one who is called."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/186",
+     "quote": "وهذه رواية الجمهور من العراقيين وغيرهم",
+     "gives": [
+      {
+       "way": "both",
+       "readers": [
+        "yaqub.ruways"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "On Ruways, with a yāʾ."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/186",
+     "quote": "وروى الآخرون عنه الحذف وأجروه مجرى سائر المنادى",
+     "gives": [
+      {
+       "way": "none",
+       "readers": [
+        "yaqub.ruways"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ]
+    }
+   ],
+   "why": [
+    {
+     "way": "both",
+     "book": "nashr-dabba",
+     "page": "2/186",
+     "quote": "ووجه إثباتها خصوصاً مناسبة فاتقون",
+     "says": "The yāʾ goes with that of فاتقون, the word that follows."
+    }
+   ]
+  },
+  {
+   "id": "ya-zawaid.nartai",
+   "title": "نرتع",
+   "scope": "In نرتع (12:12)",
+   "note": "The first letter of this word and the vowel of its ʿayn are read in more than one way too. That belongs to the surah.",
+   "ways": [
+    {
+     "id": "both",
+     "description": "The yāʾ is said when going on and when stopping"
+    },
+    {
+     "id": "none",
+     "description": "No yāʾ is said, when going on or when stopping"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "36",
+     "verse": "441",
+     "quote": "وفى نرتعى خلف زكا",
+     "gives": [
+      {
+       "way": "both",
+       "readers": [
+        "ibn-kathir.qunbul"
+       ]
+      },
+      {
+       "way": "none",
+       "readers": [
+        "ibn-kathir.qunbul"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The sign of Qunbul, with two ways. Al-Nashr 2/187 says that the yāʾ is not from the path of this book."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/186",
+     "quote": "واختص قنبل بإثبات الياء فى موضعين",
+     "gives": [
+      {
+       "way": "none",
+       "rest_of": "ten",
+       "except": [
+        "ibn-kathir.qunbul"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "The second place is يتق (12:90)."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/187",
+     "quote": "وروى عنه الحذف أبو بكر بن مجاهد",
+     "gives": [
+      {
+       "way": "none",
+       "readers": [
+        "ibn-kathir.qunbul"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ]
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/187",
+     "quote": "والوجهان جميعاً صحيحان عن قنبل وهما فى التيسير والشاطبية وإن كان الإثبات ليس من طريقهما",
+     "gives": [
+      {
+       "way": "both",
+       "readers": [
+        "ibn-kathir.qunbul"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "Ibn Shanabūdh hands it down."
+    }
+   ],
+   "why": [
+    {
+     "way": "both",
+     "book": "nashr-dabba",
+     "page": "2/187",
+     "quote": "إجراء الفعل المعتل مجرى الصحيح وذلك لغة لبعض العرب",
+     "says": "Some Arabs treat a verb that ends in a weak letter as one that ends in a sound letter."
+    }
+   ]
+  },
+  {
+   "id": "ya-zawaid.yattaqi",
+   "title": "إنه من يتق",
+   "scope": "In يتق (12:90)",
+   "ways": [
+    {
+     "id": "both",
+     "description": "The yāʾ is said when going on and when stopping"
+    },
+    {
+     "id": "none",
+     "description": "No yāʾ is said, when going on or when stopping"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "274",
+     "quote": "واثبت قنبل ﴿إنه من يتقي﴾في يوسف في الحالين",
+     "gives": [
+      {
+       "way": "both",
+       "readers": [
+        "ibn-kathir.qunbul"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "274",
+     "quote": "وحذفها البزي فيهما",
+     "gives": [
+      {
+       "way": "none",
+       "readers": [
+        "ibn-kathir.bazzi"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "275",
+     "quote": "وحذفهن كلهن عاصم في الحالين",
+     "gives": [
+      {
+       "way": "none",
+       "readers": [
+        "asim"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On ʿĀṣim, in all the places of the chapter but two, 27:36 and 43:68."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "280",
+     "quote": "وحذفهن كلهن عاصم في الحالين",
+     "gives": [
+      {
+       "way": "none",
+       "readers": [
+        "asim"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On ʿĀṣim, in all the places of the chapter but two, 27:36 and 43:68."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "278",
+     "quote": "وأثبت قنبل (إنه من يتق ويصبر) في يوسف في الحالين وحذفها البزي فيهما",
+     "gives": [
+      {
+       "way": "both",
+       "readers": [
+        "ibn-kathir.qunbul"
+       ]
+      },
+      {
+       "way": "none",
+       "readers": [
+        "ibn-kathir.bazzi"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "35",
+     "verse": "434",
+     "quote": "ومن يتقى زكا بيوسف وافى كالصحيح معللا",
+     "gives": [
+      {
+       "way": "both",
+       "readers": [
+        "ibn-kathir.qunbul"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The sign of Qunbul. Al-Nashr 2/187 says that al-Shāṭibiyyah also tells of leaving the yāʾ out, and that this is outside its path. This verse has only the yāʾ."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "20",
+     "verse": "56",
+     "quote": "لا يتقى بيوسف حز",
+     "gives": [
+      {
+       "way": "none",
+       "readers": [
+        "yaqub"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The sign of Yaʿqūb: he says the yāʾs, but not this one."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/186",
+     "quote": "واختص قنبل بإثبات الياء فى موضعين",
+     "gives": [
+      {
+       "way": "none",
+       "rest_of": "ten",
+       "except": [
+        "ibn-kathir.qunbul"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "The second place is نرتع (12:12)."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/187",
+     "quote": "فروى إثبات الياء فيها عن قنبل ابن مجاهد من جميع طرقه إلا ما شذ منها",
+     "gives": [
+      {
+       "way": "both",
+       "readers": [
+        "ibn-kathir.qunbul"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ]
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/187",
+     "quote": "وروى حذفها ابن شنبوذ",
+     "gives": [
+      {
+       "way": "none",
+       "readers": [
+        "ibn-kathir.qunbul"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "On Qunbul."
+    }
+   ],
+   "why": [
+    {
+     "way": "both",
+     "book": "nashr-dabba",
+     "page": "2/187",
+     "quote": "إجراء الفعل المعتل مجرى الصحيح وذلك لغة لبعض العرب",
+     "says": "Some Arabs treat a verb that ends in a weak letter as one that ends in a sound letter."
+    }
+   ]
+  },
+  {
+   "id": "ya-zawaid.atani",
+   "title": "فما آتان الله",
+   "scope": "In آتان (27:36)",
+   "ways": [
+    {
+     "id": "fath-ya",
+     "description": "The yāʾ has a fatḥah when going on, and is said without a vowel when stopping"
+    },
+    {
+     "id": "fath-none",
+     "description": "The yāʾ has a fatḥah when going on, and is not said when stopping"
+    },
+    {
+     "id": "stop-only",
+     "description": "No yāʾ is said when going on, and one is said when stopping"
+    },
+    {
+     "id": "none",
+     "description": "No yāʾ is said, when going on or when stopping"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "275",
+     "quote": "فتحها حفص في الوصل، وأثبتها ساكنة في الوقف، وحذفها أبو بكر في الحالين",
+     "gives": [
+      {
+       "way": "fath-ya",
+       "readers": [
+        "asim.hafs"
+       ]
+      },
+      {
+       "way": "none",
+       "readers": [
+        "asim.shubah"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "Abū Bakr is Shuʿbah."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "280",
+     "quote": "فتحها حفص في الوصل وأثبتها ساكنة في الوقف",
+     "gives": [
+      {
+       "way": "fath-ya",
+       "readers": [
+        "asim.hafs"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "280",
+     "quote": "وحذفها أبو بكر في الحالين",
+     "gives": [
+      {
+       "way": "none",
+       "readers": [
+        "asim.shubah"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "Abū Bakr is Shuʿbah."
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "35",
+     "verse": "429",
+     "quote": "وفى النمل آتانى ويفتح عن أولى حمى وخلاف الوقف بين حلا علا",
+     "gives": [
+      {
+       "way": "fath-ya",
+       "readers": [
+        "asim.hafs",
+        "nafi.qalun",
+        "abu-amr"
+       ]
+      },
+      {
+       "way": "fath-none",
+       "readers": [
+        "asim.hafs",
+        "nafi.qalun",
+        "abu-amr",
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "Ḥafṣ, Nāfiʿ and Abū ʿAmr have a fatḥah when going on. When stopping, two ways are told of Qālūn, Abū ʿAmr and Ḥafṣ. Warsh has no part in the second."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "20",
+     "verse": "60-61",
+     "quote": "واحذف مع تمدوننى فلا وآتان نمل يسر وصل",
+     "gives": [
+      {
+       "way": "stop-only",
+       "readers": [
+        "yaqub.rawh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The sign of Rawḥ: he drops the yāʾ when going on."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/188",
+     "quote": "ووقف الباقون بغير ياء وهم ورش والبزى وابن مجاهد عن قنبل وابن عامر وأبو بكر وحمزة والكسائى وأبو جعفر وخلف",
+     "gives": [
+      {
+       "way": "fath-none",
+       "readers": [
+        "nafi.warsh",
+        "abu-jafar"
+       ]
+      },
+      {
+       "way": "none",
+       "readers": [
+        "ibn-kathir.bazzi",
+        "ibn-kathir.qunbul",
+        "ibn-amir",
+        "asim.shubah",
+        "hamzah",
+        "kisai",
+        "khalaf"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "When going on, Nāfiʿ, Abū ʿAmr, Abū Jaʿfar, Ḥafṣ and Ruways have a fatḥah, and the rest drop the yāʾ (2/187-188)."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/188",
+     "quote": "فأثبتها يعقوب وابن شنبوذ عن قنبل",
+     "gives": [
+      {
+       "way": "fath-ya",
+       "readers": [
+        "yaqub.ruways"
+       ]
+      },
+      {
+       "way": "stop-only",
+       "readers": [
+        "yaqub.rawh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "When stopping. When going on, Ruways has a fatḥah and Rawḥ drops the yāʾ (2/187-188)."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/188",
+     "quote": "فأثبتها يعقوب وابن شنبوذ عن قنبل",
+     "gives": [
+      {
+       "way": "stop-only",
+       "readers": [
+        "ibn-kathir.qunbul"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "When stopping. On Qunbul by Ibn Shanabūdh, who drops it when going on."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/188",
+     "quote": "وأطلق لهم الخلاف فى التيسير والشاطبية والتجريد وغيرها",
+     "gives": [
+      {
+       "way": "fath-ya",
+       "readers": [
+        "abu-amr",
+        "nafi.qalun",
+        "asim.hafs"
+       ]
+      },
+      {
+       "way": "fath-none",
+       "readers": [
+        "abu-amr",
+        "nafi.qalun",
+        "asim.hafs"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "On Abū ʿAmr, Qālūn and Ḥafṣ when stopping."
+    }
+   ],
+   "why": []
+  },
+  {
+   "id": "ya-zawaid.yuridni",
+   "title": "إن يردن الرحمن",
+   "scope": "In يردن (36:23)",
+   "ways": [
+    {
+     "id": "fath-ya",
+     "description": "The yāʾ has a fatḥah when going on, and is said without a vowel when stopping"
+    },
+    {
+     "id": "stop-only",
+     "description": "No yāʾ is said when going on, and one is said when stopping"
+    },
+    {
+     "id": "none",
+     "description": "No yāʾ is said, when going on or when stopping"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "278",
+     "quote": "في الحالين وفتحها وصلا ووافقه يعقوب وقفا على أصله",
+     "gives": [
+      {
+       "way": "fath-ya",
+       "readers": [
+        "abu-jafar"
+       ]
+      },
+      {
+       "way": "stop-only",
+       "readers": [
+        "yaqub"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On Abū Jaʿfar."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "20",
+     "verse": "59",
+     "quote": "وقد زاد فاتحا يردن بحاليه",
+     "gives": [
+      {
+       "way": "fath-ya",
+       "readers": [
+        "abu-jafar"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On Abū Jaʿfar, whose sign ends the verse."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/188",
+     "quote": "فأثبت الياء فيها مفتوحة فى الوصل أبو جعفر وأثبتها ساكنة فى الوقف أبو جعفر أيضا",
+     "gives": [
+      {
+       "way": "fath-ya",
+       "readers": [
+        "abu-jafar"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ]
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/189",
+     "quote": "وتقدم مذهب يعقوب فى الوقف عليها بالياء من باب الوقف وحذفها الباقون فى الحالين",
+     "gives": [
+      {
+       "way": "stop-only",
+       "readers": [
+        "yaqub"
+       ]
+      },
+      {
+       "way": "none",
+       "rest_of": "ten",
+       "except": [
+        "abu-jafar",
+        "yaqub"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ]
+    }
+   ],
+   "why": []
+  },
+  {
+   "id": "ya-zawaid.bashshir-ibadi",
+   "title": "فبشر عباد",
+   "scope": "In عباد (39:17)",
+   "note": "Al-Nashr 2/189 says that the fatḥah for al-Sūsī is outside the path of al-Taysīr, and that al-Dānī has a stop without a yāʾ there too. Of leaving the yāʾ out in both states it says that this is what al-Taysīr ought to have (2/190).",
+   "ways": [
+    {
+     "id": "fath-ya",
+     "description": "The yāʾ has a fatḥah when going on, and is said without a vowel when stopping"
+    },
+    {
+     "id": "fath-none",
+     "description": "The yāʾ has a fatḥah when going on, and is not said when stopping"
+    },
+    {
+     "id": "stop-only",
+     "description": "No yāʾ is said when going on, and one is said when stopping"
+    },
+    {
+     "id": "none",
+     "description": "No yāʾ is said, when going on or when stopping"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "267",
+     "quote": "وتفرد أبو شعيب بفتح الياء وإثباتها في الوقف ساكنة في الزمر",
+     "gives": [
+      {
+       "way": "fath-ya",
+       "readers": [
+        "abu-amr.susi"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "Abū Shuʿayb is al-Sūsī."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "267",
+     "quote": "وحذفها الباقون في الحالين",
+     "gives": [
+      {
+       "way": "none",
+       "rest_of": "seven",
+       "except": [
+        "abu-amr.susi"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "273",
+     "quote": "وتفرد أبو شعيب بفتح الياء [في الوصل] وإثباتها في الوقف ساكنة في الزمر",
+     "gives": [
+      {
+       "way": "fath-ya",
+       "readers": [
+        "abu-amr.susi"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "Abū Shuʿayb is al-Sūsī."
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "36",
+     "verse": "439",
+     "quote": "فبشر عباد افتح وقف ساكنا يدا",
+     "gives": [
+      {
+       "way": "fath-ya",
+       "readers": [
+        "abu-amr.susi"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The sign of al-Sūsī."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/190",
+     "quote": "ووقف يعقوب عليها بالياء على أصله والباقون بالحذف فى الحالين",
+     "gives": [
+      {
+       "way": "stop-only",
+       "readers": [
+        "yaqub"
+       ]
+      },
+      {
+       "way": "none",
+       "rest_of": "ten",
+       "except": [
+        "yaqub",
+        "abu-amr.susi"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ]
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/189",
+     "quote": "فروى عنهم الجمهور الاثبات أيضاً فى الوقف",
+     "gives": [
+      {
+       "way": "fath-ya",
+       "readers": [
+        "abu-amr.susi"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "On those who hand down a fatḥah from al-Sūsī when going on."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/189",
+     "quote": "وروى الآخرون حذفها",
+     "gives": [
+      {
+       "way": "fath-none",
+       "readers": [
+        "abu-amr.susi"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "On those who hand down a fatḥah from al-Sūsī when going on: they stop without a yāʾ."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/189",
+     "quote": "وذهب الباقون عن السوسى إلى حذف الياء وصلا ووقفاً",
+     "gives": [
+      {
+       "way": "none",
+       "readers": [
+        "abu-amr.susi"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ]
+    }
+   ],
+   "why": []
+  },
+  {
+   "id": "ya-zawaid.duai",
+   "title": "وتقبل دعاء",
+   "scope": "In دعاء (14:40)",
+   "ways": [
+    {
+     "id": "both",
+     "description": "The yāʾ is said when going on and when stopping"
+    },
+    {
+     "id": "going-on",
+     "description": "The yāʾ is said when going on, and not when stopping"
+    },
+    {
+     "id": "none",
+     "description": "No yāʾ is said, when going on or when stopping"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "275",
+     "quote": "وحذفهن كلهن عاصم في الحالين",
+     "gives": [
+      {
+       "way": "none",
+       "readers": [
+        "asim"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On ʿĀṣim, in all the places of the chapter but two, 27:36 and 43:68."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "280",
+     "quote": "وحذفهن كلهن عاصم في الحالين",
+     "gives": [
+      {
+       "way": "none",
+       "readers": [
+        "asim"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On ʿĀṣim, in all the places of the chapter but two, 27:36 and 43:68."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "273",
+     "quote": "وأثبت البزي الخمس في الحالين",
+     "gives": [
+      {
+       "way": "both",
+       "readers": [
+        "ibn-kathir.bazzi"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The five are دعاء (14:40), يدع الداع (54:6), بالواد (89:9), أكرمن (89:15) and أهانن (89:16)."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "278",
+     "quote": "فأثبت البزي (الخمس) في الحالين",
+     "gives": [
+      {
+       "way": "both",
+       "readers": [
+        "ibn-kathir.bazzi"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The five are دعاء (14:40), يدع الداع (54:6), بالواد (89:9), أكرمن (89:15) and أهانن (89:16)."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "274",
+     "quote": "وحذف الأربعة في الحالين",
+     "gives": [
+      {
+       "way": "none",
+       "readers": [
+        "ibn-kathir.qunbul"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On Qunbul: the five places but بالواد (89:9)."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "278",
+     "quote": "وحذف [الأربع] في الحالين",
+     "gives": [
+      {
+       "way": "none",
+       "readers": [
+        "ibn-kathir.qunbul"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On Qunbul: the five places but بالواد (89:9)."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "274",
+     "quote": "وأثبت حمزة الياء في الوصل خاصة",
+     "gives": [
+      {
+       "way": "going-on",
+       "readers": [
+        "hamzah"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "278",
+     "quote": "وأثبت حمزة الياء في الوصل خاصة",
+     "gives": [
+      {
+       "way": "going-on",
+       "readers": [
+        "hamzah"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "35",
+     "verse": "425",
+     "quote": "ودعائى فى جنا حلو هديه",
+     "gives": [
+      {
+       "way": "both",
+       "readers": [
+        "ibn-kathir.bazzi"
+       ]
+      },
+      {
+       "way": "going-on",
+       "readers": [
+        "hamzah",
+        "nafi.warsh",
+        "abu-amr"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The signs of Ḥamzah, Warsh, Abū ʿAmr and al-Bazzī. When each of them says the yāʾ is told in verses 421 and 422."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "20",
+     "verse": "56",
+     "quote": "وتثبت فى الحالين لا يتقى بيوسف حز كروس الآى",
+     "gives": [
+      {
+       "way": "both",
+       "readers": [
+        "yaqub"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The sign of Yaʿqūb."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "20",
+     "verse": "60",
+     "quote": "دعاء اتل",
+     "gives": [
+      {
+       "way": "going-on",
+       "readers": [
+        "abu-jafar"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The sign of Abū Jaʿfar."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "20",
+     "verse": "60",
+     "quote": "واحذف مع تمدوننى فلا",
+     "gives": [
+      {
+       "way": "none",
+       "readers": [
+        "khalaf"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The sign of Khalaf."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/190",
+     "quote": "فوافقه فى الوصل أبو عمرو وحمزة وأبو جعفر وورش ووافقه البزى فى الحالين",
+     "gives": [
+      {
+       "way": "both",
+       "readers": [
+        "yaqub",
+        "ibn-kathir.bazzi"
+       ]
+      },
+      {
+       "way": "going-on",
+       "readers": [
+        "abu-amr",
+        "hamzah",
+        "abu-jafar",
+        "nafi.warsh"
+       ]
+      },
+      {
+       "way": "none",
+       "rest_of": "ten",
+       "except": [
+        "yaqub",
+        "ibn-kathir.bazzi",
+        "abu-amr",
+        "hamzah",
+        "abu-jafar",
+        "nafi.warsh",
+        "ibn-kathir.qunbul"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "\"With him\" is with Yaʿqūb, who says the yāʾ in both states. The rest do not say it."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/190",
+     "quote": "فروى عنه ابن مجاهد الحذف فى الحالين",
+     "gives": [
+      {
+       "way": "none",
+       "readers": [
+        "ibn-kathir.qunbul"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "On Qunbul."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/190",
+     "quote": "وروى عنه ابن شنبوذ الاثبات فى الوصل والحذف فى الوقف",
+     "gives": [
+      {
+       "way": "going-on",
+       "readers": [
+        "ibn-kathir.qunbul"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "On Qunbul."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/190",
+     "quote": "وبكل من الحذف والاثبات قرأت عن قنبل وصلا ووقفا وبه آخذ",
+     "gives": [
+      {
+       "way": "both",
+       "readers": [
+        "ibn-kathir.qunbul"
+       ]
+      },
+      {
+       "way": "none",
+       "readers": [
+        "ibn-kathir.qunbul"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "Ibn al-Jazarī says that he read with each of the two, when going on and when stopping."
+    }
+   ],
+   "why": []
+  },
+  {
+   "id": "ya-zawaid.al-talaqi",
+   "title": "التلاق and التناد",
+   "scope": "In التلاق (40:15) and التناد (40:32)",
+   "note": "Al-Nashr 2/190-191 says that the two ways of Qālūn come from one man, ʿAbd al-Bāqī ibn al-Ḥasan, against all others. Al-Dānī and al-Shāṭibī tell of them.",
+   "ways": [
+    {
+     "id": "both",
+     "description": "The yāʾ is said when going on and when stopping"
+    },
+    {
+     "id": "going-on",
+     "description": "The yāʾ is said when going on, and not when stopping"
+    },
+    {
+     "id": "none",
+     "description": "No yāʾ is said, when going on or when stopping"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "275",
+     "quote": "وحذفهن كلهن عاصم في الحالين",
+     "gives": [
+      {
+       "way": "none",
+       "readers": [
+        "asim"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On ʿĀṣim, in all the places of the chapter but two, 27:36 and 43:68."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "280",
+     "quote": "وحذفهن كلهن عاصم في الحالين",
+     "gives": [
+      {
+       "way": "none",
+       "readers": [
+        "asim"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On ʿĀṣim, in all the places of the chapter but two, 27:36 and 43:68."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "272",
+     "quote": "واختلف عن قالون في اثنتين",
+     "gives": [
+      {
+       "way": "going-on",
+       "readers": [
+        "nafi.qalun"
+       ]
+      },
+      {
+       "way": "none",
+       "readers": [
+        "nafi.qalun"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "277",
+     "quote": "واختلف عن قالون في [اثنتين] وهما (التلاق والتناد)",
+     "gives": [
+      {
+       "way": "going-on",
+       "readers": [
+        "nafi.qalun"
+       ]
+      },
+      {
+       "way": "none",
+       "readers": [
+        "nafi.qalun"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "35",
+     "verse": "435",
+     "quote": "والتلاق والتناد درا باغيه بالخلف جهلا",
+     "gives": [
+      {
+       "way": "both",
+       "readers": [
+        "ibn-kathir"
+       ]
+      },
+      {
+       "way": "going-on",
+       "readers": [
+        "nafi.qalun",
+        "nafi.warsh"
+       ]
+      },
+      {
+       "way": "none",
+       "readers": [
+        "nafi.qalun"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The signs of Ibn Kathīr, Qālūn with two ways, and Warsh. When each of them says the yāʾ is told in verses 421 and 422."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "20",
+     "verse": "56",
+     "quote": "وتثبت فى الحالين لا يتقى بيوسف حز كروس الآى",
+     "gives": [
+      {
+       "way": "both",
+       "readers": [
+        "yaqub"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The sign of Yaʿqūb."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "20",
+     "verse": "60",
+     "quote": "تلاق التنادى بن",
+     "gives": [
+      {
+       "way": "going-on",
+       "readers": [
+        "abu-jafar.ibn-wardan"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The sign of Ibn Wardān."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/190",
+     "quote": "فوافقه فى الوصل ورش وابن وردان. ووافقه فى الحالين ابن كثير",
+     "gives": [
+      {
+       "way": "both",
+       "readers": [
+        "yaqub",
+        "ibn-kathir"
+       ]
+      },
+      {
+       "way": "going-on",
+       "readers": [
+        "nafi.warsh",
+        "abu-jafar.ibn-wardan"
+       ]
+      },
+      {
+       "way": "none",
+       "rest_of": "ten",
+       "except": [
+        "yaqub",
+        "ibn-kathir",
+        "nafi.warsh",
+        "abu-jafar.ibn-wardan"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "\"With him\" is with Yaʿqūb, who says the yāʾ in both states. The rest do not say it."
+    }
+   ],
+   "why": []
+  },
+  {
+   "id": "ya-zawaid.akramani",
+   "title": "أكرمن and أهانن",
+   "scope": "In أكرمن (89:15) and أهانن (89:16)",
+   "ways": [
+    {
+     "id": "both",
+     "description": "The yāʾ is said when going on and when stopping"
+    },
+    {
+     "id": "going-on",
+     "description": "The yāʾ is said when going on, and not when stopping"
+    },
+    {
+     "id": "none",
+     "description": "No yāʾ is said, when going on or when stopping"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "275",
+     "quote": "وحذفهن كلهن عاصم في الحالين",
+     "gives": [
+      {
+       "way": "none",
+       "readers": [
+        "asim"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On ʿĀṣim, in all the places of the chapter but two, 27:36 and 43:68."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "280",
+     "quote": "وحذفهن كلهن عاصم في الحالين",
+     "gives": [
+      {
+       "way": "none",
+       "readers": [
+        "asim"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On ʿĀṣim, in all the places of the chapter but two, 27:36 and 43:68."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "273",
+     "quote": "وأثبت البزي الخمس في الحالين",
+     "gives": [
+      {
+       "way": "both",
+       "readers": [
+        "ibn-kathir.bazzi"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The five are دعاء (14:40), يدع الداع (54:6), بالواد (89:9), أكرمن (89:15) and أهانن (89:16)."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "278",
+     "quote": "فأثبت البزي (الخمس) في الحالين",
+     "gives": [
+      {
+       "way": "both",
+       "readers": [
+        "ibn-kathir.bazzi"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The five are دعاء (14:40), يدع الداع (54:6), بالواد (89:9), أكرمن (89:15) and أهانن (89:16)."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "274",
+     "quote": "وحذف الأربعة في الحالين",
+     "gives": [
+      {
+       "way": "none",
+       "readers": [
+        "ibn-kathir.qunbul"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On Qunbul: the five places but بالواد (89:9)."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "278",
+     "quote": "وحذف [الأربع] في الحالين",
+     "gives": [
+      {
+       "way": "none",
+       "readers": [
+        "ibn-kathir.qunbul"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On Qunbul: the five places but بالواد (89:9)."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "274",
+     "quote": "وخير في قوله تعالى: ﴿أكرمن﴾، و﴿أهانن﴾، والمأخوذ له به فيها بالحذف",
+     "gives": [
+      {
+       "way": "going-on",
+       "readers": [
+        "abu-amr"
+       ]
+      },
+      {
+       "way": "none",
+       "readers": [
+        "abu-amr"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On Abū ʿAmr: he leaves the choice, and what is taken from him is without a yāʾ."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "278",
+     "quote": "في قوله (أكرمن وأهانن) والمأخوذ له به فيهما بالحذف",
+     "gives": [
+      {
+       "way": "going-on",
+       "readers": [
+        "abu-amr"
+       ]
+      },
+      {
+       "way": "none",
+       "readers": [
+        "abu-amr"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On Abū ʿAmr: he leaves the choice, and what is taken from him is without a yāʾ."
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "35",
+     "verse": "428",
+     "quote": "وأكرمنى معه أهانن إذ هدى",
+     "gives": [
+      {
+       "way": "both",
+       "readers": [
+        "ibn-kathir.bazzi"
+       ]
+      },
+      {
+       "way": "going-on",
+       "readers": [
+        "nafi"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The signs of Nāfiʿ and al-Bazzī. When each of them says the yāʾ is told in verses 421 and 422."
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "35",
+     "verse": "428",
+     "quote": "وحذفهما للمازنى عد أعدلا",
+     "gives": [
+      {
+       "way": "none",
+       "readers": [
+        "abu-amr"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "Al-Māzinī is Abū ʿAmr. The verse prefers this way for him."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "20",
+     "verse": "56",
+     "quote": "وتثبت فى الحالين لا يتقى بيوسف حز كروس الآى والحبر موصلا",
+     "gives": [
+      {
+       "way": "both",
+       "readers": [
+        "yaqub"
+       ]
+      },
+      {
+       "way": "going-on",
+       "readers": [
+        "abu-jafar"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "Yaʿqūb says these yāʾs in both states. Abū Jaʿfar, \"the learned one\", says them when going on."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/191",
+     "quote": "فوافقه على إثبات الياء فيهما وصلا نافع وأبو جعفر وفى الحالين البزى",
+     "gives": [
+      {
+       "way": "both",
+       "readers": [
+        "yaqub",
+        "ibn-kathir.bazzi"
+       ]
+      },
+      {
+       "way": "going-on",
+       "readers": [
+        "nafi",
+        "abu-jafar"
+       ]
+      },
+      {
+       "way": "none",
+       "rest_of": "ten",
+       "except": [
+        "yaqub",
+        "ibn-kathir.bazzi",
+        "nafi",
+        "abu-jafar",
+        "abu-amr"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "\"With him\" is with Yaʿqūb, who says the yāʾ in both states. The rest do not say it."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/191",
+     "quote": "والوجهان مشهوران عن أبى عمرو والتخيير أكثر والحذف أشهر",
+     "gives": [
+      {
+       "way": "going-on",
+       "readers": [
+        "abu-amr"
+       ]
+      },
+      {
+       "way": "none",
+       "readers": [
+        "abu-amr"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "\"The choice\" is between the two ways."
+    }
+   ],
+   "why": []
+  },
+  {
+   "id": "ya-zawaid.bil-wadi",
+   "title": "بالواد",
+   "scope": "In بالواد (89:9)",
+   "ways": [
+    {
+     "id": "both",
+     "description": "The yāʾ is said when going on and when stopping"
+    },
+    {
+     "id": "going-on",
+     "description": "The yāʾ is said when going on, and not when stopping"
+    },
+    {
+     "id": "none",
+     "description": "No yāʾ is said, when going on or when stopping"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "275",
+     "quote": "وحذفهن كلهن عاصم في الحالين",
+     "gives": [
+      {
+       "way": "none",
+       "readers": [
+        "asim"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On ʿĀṣim, in all the places of the chapter but two, 27:36 and 43:68."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "280",
+     "quote": "وحذفهن كلهن عاصم في الحالين",
+     "gives": [
+      {
+       "way": "none",
+       "readers": [
+        "asim"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On ʿĀṣim, in all the places of the chapter but two, 27:36 and 43:68."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "273",
+     "quote": "وأثبت البزي الخمس في الحالين",
+     "gives": [
+      {
+       "way": "both",
+       "readers": [
+        "ibn-kathir.bazzi"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The five are دعاء (14:40), يدع الداع (54:6), بالواد (89:9), أكرمن (89:15) and أهانن (89:16)."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "278",
+     "quote": "فأثبت البزي (الخمس) في الحالين",
+     "gives": [
+      {
+       "way": "both",
+       "readers": [
+        "ibn-kathir.bazzi"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The five are دعاء (14:40), يدع الداع (54:6), بالواد (89:9), أكرمن (89:15) and أهانن (89:16)."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "274",
+     "quote": "﴿بالوادي﴾، في الوصل فقط",
+     "gives": [
+      {
+       "way": "going-on",
+       "readers": [
+        "ibn-kathir.qunbul"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On Qunbul, of whom the book says that two ways are told."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "278",
+     "quote": "وأثبت قنبل بخلاف عنه بالواد في الوصل",
+     "gives": [
+      {
+       "way": "going-on",
+       "readers": [
+        "ibn-kathir.qunbul"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The editor notes that Qunbul keeps the yāʾ when going on, and that the two ways are in the stop."
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "35",
+     "verse": "427",
+     "quote": "وفى الفجر بالوادى دنا جريانه",
+     "gives": [
+      {
+       "way": "both",
+       "readers": [
+        "ibn-kathir.bazzi"
+       ]
+      },
+      {
+       "way": "going-on",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The signs of Ibn Kathīr and Warsh. On Qunbul the verse goes on. When each of them says the yāʾ is told in verses 421 and 422."
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "35",
+     "verse": "427",
+     "quote": "وفى الوقف بالوجهين وافق قنبلا",
+     "gives": [
+      {
+       "way": "both",
+       "readers": [
+        "ibn-kathir.qunbul"
+       ]
+      },
+      {
+       "way": "going-on",
+       "readers": [
+        "ibn-kathir.qunbul"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "20",
+     "verse": "56",
+     "quote": "وتثبت فى الحالين لا يتقى بيوسف حز كروس الآى",
+     "gives": [
+      {
+       "way": "both",
+       "readers": [
+        "yaqub"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The sign of Yaʿqūb."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/191",
+     "quote": "فوافقه على إثباتها وصلا ورش وفى الحالين ابن كثير",
+     "gives": [
+      {
+       "way": "both",
+       "readers": [
+        "yaqub",
+        "ibn-kathir.bazzi"
+       ]
+      },
+      {
+       "way": "going-on",
+       "readers": [
+        "nafi.warsh"
+       ]
+      },
+      {
+       "way": "none",
+       "rest_of": "ten",
+       "except": [
+        "yaqub",
+        "ibn-kathir.bazzi",
+        "nafi.warsh",
+        "ibn-kathir.qunbul"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "\"With him\" is with Yaʿqūb, who says the yāʾ in both states. On Qunbul the page goes on. The rest do not say it."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/192",
+     "quote": "وكلا الوجهين صحيح عن قنبل نصاً وأداء حالة الوقف",
+     "gives": [
+      {
+       "way": "both",
+       "readers": [
+        "ibn-kathir.qunbul"
+       ]
+      },
+      {
+       "way": "going-on",
+       "readers": [
+        "ibn-kathir.qunbul"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ]
+    }
+   ],
+   "why": []
+  },
+  {
+   "id": "ya-zawaid.al-mutaali",
+   "title": "المتعال",
+   "scope": "In المتعال (13:9)",
+   "ways": [
+    {
+     "id": "both",
+     "description": "The yāʾ is said when going on and when stopping"
+    },
+    {
+     "id": "none",
+     "description": "No yāʾ is said, when going on or when stopping"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "275",
+     "quote": "وحذفهن كلهن عاصم في الحالين",
+     "gives": [
+      {
+       "way": "none",
+       "readers": [
+        "asim"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On ʿĀṣim, in all the places of the chapter but two, 27:36 and 43:68."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "280",
+     "quote": "وحذفهن كلهن عاصم في الحالين",
+     "gives": [
+      {
+       "way": "none",
+       "readers": [
+        "asim"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On ʿĀṣim, in all the places of the chapter but two, 27:36 and 43:68."
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "35",
+     "verse": "435",
+     "quote": "وفى المتعالى دره",
+     "gives": [
+      {
+       "way": "both",
+       "readers": [
+        "ibn-kathir"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The sign of Ibn Kathīr. When each of them says the yāʾ is told in verses 421 and 422."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "20",
+     "verse": "56",
+     "quote": "وتثبت فى الحالين لا يتقى بيوسف حز كروس الآى",
+     "gives": [
+      {
+       "way": "both",
+       "readers": [
+        "yaqub"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The sign of Yaʿqūb."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/192",
+     "quote": "فوافقه على الاثبات فى الحالين ابن كثير من روايتيه من غير خلاف",
+     "gives": [
+      {
+       "way": "both",
+       "readers": [
+        "yaqub",
+        "ibn-kathir"
+       ]
+      },
+      {
+       "way": "none",
+       "rest_of": "ten",
+       "except": [
+        "yaqub",
+        "ibn-kathir"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "\"With him\" is with Yaʿqūb. The rest do not say it."
+    }
+   ],
+   "why": []
+  },
+  {
+   "id": "ya-zawaid.warsh-ends",
+   "title": "Nineteen places with Warsh and Yaʿqūb",
+   "scope": "In وعيد (14:14, 50:14, 50:45), نكير (22:44, 34:45, 35:26, 67:18), نذر (54:16, 54:18, 54:21, 54:30, 54:37, 54:39), يكذبون (28:34), ينقذون (36:23), لتردين (37:56), ترجمون (44:20), فاعتزلون (44:21) and نذير (67:17)",
+   "ways": [
+    {
+     "id": "both",
+     "description": "The yāʾ is said when going on and when stopping"
+    },
+    {
+     "id": "going-on",
+     "description": "The yāʾ is said when going on, and not when stopping"
+    },
+    {
+     "id": "none",
+     "description": "No yāʾ is said, when going on or when stopping"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "275",
+     "quote": "وحذفهن كلهن عاصم في الحالين",
+     "gives": [
+      {
+       "way": "none",
+       "readers": [
+        "asim"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On ʿĀṣim, in all the places of the chapter but two, 27:36 and 43:68."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "280",
+     "quote": "وحذفهن كلهن عاصم في الحالين",
+     "gives": [
+      {
+       "way": "none",
+       "readers": [
+        "asim"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On ʿĀṣim, in all the places of the chapter but two, 27:36 and 43:68."
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "35",
+     "verse": "437",
+     "quote": "نذيرى لورش ثم تردين ترجمون فاعتزلون ستة نذرى جلا",
+     "gives": [
+      {
+       "way": "going-on",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "When each of them says the yāʾ is told in verses 421 and 422."
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "36",
+     "verse": "438",
+     "quote": "وعيدى ثلاث ينقذون يكذبون قال نكيرى أربع عنه وصلا",
+     "gives": [
+      {
+       "way": "going-on",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "\"From him\" is from Warsh. When each of them says the yāʾ is told in verses 421 and 422."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "20",
+     "verse": "56",
+     "quote": "وتثبت فى الحالين لا يتقى بيوسف حز كروس الآى",
+     "gives": [
+      {
+       "way": "both",
+       "readers": [
+        "yaqub"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The sign of Yaʿqūb."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/192",
+     "quote": "حالة الوصل ورش",
+     "gives": [
+      {
+       "way": "both",
+       "readers": [
+        "yaqub"
+       ]
+      },
+      {
+       "way": "going-on",
+       "readers": [
+        "nafi.warsh"
+       ]
+      },
+      {
+       "way": "none",
+       "rest_of": "ten",
+       "except": [
+        "yaqub",
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "\"With him\" is with Yaʿqūb, who says the yāʾ in both states. The rest do not say it. The page writes eighteen, but the places that it names are nineteen."
+    }
+   ],
+   "why": []
+  },
+  {
+   "id": "ya-zawaid.yaqub-ends",
+   "title": "Fifty-nine places of Yaʿqūb alone",
+   "scope": "In فارهبون (2:40, 16:51), فاتقون (2:41, 16:2, 23:52, 39:16), تكفرون (2:152), أطيعون (3:50, 26:108, 26:110, 26:126, 26:131, 26:144, 26:150, 26:163, 26:179, 43:63, 71:3), تنظرون (7:195, 10:71, 11:55), فأرسلون (12:45), تقربون (12:60), تفندون (12:94), متاب (13:30), عقاب (13:32, 38:14, 40:5), مآب (13:36), تفضحون (15:68), تخزون (15:69), فاعبدون (21:25, 21:92, 29:56), تستعجلون (21:37), كذبون (23:26, 23:39, 26:117), يحضرون (23:98), ارجعون (23:99), تكلمون (23:108), يكذبون (26:12), يقتلون (26:14, 28:33), سيهدين (26:62, 37:99, 43:27), يهدين (26:78), يسقين (26:79), يشفين (26:80), يحيين (26:81), تشهدون (27:32), فاسمعون (36:25), عذاب (38:8), يعبدون (51:56), يطعمون (51:57), يستعجلون (51:59), فكيدون (77:39) and دين (109:6)",
+   "note": "The list is that of al-Nashr 2/181-182, without the places that have parts of their own.",
+   "ways": [
+    {
+     "id": "both",
+     "description": "The yāʾ is said when going on and when stopping"
+    },
+    {
+     "id": "none",
+     "description": "No yāʾ is said, when going on or when stopping"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "278",
+     "quote": "وأثبت يعقوب ما حذف من رءوس الآي وجملته تسع وخمسون ياء",
+     "gives": [
+      {
+       "way": "both",
+       "readers": [
+        "yaqub"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "20",
+     "verse": "56",
+     "quote": "وتثبت فى الحالين لا يتقى بيوسف حز كروس الآى",
+     "gives": [
+      {
+       "way": "both",
+       "readers": [
+        "yaqub"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The sign of Yaʿqūb."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/192",
+     "quote": "واختص يعقوب بمابقى من الياآت فى رؤوس الآى",
+     "gives": [
+      {
+       "way": "both",
+       "readers": [
+        "yaqub"
+       ]
+      },
+      {
+       "way": "none",
+       "rest_of": "ten",
+       "except": [
+        "yaqub"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "\"He alone.\" The page counts sixty, but its list on 2/181-182 leaves fifty-nine."
+    }
+   ],
+   "why": []
+  },
+  {
+   "id": "ya-zawaid.tasalni-kahf",
+   "title": "فلا تسألني in al-Kahf",
+   "scope": "In تسألني (18:70)",
+   "note": "This yāʾ is written in all the muṣḥafs.",
+   "ways": [
+    {
+     "id": "both",
+     "description": "The yāʾ is said when going on and when stopping"
+    },
+    {
+     "id": "none",
+     "description": "No yāʾ is said, when going on or when stopping"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "275",
+     "quote": "وحذف الياء في الحالين في رواية ابن ذكوان بخلاف عن الأخفش عنه",
+     "gives": [
+      {
+       "way": "both",
+       "readers": [
+        "ibn-amir.ibn-dhakwan"
+       ]
+      },
+      {
+       "way": "none",
+       "readers": [
+        "ibn-amir.ibn-dhakwan"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "Two ways are told."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "281",
+     "quote": "وحذف الياء في الحالين في رواية ابن ذكوان بخلاف عن الأخفش عنه",
+     "gives": [
+      {
+       "way": "both",
+       "readers": [
+        "ibn-amir.ibn-dhakwan"
+       ]
+      },
+      {
+       "way": "none",
+       "readers": [
+        "ibn-amir.ibn-dhakwan"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "Two ways are told."
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "36",
+     "verse": "440",
+     "quote": "وفى الكهف تسألنى عن الكل ياؤه على رسمه والحذف بالخلف مثلا",
+     "gives": [
+      {
+       "way": "none",
+       "readers": [
+        "ibn-amir.ibn-dhakwan"
+       ]
+      },
+      {
+       "way": "both",
+       "rest_of": "seven",
+       "except": [
+        "ibn-amir.ibn-dhakwan"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "All say the yāʾ. The sign of Ibn Dhakwān, with two ways."
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "36",
+     "verse": "440",
+     "quote": "وفى الكهف تسألنى عن الكل ياؤه",
+     "gives": [
+      {
+       "way": "both",
+       "readers": [
+        "ibn-amir.ibn-dhakwan"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The first of his two ways, as for all."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/193",
+     "quote": "اختلف فيها عن ابن ذكوان",
+     "gives": [
+      {
+       "way": "both",
+       "readers": [
+        "ibn-amir.ibn-dhakwan"
+       ]
+      },
+      {
+       "way": "none",
+       "readers": [
+        "ibn-amir.ibn-dhakwan"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "Two ways are told."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/193",
+     "quote": "وكذلك لم يختلف القراء فى إثباتها أيضا",
+     "gives": [
+      {
+       "way": "both",
+       "rest_of": "ten",
+       "except": [
+        "ibn-amir.ibn-dhakwan"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "The page says that no reader differs on the yāʾs that are written, but for him in this one."
+    }
+   ],
+   "why": []
+  }
+ ],
+ "notes": [
+  {
+   "scope": "What the added yāʾs are",
+   "book": "nashr-dabba",
+   "page": "2/179",
+   "quote": "وهى الزوائد على الرسم تأتى فى أواخر الكلم",
+   "says": "They are yāʾs at the ends of words, said by some readers and not written in the muṣḥafs."
+  },
+  {
+   "scope": "The rule of each reader when stopping",
+   "book": "nashr-shinqiti-1435",
+   "page": "1538",
+   "quote": "فقاعدتهم: إثبات ما يثبتونه منها وصلاً لا وقفاً",
+   "says": "Nāfiʿ, Abū ʿAmr, Ḥamzah, al-Kisāʾī and Abū Jaʿfar say when going on those that they keep, and not when stopping."
+  },
+  {
+   "scope": "Ibn Kathīr and Yaʿqūb",
+   "book": "nashr-dabba",
+   "page": "2/182",
+   "quote": "وأما ابن كثير ويعقوب فقاعدتهما الاثبات فى الحالين",
+   "says": "They say those that they keep in both states. Ibn ʿĀmir, ʿĀṣim and Khalaf keep none, but for a few that have parts of their own."
+  },
+  {
+   "scope": "The same rule in al-Shāṭibiyyah",
+   "book": "shatibiyyah-zubi-1431",
+   "page": "34",
+   "verse": "421",
+   "quote": "وتثبت فى الحالين درا لوامعا بخلف",
+   "says": "Ibn Kathīr, and Hishām with two ways, say them in both states."
+  },
+  {
+   "scope": "The same rule in al-Shāṭibiyyah, when going on",
+   "book": "shatibiyyah-zubi-1431",
+   "page": "34",
+   "verse": "422",
+   "quote": "وفى الوصل حماد شكور إمامه",
+   "says": "Abū ʿAmr, Ḥamzah, al-Kisāʾī and Nāfiʿ say them when going on."
+  },
+  {
+   "scope": "How many they are",
+   "book": "nashr-dabba",
+   "page": "2/182",
+   "quote": "فالجملة مائة واحدى وعشرون ياء اختلفوا فى اثباتها وحذفها",
+   "says": "The page counts 35 inside the verses and 86 at the ends of verses, and 122 with تسألني (18:70). Its own list on 2/180-181 has 36 inside the verses: 13 that belong to the word and 23, not 22, that mean \"me\" or \"my\". Other books count differently: 122 in Taḥbīr al-Taysīr (p. 277), 61 in al-Taysīr (p. 272) and 62 in al-Shāṭibiyyah (verse 422)."
+  },
+  {
+   "scope": "These yāʾs and the written form",
+   "book": "nashr-dabba",
+   "page": "2/194",
+   "quote": "ليس إثبات هذه الياآت فى الحالين أو فى حال الوصل مما يعد مخالفا للرسم خلافا يدخل به فى حكم الشذوذ",
+   "says": "To say them does not go against the written form in a way that would make a reading irregular."
+  }
+ ],
+ "left": [
+  "The counts that al-Taysīr 272-274 gives for each reader (47 for Warsh, 20 for Qālūn, 21 for Ibn Kathīr, 34 for Abū ʿAmr), without naming the places in this chapter. It names them at the end of each surah.",
+  "More yāʾs that Ibn Shanabūdh hands down from Qunbul (al-Nashr 2/185-186). Al-Nashr does not rely on them.",
+  "We did not look for this chapter in al-Mabsūṭ and al-Sabʿah, which tell of these yāʾs surah by surah.",
+  "The words of Ṭayyibat al-Nashr itself. For its path, al-Nashr is cited."
+ ]
+}
