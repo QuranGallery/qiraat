@@ -1,0 +1,1201 @@
+{
+ "format": 1,
+ "rule": "madd",
+ "title": "Lengthening a long vowel (madd)",
+ "agreed": [
+  {
+   "scope": "Before a hamzah in the same word, as in جاء and أولئك",
+   "book": "taysir-shaghdali-1436",
+   "page": "157",
+   "quote": "فلا خلاف بينهم في تمكين حرف المد زيادة",
+   "says": "All lengthen it."
+  },
+  {
+   "scope": "Before a hamzah in the same word, as in جاء and أولئك",
+   "book": "shatibiyyah-zubi-1431",
+   "page": "14",
+   "verse": "168",
+   "quote": "إذا ألف أو ياؤها بعد كسرة أو الواو عن ضم لقي الهمز طولا",
+   "says": "It is lengthened, for all."
+  },
+  {
+   "scope": "Before a hamzah in the same word, as in جاء and أولئك",
+   "book": "nashr-dabba",
+   "page": "1/315",
+   "quote": "وقد تتبعته فلم أجده فى قراءة صحيحة ولا شاذة بل رأيت النص بمده",
+   "says": "Ibn al-Jazarī searched for shortening here and found it in no reading, sound or odd. He found a text for lengthening: a report from Ibn Masʿūd, carried back to the Prophet ﷺ."
+  },
+  {
+   "scope": "Before a hamzah in the same word, as in جاء and أولئك",
+   "book": "mabsut-hakimi-1401",
+   "page": "122",
+   "quote": "ولم يختلفوا في مدّ الكلمة",
+   "says": "They do not differ on lengthening it. The page adds that some go far in it and some are moderate."
+  },
+  {
+   "scope": "Before a hamzah in the same word, as in جاء and أولئك; and before a letter that never has a vowel",
+   "book": "nashr-dabba",
+   "page": "1/314",
+   "quote": "وقد أجمع الائمة على مد نوعى المتصل وذى الساكن اللازم",
+   "says": "All agree on lengthening both. The page adds that they agree that neither may be short, and that they differ only in the measure."
+  },
+  {
+   "scope": "Before a letter that never has a vowel, as in الضالين and in the names of letters such as لام",
+   "book": "tahbir-qudah-1421",
+   "page": "208",
+   "quote": "اتفقوا على مده [مشبعاً]",
+   "says": "All lengthen it in full. Al-Nashr 1/314 adds that some differ in the measure."
+  },
+  {
+   "scope": "Before a letter that never has a vowel, as in الضالين and in the names of letters such as لام",
+   "book": "shatibiyyah-zubi-1431",
+   "page": "15",
+   "verse": "176",
+   "quote": "وعن كلهم بالمد ما قبل ساكن",
+   "says": "All lengthen it."
+  },
+  {
+   "scope": "Before a letter that loses its vowel only because one stops on it, as in نستعين",
+   "book": "tahbir-qudah-1421",
+   "page": "208",
+   "quote": "جاز لكل منهم الإشباع والتوسط والقصر",
+   "says": "Each of them may read it long, middle or short."
+  },
+  {
+   "scope": "Before a letter that loses its vowel only because one stops on it, as in نستعين",
+   "book": "nashr-dabba",
+   "page": "1/336",
+   "quote": "الصحيح جواز كل من الثلاثة لجميع القراء",
+   "says": "All three are allowed for all readers. The page makes an exception for those who give the readers different measures before a letter that never has a vowel: for them, a reader may use here the measure he has there, or a shorter one."
+  },
+  {
+   "scope": "Before a letter that loses its vowel only because one stops on it, as in نستعين",
+   "book": "shatibiyyah-zubi-1431",
+   "page": "15",
+   "verse": "176",
+   "quote": "وعند سكون الوقف وجهان أصلا",
+   "says": "This poem gives two ways. Al-Nashr 1/336 says that they are long and middle."
+  },
+  {
+   "scope": "A wāw or yāʾ after a fatḥah, when the hamzah begins the next word, as in خلوا إلى",
+   "book": "nashr-dabba",
+   "page": "1/348",
+   "quote": "وإذا وقع الهمز بعد حرف اللين منفصلا فأجمعوا على ترك الزيادة",
+   "says": "Nobody lengthens it."
+  }
+ ],
+ "entries": [
+  {
+   "id": "madd.munfasil",
+   "scope": "When a word ends in a long vowel and the next word begins with a hamzah, as in بما أنزل, when reading on",
+   "title": "Long vowel at the end of a word, hamzah at the start of the next",
+   "note": "The books give several measures for those who lengthen. They are described below, and all of them are counted here as lengthened.",
+   "ways": [
+    {
+     "id": "short",
+     "description": "The long vowel keeps its own length and nothing is added"
+    },
+    {
+     "id": "lengthened",
+     "description": "The long vowel is lengthened, by whatever measure"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "158",
+     "quote": "فابن كثير وقالون بخلاف عنه، وأبو شعيب وغيره عن اليزيدي يقصرون حرف المد",
+     "gives": [
+      {
+       "way": "short",
+       "readers": [
+        "ibn-kathir",
+        "nafi.qalun",
+        "abu-amr.susi"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "Abū Shuʿayb is al-Sūsī. Page 159 gives the other way of Qālūn."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "158",
+     "quote": "والباقون يطولون حرف المدّ في ذلك زيادة",
+     "gives": [
+      {
+       "way": "lengthened",
+       "rest_of": "seven",
+       "except": [
+        "ibn-kathir",
+        "nafi.qalun",
+        "abu-amr.susi"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "159",
+     "quote": "ودونهما أبو عمرو من طريق أهل العراق، وقالون من طريق أبي نشيط بخلاف عنه",
+     "gives": [
+      {
+       "way": "lengthened",
+       "readers": [
+        "abu-amr.duri",
+        "nafi.qalun"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "They are the last of those who lengthen. Al-Nashr 1/322 says that what this book gives here for Abū ʿAmr is the transmission of al-Dūrī."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "207",
+     "quote": "فابن كثير وأبو جعفر ويعقوب وقالون بخلاف عنه",
+     "gives": [
+      {
+       "way": "short",
+       "readers": [
+        "ibn-kathir",
+        "abu-jafar",
+        "yaqub",
+        "nafi.qalun"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The sentence ends on page 208: they shorten. The page break falls inside it."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "208",
+     "quote": "وأبو شعيب وغيره عن اليزيدي يقصرون حرف المد",
+     "gives": [
+      {
+       "way": "short",
+       "readers": [
+        "abu-amr.susi"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "208",
+     "quote": "وأطولهم مدّا في الضربين جميعاً ورش وحمزة، ودونهما عاصم ودونه ابن عامر والكسائي وخلف ودونهم أبو عمرو من طريق أهل العراق، أي الدوري",
+     "gives": [
+      {
+       "way": "lengthened",
+       "readers": [
+        "nafi.warsh",
+        "hamzah",
+        "asim",
+        "ibn-amir",
+        "kisai",
+        "khalaf",
+        "abu-amr.duri"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "208",
+     "quote": "وقالون من طريق أبي نشيط بخلاف عنه",
+     "gives": [
+      {
+       "way": "lengthened",
+       "readers": [
+        "nafi.qalun"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "14",
+     "verse": "169",
+     "quote": "فإن ينفصل فالقصر بادره طالبا بخلفهما يرويك درا ومخضلا",
+     "gives": [
+      {
+       "way": "short",
+       "readers": [
+        "nafi.qalun",
+        "abu-amr.duri",
+        "abu-amr.susi",
+        "ibn-kathir"
+       ]
+      },
+      {
+       "way": "lengthened",
+       "readers": [
+        "nafi.qalun",
+        "abu-amr.duri"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The first letters stand for Qālūn, al-Dūrī, al-Sūsī and Ibn Kathīr. The first two have both ways."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "15",
+     "verse": "22",
+     "quote": "ومدهم وسط وما انفصل اقصرن ألا حز",
+     "gives": [
+      {
+       "way": "short",
+       "readers": [
+        "abu-jafar",
+        "yaqub"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The first letters stand for Abū Jaʿfar and Yaʿqūb. The words before give the middle measure where the readers of this poem lengthen."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/321",
+     "quote": "وهو أحد الوجهين فى التيسير والشاطبية",
+     "gives": [
+      {
+       "way": "short",
+       "readers": [
+        "nafi.qalun"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On shortening from Qālūn."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/322",
+     "quote": "وقطع له بالقصر من رواية السوسى فقط ابن سفيان وابن شريح والمهدوى ومكى وصاحبا التيسير والشاطبية",
+     "gives": [
+      {
+       "way": "short",
+       "readers": [
+        "abu-amr.susi"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On Abū ʿAmr."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/322",
+     "quote": "وأحد الوجهين للدورى فى الكافى والإعلان والشاطبية",
+     "gives": [
+      {
+       "way": "short",
+       "readers": [
+        "abu-amr.duri"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/322",
+     "quote": "وهى فى المنفصل عند صاحب التيسير لأبى عمرو من رواية الدورى",
+     "gives": [
+      {
+       "way": "lengthened",
+       "readers": [
+        "abu-amr.duri"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On the measure just above short."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/321",
+     "quote": "وهى لأبى جعفر وابن كثير بكمالهما من جميع ما علمناه ورويناه من الكتب والطرق",
+     "gives": [
+      {
+       "way": "short",
+       "readers": [
+        "abu-jafar",
+        "ibn-kathir"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "On shortening. The page excepts two books, whose wording calls for something more than short."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/321",
+     "quote": "واختلف عن قالون والأصبهانى عن ورش وعن أبى عمرو من روايتيه وعن يعقوب وعن هشام من طريق الحلوانى. وعن حفص من طريق عمرو بن الصباح",
+     "gives": [
+      {
+       "way": "short",
+       "readers": [
+        "nafi.qalun",
+        "nafi.warsh",
+        "abu-amr.duri",
+        "abu-amr.susi",
+        "yaqub",
+        "ibn-amir.hisham",
+        "asim.hafs"
+       ]
+      },
+      {
+       "way": "lengthened",
+       "readers": [
+        "nafi.qalun",
+        "nafi.warsh",
+        "abu-amr.duri",
+        "abu-amr.susi",
+        "yaqub",
+        "ibn-amir.hisham",
+        "asim.hafs"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "The difference is whether they shorten. For Warsh, Hishām and Ḥafṣ it is only in the routes named. That they lengthen in their other routes is understood from this. Page 1/322 names two books that give Hishām the short way in all his routes."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/334",
+     "quote": "ثم فوقها قليلا للكسائى وخلف ولابن عامر سوى من قدمنا عنه فى الروايتين ثم فوقها قليلا لعاصم. ثم فوقها قليلا لحمزة وورش والأخفش عن ابن ذكوان من طريق العراقيين",
+     "gives": [
+      {
+       "way": "lengthened",
+       "readers": [
+        "kisai",
+        "khalaf",
+        "ibn-amir",
+        "asim",
+        "hamzah",
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "Ibn al-Jazarī lists the measures here from the least up. He himself mostly used two, long and middle. See below."
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "120",
+     "quote": "أبو جعفر وابن كثير ، ونافع برواية قالون واسماعيل ، وأبو عمرو ويعقوب لايمدون حرفاً بحرف",
+     "gives": [
+      {
+       "way": "short",
+       "readers": [
+        "abu-jafar",
+        "ibn-kathir",
+        "nafi.qalun",
+        "abu-amr",
+        "yaqub"
+       ]
+      }
+     ],
+     "note": "Ismāʿīl is another transmitter from Nāfiʿ, not one of the two counted here."
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "120",
+     "quote": "وأما عاصم وحمزة والكسائي وابن عامر وخلف ، ونافع برواية ورش فإنهم يمدون ذلك",
+     "gives": [
+      {
+       "way": "lengthened",
+       "readers": [
+        "asim",
+        "hamzah",
+        "kisai",
+        "ibn-amir",
+        "khalaf",
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "note": "The leaf number of the manuscript, which the editor put inside the sentence, is left out. The page then ranks them: Warsh longest, then Ḥamzah, then ʿĀṣim by one route, and the rest in the middle."
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "132",
+     "quote": "إنه كان لا يمد حرفاً لحرف",
+     "gives": [
+      {
+       "way": "short",
+       "readers": [
+        "nafi.qalun"
+       ]
+      }
+     ],
+     "note": "On Nāfiʿ, from Qālūn."
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "132",
+     "quote": "وكذلك كان مذهب ابن كثير وأبى عمرو",
+     "gives": [
+      {
+       "way": "short",
+       "readers": [
+        "ibn-kathir",
+        "abu-amr"
+       ]
+      }
+     ],
+     "note": "\"So too\" refers to what was said of Nāfiʿ from Qālūn, in both kinds of madd."
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "133",
+     "quote": "أنه كان يمد حرفاً لحرف",
+     "gives": [
+      {
+       "way": "lengthened",
+       "readers": [
+        "asim.shubah"
+       ]
+      }
+     ],
+     "note": "From ʿAbd Allāh b. Ṣāliḥ al-ʿIjlī from Abū Bakr from ʿĀṣim. Abū Bakr is Shuʿbah."
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "134",
+     "quote": "المد كله واحد",
+     "gives": [
+      {
+       "way": "lengthened",
+       "readers": [
+        "hamzah.khallad"
+       ]
+      }
+     ],
+     "note": "Khallād from Sulaym from Ḥamzah: all madd is of one length. That it is lengthened is understood from page 133, where Khalaf from Sulaym gives that Ḥamzah lengthens, more in some words than in others."
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "134",
+     "quote": "وأما الكسائى فإن مده كله كان وسطاً بين ذلك",
+     "gives": [
+      {
+       "way": "lengthened",
+       "readers": [
+        "kisai"
+       ]
+      }
+     ],
+     "note": "The page says \"in the middle between those\". That this is more than short is our reading."
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "134",
+     "quote": "ومذهب ابن عامر كمذهب الكسائى فى ذلك كله",
+     "gives": [
+      {
+       "way": "lengthened",
+       "readers": [
+        "ibn-amir"
+       ]
+      }
+     ],
+     "note": "The same measure as al-Kisāʾī, just before."
+    }
+   ],
+   "why": [
+    {
+     "way": "lengthened",
+     "book": "nashr-dabba",
+     "page": "1/314",
+     "quote": "حرف المد خفى والهمز صعب فزيد فى الخفى ليتمكن من النطق بالصعب",
+     "says": "Why one lengthens before a hamzah: the long vowel is faint and the hamzah hard to say, so the faint sound is made longer to help one say the hard one. The sentence begins on page 1/313."
+    }
+   ]
+  },
+  {
+   "id": "madd.badal",
+   "scope": "When the hamzah comes before the long vowel, as in آمن, إيمان and أوتي, apart from the exceptions listed below",
+   "title": "Hamzah before the long vowel",
+   "note": "Warsh has more than one way only by the route of al-Azraq. By the route of al-Aṣbahānī he reads it short. This is worked out from al-Nashr 1/338, which gives the lengthening to al-Azraq alone.",
+   "ways": [
+    {
+     "id": "short",
+     "description": "The long vowel keeps its own length and nothing is added"
+    },
+    {
+     "id": "middle",
+     "description": "It is lengthened to the middle measure"
+    },
+    {
+     "id": "long",
+     "description": "It is lengthened in full"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "160",
+     "quote": "يزيدون في تمكين حرف المدّ في ذلك زيادة متوسطة على مقدار التحقيق",
+     "gives": [
+      {
+       "way": "middle",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On those of Egypt who recite by the transmission of Abū Yaʿqūb, who is al-Azraq, from Warsh."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "161",
+     "quote": "والباقون لا يزيدون في إشباع حرف المد فيما تقدّم",
+     "gives": [
+      {
+       "way": "short",
+       "rest_of": "seven",
+       "except": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "209",
+     "quote": "يزيدون في تمكين حرف المد في ذلك زيادة متوسطة على مقدار التحقيق",
+     "gives": [
+      {
+       "way": "middle",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "209",
+     "quote": "والباقون لايزيدون في إشباع] حرف المد فيما تقدم",
+     "gives": [
+      {
+       "way": "short",
+       "rest_of": "ten",
+       "except": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The bracket is the end of words that the editor took from one of the manuscripts."
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "14",
+     "verse": "171",
+     "quote": "وما بعد همز ثابت أو مغير فقصر وقد يروى لورش مطولا",
+     "gives": [
+      {
+       "way": "short",
+       "readers": [
+        "nafi.qalun",
+        "nafi.warsh",
+        "ibn-kathir",
+        "abu-amr",
+        "ibn-amir",
+        "asim",
+        "hamzah",
+        "kisai"
+       ]
+      },
+      {
+       "way": "long",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "Short is for all, and long is also transmitted for Warsh."
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "14",
+     "verse": "172",
+     "quote": "ووسطه قوم كآمن هؤلا ءآلهة آتى للإيمان مثلا",
+     "gives": [
+      {
+       "way": "middle",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "15",
+     "verse": "22",
+     "quote": "وبعد الهمز واللين أصلا",
+     "gives": [
+      {
+       "way": "short",
+       "readers": [
+        "abu-jafar"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "It goes with the word \"shorten\" before it. The first letter of the last word stands for Abū Jaʿfar."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/340",
+     "quote": "وأثبت الثلاثة جميعا أبو القاسم الصفراوى فى إعلانه والشاطبى فى قصيدته",
+     "gives": [
+      {
+       "way": "short",
+       "readers": [
+        "nafi.warsh"
+       ]
+      },
+      {
+       "way": "middle",
+       "readers": [
+        "nafi.warsh"
+       ]
+      },
+      {
+       "way": "long",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The page adds that al-Shāṭibī called the long madd weak, and answers that it is widespread and accepted, and may not be rejected, though another way is better."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/338",
+     "quote": "فإن لورش من طريق الأزرق مذهباً اختص به",
+     "gives": [
+      {
+       "way": "short",
+       "rest_of": "ten",
+       "except": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "The page says that lengthening here belongs to Warsh alone, by the route of al-Azraq; page 1/339 begins with the words that he lengthened all of it. So the rest, and Warsh by his other route, leave the vowel at its own length."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/339",
+     "quote": "وذهب جمهور من ذكرنا إلى أنه الاشباع من غير إفراط",
+     "gives": [
+      {
+       "way": "long",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "The page also gives a third view, that of al-Hudhalī, who goes beyond the full measure."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/339",
+     "quote": "وذهب الدانى والأهوازى وابن بليمة وأبو على الهراس فيما رواه عن ابن عدى إلى التوسط",
+     "gives": [
+      {
+       "way": "middle",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ]
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/339",
+     "quote": "وذهب إلى القصر فيه أبو الحسن طاهر بن غلبون",
+     "gives": [
+      {
+       "way": "short",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "Al-Dānī recited so with him. The page adds a report that al-Shāṭibī chose it."
+    }
+   ],
+   "why": []
+  },
+  {
+   "id": "madd.lin",
+   "scope": "When a wāw or yāʾ without a vowel stands after a fatḥah and before a hamzah in the same word, as in شيء and سوءة, when reading on, apart from the exceptions listed below",
+   "title": "Wāw or yāʾ after a fatḥah, before a hamzah in the same word",
+   "note": "Al-Nashr 1/346 and 1/351 speak of lengthening from Warsh by the route of al-Azraq. They do not say in words what the other readers do, or Warsh by his other route, so by the path of Ṭayyibat al-Nashr those cells are left open. For Ḥamzah both ways concern the word شيء only. That nothing is added for him in the other words is our own inference.",
+   "ways": [
+    {
+     "id": "short",
+     "description": "Nothing is added"
+    },
+    {
+     "id": "middle",
+     "description": "It is lengthened to the middle measure"
+    },
+    {
+     "id": "long",
+     "description": "It is lengthened in full"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "277",
+     "quote": "ورش يمكن الياء من ﴿شيء﴾ و﴿شيئا﴾ و﴿كهيئة﴾ وشبهه. وكذا الواو من ﴿السوء﴾ ﴿سوءة﴾ وشبهه إذا انفتح ما قبلها وكانا مع همزة في كلمة حاشا: ﴿موئلا﴾ و﴿الموءودة﴾",
+     "gives": [
+      {
+       "way": "middle",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The last two words, 18:58 and 81:8, are excepted. The page does not give the measure. Al-Nashr 1/346 names al-Dānī among those who hold the middle one."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "277",
+     "quote": "والباقون لا يمكنون ولا يقفون",
+     "gives": [
+      {
+       "way": "short",
+       "rest_of": "seven",
+       "except": [
+        "nafi.warsh",
+        "hamzah"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "They neither lengthen nor pause."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "277",
+     "quote": "وحمزة يقف على الياء من ﴿شيء﴾ و﴿شيئا﴾ في الوصل خاصة",
+     "gives": [
+      {
+       "way": "short",
+       "readers": [
+        "hamzah"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "He pauses for a moment on the yāʾ, and only in these two words. The page does not speak of lengthening for him; we count it as short, as al-Nashr 1/347 calls this a pause without madd."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "284",
+     "quote": "ورش يمكن الياء من (شيء وشيئا وكهيئة) وشبهة",
+     "gives": [
+      {
+       "way": "middle",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The print has وشبهة, a slip for وشبهه. The page goes on with the wāw, and excepts موئلا and الموءودة. As in al-Taysīr, the measure is not given; we count it as the middle one because al-Nashr 1/346 names al-Dānī, whose book this one completes, among those who hold it."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "284",
+     "quote": "والباقون لا يمكنون ولا يقفون",
+     "gives": [
+      {
+       "way": "short",
+       "rest_of": "ten",
+       "except": [
+        "nafi.warsh",
+        "hamzah"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "284",
+     "quote": "وحمزة يقف على الياء من (شيءٍ وشيئاً) في الوصل خاصة",
+     "gives": [
+      {
+       "way": "short",
+       "readers": [
+        "hamzah"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The same as in al-Taysīr."
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "15",
+     "verse": "179",
+     "quote": "وإن تسكن اليا بين فتح وهمزة بكلمة او واو فوجهان جملا",
+     "gives": [
+      {
+       "way": "long",
+       "readers": [
+        "nafi.warsh"
+       ]
+      },
+      {
+       "way": "middle",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The next verse names Warsh, with طول and قصر. Al-Nashr 1/346 says that the two ways in this poem are the full and the middle measure."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "15",
+     "verse": "22",
+     "quote": "وبعد الهمز واللين أصلا",
+     "gives": [
+      {
+       "way": "short",
+       "readers": [
+        "abu-jafar"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "It goes with the word \"shorten\" before it. The first letter of the last word stands for Abū Jaʿfar."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/346",
+     "quote": "فقد اختلف عن ورش من طريق الأزرق فى إشباع المد فى ذلك وتوسطه وغير ذلك",
+     "gives": [
+      {
+       "way": "long",
+       "readers": [
+        "nafi.warsh"
+       ]
+      },
+      {
+       "way": "middle",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "The page names al-Shāṭibiyyah for both measures."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/347",
+     "quote": "وذهب آخرون إلى زيادة المد فى (شىء) فقط كيف أتى مرفوعاً أو منصوباً أو مخفوضاً وقصر سائر الباب",
+     "gives": [
+      {
+       "way": "short",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "They lengthen only the word شيء, and leave every other word of this kind short."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/347",
+     "quote": "وذهب الآخرون إلى أنه السكت دون المد. وعلى ذلك حمل الدانى كلام ابن غلبون وبه قرأ عليه",
+     "gives": [
+      {
+       "way": "short",
+       "readers": [
+        "hamzah"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "On Ḥamzah in the word شيء: he pauses, and does not lengthen. Ibn al-Jazarī adds that this is also how he takes it. Others lengthen that word for him. See below."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/347",
+     "quote": "فذهب أبو الطيب بن غلبون وصاحب العنوان وأبو على الحسن بن بليمة وغيرهم إلى مده",
+     "gives": [
+      {
+       "way": "middle",
+       "readers": [
+        "hamzah"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "On Ḥamzah, in the word شيء only. Page 1/348 says that lengthening here means the middle measure. For the other words of this kind the page gives nothing from him."
+    }
+   ],
+   "why": []
+  }
+ ],
+ "notes": [
+  {
+   "scope": "How far the lengthened ones are lengthened",
+   "book": "taysir-shaghdali-1436",
+   "page": "159",
+   "quote": "وهذا كله على التقريب من غير إفراط",
+   "says": "The page puts Warsh and Ḥamzah first, then ʿĀṣim, then Ibn ʿĀmir and al-Kisāʾī, then Abū ʿAmr by the people of Iraq, and Qālūn by Abū Nashīṭ. It adds that this is approximate and without excess."
+  },
+  {
+   "scope": "How far the lengthened ones are lengthened",
+   "book": "nashr-dabba",
+   "page": "1/333",
+   "quote": "والمنضبط من ذلك غالباً هو القصر المحض والمد المشبع من غير إفراط عرفاً",
+   "says": "What can be told apart with certainty is, for the most part, short and full, with the middle between them. The page says that finer steps can hardly be fixed."
+  },
+  {
+   "scope": "How far the lengthened ones are lengthened",
+   "book": "nashr-dabba",
+   "page": "1/334",
+   "quote": "ثم إنى آخذ فى الضربين بالمد المشبع من غير إفراط لحمزة وورش من طريق الأزرق على السواء",
+   "says": "Ibn al-Jazarī's own practice, before a hamzah in the same word and in the next: full for Ḥamzah and for Warsh by al-Azraq, and also for Ibn Dhakwān by al-Akhfash, as the Iraqis have it. For Ibn Dhakwān he takes the middle measure too, by that route and by the others. The middle measure is also his practice for the others who lengthen between two words, and before a hamzah in the same word for those who read short between two words."
+  },
+  {
+   "scope": "How far the lengthened ones are lengthened",
+   "book": "nashr-dabba",
+   "page": "1/334",
+   "quote": "مع أنى لا أمنع الأخذ بتفاوت المراتب ولا أرده",
+   "says": "He does not forbid the finer steps."
+  },
+  {
+   "scope": "Hamzah before the long vowel: never lengthened",
+   "book": "taysir-shaghdali-1436",
+   "page": "160",
+   "quote": "وقد أجمعوا على ترك الزيادة إذا سكن ما قبل الهمزة، وكان الساكن غير حرف مدّ ولين",
+   "says": "Warsh adds nothing when the hamzah comes after a consonant without a vowel, as in القرآن and مسؤولا."
+  },
+  {
+   "scope": "Hamzah before the long vowel: never lengthened",
+   "book": "nashr-dabba",
+   "page": "1/340",
+   "quote": "فإن رواة المد مجمعون على استثناء يواخذ فلا خلاف فى قصره",
+   "says": "Nor in يؤاخذ and its forms. Ibn al-Jazarī says this against v. 174 of al-Shāṭibiyyah, which gives it as the view of some."
+  },
+  {
+   "scope": "Hamzah before the long vowel: never lengthened",
+   "book": "nashr-dabba",
+   "page": "1/341",
+   "quote": "والثانى أن تكون الألف بعد الهمزة مبدلة من التنوين فى الوقف",
+   "says": "Nor in the alif that takes the place of tanwīn when stopping, as in دعاء. The page says there is no difference in this."
+  },
+  {
+   "scope": "Hamzah before the long vowel: differed on",
+   "book": "taysir-shaghdali-1436",
+   "page": "160",
+   "quote": "واستثنوا من ذلك قوله: ﴿إسراءيل﴾ حيث وقع، فلم يزيدوا في تمكين الياء فيه",
+   "says": "The yāʾ of إسرائيل is not lengthened. Al-Nashr 1/341 names teachers and authors who do not make this exception."
+  },
+  {
+   "scope": "Hamzah before the long vowel: differed on",
+   "book": "nashr-dabba",
+   "page": "1/341",
+   "quote": "(آلآن) المستفهم بها فى حرفى يونس",
+   "says": "The alif after the lām in آلآن (10:51 and 10:91): some except it, others do not."
+  },
+  {
+   "scope": "Hamzah before the long vowel: differed on",
+   "book": "nashr-dabba",
+   "page": "1/341",
+   "quote": "(عاداً الأولى) فى سورة النجم لم يستثنها صاحب التيسير فيه",
+   "says": "عادا الأولى (53:50): al-Dānī does not except it in al-Taysīr, and does so in another book."
+  },
+  {
+   "scope": "Hamzah before the long vowel: differed on",
+   "book": "nashr-dabba",
+   "page": "1/343",
+   "quote": "وأما الأصل المطرد الذى فيه الخلاف فهو حرف المد إذا وقع بعد همزة الوصل حالة الابتداء",
+   "says": "The long vowel after a joining hamzah when one begins with it, as in ائت بقرآن. Al-Dānī in all his books and al-Shāṭibī leave it short."
+  },
+  {
+   "scope": "Wāw or yāʾ after a fatḥah: never lengthened",
+   "book": "nashr-dabba",
+   "page": "1/347",
+   "quote": "وأجمعوا على استثناء كلمتين من ذلك وهما موئلا. والموؤدة",
+   "says": "Two words are excepted by all: موئلا (18:58) and الموؤودة (81:8). The page adds that one book differs on the first."
+  },
+  {
+   "scope": "Wāw or yāʾ after a fatḥah: differed on",
+   "book": "nashr-dabba",
+   "page": "1/347",
+   "quote": "فعلى هذا لا يتأتى فيها لورش سوى أربعة أوجه وهى قصر الواو مع الثلاثة فى الهمزة طريق من قدمنا. والرابع التوسط فيها طريق الدانى",
+   "says": "سوآت: only four ways are possible for Warsh. The wāw is short with the alif after the hamzah short, middle or long, or both are middle."
+  },
+  {
+   "scope": "Wāw or yāʾ after a fatḥah: the word شيء",
+   "book": "nashr-dabba",
+   "page": "1/347",
+   "quote": "فذهب أبو الطيب بن غلبون وصاحب العنوان وأبو على الحسن بن بليمة وغيرهم إلى مده",
+   "says": "For Ḥamzah, some lengthen the word شيء in all its forms. Page 1/348 says that this means the middle measure."
+  },
+  {
+   "scope": "Wāw or yāʾ after a fatḥah: when stopping",
+   "book": "shatibiyyah-zubi-1431",
+   "page": "15",
+   "verse": "181",
+   "quote": "وعنهم سقوط المد فيه وورشهم يوافقهم في حيث لا همز مدخلا",
+   "says": "When one stops, all may leave out the madd. The verse before gives the two other ways and calls them long and short; al-Nashr 1/346 takes that \"short\" to mean the middle measure. Warsh leaves out the madd only where there is no hamzah."
+  },
+  {
+   "scope": "The letter ʿayn at the head of sūrahs 19 and 42",
+   "book": "nashr-dabba",
+   "page": "1/348",
+   "quote": "فاختلف أهل الأداء فى إشباعها وفى توسطها وفى قصرها لكل من القراء",
+   "says": "Those who teach recitation differ, for every reader, whether it is full, middle or short."
+  },
+  {
+   "scope": "The letter ʿayn at the head of sūrahs 19 and 42",
+   "book": "shatibiyyah-zubi-1431",
+   "page": "15",
+   "verse": "177",
+   "quote": "وفي عين الوجهان والطول فضلا",
+   "says": "There are two ways, and long is preferred."
+  },
+  {
+   "scope": "Lengthening for the sake of the meaning",
+   "book": "nashr-dabba",
+   "page": "1/344",
+   "quote": "وهو قد ورد عن أصحاب القصر فى المنفصل لهذا المعنى",
+   "says": "In لا إله إلا الله and the like, some of those who read short between two words lengthen, to give weight to the denial. Ibn al-Jazarī recited so and chose it."
+  },
+  {
+   "scope": "Lengthening for the sake of the meaning",
+   "book": "nashr-dabba",
+   "page": "1/345",
+   "quote": "وقد ورد مد المبالغة للنفى فى (لا) التى للتبرئة فى نحو (لا ريب فيه ، لا شية فيها، لا مرد له، لا جرم) عن حمزة",
+   "says": "By some routes Ḥamzah lengthens لا in such words, to the middle measure."
+  }
+ ],
+ "left": [
+  "The exact measure of each reader in each book. Al-Nashr 1/316-335 gives them at length, and says that the finer steps can hardly be fixed.",
+  "The many cases that follow when a hamzah is changed or dropped, al-Nashr 1/350-362. They need the chapters on the hamzah first.",
+  "A hamzah before the long vowel, and a wāw or yāʾ after a fatḥah, in al-Mabsūṭ and al-Sabʿah. Their chapters on madd do not speak of them, so neither is cited there.",
+  "What the readers other than Warsh and Ḥamzah do with a wāw or yāʾ after a fatḥah, by the path of Ṭayyibat al-Nashr. Al-Nashr names nobody else who lengthens, but we do not count silence as a statement.",
+  "Why the readers differ. The pages explain why one lengthens before a hamzah, not why each reader took his way.",
+  "The words of Ṭayyibat al-Nashr itself. For its path, al-Nashr is cited."
+ ]
+}

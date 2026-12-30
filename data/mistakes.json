@@ -130,6 +130,16 @@
    "correction": "ومحمد بن عبد الرحمن بن أبي ليلى",
    "state": "suspected",
    "evidence": "The page makes Ḥamzah recite to ʿAbd al-Raḥmān ibn Abī Laylá. The editor's footnote 4 says that this is unlikely, because ʿAbd al-Raḥmān died in 83 and Ḥamzah was born in 80, and that words may have been lost: Ḥamzah transmitted from his son Muḥammad. The same book, p. 68, has محمد بن عبد الرحمن بن أبي ليلى. No manuscript has been compared, so no link is entered from these words."
+  },
+  {
+   "id": "m0014",
+   "kind": "print",
+   "book": "taysir-shaghdali-1436",
+   "page": "165",
+   "as_it_stands": "وأبو عمرو يسقطهما معا",
+   "correction": "وأبو عمرو يسقطها",
+   "state": "suspected",
+   "evidence": "On two hamzahs in two words with the same vowel. The print says that Abū ʿAmr drops both. Taḥbīr al-Taysīr, ed. al-Quḍāh, p. 213, which follows this book, has يسقطها, the first only. Al-Nashr 1/382 also gives him the dropping of the first. No other edition of al-Taysīr has been compared yet."
   }
  ]
 }

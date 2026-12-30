@@ -103,6 +103,10 @@ comes first.
   book prefers one, that is recorded as the book's view.
 - **Paths are not mixed.** What is true by the path of *al-Shāṭibiyyah* may not be true by the path of *al-Ṭayyibah*. Every entry says
   which path it speaks for.
+  A plain statement of *al-Nashr* about a reader or transmitter, which names no route, is entered for both paths, since *al-Taysīr* and
+  *al-Shāṭibiyyah* are among the books it is built on (1/58 and 1/61). For the three readers of *al-Durrah*, that book or *Taḥbīr
+  al-Taysīr* is cited beside it wherever they speak. Where the page names a route, or says that those two books differ, the entry is
+  limited to what the page says.
 - **Why the readings differ is recorded as the scholars explain it.** Books on the reasons for the readings (*tawjīh*) explain the grammar
   and meaning of each. Their explanation is kept apart from the reading itself and cited to its author. It never decides whether a
   reading is sound.

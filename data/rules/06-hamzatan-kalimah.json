@@ -1,0 +1,2074 @@
+{
+ "format": 1,
+ "rule": "hamzatan-kalimah",
+ "title": "Two hamzahs in one word",
+ "agreed": [
+  {
+   "scope": "The first hamzah of the question",
+   "book": "nashr-dabba",
+   "page": "1/362",
+   "quote": "ولا تكون همزة الاستفهام إلا مفتوحة",
+   "says": "It always has a fatḥah."
+  },
+  {
+   "scope": "The hamzah of the question before the article, in آلذكرين (6:143 and 6:144), آلآن (10:51 and 10:91) and آلله (10:59 and 27:59)",
+   "book": "nashr-dabba",
+   "page": "1/377",
+   "quote": "فأجمعوا على عدم حذفها وإثباتها مع همزة الاستفهام فرقاً بين الاستفهام والخبر",
+   "says": "The hamzah of the article is not dropped after the hamzah of the question."
+  },
+  {
+   "scope": "The hamzah of the question before the article, in the same six places",
+   "book": "nashr-dabba",
+   "page": "1/377",
+   "quote": "وأجمعوا على عدم تحقيقها لكونها همزة وصل وهمزة الوصل لا تثبت إلا ابتداء. وأجمعوا على تليينها",
+   "says": "Nobody says it in full. All soften it, and differ only on how: many turn it into an alif, others ease it."
+  },
+  {
+   "scope": "The hamzah of the question before the article, in the same six places",
+   "book": "shatibiyyah-zubi-1431",
+   "page": "16",
+   "verse": "193",
+   "quote": "فللكل ذا أولى ويقصره الذي يسهل عن كل كالآن مثلا",
+   "says": "For all, turning it into an alif is the better way, and easing it is also passed on from all."
+  },
+  {
+   "scope": "A hamzah with no vowel after another hamzah, as in آدم, أوتي and إيمان",
+   "book": "nashr-dabba",
+   "page": "1/381",
+   "quote": "ابدالا لازما واجبا لجميع القراء ليس عنهم فى ذلك اختلاف",
+   "says": "All turn the second into the long vowel that goes with the vowel before it."
+  }
+ ],
+ "entries": [
+  {
+   "id": "hamzatan-kalimah.fath",
+   "scope": "When a word begins with the hamzah of a question and the next letter is a hamzah with a fatḥah, as in أأنذرتهم (2:6), in the words that all ten read as a question",
+   "title": "Second hamzah with a fatḥah: how it is said",
+   "note": "Easing goes with or without an alif between the two. That is in the next table. أآلهتنا (43:58) does not follow this table. See below. By the path of Ṭayyibat al-Nashr, Warsh turns it into an alif only by the route of al-Azraq.",
+   "ways": [
+    {
+     "id": "full",
+     "description": "Both hamzahs are said in full"
+    },
+    {
+     "id": "eased",
+     "description": "The second hamzah is eased: it is said between a hamzah and the long vowel that goes with its own vowel"
+    },
+    {
+     "id": "alif",
+     "description": "The second hamzah is turned into an alif"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "161",
+     "quote": "فإن الحرميين وأبا عمرو وهشاماً يسهلون الثانية منهما",
+     "gives": [
+      {
+       "way": "eased",
+       "readers": [
+        "nafi.qalun",
+        "ibn-kathir",
+        "abu-amr",
+        "ibn-amir.hisham"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The two of the Ḥaram are Nāfiʿ and Ibn Kathīr. The page goes straight on to Warsh from Nāfiʿ, who differs."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "161",
+     "quote": "وورش يبدلها ألفا، والقياس أن تكون بين بين",
+     "gives": [
+      {
+       "way": "alif",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The page adds that by analogy it would be eased."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "161",
+     "quote": "والباقون يحققون الهمزتين",
+     "gives": [
+      {
+       "way": "full",
+       "rest_of": "seven",
+       "except": [
+        "nafi",
+        "ibn-kathir",
+        "abu-amr",
+        "ibn-amir.hisham"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "210",
+     "quote": "فإن الحرميين وأبا جعفر وأبا عمرو وهشاماً ورويساً يسهلون الثانية منهما",
+     "gives": [
+      {
+       "way": "eased",
+       "readers": [
+        "nafi.qalun",
+        "ibn-kathir",
+        "abu-jafar",
+        "abu-amr",
+        "ibn-amir.hisham",
+        "yaqub.ruways"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "210",
+     "quote": "وورش يبدلها الفاً وبه قرأ على ابن خاقان وأبي الفتح",
+     "gives": [
+      {
+       "way": "alif",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "It is al-Dānī who recited so with these two."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "210",
+     "quote": "والقياس أن تكون بين بين، وبه قرأ على أبي الحسن",
+     "gives": [
+      {
+       "way": "eased",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "Still on Warsh. It is al-Dānī who recited so with Abū al-Ḥasan. Al-Taysīr has the analogy but not this reading."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "210",
+     "quote": "والباقون يحققون الهمزتين",
+     "gives": [
+      {
+       "way": "full",
+       "rest_of": "ten",
+       "except": [
+        "nafi",
+        "ibn-kathir",
+        "abu-jafar",
+        "abu-amr",
+        "ibn-amir.hisham",
+        "yaqub.ruways"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "15",
+     "verse": "183",
+     "quote": "وتسهيل أخرى همزتين بكلمة سما وبذات الفتح خلف لتجملا",
+     "gives": [
+      {
+       "way": "eased",
+       "readers": [
+        "nafi",
+        "ibn-kathir",
+        "abu-amr",
+        "ibn-amir.hisham"
+       ]
+      },
+      {
+       "way": "full",
+       "readers": [
+        "ibn-amir.hisham"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The code word سما stands for Nāfiʿ, Ibn Kathīr and Abū ʿAmr. The first letter of the last word stands for Hishām, who has both ways when the second hamzah has a fatḥah."
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "15",
+     "verse": "184",
+     "quote": "وقل ألفا عن أهل مصر تبدلت لورش وفي بغداد يروى مسهلا",
+     "gives": [
+      {
+       "way": "alif",
+       "readers": [
+        "nafi.warsh"
+       ]
+      },
+      {
+       "way": "eased",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "From Warsh, the people of Egypt turn it into an alif, and in Baghdad it is passed on as eased."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "15",
+     "verse": "23",
+     "quote": "لثانيهما حقق يمين وسهلن بمد أتى",
+     "gives": [
+      {
+       "way": "full",
+       "readers": [
+        "yaqub.rawh"
+       ]
+      },
+      {
+       "way": "eased",
+       "readers": [
+        "abu-jafar"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The first letters stand for Rawḥ and Abū Jaʿfar. This poem gives only what differs from the reader it starts from. For Yaʿqūb that is Abū ʿAmr, for Abū Jaʿfar it is Nāfiʿ."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/363",
+     "quote": "فسهلها بين الهمزة والألف ابن كثير وأبو عمرو وأبو جعفر وقالون ورويس والاصبهانى عن ورش واختلف عن الأزرق عنه وعن هشام",
+     "gives": [
+      {
+       "way": "eased",
+       "readers": [
+        "ibn-kathir",
+        "abu-amr",
+        "abu-jafar",
+        "nafi.qalun",
+        "yaqub.ruways",
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "For Warsh this is the route of al-Aṣbahānī."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/363",
+     "quote": "أما الأزرق فأبدلها عنه ألفا خالصة صاحب التيسير وابن سفيان والمهدوى ومكى وابن الفحام وابن الباذش وغيرهم",
+     "gives": [
+      {
+       "way": "alif",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ]
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/363",
+     "quote": "وسهلها عنه بين بين صاحب العنوان وشيخه الطرسوسى",
+     "gives": [
+      {
+       "way": "eased",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "Still on al-Azraq. The next sentence says that al-Shāṭibī is among those who give both ways."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/363",
+     "quote": "وأما هشام فروى عنه الحلوانى من طريق ابن عبدان تسهيلها بين بين وهو الذى فى التيسير",
+     "gives": [
+      {
+       "way": "eased",
+       "readers": [
+        "ibn-amir.hisham"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ]
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/363",
+     "quote": "وروى الحلوانى عنه أيضا من طريق أبى عبدالله الجمال تحقيقها",
+     "gives": [
+      {
+       "way": "full",
+       "readers": [
+        "ibn-amir.hisham"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ]
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/363",
+     "quote": "وبذلك قرأ الباقون وهم الكوفيون وروح وابن ذكوان",
+     "gives": [
+      {
+       "way": "full",
+       "readers": [
+        "asim",
+        "hamzah",
+        "kisai",
+        "khalaf",
+        "yaqub.rawh",
+        "ibn-amir.ibn-dhakwan"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "It refers to saying both in full. From Ibn Dhakwān, al-Ṣūrī eases the second in أأسجد (17:61)."
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "123",
+     "quote": "قرأ عاصم وحمزة والكسائي وخلف بهمزتين في ذلك",
+     "gives": [
+      {
+       "way": "full",
+       "readers": [
+        "asim",
+        "hamzah",
+        "kisai",
+        "khalaf"
+       ]
+      }
+     ],
+     "note": "Said of all three kinds."
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "123",
+     "quote": "وكذلك ابن عامر يقرأ جميع ذلك بهمزتين",
+     "gives": [
+      {
+       "way": "full",
+       "readers": [
+        "ibn-amir"
+       ]
+      }
+     ],
+     "note": "The page then excepts four expressions, ءامنتم, ءءالهتنا, ءاعجمي and ان كان ذا مال. For the rest it makes no difference between his two transmitters."
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "123",
+     "quote": "وأما أبو جعفر ونافع وابن كثير وأبو عمرو ويعقوب فإنهم يهمزون همزة واحدة في جميع ذلك",
+     "gives": [
+      {
+       "way": "eased",
+       "readers": [
+        "abu-jafar",
+        "nafi",
+        "ibn-kathir",
+        "abu-amr",
+        "yaqub"
+       ]
+      }
+     ],
+     "note": "The one hamzah is the first. Page 124 says that they soften the second. It also reports a difference from Nāfiʿ by Warsh, and from Yaʿqūb by Rawḥ, who has both hamzahs in the other books."
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "134",
+     "quote": "فقرأ نافع وابن كثير وأبو عمرو : (ءاٱنذرتهم) [بهمزة مطولة] [ثم همزة مخففة]",
+     "gives": [
+      {
+       "way": "eased",
+       "readers": [
+        "nafi",
+        "ibn-kathir",
+        "abu-amr"
+       ]
+      }
+     ],
+     "note": "A drawn-out hamzah and then a lightened one. The words in brackets are added by the editor; the first of them comes from one of the manuscripts."
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "135",
+     "quote": "وأما عاصم وحمزة والكسائى - إذا حقق - وابن عامر فبالهمزتين",
+     "gives": [
+      {
+       "way": "full",
+       "readers": [
+        "asim",
+        "hamzah",
+        "kisai",
+        "ibn-amir"
+       ]
+      }
+     ],
+     "note": "\"When he says it in full\" is said of al-Kisāʾī."
+    }
+   ],
+   "why": []
+  },
+  {
+   "id": "hamzatan-kalimah.fath-alif",
+   "scope": "When a word begins with the hamzah of a question and the next letter is a hamzah with a fatḥah, as in أأنذرتهم (2:6), in the words that all ten read as a question",
+   "title": "Second hamzah with a fatḥah: an alif between the two",
+   "note": "أآلهتنا (43:58) does not follow this table. See below.",
+   "ways": [
+    {
+     "id": "between",
+     "description": "An alif is put between the two hamzahs"
+    },
+    {
+     "id": "none",
+     "description": "Nothing is put between them"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "161",
+     "quote": "وابن كثير لا يدخل قبلها ألفا، وقالون وهشام وأبو عمرو يدخلونها",
+     "gives": [
+      {
+       "way": "none",
+       "readers": [
+        "ibn-kathir"
+       ]
+      },
+      {
+       "way": "between",
+       "readers": [
+        "nafi.qalun",
+        "ibn-amir.hisham",
+        "abu-amr"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "210",
+     "quote": "وابن كثير ورويس لا يدخلان [قبلها] ألفاً، وقالون وهشام وأبو عمرو وأبو جعفر يدخلونها",
+     "gives": [
+      {
+       "way": "none",
+       "readers": [
+        "ibn-kathir",
+        "yaqub.ruways"
+       ]
+      },
+      {
+       "way": "between",
+       "readers": [
+        "nafi.qalun",
+        "ibn-amir.hisham",
+        "abu-amr",
+        "abu-jafar"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The word in brackets is missing from one manuscript."
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "16",
+     "verse": "196",
+     "quote": "ومدك قبل الفتح والكسر حجة بها لذ",
+     "gives": [
+      {
+       "way": "between",
+       "readers": [
+        "abu-amr",
+        "nafi.qalun",
+        "ibn-amir.hisham"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The first letters stand for Abū ʿAmr, Qālūn and Hishām. Putting the alif between is called madd here."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "15",
+     "verse": "23",
+     "quote": "بمد أتى والقصر في الباب حللا",
+     "gives": [
+      {
+       "way": "between",
+       "readers": [
+        "abu-jafar"
+       ]
+      },
+      {
+       "way": "none",
+       "readers": [
+        "yaqub"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The first letters stand for Abū Jaʿfar and Yaʿqūb. Leaving out the alif is called short here."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/364",
+     "quote": "وفصل بين الهمزتين بألف أبو عمرو وأبو جعفر وقالون",
+     "gives": [
+      {
+       "way": "between",
+       "readers": [
+        "abu-amr",
+        "abu-jafar",
+        "nafi.qalun"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ]
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/364",
+     "quote": "واختلف عن هشام فروى عنه الحلوانى من جميع طرقه الفصل كذلك",
+     "gives": [
+      {
+       "way": "between",
+       "readers": [
+        "ibn-amir.hisham"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ]
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/364",
+     "quote": "وروى الداجونى عن أصحابه عنه بغير فصل",
+     "gives": [
+      {
+       "way": "none",
+       "readers": [
+        "ibn-amir.hisham"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ]
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/364",
+     "quote": "وبذلك قرأ الباقون ممن حقق الثانية أو سهلها",
+     "gives": [
+      {
+       "way": "none",
+       "rest_of": "ten",
+       "except": [
+        "abu-amr",
+        "abu-jafar",
+        "nafi.qalun",
+        "ibn-amir.hisham"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "It refers to reading without an alif between."
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "124",
+     "quote": "وأبو عمرو ، ونافع برواية قالون ، ويعقوب برواية رويس وزيد يدخلون بينهما ألفاً ويلينون الثانية منهما",
+     "gives": [
+      {
+       "way": "between",
+       "readers": [
+        "abu-amr",
+        "nafi.qalun",
+        "yaqub.ruways"
+       ]
+      }
+     ],
+     "note": "The next sentence says it again with Abū Jaʿfar added, and limits it to the pair with two fatḥahs. The editor marks it as repeated, perhaps by a slip of the copyist. The other books here do not give the alif to Ruways."
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "124",
+     "quote": "والآخرون لايفعلون ذلك ، إلا ابن كثير برواية الخزاعي وحده",
+     "gives": [
+      {
+       "way": "none",
+       "rest_of": "ten",
+       "except": [
+        "abu-amr",
+        "abu-jafar",
+        "nafi.qalun",
+        "yaqub.ruways"
+       ]
+      }
+     ],
+     "note": "Al-Khuzāʿī, whom the page excepts, is not one of the two from Ibn Kathīr counted here. The page adds one report that al-Bazzī reads like Abū ʿAmr, against the other reports from him, and a difference from Warsh and from Rawḥ."
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "134",
+     "quote": "لأن من قوله أنه يدخل بين الهمزتين ألفاً وابن كثير لا يفعل ذلك",
+     "gives": [
+      {
+       "way": "between",
+       "readers": [
+        "abu-amr"
+       ]
+      },
+      {
+       "way": "none",
+       "readers": [
+        "ibn-kathir"
+       ]
+      }
+     ],
+     "note": "On Abū ʿAmr."
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "135",
+     "quote": "وروى ورش ، عن نافع أنه كان لا يدخل بين الهمزتين ألفاً فى الاستفهام",
+     "gives": [
+      {
+       "way": "none",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ]
+    }
+   ],
+   "why": []
+  },
+  {
+   "id": "hamzatan-kalimah.kasr",
+   "scope": "When a word begins with the hamzah of a question and the next letter is a hamzah with a kasrah, as in أئنكم (6:19), in the words that all ten read as a question",
+   "title": "Second hamzah with a kasrah: how it is said",
+   "note": "The table gives the general rule. In 6:19 Ruways, and in 41:9 Hishām, have more to them. See below.",
+   "ways": [
+    {
+     "id": "full",
+     "description": "Both hamzahs are said in full"
+    },
+    {
+     "id": "eased",
+     "description": "The second hamzah is eased: it is said between a hamzah and the long vowel that goes with its own vowel"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "162",
+     "quote": "فالحرميان وأبو عمرو يسهلون الثانية",
+     "gives": [
+      {
+       "way": "eased",
+       "readers": [
+        "nafi",
+        "ibn-kathir",
+        "abu-amr"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "162",
+     "quote": "والباقون يحققون الهمزتين",
+     "gives": [
+      {
+       "way": "full",
+       "rest_of": "seven",
+       "except": [
+        "nafi",
+        "ibn-kathir",
+        "abu-amr"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "In 41:9 Hishām eases the second. See below."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "210",
+     "quote": "فالحرميان وأبو جعفر وأبو عمرو ورويس يسهلون الثانية",
+     "gives": [
+      {
+       "way": "eased",
+       "readers": [
+        "nafi",
+        "ibn-kathir",
+        "abu-jafar",
+        "abu-amr",
+        "yaqub.ruways"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "210",
+     "quote": "والباقون يحققون الهمزتين [معاً]",
+     "gives": [
+      {
+       "way": "full",
+       "rest_of": "ten",
+       "except": [
+        "nafi",
+        "ibn-kathir",
+        "abu-jafar",
+        "abu-amr",
+        "yaqub.ruways"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The word in brackets is missing from one manuscript."
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "15",
+     "verse": "183",
+     "quote": "وتسهيل أخرى همزتين بكلمة سما",
+     "gives": [
+      {
+       "way": "eased",
+       "readers": [
+        "nafi",
+        "ibn-kathir",
+        "abu-amr"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The code word سما stands for Nāfiʿ, Ibn Kathīr and Abū ʿAmr."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "15",
+     "verse": "23",
+     "quote": "لثانيهما حقق يمين وسهلن بمد أتى",
+     "gives": [
+      {
+       "way": "full",
+       "readers": [
+        "yaqub.rawh"
+       ]
+      },
+      {
+       "way": "eased",
+       "readers": [
+        "abu-jafar"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The first letters stand for Rawḥ and Abū Jaʿfar. This poem gives only what differs from the reader it starts from. For Yaʿqūb that is Abū ʿAmr, for Abū Jaʿfar it is Nāfiʿ."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/370",
+     "quote": "فسهلها بين بين أى بين الهمزة والياء نافع وابن كثير وأبو عمرو وأبو جعفر ورويس",
+     "gives": [
+      {
+       "way": "eased",
+       "readers": [
+        "nafi",
+        "ibn-kathir",
+        "abu-amr",
+        "abu-jafar",
+        "yaqub.ruways"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ]
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/370",
+     "quote": "وحققها الكوفيون وابن عامر وروح",
+     "gives": [
+      {
+       "way": "full",
+       "readers": [
+        "asim",
+        "hamzah",
+        "kisai",
+        "khalaf",
+        "ibn-amir",
+        "yaqub.rawh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "The page then speaks of two places where a difference is reported: 6:19 for Ruways and 41:9 for Hishām. See below."
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "123",
+     "quote": "قرأ عاصم وحمزة والكسائي وخلف بهمزتين في ذلك",
+     "gives": [
+      {
+       "way": "full",
+       "readers": [
+        "asim",
+        "hamzah",
+        "kisai",
+        "khalaf"
+       ]
+      }
+     ],
+     "note": "Said of all three kinds."
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "123",
+     "quote": "وكذلك ابن عامر يقرأ جميع ذلك بهمزتين",
+     "gives": [
+      {
+       "way": "full",
+       "readers": [
+        "ibn-amir"
+       ]
+      }
+     ],
+     "note": "The page then excepts four expressions, ءامنتم, ءءالهتنا, ءاعجمي and ان كان ذا مال. For the rest it makes no difference between his two transmitters."
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "123",
+     "quote": "وأما أبو جعفر ونافع وابن كثير وأبو عمرو ويعقوب فإنهم يهمزون همزة واحدة في جميع ذلك",
+     "gives": [
+      {
+       "way": "eased",
+       "readers": [
+        "abu-jafar",
+        "nafi",
+        "ibn-kathir",
+        "abu-amr",
+        "yaqub"
+       ]
+      }
+     ],
+     "note": "The one hamzah is the first. For a second hamzah with this vowel, the pages after say \"soften the second\" only of those who also lengthen the first. For the others we understand it from the one hamzah."
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "134",
+     "quote": "وكذلك ما أشبه ذلك فى كل القرآن",
+     "gives": [
+      {
+       "way": "eased",
+       "readers": [
+        "nafi",
+        "ibn-kathir",
+        "abu-amr"
+       ]
+      }
+     ],
+     "note": "After the sentence on ءأنذرتهم: a drawn-out hamzah and then a lightened one. The page goes on with أءله (27:60) and أئنكم (6:19 and 41:9) as examples."
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "135",
+     "quote": "أنه كان يقرأ بهمزتين فى الاستفهام",
+     "gives": [
+      {
+       "way": "full",
+       "readers": [
+        "ibn-amir.ibn-dhakwan"
+       ]
+      }
+     ],
+     "note": "Ibn Dhakwān reports this from Ibn ʿĀmir, the page says just before. It adds that this seems to point to أءذا and أءنا (13:5) as well."
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "135",
+     "quote": "بهمزتين مثل حمزة",
+     "gives": [
+      {
+       "way": "full",
+       "readers": [
+        "ibn-amir.hisham"
+       ]
+      }
+     ],
+     "note": "From Hishām from Ibn ʿĀmir, on ءأنذرتهم, أءله and أئنكم in 41:9 and what is like them. This gives both hamzahs in 41:9 also."
+    }
+   ],
+   "why": []
+  },
+  {
+   "id": "hamzatan-kalimah.kasr-alif",
+   "scope": "When a word begins with the hamzah of a question and the next letter is a hamzah with a kasrah, as in أئنكم (6:19), in the words that all ten read as a question",
+   "title": "Second hamzah with a kasrah: an alif between the two",
+   "ways": [
+    {
+     "id": "between",
+     "description": "An alif is put between the two hamzahs"
+    },
+    {
+     "id": "none",
+     "description": "Nothing is put between them"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "162",
+     "quote": "وقالون وأبو عمرو يدخلان قبلها ألفا",
+     "gives": [
+      {
+       "way": "between",
+       "readers": [
+        "nafi.qalun",
+        "abu-amr"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "162",
+     "quote": "يُدخل بينهما ألفا [في جميع القرآن]",
+     "gives": [
+      {
+       "way": "between",
+       "readers": [
+        "ibn-amir.hisham"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On Hishām, as al-Dānī recited with Abū al-Fatḥ. The words in brackets are missing from one manuscript."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "162",
+     "quote": "ومن قراءتي على أبي الحسن يدخلها في سبعة مواضع",
+     "gives": [
+      {
+       "way": "between",
+       "readers": [
+        "ibn-amir.hisham"
+       ]
+      },
+      {
+       "way": "none",
+       "readers": [
+        "ibn-amir.hisham"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On Hishām again: seven places only, and so none in the others. The seven are listed below."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "210",
+     "quote": "وقالون وأبو عمرو وأبو جعفر يدخلون [قبلها بينهما] ألفاً",
+     "gives": [
+      {
+       "way": "between",
+       "readers": [
+        "nafi.qalun",
+        "abu-amr",
+        "abu-jafar"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The words in brackets are not the same in all the manuscripts."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "210",
+     "quote": "وهشام من قراءتي على أبي الفتح يدخل [بينهما] ألفاً في جميع القرآن",
+     "gives": [
+      {
+       "way": "between",
+       "readers": [
+        "ibn-amir.hisham"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The page goes on with the other way, in seven places only, as al-Taysīr has it."
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "16",
+     "verse": "196",
+     "quote": "ومدك قبل الفتح والكسر حجة بها لذ وقبل الكسر خلف له ولا",
+     "gives": [
+      {
+       "way": "between",
+       "readers": [
+        "abu-amr",
+        "nafi.qalun",
+        "ibn-amir.hisham"
+       ]
+      },
+      {
+       "way": "none",
+       "readers": [
+        "ibn-amir.hisham"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The first letters stand for Abū ʿAmr, Qālūn and Hishām. Before a kasrah Hishām has both ways, except in the seven places."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "15",
+     "verse": "23",
+     "quote": "بمد أتى والقصر في الباب حللا",
+     "gives": [
+      {
+       "way": "between",
+       "readers": [
+        "abu-jafar"
+       ]
+      },
+      {
+       "way": "none",
+       "readers": [
+        "yaqub"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The first letters stand for Abū Jaʿfar and Yaʿqūb. Leaving out the alif is called short here."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/370",
+     "quote": "وفصل بين الهمزتين بألف فى جميع الباب أبو عمرو وأبو جعفر وقالون",
+     "gives": [
+      {
+       "way": "between",
+       "readers": [
+        "abu-amr",
+        "abu-jafar",
+        "nafi.qalun"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "Hishām comes next on the page."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/370",
+     "quote": "واختلف عن هشام فروى عنه الفصل فى الجميع الحلوانى من طريق ابن عبدان من طريق صاحب التيسير من قراءته على أبى الفتح",
+     "gives": [
+      {
+       "way": "between",
+       "readers": [
+        "ibn-amir.hisham"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ]
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/371",
+     "quote": "ترك الفصل فى الباب كله الداجونى عند جمهور العراقيين وغيرهم",
+     "gives": [
+      {
+       "way": "none",
+       "readers": [
+        "ibn-amir.hisham"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "The sentence begins on page 370."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/371",
+     "quote": "وذهب آخرون عن هشام إلى التفصيل ففصلوا بالألف فى سبعة مواضع وتركوا الفصل فى الآخر",
+     "gives": [
+      {
+       "way": "between",
+       "readers": [
+        "ibn-amir.hisham"
+       ]
+      },
+      {
+       "way": "none",
+       "readers": [
+        "ibn-amir.hisham"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "An alif in seven places, four of them within this table: 26:41, 37:52, 37:86 and 41:9. None in the others. For the two questions said twice in 29:28-29 and 56:47, and for 36:19, the page adds that these reporters have the alif in the first two and not in the third. The page says that this is the second way in al-Shāṭibiyyah, and that al-Dānī recited so with Abū al-Ḥasan."
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "124",
+     "quote": "فإن أبا جعفر وأبا عمرو ونافعاً برواية قالون ، ويعقوب برواية زيد يمدون الهمزة الأولى ويلينون الثانية",
+     "gives": [
+      {
+       "way": "between",
+       "readers": [
+        "abu-jafar",
+        "abu-amr",
+        "nafi.qalun"
+       ]
+      }
+     ],
+     "note": "The leaf number of the manuscript, which the editor put inside the sentence, is left out. Zayd is another transmitter from Yaʿqūb, not one of the two counted here. We count lengthening the first as putting an alif after it."
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "124",
+     "quote": "والآخرون لا يمدونها",
+     "gives": [
+      {
+       "way": "none",
+       "rest_of": "ten",
+       "except": [
+        "abu-jafar",
+        "abu-amr",
+        "nafi.qalun"
+       ]
+      }
+     ]
+    }
+   ],
+   "why": []
+  },
+  {
+   "id": "hamzatan-kalimah.damm",
+   "scope": "In أؤنبئكم (3:15), أأنزل (38:8) and أألقي (54:25), where the hamzah of a question meets a hamzah with a ḍammah",
+   "title": "Second hamzah with a ḍammah: how it is said",
+   "note": "The two ways of Hishām are not free in every place. See the notes below for how they go with the alif.",
+   "ways": [
+    {
+     "id": "full",
+     "description": "Both hamzahs are said in full"
+    },
+    {
+     "id": "eased",
+     "description": "The second hamzah is eased: it is said between a hamzah and the long vowel that goes with its own vowel"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "163",
+     "quote": "فالحرميّان وأبو عمرو يُسهلون الثانية",
+     "gives": [
+      {
+       "way": "eased",
+       "readers": [
+        "nafi",
+        "ibn-kathir",
+        "abu-amr"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "163",
+     "quote": "وهشام من قراءتي على أبي الحسن يحقق الهمزتين من غير ألف بينهما في (آل عمران)، ويُسهل الثانية، ويدخل قبلهما ألفًا في الباقيتين كقالون",
+     "gives": [
+      {
+       "way": "full",
+       "readers": [
+        "ibn-amir.hisham"
+       ]
+      },
+      {
+       "way": "eased",
+       "readers": [
+        "ibn-amir.hisham"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "Full in 3:15, eased in 38:8 and 54:25, as al-Dānī recited with Abū al-Ḥasan. With Abū al-Fatḥ he recited both in full in all three. The print has قبلهما. Taḥbīr has قبلها."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "163",
+     "quote": "والباقون يحققون الهمزتين في ذلك [كله]",
+     "gives": [
+      {
+       "way": "full",
+       "rest_of": "seven",
+       "except": [
+        "nafi",
+        "ibn-kathir",
+        "abu-amr",
+        "ibn-amir.hisham"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The word in brackets is missing from two manuscripts."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "211",
+     "quote": "فالحرميان وأبو جعفر وأبو عمرو ورويس يسهلون الثانية",
+     "gives": [
+      {
+       "way": "eased",
+       "readers": [
+        "nafi",
+        "ibn-kathir",
+        "abu-jafar",
+        "abu-amr",
+        "yaqub.ruways"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "211",
+     "quote": "والباقون يحققون الهمزتين في ذلك",
+     "gives": [
+      {
+       "way": "full",
+       "rest_of": "ten",
+       "except": [
+        "nafi",
+        "ibn-kathir",
+        "abu-jafar",
+        "abu-amr",
+        "yaqub.ruways",
+        "ibn-amir.hisham"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On Hishām the page says the same as al-Taysīr."
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "15",
+     "verse": "183",
+     "quote": "وتسهيل أخرى همزتين بكلمة سما",
+     "gives": [
+      {
+       "way": "eased",
+       "readers": [
+        "nafi",
+        "ibn-kathir",
+        "abu-amr"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The code word سما stands for Nāfiʿ, Ibn Kathīr and Abū ʿAmr."
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "17",
+     "verse": "201",
+     "quote": "وفي آل عمران رووا لهشامهم كحفص وفي الباقي كقالون واعتلى",
+     "gives": [
+      {
+       "way": "full",
+       "readers": [
+        "ibn-amir.hisham"
+       ]
+      },
+      {
+       "way": "eased",
+       "readers": [
+        "ibn-amir.hisham"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "One of his ways: in 3:15 like Ḥafṣ, that is, both in full. In the other two like Qālūn, that is, eased."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "15",
+     "verse": "23",
+     "quote": "لثانيهما حقق يمين وسهلن بمد أتى",
+     "gives": [
+      {
+       "way": "full",
+       "readers": [
+        "yaqub.rawh"
+       ]
+      },
+      {
+       "way": "eased",
+       "readers": [
+        "abu-jafar"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The first letters stand for Rawḥ and Abū Jaʿfar. This poem gives only what differs from the reader it starts from. For Yaʿqūb that is Abū ʿAmr, for Abū Jaʿfar it is Nāfiʿ."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/374",
+     "quote": "فسهل الهمزة الثانية فيها نافع وابن كثير وأبو عمرو وأبو جعفر ورويس وحققها الباقون",
+     "gives": [
+      {
+       "way": "eased",
+       "readers": [
+        "nafi",
+        "ibn-kathir",
+        "abu-amr",
+        "abu-jafar",
+        "yaqub.ruways"
+       ]
+      },
+      {
+       "way": "full",
+       "rest_of": "ten",
+       "except": [
+        "nafi",
+        "ibn-kathir",
+        "abu-amr",
+        "abu-jafar",
+        "yaqub.ruways"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "Pages 375 and 376 add that Hishām has more than one way."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/376",
+     "quote": "وفى الحرفين الآخرين وهما (اللذان) فى ص والقمر بالمد والتسهيل وهو الوجه الثانى فى التيسير",
+     "gives": [
+      {
+       "way": "eased",
+       "readers": [
+        "ibn-amir.hisham"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "On Hishām."
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "123",
+     "quote": "قرأ عاصم وحمزة والكسائي وخلف بهمزتين في ذلك",
+     "gives": [
+      {
+       "way": "full",
+       "readers": [
+        "asim",
+        "hamzah",
+        "kisai",
+        "khalaf"
+       ]
+      }
+     ],
+     "note": "Said of all three kinds."
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "123",
+     "quote": "وكذلك ابن عامر يقرأ جميع ذلك بهمزتين",
+     "gives": [
+      {
+       "way": "full",
+       "readers": [
+        "ibn-amir"
+       ]
+      }
+     ],
+     "note": "The page then excepts four expressions, ءامنتم, ءءالهتنا, ءاعجمي and ان كان ذا مال. For the rest it makes no difference between his two transmitters."
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "123",
+     "quote": "وأما أبو جعفر ونافع وابن كثير وأبو عمرو ويعقوب فإنهم يهمزون همزة واحدة في جميع ذلك",
+     "gives": [
+      {
+       "way": "eased",
+       "readers": [
+        "abu-jafar",
+        "nafi",
+        "ibn-kathir",
+        "abu-amr",
+        "yaqub"
+       ]
+      }
+     ],
+     "note": "The one hamzah is the first. For a second hamzah with this vowel, the pages after say \"soften the second\" only of those who also lengthen the first. For the others we understand it from the one hamzah."
+    }
+   ],
+   "why": []
+  },
+  {
+   "id": "hamzatan-kalimah.damm-alif",
+   "scope": "In أؤنبئكم (3:15), أأنزل (38:8) and أألقي (54:25), where the hamzah of a question meets a hamzah with a ḍammah",
+   "title": "Second hamzah with a ḍammah: an alif between the two",
+   "ways": [
+    {
+     "id": "between",
+     "description": "An alif is put between the two hamzahs"
+    },
+    {
+     "id": "none",
+     "description": "Nothing is put between them"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "163",
+     "quote": "وقالون يدخل بينهما ألفًا",
+     "gives": [
+      {
+       "way": "between",
+       "readers": [
+        "nafi.qalun"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "163",
+     "quote": "وهشام من قراءتي على أبي الفتح كذلك ويدخل بينهما ألفا",
+     "gives": [
+      {
+       "way": "between",
+       "readers": [
+        "ibn-amir.hisham"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "Al-Dānī also recited with Abū al-Ḥasan: no alif in 3:15, and an alif in the other two."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "163",
+     "quote": "يحقق الهمزتين من غير ألف بينهما في (آل عمران)",
+     "gives": [
+      {
+       "way": "none",
+       "readers": [
+        "ibn-amir.hisham"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "On Hishām, as al-Dānī recited with Abū al-Ḥasan. In 3:15 only."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "211",
+     "quote": "وقالون وأبو جعفر يدخلان بينهما ألفاً",
+     "gives": [
+      {
+       "way": "between",
+       "readers": [
+        "nafi.qalun",
+        "abu-jafar"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "211",
+     "quote": "وهشام من قراءتي على أبي الفتح كذلك ويدخل بينهما ألفاً",
+     "gives": [
+      {
+       "way": "between",
+       "readers": [
+        "ibn-amir.hisham"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "17",
+     "verse": "200",
+     "quote": "ومدك قبل الضم لبى حبيبه بخلفهما برا وجاء ليفصلا",
+     "gives": [
+      {
+       "way": "between",
+       "readers": [
+        "ibn-amir.hisham",
+        "abu-amr",
+        "nafi.qalun"
+       ]
+      },
+      {
+       "way": "none",
+       "readers": [
+        "ibn-amir.hisham",
+        "abu-amr"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The first letters stand for Hishām, Abū ʿAmr and Qālūn. The first two have both ways."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "15",
+     "verse": "23",
+     "quote": "بمد أتى والقصر في الباب حللا",
+     "gives": [
+      {
+       "way": "between",
+       "readers": [
+        "abu-jafar"
+       ]
+      },
+      {
+       "way": "none",
+       "readers": [
+        "yaqub"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The first letters stand for Abū Jaʿfar and Yaʿqūb. Leaving out the alif is called short here."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/374",
+     "quote": "وفصل بينهما بألف أبو جعفر، واختلف عن أبى عمرو وقالون وهشام",
+     "gives": [
+      {
+       "way": "between",
+       "readers": [
+        "abu-jafar"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ]
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/375",
+     "quote": "وروى القصر عن أبى عمرو جمهور أهل الأداء من العراقيين والمغاربة وغيرهم ولم يذكر فى التيسير غيره",
+     "gives": [
+      {
+       "way": "none",
+       "readers": [
+        "abu-amr"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ]
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/375",
+     "quote": "وذكر عنه الوجهين جميعا أبو العباس المهدوى وأبو الكرم الشهرزورى والشاطبى والصفراوى أيضا",
+     "gives": [
+      {
+       "way": "between",
+       "readers": [
+        "abu-amr"
+       ]
+      },
+      {
+       "way": "none",
+       "readers": [
+        "abu-amr"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "On Abū ʿAmr."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/375",
+     "quote": "وقطع به له فى التيسير والشاطبية والهادى والهداية والكافى والتبصرة وتلخيص العبارات بلطيف الإشارات",
+     "gives": [
+      {
+       "way": "between",
+       "readers": [
+        "nafi.qalun"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "On Qālūn, and the alif between."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/375",
+     "quote": "وروى عنه القصر من الطريقين أبو القاسم بن الفحام فى تجريده",
+     "gives": [
+      {
+       "way": "none",
+       "readers": [
+        "nafi.qalun"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "On Qālūn."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/375",
+     "quote": "(أحدها) التحقيق مع المد فى الثلاثة وهذا أحد وجهى التيسير",
+     "gives": [
+      {
+       "way": "between",
+       "readers": [
+        "ibn-amir.hisham"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "On Hishām."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/375",
+     "quote": "(ثانيها) التحقيق مع القصر فى الثلاثة وهو أحد وجهى الكافى",
+     "gives": [
+      {
+       "way": "none",
+       "readers": [
+        "ibn-amir.hisham"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "On Hishām. Page 376 says that the three ways are all in al-Shāṭibiyyah. In al-Taysīr this one is not found."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/376",
+     "quote": "وبذلك قرأ الباقون",
+     "gives": [
+      {
+       "way": "none",
+       "readers": [
+        "ibn-amir.ibn-dhakwan",
+        "asim",
+        "hamzah",
+        "kisai",
+        "khalaf",
+        "yaqub.rawh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "It refers to saying both in full without an alif between, just before. So we count it only for the rest who say both in full. Ibn Kathīr, Warsh and Ruways ease the second (page 374), and the page does not say in words that they have no alif."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/376",
+     "quote": "وفى الحرفين الآخرين وهما (اللذان) فى ص والقمر بالمد والتسهيل وهو الوجه الثانى فى التيسير",
+     "gives": [
+      {
+       "way": "between",
+       "readers": [
+        "ibn-amir.hisham"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "On Hishām, in 38:8 and 54:25. Just before, for 3:15, the page has no alif."
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "124",
+     "quote": "وكذلك يفعل أبو جعفر ونافع برواية قالون",
+     "gives": [
+      {
+       "way": "between",
+       "readers": [
+        "abu-jafar",
+        "nafi.qalun"
+       ]
+      }
+     ],
+     "note": "They lengthen the first hamzah and soften the second, the sentence ends on page 125. It names with them Abū ʿAmr by one route only, that of Awqiyah from al-Yazīdī."
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "125",
+     "quote": "والآخرون لايمدون",
+     "gives": [
+      {
+       "way": "none",
+       "rest_of": "ten",
+       "except": [
+        "abu-jafar",
+        "nafi.qalun"
+       ]
+      }
+     ]
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "134",
+     "quote": "روى اليزيدى أنه كان لا يفعل ذلك",
+     "gives": [
+      {
+       "way": "none",
+       "readers": [
+        "abu-amr"
+       ]
+      }
+     ],
+     "note": "On Abū ʿAmr: he does not put an alif between and soften the second. The page says that reports from him differ here, and gives others with the alif, some of them from al-Yazīdī too."
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "134",
+     "quote": "بألف بين الهمزتين ، ويلين الثانية",
+     "gives": [
+      {
+       "way": "between",
+       "readers": [
+        "abu-amr"
+       ]
+      }
+     ],
+     "note": "On Abū ʿAmr. The page says that reports from him differ here. This is the first of them."
+    }
+   ],
+   "why": []
+  }
+ ],
+ "notes": [
+  {
+   "scope": "Turning the second hamzah into an alif",
+   "book": "nashr-dabba",
+   "page": "1/363",
+   "quote": "فعلى قول رواة البدل يمد مشبعا لالتقاء الساكنين",
+   "says": "When a letter without a vowel follows, as in أأنذرتهم, the alif is lengthened in full."
+  },
+  {
+   "scope": "أئن ذكرتم (36:19)",
+   "book": "nashr-dabba",
+   "page": "1/371",
+   "quote": "أجمعوا على قراءته بالاستفهام إلا أن أبا جعفر قرأ بفتح الهمزة الثانية",
+   "says": "All read it as a question. Abū Jaʿfar has a fatḥah on the second hamzah, so for him it follows the rule for the pair with two fatḥahs. The others have a kasrah."
+  },
+  {
+   "scope": "السحر (10:81)",
+   "book": "nashr-dabba",
+   "page": "1/378",
+   "quote": "فقرأه أبو عمرو وأبو جعفر بالاستفهام",
+   "says": "Abū ʿAmr and Abū Jaʿfar read it as a question. The page gives them the same two ways as in آلذكرين, and no alif between. The rest read it as a statement."
+  },
+  {
+   "scope": "أئنكم لتشهدون (6:19)",
+   "book": "nashr-dabba",
+   "page": "1/370",
+   "quote": "فروى أبو الطيب عن رويس تحقيقه خلافاً لأصله",
+   "says": "By one route Ruways says both in full here, against his own rule."
+  },
+  {
+   "scope": "أئنكم لتكفرون (41:9)",
+   "book": "nashr-dabba",
+   "page": "1/370",
+   "quote": "فجمهور المغاربة عن هشام على التسهيل خلافاً لأصله",
+   "says": "Most of the western teachers pass on easing from Hishām here, against his own rule. The page says that most of the Iraqis give it in full."
+  },
+  {
+   "scope": "أئنكم لتكفرون (41:9)",
+   "book": "taysir-shaghdali-1436",
+   "page": "163",
+   "quote": "ويسهل الثانية هنا خاصة",
+   "says": "Hishām eases the second here only. The sentence begins on page 162."
+  },
+  {
+   "scope": "أئنكم لتكفرون (41:9)",
+   "book": "shatibiyyah-zubi-1431",
+   "page": "16",
+   "verse": "198",
+   "quote": "وفي فصلت حرف وبالخلف سهلا",
+   "says": "Hishām has both ways here."
+  },
+  {
+   "scope": "The seven places where Hishām always puts an alif between before a kasrah",
+   "book": "shatibiyyah-zubi-1431",
+   "page": "16",
+   "verse": "197",
+   "quote": "وفي سبعة لا خلف عنه بمريم وفي حرفي الأعراف والشعرا العلى",
+   "says": "They are 19:66, 7:81, 7:113 and 26:41, and, in the next verse, 37:52, 37:86 and 41:9."
+  },
+  {
+   "scope": "Second hamzah with a ḍammah, Hishām",
+   "book": "nashr-dabba",
+   "page": "1/376",
+   "quote": "وهذه الثلاثة الأوجه فى الشاطبية",
+   "says": "In al-Shāṭibiyyah he has three ways: full with an alif in all three places; full without it in all three; or full without it in 3:15 and eased with it in 38:8 and 54:25. The page adds two more, each from a single source: eased with an alif in all three; and full with an alif in 3:15 and 54:25, full without it in 38:8."
+  },
+  {
+   "scope": "آلد (11:72) and أأمنتم (67:16), where the letter after the second hamzah has a vowel",
+   "book": "nashr-dabba",
+   "page": "1/364",
+   "quote": "لم يمدوا على الألف المبدلة ولم يزيدوا على ما فيها من المد من أجل عدم السبب",
+   "says": "Those who turn the hamzah into an alif for Warsh do not lengthen it here, as there is no cause for it."
+  },
+  {
+   "scope": "النشور أأمنتم (67:15 and 67:16), when joined",
+   "book": "nashr-dabba",
+   "page": "1/364",
+   "quote": "وخالف قنبل فى حرف الملك أصله فأبدل الهمزة الأولى منهما واواً لضم راء (النشور) قبلها",
+   "says": "Qunbul turns the first hamzah into a wāw. On the second there is a difference from him."
+  },
+  {
+   "scope": "أآلهتنا (43:58)",
+   "book": "nashr-dabba",
+   "page": "1/365",
+   "quote": "فقرأ بتحقيقها الكوفيون وروح وسهلها الباقون ولم يدخل أحد بينهما ألفا",
+   "says": "The Kūfans and Rawḥ say it in full, and the rest ease it. Nobody puts an alif between."
+  },
+  {
+   "scope": "أئمة (9:12, 21:73, 28:5, 28:41 and 32:24), where the first hamzah is not a question",
+   "book": "nashr-dabba",
+   "page": "1/378",
+   "quote": "فحقق الهمزتين جميعاً فى الخمسة ابن عامر وعاصم وحمزة والكسائى وخلف وروح. وسهل الثانية فيها الباقون",
+   "says": "Ibn ʿĀmir, the Kūfans and Rawḥ say both in full. The others ease the second, or, by some, turn it into a yāʾ. Pages 1/380 and 1/381 say who puts an alif between."
+  },
+  {
+   "scope": "أئمة, in the same five places",
+   "book": "nashr-dabba",
+   "page": "1/380",
+   "quote": "والصحيح ثبوت كل من الوجوه الثلاثة أعنى التحقيق وبين بين والياء المحضة عن العرب وصحته فى الرواية",
+   "says": "Ibn al-Jazarī answers al-Zamakhsharī, who had called the yāʾ a mistake: all three ways are sound, in the language and in transmission."
+  },
+  {
+   "scope": "Read as a question by some and as a statement by others",
+   "book": "nashr-dabba",
+   "page": "1/365",
+   "quote": "فالذى بعده ساكن صحيح أربعة مواضع",
+   "says": "Four places where the second hamzah has a fatḥah and a consonant follows: 3:73, 41:44, 46:20 and 68:14. The pages after this say who reads each as a question."
+  },
+  {
+   "scope": "Read as a question by some and as a statement by others",
+   "book": "nashr-dabba",
+   "page": "1/372",
+   "quote": "وهو المكرر من الاستفهامين نحو (أيذا. أينا) وجملته أحد عشر موضعا من تسع سور",
+   "says": "A question said twice in one passage, as in 13:5: eleven passages in nine surahs. Pages 372 to 374 say who reads each as a question."
+  }
+ ],
+ "left": [
+  "The words that some read as a question and others as a statement: 3:73, 7:81, 7:113, 7:123, 12:90, 19:66, 20:71, 26:49, 41:44, 43:19, 46:20, 56:66, 68:14, and the eleven passages with a question said twice. They belong to their own surahs, and will be entered there with who reads each.",
+  "أئمة and أآلهتنا as entries of their own. They are only in the notes, and will be entered at their verses.",
+  "Whether the readers not named have an alif between the two before a kasrah, by al-Taysīr and al-Nashr, or before a ḍammah, by al-Nashr. They name those who put an alif there, and we do not count silence about the rest as a statement.",
+  "How long the alif is when it stands between two hamzahs.",
+  "Why the readers differ. The pages for this chapter speak of it only in passing.",
+  "The words of Ṭayyibat al-Nashr itself. For its path, al-Nashr is cited."
+ ]
+}

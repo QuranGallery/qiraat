@@ -1,0 +1,1849 @@
+{
+ "format": 1,
+ "rule": "hamzatan-kalimatayn",
+ "title": "Two hamzahs in two words",
+ "agreed": [
+  {
+   "scope": "When this applies",
+   "book": "taysir-shaghdali-1436",
+   "page": "166",
+   "quote": "إنما يكون في حال الوصل لا غير، لكون التلاصق فيه",
+   "says": "Only when the two words are read on together, since only then do the hamzahs meet."
+  },
+  {
+   "scope": "When one begins with the second word",
+   "book": "shatibiyyah-zubi-1431",
+   "page": "17",
+   "verse": "212",
+   "quote": "وكل بهمز الكل يبدا مفصلا",
+   "says": "All say the hamzah in full."
+  },
+  {
+   "scope": "Which pairs of different vowels are found",
+   "book": "nashr-dabba",
+   "page": "1/386",
+   "quote": "ووقع منهما فى القرآن خمسة أقسام وكانت القسمة تقتضى ستة",
+   "says": "Five of the six possible kinds. Page 1/388 says that a kasrah followed by a ḍammah does not occur."
+  }
+ ],
+ "entries": [
+  {
+   "id": "hamzatan-kalimatayn.fath",
+   "scope": "When a word ends in a hamzah and the next begins with one, and the two are read on without stopping, both with a fatḥah, as in جاء أجلهم (7:34)",
+   "title": "Both hamzahs with a fatḥah",
+   "ways": [
+    {
+     "id": "full",
+     "description": "Both hamzahs are said in full"
+    },
+    {
+     "id": "first-dropped",
+     "description": "The first hamzah is dropped and the second said in full"
+    },
+    {
+     "id": "first-eased",
+     "description": "The first hamzah is eased, between a hamzah and its long vowel, and the second said in full"
+    },
+    {
+     "id": "second-eased",
+     "description": "The first is said in full and the second eased, between a hamzah and its long vowel"
+    },
+    {
+     "id": "second-long",
+     "description": "The first is said in full and the second turned into a long vowel"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "165",
+     "quote": "فورش وقنبل يجعلان الثانية كالمدة",
+     "gives": [
+      {
+       "way": "second-eased",
+       "readers": [
+        "nafi.warsh",
+        "ibn-kathir.qunbul"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "Al-Nashr 1/384 and 1/385 say that easing between two sounds is the only way that al-Taysīr gives here."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "165",
+     "quote": "وقالون والبزي وأبو عمرو يسقطون الأولى، والباقون يحققون الهمزتين معا",
+     "gives": [
+      {
+       "way": "first-dropped",
+       "readers": [
+        "nafi.qalun",
+        "ibn-kathir.bazzi",
+        "abu-amr"
+       ]
+      },
+      {
+       "way": "full",
+       "rest_of": "seven",
+       "except": [
+        "nafi.qalun",
+        "nafi.warsh",
+        "ibn-kathir.bazzi",
+        "ibn-kathir.qunbul",
+        "abu-amr"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "212",
+     "quote": "فورش وقنبل وأبو جعفر ورويس يجعلون الثانية [كالمدة]",
+     "gives": [
+      {
+       "way": "second-eased",
+       "readers": [
+        "nafi.warsh",
+        "ibn-kathir.qunbul",
+        "abu-jafar",
+        "yaqub.ruways"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "Page 213 goes on: that is, between the two sounds."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "213",
+     "quote": "وقالون وأبو عمرو والبزي يسقطون الأولى والباقون يحققون الهمزتين معاً",
+     "gives": [
+      {
+       "way": "first-dropped",
+       "readers": [
+        "nafi.qalun",
+        "abu-amr",
+        "ibn-kathir.bazzi"
+       ]
+      },
+      {
+       "way": "full",
+       "rest_of": "ten",
+       "except": [
+        "nafi.qalun",
+        "nafi.warsh",
+        "ibn-kathir.bazzi",
+        "ibn-kathir.qunbul",
+        "abu-amr",
+        "abu-jafar",
+        "yaqub.ruways"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "17",
+     "verse": "202",
+     "quote": "وأسقط الأولى في اتفاقهما معا إذا كانتا من كلمتين فتى العلا",
+     "gives": [
+      {
+       "way": "first-dropped",
+       "readers": [
+        "abu-amr"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "Said of all three pairs. The son of al-ʿAlāʾ is Abū ʿAmr."
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "17",
+     "verse": "204",
+     "quote": "وقالون والبزي في الفتح وافقا وفي غيره كاليا وكالواو سهلا",
+     "gives": [
+      {
+       "way": "first-dropped",
+       "readers": [
+        "nafi.qalun",
+        "ibn-kathir.bazzi"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "With two fatḥahs they agree with Abū ʿAmr. In the other two pairs they ease the first."
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "17",
+     "verse": "206",
+     "quote": "والأخرى كمد عند ورش وقنبل وقد قيل محض المد عنها تبدلا",
+     "gives": [
+      {
+       "way": "second-eased",
+       "readers": [
+        "nafi.warsh",
+        "ibn-kathir.qunbul"
+       ]
+      },
+      {
+       "way": "second-long",
+       "readers": [
+        "nafi.warsh",
+        "ibn-kathir.qunbul"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "Said of all three pairs. The second hamzah is said like a long vowel, which is easing, and some say that a pure long vowel takes its place."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "16",
+     "verse": "27",
+     "quote": "وحال اتفاق سهل الثان إذ طرا وحققهما كالاختلاف يعي ولا",
+     "gives": [
+      {
+       "way": "second-eased",
+       "readers": [
+        "abu-jafar",
+        "yaqub.ruways"
+       ]
+      },
+      {
+       "way": "full",
+       "readers": [
+        "yaqub.rawh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "Said of all three pairs. The first letters stand for Abū Jaʿfar, Ruways and Rawḥ. This poem gives only what differs from the reader it starts from, which is Abū ʿAmr for Yaʿqūb and Nāfiʿ for Abū Jaʿfar."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/383",
+     "quote": "وافقه على ذلك ابن شنبوذ عن قنبل من أكثر طرقه ، وأبو الطيب عن رويس",
+     "gives": [
+      {
+       "way": "first-dropped",
+       "readers": [
+        "ibn-kathir.qunbul",
+        "yaqub.ruways"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "Said of all three pairs. They agree with Abū ʿAmr, who is named at the end of page 382 as dropping the first. Page 384 tells of one book that gives two more ways by Ibn Shannabūdh: like al-Bazzī, and like Abū Jaʿfar."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/382",
+     "quote": "فقرأ أبو عمرو بإسقاط الهمزة الأولى منهما",
+     "gives": [
+      {
+       "way": "first-dropped",
+       "readers": [
+        "abu-amr"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "Said of all three pairs."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/383",
+     "quote": "فى المفتوحتين خاصة قالون والبزى وسهلا الأولى من المكسورتين ومن المضمومتين بين بين مع تحقيق الثانية",
+     "gives": [
+      {
+       "way": "first-dropped",
+       "readers": [
+        "nafi.qalun",
+        "ibn-kathir.bazzi"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "They agree with Abū ʿAmr only in the pair with two fatḥahs."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/384",
+     "quote": "وبذلك قرأ أبو جعفر ورويس من غير طريق أبى الطيب والأصبهانى عن ورش فى الأقسام الثلاثة",
+     "gives": [
+      {
+       "way": "second-eased",
+       "readers": [
+        "abu-jafar",
+        "yaqub.ruways",
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "Said of all three pairs. It refers to saying the first in full and easing the second."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/384",
+     "quote": "أما قنبل فروى عنه الجمهور من طريق ابن مجاهد جعل الهمزة الثانية فيها بين بين كذلك",
+     "gives": [
+      {
+       "way": "second-eased",
+       "readers": [
+        "ibn-kathir.qunbul"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "Said of all three pairs."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/384",
+     "quote": "وروى عنه عامة المصريين والمغاربة إبدالها حرف مد خالص",
+     "gives": [
+      {
+       "way": "second-long",
+       "readers": [
+        "ibn-kathir.qunbul"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "Said of all three pairs. On Qunbul. The page says that this is one of the two ways in al-Shāṭibiyyah."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/384",
+     "quote": "وأما الأزرق فروى عنه إبدال الهمزة فى الأقسام الثلاثة حروف مد",
+     "gives": [
+      {
+       "way": "second-long",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "Said of all three pairs. Al-Azraq is from Warsh. The page says that al-Dānī does not give this in al-Taysīr. Page 385 names al-Shāṭibī among those who give both ways."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/385",
+     "quote": "وروى عنه تسهيلها بين بين فى الثلاثة الأقسام كثير منهم",
+     "gives": [
+      {
+       "way": "second-eased",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "Said of all three pairs. On al-Azraq from Warsh."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/386",
+     "quote": "وقرأ الباقون وهم ابن عامر وعاصم وحمزة والكسائى وخلف وروح بتحقيق الهمزتين جميعاً",
+     "gives": [
+      {
+       "way": "full",
+       "readers": [
+        "ibn-amir",
+        "asim",
+        "hamzah",
+        "kisai",
+        "khalaf",
+        "yaqub.rawh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "Said of all three pairs. Ibn Mihrān alone gives easing from Rawḥ, the page says."
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "125",
+     "quote": "أبو جعفر ، ونافع برواية ورش ، وابن كثير برواية القواس، ويعقوب يهمزون الأولى ويخففون الثانية",
+     "gives": [
+      {
+       "way": "second-eased",
+       "readers": [
+        "abu-jafar",
+        "nafi.warsh",
+        "yaqub"
+       ]
+      }
+     ],
+     "note": "Said of all three pairs. Al-Qawwās is the teacher of Qunbul. We do not count this as a report from Qunbul himself. The page does not set Rawḥ apart from Ruways, as the other books do. Its author is the Ibn Mihrān whom al-Nashr 1/386 names as alone in this."
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "126",
+     "quote": "وأبو عمرو ، وابن كثير برواية البزي ، يهمزان همزة واحدة في جميع ذلك ويتركان إحداهما أصلاً",
+     "gives": [
+      {
+       "way": "first-dropped",
+       "readers": [
+        "abu-amr",
+        "ibn-kathir.bazzi"
+       ]
+      }
+     ],
+     "note": "Said of all three pairs. The page says \"one of the two\" without naming which. We count it as the first, as the other books do. For al-Bazzī it makes no difference between the pairs, unlike them. Al-Nashr 1/383 gives this from him in one report only, and calls it an error in the route."
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "126",
+     "quote": "وقرأ نافع في رواية اسماعيل وقالون ، وابن كثير في رواية ابن فليح بتليين الأولى وتحقيق الثانية في جميع ذلك",
+     "gives": [
+      {
+       "way": "first-eased",
+       "readers": [
+        "nafi.qalun"
+       ]
+      }
+     ],
+     "note": "Said of all three pairs. Ismāʿīl and Ibn Fulayḥ are other transmitters. The page then excepts Ismāʿīl in the pair with two fatḥahs. For Qālūn the other books limit this to the pairs with kasrah and ḍammah."
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "126",
+     "quote": "وأما ابن عامر وعاصم وحمزة والكسائي وخلف فإنهم يهمزون همزتين",
+     "gives": [
+      {
+       "way": "full",
+       "readers": [
+        "ibn-amir",
+        "asim",
+        "hamzah",
+        "kisai",
+        "khalaf"
+       ]
+      }
+     ],
+     "note": "Said of all three pairs. The page says it of different vowels as well."
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "138",
+     "quote": "وكان أبو عمرو إذا التقتا من كلمتين متفقتين فى الحركة ترك الأولى",
+     "gives": [
+      {
+       "way": "first-dropped",
+       "readers": [
+        "abu-amr"
+       ]
+      }
+     ],
+     "note": "Said of all three pairs."
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "138",
+     "quote": "وأما عاصم وحمزة والكسائى فكان ذلك كله عندهم شيئاً واحداً ، يهمزونه همزتين",
+     "gives": [
+      {
+       "way": "full",
+       "readers": [
+        "asim",
+        "hamzah",
+        "kisai"
+       ]
+      }
+     ],
+     "note": "Said of all three pairs."
+    }
+   ],
+   "why": [
+    {
+     "way": "first-dropped",
+     "book": "sabah-dayf-1972",
+     "page": "138",
+     "quote": "يكتفى بإحدى الهمزتين عن الأخرى تشبيهاً بالإدغام فى المثلين",
+     "says": "On Abū ʿAmr: he makes do with one of the two, as when two equal letters are merged. The page adds that this is a likeness only, since a hamzah is not merged."
+    }
+   ]
+  },
+  {
+   "id": "hamzatan-kalimatayn.kasr",
+   "scope": "When a word ends in a hamzah and the next begins with one, and the two are read on without stopping, both with a kasrah, as in هؤلاء إن كنتم (2:31)",
+   "title": "Both hamzahs with a kasrah",
+   "note": "The table gives the general rule. Three places have more to them: بالسوء إلا (12:53) for Qālūn and al-Bazzī, and هؤلاء إن (2:31) and البغاء إن (24:33) for Warsh. See below.",
+   "ways": [
+    {
+     "id": "full",
+     "description": "Both hamzahs are said in full"
+    },
+    {
+     "id": "first-dropped",
+     "description": "The first hamzah is dropped and the second said in full"
+    },
+    {
+     "id": "first-eased",
+     "description": "The first hamzah is eased, between a hamzah and its long vowel, and the second said in full"
+    },
+    {
+     "id": "second-eased",
+     "description": "The first is said in full and the second eased, between a hamzah and its long vowel"
+    },
+    {
+     "id": "second-long",
+     "description": "The first is said in full and the second turned into a long vowel"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "164",
+     "quote": "فقنبل وورش يجعلان الثانية كالياء الساكنة",
+     "gives": [
+      {
+       "way": "second-eased",
+       "readers": [
+        "ibn-kathir.qunbul",
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "Al-Nashr 1/384 and 1/385 say that easing between two sounds is the only way that al-Taysīr gives here."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "164",
+     "quote": "وقالون والبزي يجعلان الأولى كالياء المكسورة، وأبو عمرو يسقطها، والباقون يحققون الهمزتين معا",
+     "gives": [
+      {
+       "way": "first-eased",
+       "readers": [
+        "nafi.qalun",
+        "ibn-kathir.bazzi"
+       ]
+      },
+      {
+       "way": "first-dropped",
+       "readers": [
+        "abu-amr"
+       ]
+      },
+      {
+       "way": "full",
+       "rest_of": "seven",
+       "except": [
+        "nafi.qalun",
+        "nafi.warsh",
+        "ibn-kathir.bazzi",
+        "ibn-kathir.qunbul",
+        "abu-amr"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "212",
+     "quote": "فقنبل وورش وأبو جعفر ورويس يجعلون الثانية كالياء الساكنة أي [يسهلونها] بين بين",
+     "gives": [
+      {
+       "way": "second-eased",
+       "readers": [
+        "ibn-kathir.qunbul",
+        "nafi.warsh",
+        "abu-jafar",
+        "yaqub.ruways"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "212",
+     "quote": "وقالون والبزي يجعلان الأولى كالياء المكسورة",
+     "gives": [
+      {
+       "way": "first-eased",
+       "readers": [
+        "nafi.qalun",
+        "ibn-kathir.bazzi"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "212",
+     "quote": "وأبو عمرو يسقطها والباقون يحققون الهمزتين [معاً]",
+     "gives": [
+      {
+       "way": "first-dropped",
+       "readers": [
+        "abu-amr"
+       ]
+      },
+      {
+       "way": "full",
+       "rest_of": "ten",
+       "except": [
+        "nafi.qalun",
+        "nafi.warsh",
+        "ibn-kathir.bazzi",
+        "ibn-kathir.qunbul",
+        "abu-amr",
+        "abu-jafar",
+        "yaqub.ruways"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "17",
+     "verse": "202",
+     "quote": "وأسقط الأولى في اتفاقهما معا إذا كانتا من كلمتين فتى العلا",
+     "gives": [
+      {
+       "way": "first-dropped",
+       "readers": [
+        "abu-amr"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "Said of all three pairs. The son of al-ʿAlāʾ is Abū ʿAmr."
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "17",
+     "verse": "204",
+     "quote": "وقالون والبزي في الفتح وافقا وفي غيره كاليا وكالواو سهلا",
+     "gives": [
+      {
+       "way": "first-eased",
+       "readers": [
+        "nafi.qalun",
+        "ibn-kathir.bazzi"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "With two fatḥahs they agree with Abū ʿAmr. In the other two pairs they ease the first."
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "17",
+     "verse": "206",
+     "quote": "والأخرى كمد عند ورش وقنبل وقد قيل محض المد عنها تبدلا",
+     "gives": [
+      {
+       "way": "second-eased",
+       "readers": [
+        "nafi.warsh",
+        "ibn-kathir.qunbul"
+       ]
+      },
+      {
+       "way": "second-long",
+       "readers": [
+        "nafi.warsh",
+        "ibn-kathir.qunbul"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "Said of all three pairs. The second hamzah is said like a long vowel, which is easing, and some say that a pure long vowel takes its place."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "16",
+     "verse": "27",
+     "quote": "وحال اتفاق سهل الثان إذ طرا وحققهما كالاختلاف يعي ولا",
+     "gives": [
+      {
+       "way": "second-eased",
+       "readers": [
+        "abu-jafar",
+        "yaqub.ruways"
+       ]
+      },
+      {
+       "way": "full",
+       "readers": [
+        "yaqub.rawh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "Said of all three pairs. The first letters stand for Abū Jaʿfar, Ruways and Rawḥ. This poem gives only what differs from the reader it starts from, which is Abū ʿAmr for Yaʿqūb and Nāfiʿ for Abū Jaʿfar."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/383",
+     "quote": "وافقه على ذلك ابن شنبوذ عن قنبل من أكثر طرقه ، وأبو الطيب عن رويس",
+     "gives": [
+      {
+       "way": "first-dropped",
+       "readers": [
+        "ibn-kathir.qunbul",
+        "yaqub.ruways"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "Said of all three pairs. They agree with Abū ʿAmr, who is named at the end of page 382 as dropping the first. Page 384 tells of one book that gives two more ways by Ibn Shannabūdh: like al-Bazzī, and like Abū Jaʿfar."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/382",
+     "quote": "فقرأ أبو عمرو بإسقاط الهمزة الأولى منهما",
+     "gives": [
+      {
+       "way": "first-dropped",
+       "readers": [
+        "abu-amr"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "Said of all three pairs."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/383",
+     "quote": "فى المفتوحتين خاصة قالون والبزى وسهلا الأولى من المكسورتين ومن المضمومتين بين بين مع تحقيق الثانية",
+     "gives": [
+      {
+       "way": "first-eased",
+       "readers": [
+        "nafi.qalun",
+        "ibn-kathir.bazzi"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "They agree with Abū ʿAmr only in the pair with two fatḥahs."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/384",
+     "quote": "وبذلك قرأ أبو جعفر ورويس من غير طريق أبى الطيب والأصبهانى عن ورش فى الأقسام الثلاثة",
+     "gives": [
+      {
+       "way": "second-eased",
+       "readers": [
+        "abu-jafar",
+        "yaqub.ruways",
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "Said of all three pairs. It refers to saying the first in full and easing the second."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/384",
+     "quote": "أما قنبل فروى عنه الجمهور من طريق ابن مجاهد جعل الهمزة الثانية فيها بين بين كذلك",
+     "gives": [
+      {
+       "way": "second-eased",
+       "readers": [
+        "ibn-kathir.qunbul"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "Said of all three pairs."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/384",
+     "quote": "وروى عنه عامة المصريين والمغاربة إبدالها حرف مد خالص",
+     "gives": [
+      {
+       "way": "second-long",
+       "readers": [
+        "ibn-kathir.qunbul"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "Said of all three pairs. On Qunbul. The page says that this is one of the two ways in al-Shāṭibiyyah."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/384",
+     "quote": "وأما الأزرق فروى عنه إبدال الهمزة فى الأقسام الثلاثة حروف مد",
+     "gives": [
+      {
+       "way": "second-long",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "Said of all three pairs. Al-Azraq is from Warsh. The page says that al-Dānī does not give this in al-Taysīr. Page 385 names al-Shāṭibī among those who give both ways."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/385",
+     "quote": "وروى عنه تسهيلها بين بين فى الثلاثة الأقسام كثير منهم",
+     "gives": [
+      {
+       "way": "second-eased",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "Said of all three pairs. On al-Azraq from Warsh."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/386",
+     "quote": "وقرأ الباقون وهم ابن عامر وعاصم وحمزة والكسائى وخلف وروح بتحقيق الهمزتين جميعاً",
+     "gives": [
+      {
+       "way": "full",
+       "readers": [
+        "ibn-amir",
+        "asim",
+        "hamzah",
+        "kisai",
+        "khalaf",
+        "yaqub.rawh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "Said of all three pairs. Ibn Mihrān alone gives easing from Rawḥ, the page says."
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "125",
+     "quote": "أبو جعفر ، ونافع برواية ورش ، وابن كثير برواية القواس، ويعقوب يهمزون الأولى ويخففون الثانية",
+     "gives": [
+      {
+       "way": "second-eased",
+       "readers": [
+        "abu-jafar",
+        "nafi.warsh",
+        "yaqub"
+       ]
+      }
+     ],
+     "note": "Said of all three pairs. Al-Qawwās is the teacher of Qunbul. We do not count this as a report from Qunbul himself. The page does not set Rawḥ apart from Ruways, as the other books do. Its author is the Ibn Mihrān whom al-Nashr 1/386 names as alone in this."
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "126",
+     "quote": "وأبو عمرو ، وابن كثير برواية البزي ، يهمزان همزة واحدة في جميع ذلك ويتركان إحداهما أصلاً",
+     "gives": [
+      {
+       "way": "first-dropped",
+       "readers": [
+        "abu-amr",
+        "ibn-kathir.bazzi"
+       ]
+      }
+     ],
+     "note": "Said of all three pairs. The page says \"one of the two\" without naming which. We count it as the first, as the other books do. For al-Bazzī it makes no difference between the pairs, unlike them. Al-Nashr 1/383 gives this from him in one report only, and calls it an error in the route."
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "126",
+     "quote": "وقرأ نافع في رواية اسماعيل وقالون ، وابن كثير في رواية ابن فليح بتليين الأولى وتحقيق الثانية في جميع ذلك",
+     "gives": [
+      {
+       "way": "first-eased",
+       "readers": [
+        "nafi.qalun"
+       ]
+      }
+     ],
+     "note": "Said of all three pairs. Ismāʿīl and Ibn Fulayḥ are other transmitters. The page then excepts Ismāʿīl in the pair with two fatḥahs. For Qālūn the other books limit this to the pairs with kasrah and ḍammah."
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "126",
+     "quote": "وأما ابن عامر وعاصم وحمزة والكسائي وخلف فإنهم يهمزون همزتين",
+     "gives": [
+      {
+       "way": "full",
+       "readers": [
+        "ibn-amir",
+        "asim",
+        "hamzah",
+        "kisai",
+        "khalaf"
+       ]
+      }
+     ],
+     "note": "Said of all three pairs. The page says it of different vowels as well."
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "138",
+     "quote": "وكان أبو عمرو إذا التقتا من كلمتين متفقتين فى الحركة ترك الأولى",
+     "gives": [
+      {
+       "way": "first-dropped",
+       "readers": [
+        "abu-amr"
+       ]
+      }
+     ],
+     "note": "Said of all three pairs."
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "138",
+     "quote": "وأما عاصم وحمزة والكسائى فكان ذلك كله عندهم شيئاً واحداً ، يهمزونه همزتين",
+     "gives": [
+      {
+       "way": "full",
+       "readers": [
+        "asim",
+        "hamzah",
+        "kisai"
+       ]
+      }
+     ],
+     "note": "Said of all three pairs."
+    }
+   ],
+   "why": [
+    {
+     "way": "first-dropped",
+     "book": "sabah-dayf-1972",
+     "page": "138",
+     "quote": "يكتفى بإحدى الهمزتين عن الأخرى تشبيهاً بالإدغام فى المثلين",
+     "says": "On Abū ʿAmr: he makes do with one of the two, as when two equal letters are merged. The page adds that this is a likeness only, since a hamzah is not merged."
+    },
+    {
+     "way": "first-eased",
+     "book": "sabah-dayf-1972",
+     "page": "136",
+     "quote": "لأن الهمزتين إنما يكتفى بإحداهما عن الأخرى طلباً للتخفيف",
+     "says": "On Nāfiʿ: one hamzah in full is enough, and the other is made light. The page adds that a yāʾ with a kasrah, or a wāw with a ḍammah, would be heavier than the hamzah, so a light sound is better."
+    }
+   ]
+  },
+  {
+   "id": "hamzatan-kalimatayn.damm",
+   "scope": "When a word ends in a hamzah and the next begins with one, and the two are read on without stopping, both with a ḍammah, which is only in أولياء أولئك (46:32)",
+   "title": "Both hamzahs with a ḍammah",
+   "ways": [
+    {
+     "id": "full",
+     "description": "Both hamzahs are said in full"
+    },
+    {
+     "id": "first-dropped",
+     "description": "The first hamzah is dropped and the second said in full"
+    },
+    {
+     "id": "first-eased",
+     "description": "The first hamzah is eased, between a hamzah and its long vowel, and the second said in full"
+    },
+    {
+     "id": "second-eased",
+     "description": "The first is said in full and the second eased, between a hamzah and its long vowel"
+    },
+    {
+     "id": "second-long",
+     "description": "The first is said in full and the second turned into a long vowel"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "165",
+     "quote": "فورش وقنبل يجعلان الثانية كالواو الساكنة، وقالون والبزي يجعلان الأولى كالواو المضمومة",
+     "gives": [
+      {
+       "way": "second-eased",
+       "readers": [
+        "nafi.warsh",
+        "ibn-kathir.qunbul"
+       ]
+      },
+      {
+       "way": "first-eased",
+       "readers": [
+        "nafi.qalun",
+        "ibn-kathir.bazzi"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "Al-Nashr 1/384 and 1/385 say that easing between two sounds is the only way that al-Taysīr gives here."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "165",
+     "quote": "وأبو عمرو يسقطهما معا، والباقون يحققونهما معا",
+     "gives": [
+      {
+       "way": "first-dropped",
+       "readers": [
+        "abu-amr"
+       ]
+      },
+      {
+       "way": "full",
+       "rest_of": "seven",
+       "except": [
+        "nafi.qalun",
+        "nafi.warsh",
+        "ibn-kathir.bazzi",
+        "ibn-kathir.qunbul",
+        "abu-amr"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The print has يسقطهما معا, \"drops them both\". Taḥbīr, which follows this book, has يسقطها, \"drops it\", the first. The other books that name it say the first, so we count it as the first. Entered as a suspected slip of the print, m0014."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "213",
+     "quote": "فورش وقنبل وأبو جعفر ورويس يجعلون الثانية كالواو الساكنة",
+     "gives": [
+      {
+       "way": "second-eased",
+       "readers": [
+        "nafi.warsh",
+        "ibn-kathir.qunbul",
+        "abu-jafar",
+        "yaqub.ruways"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "213",
+     "quote": "وقالون والبزي يجعلان الأولى كالواو المضمومة [أي] بين بين وأبو عمرو يسقطها [والباقون يحققونهما معاً",
+     "gives": [
+      {
+       "way": "first-eased",
+       "readers": [
+        "nafi.qalun",
+        "ibn-kathir.bazzi"
+       ]
+      },
+      {
+       "way": "first-dropped",
+       "readers": [
+        "abu-amr"
+       ]
+      },
+      {
+       "way": "full",
+       "rest_of": "ten",
+       "except": [
+        "nafi.qalun",
+        "nafi.warsh",
+        "ibn-kathir.bazzi",
+        "ibn-kathir.qunbul",
+        "abu-amr",
+        "abu-jafar",
+        "yaqub.ruways"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The bracket that opens at \"the rest\" closes a few words later. The editor notes that these words are missing from one manuscript, and that another ends them differently."
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "17",
+     "verse": "202",
+     "quote": "وأسقط الأولى في اتفاقهما معا إذا كانتا من كلمتين فتى العلا",
+     "gives": [
+      {
+       "way": "first-dropped",
+       "readers": [
+        "abu-amr"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "Said of all three pairs. The son of al-ʿAlāʾ is Abū ʿAmr."
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "17",
+     "verse": "204",
+     "quote": "وقالون والبزي في الفتح وافقا وفي غيره كاليا وكالواو سهلا",
+     "gives": [
+      {
+       "way": "first-eased",
+       "readers": [
+        "nafi.qalun",
+        "ibn-kathir.bazzi"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "With two fatḥahs they agree with Abū ʿAmr. In the other two pairs they ease the first."
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "17",
+     "verse": "206",
+     "quote": "والأخرى كمد عند ورش وقنبل وقد قيل محض المد عنها تبدلا",
+     "gives": [
+      {
+       "way": "second-eased",
+       "readers": [
+        "nafi.warsh",
+        "ibn-kathir.qunbul"
+       ]
+      },
+      {
+       "way": "second-long",
+       "readers": [
+        "nafi.warsh",
+        "ibn-kathir.qunbul"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "Said of all three pairs. The second hamzah is said like a long vowel, which is easing, and some say that a pure long vowel takes its place."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "16",
+     "verse": "27",
+     "quote": "وحال اتفاق سهل الثان إذ طرا وحققهما كالاختلاف يعي ولا",
+     "gives": [
+      {
+       "way": "second-eased",
+       "readers": [
+        "abu-jafar",
+        "yaqub.ruways"
+       ]
+      },
+      {
+       "way": "full",
+       "readers": [
+        "yaqub.rawh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "Said of all three pairs. The first letters stand for Abū Jaʿfar, Ruways and Rawḥ. This poem gives only what differs from the reader it starts from, which is Abū ʿAmr for Yaʿqūb and Nāfiʿ for Abū Jaʿfar."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/383",
+     "quote": "وافقه على ذلك ابن شنبوذ عن قنبل من أكثر طرقه ، وأبو الطيب عن رويس",
+     "gives": [
+      {
+       "way": "first-dropped",
+       "readers": [
+        "ibn-kathir.qunbul",
+        "yaqub.ruways"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "Said of all three pairs. They agree with Abū ʿAmr, who is named at the end of page 382 as dropping the first. Page 384 tells of one book that gives two more ways by Ibn Shannabūdh: like al-Bazzī, and like Abū Jaʿfar."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/382",
+     "quote": "فقرأ أبو عمرو بإسقاط الهمزة الأولى منهما",
+     "gives": [
+      {
+       "way": "first-dropped",
+       "readers": [
+        "abu-amr"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "Said of all three pairs."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/383",
+     "quote": "فى المفتوحتين خاصة قالون والبزى وسهلا الأولى من المكسورتين ومن المضمومتين بين بين مع تحقيق الثانية",
+     "gives": [
+      {
+       "way": "first-eased",
+       "readers": [
+        "nafi.qalun",
+        "ibn-kathir.bazzi"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "They agree with Abū ʿAmr only in the pair with two fatḥahs."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/384",
+     "quote": "وبذلك قرأ أبو جعفر ورويس من غير طريق أبى الطيب والأصبهانى عن ورش فى الأقسام الثلاثة",
+     "gives": [
+      {
+       "way": "second-eased",
+       "readers": [
+        "abu-jafar",
+        "yaqub.ruways",
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "Said of all three pairs. It refers to saying the first in full and easing the second."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/384",
+     "quote": "أما قنبل فروى عنه الجمهور من طريق ابن مجاهد جعل الهمزة الثانية فيها بين بين كذلك",
+     "gives": [
+      {
+       "way": "second-eased",
+       "readers": [
+        "ibn-kathir.qunbul"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "Said of all three pairs."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/384",
+     "quote": "وروى عنه عامة المصريين والمغاربة إبدالها حرف مد خالص",
+     "gives": [
+      {
+       "way": "second-long",
+       "readers": [
+        "ibn-kathir.qunbul"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "Said of all three pairs. On Qunbul. The page says that this is one of the two ways in al-Shāṭibiyyah."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/384",
+     "quote": "وأما الأزرق فروى عنه إبدال الهمزة فى الأقسام الثلاثة حروف مد",
+     "gives": [
+      {
+       "way": "second-long",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "Said of all three pairs. Al-Azraq is from Warsh. The page says that al-Dānī does not give this in al-Taysīr. Page 385 names al-Shāṭibī among those who give both ways."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/385",
+     "quote": "وروى عنه تسهيلها بين بين فى الثلاثة الأقسام كثير منهم",
+     "gives": [
+      {
+       "way": "second-eased",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "Said of all three pairs. On al-Azraq from Warsh."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/386",
+     "quote": "وقرأ الباقون وهم ابن عامر وعاصم وحمزة والكسائى وخلف وروح بتحقيق الهمزتين جميعاً",
+     "gives": [
+      {
+       "way": "full",
+       "readers": [
+        "ibn-amir",
+        "asim",
+        "hamzah",
+        "kisai",
+        "khalaf",
+        "yaqub.rawh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "Said of all three pairs. Ibn Mihrān alone gives easing from Rawḥ, the page says."
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "125",
+     "quote": "أبو جعفر ، ونافع برواية ورش ، وابن كثير برواية القواس، ويعقوب يهمزون الأولى ويخففون الثانية",
+     "gives": [
+      {
+       "way": "second-eased",
+       "readers": [
+        "abu-jafar",
+        "nafi.warsh",
+        "yaqub"
+       ]
+      }
+     ],
+     "note": "Said of all three pairs. Al-Qawwās is the teacher of Qunbul. We do not count this as a report from Qunbul himself. The page does not set Rawḥ apart from Ruways, as the other books do. Its author is the Ibn Mihrān whom al-Nashr 1/386 names as alone in this."
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "126",
+     "quote": "وأبو عمرو ، وابن كثير برواية البزي ، يهمزان همزة واحدة في جميع ذلك ويتركان إحداهما أصلاً",
+     "gives": [
+      {
+       "way": "first-dropped",
+       "readers": [
+        "abu-amr",
+        "ibn-kathir.bazzi"
+       ]
+      }
+     ],
+     "note": "Said of all three pairs. The page says \"one of the two\" without naming which. We count it as the first, as the other books do. For al-Bazzī it makes no difference between the pairs, unlike them. Al-Nashr 1/383 gives this from him in one report only, and calls it an error in the route."
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "126",
+     "quote": "وقرأ نافع في رواية اسماعيل وقالون ، وابن كثير في رواية ابن فليح بتليين الأولى وتحقيق الثانية في جميع ذلك",
+     "gives": [
+      {
+       "way": "first-eased",
+       "readers": [
+        "nafi.qalun"
+       ]
+      }
+     ],
+     "note": "Said of all three pairs. Ismāʿīl and Ibn Fulayḥ are other transmitters. The page then excepts Ismāʿīl in the pair with two fatḥahs. For Qālūn the other books limit this to the pairs with kasrah and ḍammah."
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "126",
+     "quote": "وأما ابن عامر وعاصم وحمزة والكسائي وخلف فإنهم يهمزون همزتين",
+     "gives": [
+      {
+       "way": "full",
+       "readers": [
+        "ibn-amir",
+        "asim",
+        "hamzah",
+        "kisai",
+        "khalaf"
+       ]
+      }
+     ],
+     "note": "Said of all three pairs. The page says it of different vowels as well."
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "138",
+     "quote": "وكان أبو عمرو إذا التقتا من كلمتين متفقتين فى الحركة ترك الأولى",
+     "gives": [
+      {
+       "way": "first-dropped",
+       "readers": [
+        "abu-amr"
+       ]
+      }
+     ],
+     "note": "Said of all three pairs."
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "138",
+     "quote": "وأما عاصم وحمزة والكسائى فكان ذلك كله عندهم شيئاً واحداً ، يهمزونه همزتين",
+     "gives": [
+      {
+       "way": "full",
+       "readers": [
+        "asim",
+        "hamzah",
+        "kisai"
+       ]
+      }
+     ],
+     "note": "Said of all three pairs."
+    }
+   ],
+   "why": [
+    {
+     "way": "first-dropped",
+     "book": "sabah-dayf-1972",
+     "page": "138",
+     "quote": "يكتفى بإحدى الهمزتين عن الأخرى تشبيهاً بالإدغام فى المثلين",
+     "says": "On Abū ʿAmr: he makes do with one of the two, as when two equal letters are merged. The page adds that this is a likeness only, since a hamzah is not merged."
+    },
+    {
+     "way": "first-eased",
+     "book": "sabah-dayf-1972",
+     "page": "136",
+     "quote": "لأن الهمزتين إنما يكتفى بإحداهما عن الأخرى طلباً للتخفيف",
+     "says": "On Nāfiʿ: one hamzah in full is enough, and the other is made light. The page adds that a yāʾ with a kasrah, or a wāw with a ḍammah, would be heavier than the hamzah, so a light sound is better."
+    }
+   ]
+  },
+  {
+   "id": "hamzatan-kalimatayn.different",
+   "scope": "When a word ends in a hamzah and the next begins with one, and the two are read on without stopping, with different vowels, as in السفهاء ألا (2:13)",
+   "title": "Hamzahs with different vowels",
+   "note": "How the second is changed depends on the two vowels. See below.",
+   "ways": [
+    {
+     "id": "full",
+     "description": "Both hamzahs are said in full"
+    },
+    {
+     "id": "second-changed",
+     "description": "The first is said in full and the second changed: eased, or turned into a wāw or a yāʾ"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "166",
+     "quote": "فالحرميّان وأبو عمرو يسهلون الثانية، والباقون يحققونهما معا",
+     "gives": [
+      {
+       "way": "second-changed",
+       "readers": [
+        "nafi",
+        "ibn-kathir",
+        "abu-amr"
+       ]
+      },
+      {
+       "way": "full",
+       "rest_of": "seven",
+       "except": [
+        "nafi",
+        "ibn-kathir",
+        "abu-amr"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The two of the Ḥaram are Nāfiʿ and Ibn Kathīr."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "213",
+     "quote": "فالحرميان وأبو جعفر وأبو عمرو ورويس يسهلون الثانية، والباقون يحققونهما معاً",
+     "gives": [
+      {
+       "way": "second-changed",
+       "readers": [
+        "nafi",
+        "ibn-kathir",
+        "abu-jafar",
+        "abu-amr",
+        "yaqub.ruways"
+       ]
+      },
+      {
+       "way": "full",
+       "rest_of": "ten",
+       "except": [
+        "nafi",
+        "ibn-kathir",
+        "abu-jafar",
+        "abu-amr",
+        "yaqub.ruways"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ]
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "17",
+     "verse": "209",
+     "quote": "وتسهيل الأخرى في اختلافهما سما",
+     "gives": [
+      {
+       "way": "second-changed",
+       "readers": [
+        "nafi",
+        "ibn-kathir",
+        "abu-amr"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The code word سما stands for Nāfiʿ, Ibn Kathīr and Abū ʿAmr."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "16",
+     "verse": "27",
+     "quote": "وحققهما كالاختلاف يعي ولا",
+     "gives": [
+      {
+       "way": "full",
+       "readers": [
+        "yaqub.rawh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The first letter stands for Rawḥ. This poem gives only what differs from the reader it starts from, which is Abū ʿAmr for Yaʿqūb and Nāfiʿ for Abū Jaʿfar."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/388",
+     "quote": "فقرأ نافع وابن كثير وأبو عمرو وأبو جعفر ورويس بتحقيق الهمزة الأولى وتسهيل الهمزة الثانية من الأقسام الخمسة",
+     "gives": [
+      {
+       "way": "second-changed",
+       "readers": [
+        "nafi",
+        "ibn-kathir",
+        "abu-amr",
+        "abu-jafar",
+        "yaqub.ruways"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ]
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/389",
+     "quote": "وقرأ الباقون وهم ابن عامر وعاصم وحمزة والكسائى وخلف وروح بتحقيق الهمزتين جميعاً فى الأقسام الخمسة",
+     "gives": [
+      {
+       "way": "full",
+       "readers": [
+        "ibn-amir",
+        "asim",
+        "hamzah",
+        "kisai",
+        "khalaf",
+        "yaqub.rawh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ]
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "126",
+     "quote": "فإذا اختلفتا فإنهم اتفقوا على أن يهمزوا الأولى ويلينوا الثانية",
+     "gives": [
+      {
+       "way": "second-changed",
+       "readers": [
+        "abu-jafar",
+        "nafi",
+        "abu-amr",
+        "yaqub",
+        "ibn-kathir"
+       ]
+      }
+     ],
+     "note": "\"They\" are those named before for the pairs with the same vowel. The page does not set Rawḥ apart, as the other books do."
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "126",
+     "quote": "وأما ابن عامر وعاصم وحمزة والكسائي وخلف فإنهم يهمزون همزتين",
+     "gives": [
+      {
+       "way": "full",
+       "readers": [
+        "ibn-amir",
+        "asim",
+        "hamzah",
+        "kisai",
+        "khalaf"
+       ]
+      }
+     ]
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "138",
+     "quote": "وأما عاصم وحمزة والكسائى فكان ذلك كله عندهم شيئاً واحداً ، يهمزونه همزتين",
+     "gives": [
+      {
+       "way": "full",
+       "readers": [
+        "asim",
+        "hamzah",
+        "kisai"
+       ]
+      }
+     ]
+    }
+   ],
+   "why": []
+  }
+ ],
+ "notes": [
+  {
+   "scope": "بالسوء إلا (12:53), Qālūn and al-Bazzī",
+   "book": "nashr-dabba",
+   "page": "1/383",
+   "quote": "فأبدل الهمزة الأولى منهما واواً وأدغم الواو التى قبلها فيها الجمهور من المغاربة وسائر العراقيين عن قالون والبزى",
+   "says": "Most turn the first hamzah into a wāw and merge the wāw before it into it. Ibn al-Jazarī prefers this."
+  },
+  {
+   "scope": "بالسوء إلا (12:53), Qālūn and al-Bazzī",
+   "book": "shatibiyyah-zubi-1431",
+   "page": "17",
+   "verse": "205",
+   "quote": "وبالسوء إلا أبدلا ثم أدغما وفيه خلاف عنهما ليس مقفلا",
+   "says": "They turn it into a wāw and merge, and there is another way from them as well. Al-Nashr 1/383 says that it is easing."
+  },
+  {
+   "scope": "هؤلاء إن (2:31) and البغاء إن (24:33), Warsh",
+   "book": "taysir-shaghdali-1436",
+   "page": "164",
+   "quote": "وذلك مشهور عن ورش في الأداء دون النص",
+   "says": "Al-Dānī was taught by Ibn Khāqān to turn the second into a yāʾ with a kasrah, in these two places only. He says that this is well known from Warsh in recitation, not from a written text."
+  },
+  {
+   "scope": "هؤلاء إن (2:31) and البغاء إن (24:33), Warsh",
+   "book": "shatibiyyah-zubi-1431",
+   "page": "17",
+   "verse": "207",
+   "quote": "وفي هؤلا إن والبغا إن لورشهم بياء خفيف الكسر بعضهم تلا",
+   "says": "Some read them for Warsh with a yāʾ that has a light kasrah."
+  },
+  {
+   "scope": "A long vowel before a hamzah that has been eased or dropped",
+   "book": "taysir-shaghdali-1436",
+   "page": "165",
+   "quote": "ويجوز أن تُقصر الألف لعدم الهمزة لفظا، والأول أوجه",
+   "says": "The alif before it may keep its full length, as if the hamzah were there, or be short. The first is better."
+  },
+  {
+   "scope": "A long vowel before a hamzah that has been eased or dropped",
+   "book": "shatibiyyah-zubi-1431",
+   "page": "17",
+   "verse": "208",
+   "quote": "وإن حرف مد قبل همز مغير يجز قصره والمد ما زال أعدلا",
+   "says": "It may be short, and long remains the better way."
+  },
+  {
+   "scope": "What al-Sabʿah says of Warsh and Ibn Kathīr",
+   "book": "sabah-dayf-1972",
+   "page": "137",
+   "quote": "وقال ورش فى المتفقتين إنه يترك الثانية ويمد الأولى كما يفعل فى المختلفتين",
+   "says": "With the same vowels Warsh leaves the second and lengthens the first, as he does with different vowels. Page 138 says that Ibn Kathīr says the first and leaves the last in هؤلاء إن (2:31), like Warsh. Neither page says whether the second is eased or becomes a long vowel, so neither is counted in the tables."
+  },
+  {
+   "scope": "Which hamzah is dropped",
+   "book": "nashr-dabba",
+   "page": "1/389",
+   "quote": "وذهب سائر أهل الأداء إلى أنها الأولى",
+   "says": "Some said that Abū ʿAmr drops the second. All the others say the first."
+  },
+  {
+   "scope": "Hamzahs with different vowels: how the second is changed",
+   "book": "nashr-dabba",
+   "page": "1/388",
+   "quote": "وتسهيلها عندهم أن تجعل فى القسم الأول والثانى بين بين وتبدل فى القسم الثالث واواً محضة وفى القسم الرابع ياء كذلك",
+   "says": "After a fatḥah, as in جاء أمة (23:44) and شهداء إذ (2:133), it is eased. With a fatḥah after a ḍammah, as in السفهاء ألا (2:13), it becomes a pure wāw. With a fatḥah after a kasrah, as in النساء أو (2:235), it becomes a pure yāʾ."
+  },
+  {
+   "scope": "Hamzahs with different vowels: a kasrah after a ḍammah, as in يشاء إلى (2:142)",
+   "book": "nashr-dabba",
+   "page": "1/388",
+   "quote": "فذهب بعضهم إلى أنها تبدل واواً خالصة مكسورة وهذا مذهب جمهور القراء من أئمة الامصار قديماً",
+   "says": "Most of the older readers turn it into a wāw with a kasrah."
+  },
+  {
+   "scope": "Hamzahs with different vowels: a kasrah after a ḍammah, as in يشاء إلى (2:142)",
+   "book": "nashr-dabba",
+   "page": "1/388",
+   "quote": "وذهب بعضهم إلى أنها تجعل بين بين أى بين الهمزة والياء وهو مذهب أئمة النحو كالخليل وسيبويه ومذهب جمهور القراء حديثاً",
+   "says": "The leading grammarians and most of the later readers ease it."
+  },
+  {
+   "scope": "Hamzahs with different vowels: a kasrah after a ḍammah, as in يشاء إلى (2:142)",
+   "book": "taysir-shaghdali-1436",
+   "page": "166",
+   "quote": "والأول مذهب القرّاء، وهو آثرُ، والثاني: مذهب النحويين، وهو أقيسُ",
+   "says": "The first view, turning it into a wāw, is the way of the readers, and is better supported by transmission. The second view, easing it, is the way of the grammarians, and fits analogy better."
+  },
+  {
+   "scope": "Hamzahs with different vowels: a kasrah after a ḍammah, as in يشاء إلى (2:142)",
+   "book": "shatibiyyah-zubi-1431",
+   "page": "17",
+   "verse": "211",
+   "quote": "يشاء إلى كالياء أقيس معدلا",
+   "says": "Easing it towards the yāʾ fits analogy better. The next verse gives the wāw from most of the readers."
+  }
+ ],
+ "left": [
+  "The other reports from Nāfiʿ in al-Sabʿah 136-137. They differ, and some are from transmitters other than the two counted here.",
+  "Ways that al-Nashr 1/383-384 gives from one source only, for Qālūn and others.",
+  "What becomes of the second hamzah in جاء آل (15:61, 54:41) when it is turned into an alif, al-Nashr 1/389-390.",
+  "The words in which only some have a second hamzah, such as النبيء for Nāfiʿ, زكرياء, and من الشهداء أن (2:282). They belong to their own surahs.",
+  "How the ways of these hamzahs go with the ways of lengthening, al-Nashr 1/389 and after.",
+  "Why most of the readers differ. The pages speak of the reason only for Abū ʿAmr and Nāfiʿ.",
+  "The words of Ṭayyibat al-Nashr itself. For its path, al-Nashr is cited."
+ ]
+}
