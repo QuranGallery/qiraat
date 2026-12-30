@@ -7413,6 +7413,753 @@
    "note": "The books give one rule for قيل and its sisters in the whole Quran: غيض, جيء, حيل, سيق, سيء and سيئت. Ibn Dhakwān, Nāfiʿ and Abū Jaʿfar have the ishmām in some of the sisters, which are entered in their own surahs."
   },
   {
+   "id": "2.la-dhahaba-bi-samihim",
+   "places": {
+    "2:20:17": "لَذَهَبَ",
+    "2:20:18": "بِسَمْعِهِمْ"
+   },
+   "title": "لذهب بسمعهم: merged or apart",
+   "ways": [
+    {
+     "id": "separate",
+     "description": "The two letters kept apart",
+     "edits": []
+    },
+    {
+     "id": "merged",
+     "description": "The first letter loses its vowel and is merged into the second, when reading on",
+     "edits": [
+      {
+       "place": "2:20:17",
+       "from": "بَ",
+       "to": "ب"
+      },
+      {
+       "place": "2:20:18",
+       "from": "بِ",
+       "to": "بِّ"
+      }
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/275",
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "quote": "فالمشهور به والمنسوب اليه والمختص به من الأئمة العشرة هو أبو عمرو بن العلاء وليس بمنفرد به",
+     "gives": [
+      {
+       "way": "separate",
+       "rest_of": "ten",
+       "except": [
+        "abu-amr",
+        "yaqub"
+       ]
+      }
+     ],
+     "note": "The page calls the rule special to Abū ʿAmr among the ten. It adds that he is not alone in it, and names others from whom it is reported. Of these only Yaʿqūb is one of the ten, so he is treated separately. That the other eight keep the letters apart is worked out from this."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "283",
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "quote": "رويس: (لذهب بسمعهم) بالإدغام كالسوسي",
+     "gives": [
+      {
+       "way": "merged",
+       "readers": [
+        "yaqub.ruways"
+       ]
+      },
+      {
+       "way": "merged",
+       "readers": [
+        "abu-amr.susi"
+       ]
+      }
+     ],
+     "note": "After a list of such words the page adds: with a difference in that among those who teach the readings."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "284",
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "quote": "والباقون بالإظهار في ذلك كله",
+     "gives": [
+      {
+       "way": "separate",
+       "rest_of": "ten",
+       "except": [
+        "abu-amr.susi",
+        "yaqub.ruways"
+       ]
+      }
+     ],
+     "note": "Page 283 names Ruways for this word. The rest \"keep all that apart\". Al-Sūsī is not counted among them, since p. 283 says \"like al-Sūsī\"."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "14",
+     "verse": "14-15",
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "quote": "وبا الصاحب ادغم حط وأنساب طب نسبحك نذكرك إنك جعل خلف ذا ولا بنحل قبل مع أنه النجم مع ذهب كتاب بأيديهم وبالحق أولا",
+     "gives": [
+      {
+       "way": "merged",
+       "readers": [
+        "yaqub.ruways"
+       ]
+      },
+      {
+       "way": "separate",
+       "readers": [
+        "yaqub.ruways"
+       ]
+      }
+     ],
+     "note": "The sign of Ruways, ṭāʾ, stands in verse 14, and with جعل begins what is reported from him in two ways (خلف). ذهب is in verse 15."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "14",
+     "verse": "14",
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "quote": "وبا الصاحب ادغم حط",
+     "gives": [
+      {
+       "way": "separate",
+       "readers": [
+        "yaqub.rawh"
+       ]
+      }
+     ],
+     "note": "The letter ḥāʾ stands for Yaʿqūb. Verses 14-16 list the words in which he or Ruways merges, and this one is given to Ruways alone. So he keeps the letters apart here. That is worked out from the list."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/300",
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "quote": "وزاد الجمهور عنه إدغام اثنى عشر حرفا وهى (لذهب بسمعهم) فى البقرة",
+     "gives": [
+      {
+       "way": "merged",
+       "readers": [
+        "yaqub.ruways"
+       ]
+      }
+     ],
+     "note": "On Ruways."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/301",
+     "paths": [
+      "tayyibah"
+     ],
+     "quote": "ورواه أبو الطيب وابن مقسم كلاهما عن التمار عنه بالإظهار",
+     "gives": [
+      {
+       "way": "separate",
+       "readers": [
+        "yaqub.ruways"
+       ]
+      }
+     ],
+     "note": "On Ruways, for the twelve words of p. 1/300."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/300",
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "quote": "ووافقه يعقوب على إدغام الباء فى موضع واحد وهو والصاحب بالجنب",
+     "gives": [
+      {
+       "way": "separate",
+       "readers": [
+        "yaqub.rawh"
+       ]
+      }
+     ],
+     "note": "On Rawḥ. The page names only this one word that Yaʿqūb as a whole merges here with Abū ʿAmr, and gives the others to Ruways alone. That he keeps the letters apart in this place is worked out from that."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "132",
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "quote": "فأما المثلان إذا كانا من كلمتين فإنه كان يدغم الأول في الثاني منهما سواء سكن ما قبله أو تحرّك في جميع القرآن",
+     "gives": [
+      {
+       "way": "merged",
+       "readers": [
+        "abu-amr.susi"
+       ]
+      }
+     ],
+     "note": "The page speaks of Abū ʿAmr. It is given to al-Sūsī only because al-Nashr 1/276 says that this book keeps the rule to him, and Taḥbīr al-Taysīr p. 189 says the same. Al-Nashr also finds a second way for al-Sūsī in this book, without merging."
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "10",
+     "verse": "118",
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "quote": "وما كان من مثلين فى كلمتيهما فلا بد من إدغام ما كان أولا",
+     "gives": [
+      {
+       "way": "merged",
+       "readers": [
+        "abu-amr.susi"
+       ]
+      }
+     ],
+     "note": "The poem speaks of Abū ʿAmr (verse 116). It is given to al-Sūsī only because al-Nashr 1/276 says that al-Shāṭibī kept the rule to him."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "189",
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "quote": "فلهذا [آخذ] بالإدغام من رواية السوسي لأنه لم يذكر فيما تقدم من [إسناد] قراءة أبي عمرو أنه أخذ عليه بالإدغام إلا في رواية السوسي",
+     "gives": [
+      {
+       "way": "merged",
+       "readers": [
+        "abu-amr.susi"
+       ]
+      }
+     ]
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/276",
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "quote": "ومنهم من خص به السوسى وحده كصاحب التيسير وشيخه أبى الحسن طاهر بن غلبون والشاطبى ومن تبعهم",
+     "gives": [
+      {
+       "way": "merged",
+       "readers": [
+        "abu-amr.susi"
+       ]
+      },
+      {
+       "way": "separate",
+       "readers": [
+        "abu-amr.duri"
+       ]
+      }
+     ]
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/276",
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "quote": "وأحد الوجهين فى التيسير المصرح به فى أسانيده من قراءته على فارس بن أحمد",
+     "gives": [
+      {
+       "way": "separate",
+       "readers": [
+        "abu-amr.susi"
+       ]
+      }
+     ],
+     "note": "The page is speaking of keeping the letters apart, for al-Sūsī. It adds that merging is what is practised by this path."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/276",
+     "paths": [
+      "tayyibah"
+     ],
+     "quote": "وهو أحد الأوجه الثلاثة عند جمهور العراقيين عن أبى عمرو بكماله",
+     "gives": [
+      {
+       "way": "separate",
+       "readers": [
+        "abu-amr"
+       ]
+      }
+     ],
+     "note": "The page is speaking of keeping the letters apart."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/276",
+     "paths": [
+      "tayyibah"
+     ],
+     "quote": "وهو الذى فى جميع كتب أصحاب الإدغام من روايتى الدورى والسوسى جميعاً",
+     "gives": [
+      {
+       "way": "merged",
+       "readers": [
+        "abu-amr.duri",
+        "abu-amr.susi"
+       ]
+      }
+     ],
+     "note": "The page is speaking of merging."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/302",
+     "paths": [
+      "tayyibah"
+     ],
+     "quote": "وذكر صاحب المصباح عن رويس وروح وغيرهما وجميع رواة يعقوب إدغام كل ما ادغمه أبو عمرو من حروف المعجم",
+     "gives": [
+      {
+       "way": "merged",
+       "readers": [
+        "yaqub.ruways",
+        "yaqub.rawh"
+       ]
+      }
+     ],
+     "note": "Reported from al-Miṣbāḥ. The page goes on that Abū Ḥayyān has it too, and 1/303 adds \"and so we read to his students from him, and sometimes we took it from him\", and that it is what al-Zubayrī transmits from Rawḥ, Ruways and the other companions of Yaʿqūb."
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "91",
+     "quote": "وأما المتحركة فربما أدغم وربما أظهر",
+     "gives": [
+      {
+       "way": "merged",
+       "readers": [
+        "abu-amr"
+       ]
+      },
+      {
+       "way": "separate",
+       "readers": [
+        "abu-amr"
+       ]
+      }
+     ],
+     "note": "The sentence is about Abū ʿAmr and two like or near letters that meet when the first has a vowel."
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "95",
+     "quote": "وأما الحروف المتحركة فقد قرأنا بإدغامها في رواية اليزيدي وشجاع جميعاً إلا أنه على ما وصفته عنه، ولم يوافقه عليه أحد من هؤلاء الأئمة أعني على إدغام الحروف المتحركة إلا حمزة رحمه الله فانه وافقه على ادغام قوله ( بيت طائفة )",
+     "gives": [
+      {
+       "way": "merged",
+       "readers": [
+        "abu-amr"
+       ]
+      },
+      {
+       "way": "separate",
+       "rest_of": "ten",
+       "except": [
+        "abu-amr"
+       ]
+      }
+     ],
+     "note": "\"With him\" is with Abū ʿAmr. Ḥamzah agrees only in the few words that the page names, so by the rule itself he keeps the letters apart."
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "116",
+     "quote": "وكان أبو عمرو إذا التقى الحرفان وهما من كلمتين على مثال واحد متحركين أسكن الأول وأدغمه فى الثانى",
+     "gives": [
+      {
+       "way": "merged",
+       "readers": [
+        "abu-amr"
+       ]
+      }
+     ],
+     "note": "On two like letters. Pages 117-118 go on to near letters. Al-Nashr 1/275 counts this book among those that do not mention the great idghām, but this edition has it."
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "116",
+     "quote": "وكان عاصم لا يدغم ولا يرى الإدغام إلا فيما لا يجوز إظهاره",
+     "gives": [
+      {
+       "way": "separate",
+       "readers": [
+        "asim"
+       ]
+      }
+     ]
+    }
+   ],
+   "why": [],
+   "note": "Abū ʿAmr's merging is his general rule, which has its own page: texts/rules/idgham-kabir.md. The texts of this surah do not carry that rule elsewhere. This word is entered because Ruways merges it too. The merging is heard only when the two words are read without a stop between them.",
+   "together": true
+  },
+  {
+   "id": "2.jaala-lakum",
+   "places": {
+    "2:22:2": "جَعَلَ",
+    "2:22:3": "لَكُمُ"
+   },
+   "title": "جعل لكم: merged or apart",
+   "ways": [
+    {
+     "id": "separate",
+     "description": "The two letters kept apart",
+     "edits": []
+    },
+    {
+     "id": "merged",
+     "description": "The first letter loses its vowel and is merged into the second, when reading on",
+     "edits": [
+      {
+       "place": "2:22:2",
+       "from": "لَ",
+       "to": "ل"
+      },
+      {
+       "place": "2:22:3",
+       "from": "لَ",
+       "to": "لَّ"
+      }
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/275",
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "quote": "فالمشهور به والمنسوب اليه والمختص به من الأئمة العشرة هو أبو عمرو بن العلاء وليس بمنفرد به",
+     "gives": [
+      {
+       "way": "separate",
+       "rest_of": "ten",
+       "except": [
+        "abu-amr",
+        "yaqub"
+       ]
+      }
+     ],
+     "note": "The page calls the rule special to Abū ʿAmr among the ten. It adds that he is not alone in it, and names others from whom it is reported. Of these only Yaʿqūb is one of the ten, so he is treated separately. That the other eight keep the letters apart is worked out from this."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "14",
+     "verse": "14",
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "quote": "وبا الصاحب ادغم حط",
+     "gives": [
+      {
+       "way": "separate",
+       "readers": [
+        "yaqub"
+       ]
+      }
+     ],
+     "note": "The letter ḥāʾ stands for Yaʿqūb. Verses 14-16 list the words in which he or Ruways merges, and this one is not among them. So he keeps the letters apart here. That is worked out from the list."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/302",
+     "paths": [
+      "tayyibah"
+     ],
+     "quote": "وروى أبو القاسم بن الفحام عن الكارزينى ادغام (جعل لكم) جميع مافى القرآن وهو ستة وعشرون حرفا",
+     "gives": [
+      {
+       "way": "merged",
+       "readers": [
+        "yaqub.ruways"
+       ]
+      }
+     ],
+     "note": "On Ruways. The page then names this place: \"and in al-Baqarah one: جعل لكم الأرض\"."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/302",
+     "paths": [
+      "tayyibah"
+     ],
+     "quote": "وروى أبو على فى روضته وابن الفحام أيضا التخيير فيها عن الحمامى",
+     "gives": [
+      {
+       "way": "merged",
+       "readers": [
+        "yaqub.ruways"
+       ]
+      },
+      {
+       "way": "separate",
+       "readers": [
+        "yaqub.ruways"
+       ]
+      }
+     ],
+     "note": "\"The choice\" between the two ways. The page says that this is for the places other than the eight of al-Naḥl and the one of al-Shūrā."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/300",
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "quote": "ووافقه يعقوب على إدغام الباء فى موضع واحد وهو والصاحب بالجنب",
+     "gives": [
+      {
+       "way": "separate",
+       "readers": [
+        "yaqub.rawh"
+       ]
+      }
+     ],
+     "note": "On Rawḥ. The page names only this one word that Yaʿqūb as a whole merges here with Abū ʿAmr, and gives the others to Ruways alone. That he keeps the letters apart in this place is worked out from that."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "132",
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "quote": "فأما المثلان إذا كانا من كلمتين فإنه كان يدغم الأول في الثاني منهما سواء سكن ما قبله أو تحرّك في جميع القرآن",
+     "gives": [
+      {
+       "way": "merged",
+       "readers": [
+        "abu-amr.susi"
+       ]
+      }
+     ],
+     "note": "The page speaks of Abū ʿAmr. It is given to al-Sūsī only because al-Nashr 1/276 says that this book keeps the rule to him, and Taḥbīr al-Taysīr p. 189 says the same. Al-Nashr also finds a second way for al-Sūsī in this book, without merging."
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "10",
+     "verse": "118",
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "quote": "وما كان من مثلين فى كلمتيهما فلا بد من إدغام ما كان أولا",
+     "gives": [
+      {
+       "way": "merged",
+       "readers": [
+        "abu-amr.susi"
+       ]
+      }
+     ],
+     "note": "The poem speaks of Abū ʿAmr (verse 116). It is given to al-Sūsī only because al-Nashr 1/276 says that al-Shāṭibī kept the rule to him."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "189",
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "quote": "فلهذا [آخذ] بالإدغام من رواية السوسي لأنه لم يذكر فيما تقدم من [إسناد] قراءة أبي عمرو أنه أخذ عليه بالإدغام إلا في رواية السوسي",
+     "gives": [
+      {
+       "way": "merged",
+       "readers": [
+        "abu-amr.susi"
+       ]
+      }
+     ]
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/276",
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "quote": "ومنهم من خص به السوسى وحده كصاحب التيسير وشيخه أبى الحسن طاهر بن غلبون والشاطبى ومن تبعهم",
+     "gives": [
+      {
+       "way": "merged",
+       "readers": [
+        "abu-amr.susi"
+       ]
+      },
+      {
+       "way": "separate",
+       "readers": [
+        "abu-amr.duri"
+       ]
+      }
+     ]
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/276",
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "quote": "وأحد الوجهين فى التيسير المصرح به فى أسانيده من قراءته على فارس بن أحمد",
+     "gives": [
+      {
+       "way": "separate",
+       "readers": [
+        "abu-amr.susi"
+       ]
+      }
+     ],
+     "note": "The page is speaking of keeping the letters apart, for al-Sūsī. It adds that merging is what is practised by this path."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/276",
+     "paths": [
+      "tayyibah"
+     ],
+     "quote": "وهو أحد الأوجه الثلاثة عند جمهور العراقيين عن أبى عمرو بكماله",
+     "gives": [
+      {
+       "way": "separate",
+       "readers": [
+        "abu-amr"
+       ]
+      }
+     ],
+     "note": "The page is speaking of keeping the letters apart."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/276",
+     "paths": [
+      "tayyibah"
+     ],
+     "quote": "وهو الذى فى جميع كتب أصحاب الإدغام من روايتى الدورى والسوسى جميعاً",
+     "gives": [
+      {
+       "way": "merged",
+       "readers": [
+        "abu-amr.duri",
+        "abu-amr.susi"
+       ]
+      }
+     ],
+     "note": "The page is speaking of merging."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/302",
+     "paths": [
+      "tayyibah"
+     ],
+     "quote": "وذكر صاحب المصباح عن رويس وروح وغيرهما وجميع رواة يعقوب إدغام كل ما ادغمه أبو عمرو من حروف المعجم",
+     "gives": [
+      {
+       "way": "merged",
+       "readers": [
+        "yaqub.ruways",
+        "yaqub.rawh"
+       ]
+      }
+     ],
+     "note": "Reported from al-Miṣbāḥ. The page goes on that Abū Ḥayyān has it too, and 1/303 adds \"and so we read to his students from him, and sometimes we took it from him\", and that it is what al-Zubayrī transmits from Rawḥ, Ruways and the other companions of Yaʿqūb."
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "91",
+     "quote": "وأما المتحركة فربما أدغم وربما أظهر",
+     "gives": [
+      {
+       "way": "merged",
+       "readers": [
+        "abu-amr"
+       ]
+      },
+      {
+       "way": "separate",
+       "readers": [
+        "abu-amr"
+       ]
+      }
+     ],
+     "note": "The sentence is about Abū ʿAmr and two like or near letters that meet when the first has a vowel."
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "95",
+     "quote": "وأما الحروف المتحركة فقد قرأنا بإدغامها في رواية اليزيدي وشجاع جميعاً إلا أنه على ما وصفته عنه، ولم يوافقه عليه أحد من هؤلاء الأئمة أعني على إدغام الحروف المتحركة إلا حمزة رحمه الله فانه وافقه على ادغام قوله ( بيت طائفة )",
+     "gives": [
+      {
+       "way": "merged",
+       "readers": [
+        "abu-amr"
+       ]
+      },
+      {
+       "way": "separate",
+       "rest_of": "ten",
+       "except": [
+        "abu-amr"
+       ]
+      }
+     ],
+     "note": "\"With him\" is with Abū ʿAmr. Ḥamzah agrees only in the few words that the page names, so by the rule itself he keeps the letters apart."
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "116",
+     "quote": "وكان أبو عمرو إذا التقى الحرفان وهما من كلمتين على مثال واحد متحركين أسكن الأول وأدغمه فى الثانى",
+     "gives": [
+      {
+       "way": "merged",
+       "readers": [
+        "abu-amr"
+       ]
+      }
+     ],
+     "note": "On two like letters. Pages 117-118 go on to near letters. Al-Nashr 1/275 counts this book among those that do not mention the great idghām, but this edition has it."
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "116",
+     "quote": "وكان عاصم لا يدغم ولا يرى الإدغام إلا فيما لا يجوز إظهاره",
+     "gives": [
+      {
+       "way": "separate",
+       "readers": [
+        "asim"
+       ]
+      }
+     ]
+    }
+   ],
+   "why": [],
+   "note": "Abū ʿAmr's merging is his general rule, which has its own page: texts/rules/idgham-kabir.md. The texts of this surah do not carry that rule elsewhere. This word is entered because Ruways merges it too. The merging is heard only when the two words are read without a stop between them.",
+   "together": true
+  },
+  {
    "id": "2.turjaun",
    "places": {
     "2:28:13": "تُرْجَعُونَ",
@@ -10811,6 +11558,402 @@
     }
    ],
    "why": []
+  },
+  {
+   "id": "2.al-kitab-bi-aydihim",
+   "places": {
+    "2:79:4": "ٱلْكِتَٰبَ",
+    "2:79:5": "بِأَيْدِيهِمْ"
+   },
+   "title": "الكتاب بأيديهم: merged or apart",
+   "ways": [
+    {
+     "id": "separate",
+     "description": "The two letters kept apart",
+     "edits": []
+    },
+    {
+     "id": "merged",
+     "description": "The first letter loses its vowel and is merged into the second, when reading on",
+     "edits": [
+      {
+       "place": "2:79:4",
+       "from": "بَ",
+       "to": "ب"
+      },
+      {
+       "place": "2:79:5",
+       "from": "بِ",
+       "to": "بِّ"
+      }
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/275",
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "quote": "فالمشهور به والمنسوب اليه والمختص به من الأئمة العشرة هو أبو عمرو بن العلاء وليس بمنفرد به",
+     "gives": [
+      {
+       "way": "separate",
+       "rest_of": "ten",
+       "except": [
+        "abu-amr",
+        "yaqub"
+       ]
+      }
+     ],
+     "note": "The page calls the rule special to Abū ʿAmr among the ten. It adds that he is not alone in it, and names others from whom it is reported. Of these only Yaʿqūb is one of the ten, so he is treated separately. That the other eight keep the letters apart is worked out from this."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "283",
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "quote": "وكذا (يكتبون الكتاب بأيديهم)",
+     "gives": [
+      {
+       "way": "merged",
+       "readers": [
+        "yaqub.ruways"
+       ]
+      }
+     ],
+     "note": "On Ruways. After a list of such words the page adds: with a difference in that among those who teach the readings."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "284",
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "quote": "والباقون بالإظهار في ذلك كله",
+     "gives": [
+      {
+       "way": "separate",
+       "rest_of": "ten",
+       "except": [
+        "abu-amr.susi",
+        "yaqub.ruways"
+       ]
+      }
+     ],
+     "note": "Page 283 names Ruways for this word. The rest \"keep all that apart\". Al-Sūsī is not counted among them, since p. 283 says \"like al-Sūsī\"."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "14",
+     "verse": "14-15",
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "quote": "وبا الصاحب ادغم حط وأنساب طب نسبحك نذكرك إنك جعل خلف ذا ولا بنحل قبل مع أنه النجم مع ذهب كتاب بأيديهم وبالحق أولا",
+     "gives": [
+      {
+       "way": "merged",
+       "readers": [
+        "yaqub.ruways"
+       ]
+      },
+      {
+       "way": "separate",
+       "readers": [
+        "yaqub.ruways"
+       ]
+      }
+     ],
+     "note": "The sign of Ruways, ṭāʾ, stands in verse 14, and with جعل begins what is reported from him in two ways (خلف). كتاب بأيديهم is in verse 15."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "14",
+     "verse": "14",
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "quote": "وبا الصاحب ادغم حط",
+     "gives": [
+      {
+       "way": "separate",
+       "readers": [
+        "yaqub.rawh"
+       ]
+      }
+     ],
+     "note": "The letter ḥāʾ stands for Yaʿqūb. Verses 14-16 list the words in which he or Ruways merges, and this one is given to Ruways alone. So he keeps the letters apart here. That is worked out from the list."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/301",
+     "paths": [
+      "tayyibah"
+     ],
+     "quote": "فروى أبو العز فى كفايته عن القاضى أبى العلاء إدغام (الكتاب بأيديهم) وهو الذى فى المبهج عن رويس",
+     "gives": [
+      {
+       "way": "merged",
+       "readers": [
+        "yaqub.ruways"
+       ]
+      }
+     ]
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/302",
+     "paths": [
+      "tayyibah"
+     ],
+     "quote": "وروى الباقون عن رويس إظهار جميع ذلك والوجهان عنه صحيحان",
+     "gives": [
+      {
+       "way": "separate",
+       "readers": [
+        "yaqub.ruways"
+       ]
+      }
+     ],
+     "note": "\"All that\" is the fourteen places listed on p. 1/301, and this is one of them. Both ways are called sound."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/300",
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "quote": "ووافقه يعقوب على إدغام الباء فى موضع واحد وهو والصاحب بالجنب",
+     "gives": [
+      {
+       "way": "separate",
+       "readers": [
+        "yaqub.rawh"
+       ]
+      }
+     ],
+     "note": "On Rawḥ. The page names only this one word that Yaʿqūb as a whole merges here with Abū ʿAmr, and gives the others to Ruways alone. That he keeps the letters apart in this place is worked out from that."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "132",
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "quote": "فأما المثلان إذا كانا من كلمتين فإنه كان يدغم الأول في الثاني منهما سواء سكن ما قبله أو تحرّك في جميع القرآن",
+     "gives": [
+      {
+       "way": "merged",
+       "readers": [
+        "abu-amr.susi"
+       ]
+      }
+     ],
+     "note": "The page speaks of Abū ʿAmr. It is given to al-Sūsī only because al-Nashr 1/276 says that this book keeps the rule to him, and Taḥbīr al-Taysīr p. 189 says the same. Al-Nashr also finds a second way for al-Sūsī in this book, without merging."
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "10",
+     "verse": "118",
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "quote": "وما كان من مثلين فى كلمتيهما فلا بد من إدغام ما كان أولا",
+     "gives": [
+      {
+       "way": "merged",
+       "readers": [
+        "abu-amr.susi"
+       ]
+      }
+     ],
+     "note": "The poem speaks of Abū ʿAmr (verse 116). It is given to al-Sūsī only because al-Nashr 1/276 says that al-Shāṭibī kept the rule to him."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "189",
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "quote": "فلهذا [آخذ] بالإدغام من رواية السوسي لأنه لم يذكر فيما تقدم من [إسناد] قراءة أبي عمرو أنه أخذ عليه بالإدغام إلا في رواية السوسي",
+     "gives": [
+      {
+       "way": "merged",
+       "readers": [
+        "abu-amr.susi"
+       ]
+      }
+     ]
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/276",
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "quote": "ومنهم من خص به السوسى وحده كصاحب التيسير وشيخه أبى الحسن طاهر بن غلبون والشاطبى ومن تبعهم",
+     "gives": [
+      {
+       "way": "merged",
+       "readers": [
+        "abu-amr.susi"
+       ]
+      },
+      {
+       "way": "separate",
+       "readers": [
+        "abu-amr.duri"
+       ]
+      }
+     ]
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/276",
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "quote": "وأحد الوجهين فى التيسير المصرح به فى أسانيده من قراءته على فارس بن أحمد",
+     "gives": [
+      {
+       "way": "separate",
+       "readers": [
+        "abu-amr.susi"
+       ]
+      }
+     ],
+     "note": "The page is speaking of keeping the letters apart, for al-Sūsī. It adds that merging is what is practised by this path."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/276",
+     "paths": [
+      "tayyibah"
+     ],
+     "quote": "وهو أحد الأوجه الثلاثة عند جمهور العراقيين عن أبى عمرو بكماله",
+     "gives": [
+      {
+       "way": "separate",
+       "readers": [
+        "abu-amr"
+       ]
+      }
+     ],
+     "note": "The page is speaking of keeping the letters apart."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/276",
+     "paths": [
+      "tayyibah"
+     ],
+     "quote": "وهو الذى فى جميع كتب أصحاب الإدغام من روايتى الدورى والسوسى جميعاً",
+     "gives": [
+      {
+       "way": "merged",
+       "readers": [
+        "abu-amr.duri",
+        "abu-amr.susi"
+       ]
+      }
+     ],
+     "note": "The page is speaking of merging."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/302",
+     "paths": [
+      "tayyibah"
+     ],
+     "quote": "وذكر صاحب المصباح عن رويس وروح وغيرهما وجميع رواة يعقوب إدغام كل ما ادغمه أبو عمرو من حروف المعجم",
+     "gives": [
+      {
+       "way": "merged",
+       "readers": [
+        "yaqub.ruways",
+        "yaqub.rawh"
+       ]
+      }
+     ],
+     "note": "Reported from al-Miṣbāḥ. The page goes on that Abū Ḥayyān has it too, and 1/303 adds \"and so we read to his students from him, and sometimes we took it from him\", and that it is what al-Zubayrī transmits from Rawḥ, Ruways and the other companions of Yaʿqūb."
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "91",
+     "quote": "وأما المتحركة فربما أدغم وربما أظهر",
+     "gives": [
+      {
+       "way": "merged",
+       "readers": [
+        "abu-amr"
+       ]
+      },
+      {
+       "way": "separate",
+       "readers": [
+        "abu-amr"
+       ]
+      }
+     ],
+     "note": "The sentence is about Abū ʿAmr and two like or near letters that meet when the first has a vowel."
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "95",
+     "quote": "وأما الحروف المتحركة فقد قرأنا بإدغامها في رواية اليزيدي وشجاع جميعاً إلا أنه على ما وصفته عنه، ولم يوافقه عليه أحد من هؤلاء الأئمة أعني على إدغام الحروف المتحركة إلا حمزة رحمه الله فانه وافقه على ادغام قوله ( بيت طائفة )",
+     "gives": [
+      {
+       "way": "merged",
+       "readers": [
+        "abu-amr"
+       ]
+      },
+      {
+       "way": "separate",
+       "rest_of": "ten",
+       "except": [
+        "abu-amr"
+       ]
+      }
+     ],
+     "note": "\"With him\" is with Abū ʿAmr. Ḥamzah agrees only in the few words that the page names, so by the rule itself he keeps the letters apart."
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "116",
+     "quote": "وكان أبو عمرو إذا التقى الحرفان وهما من كلمتين على مثال واحد متحركين أسكن الأول وأدغمه فى الثانى",
+     "gives": [
+      {
+       "way": "merged",
+       "readers": [
+        "abu-amr"
+       ]
+      }
+     ],
+     "note": "On two like letters. Pages 117-118 go on to near letters. Al-Nashr 1/275 counts this book among those that do not mention the great idghām, but this edition has it."
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "116",
+     "quote": "وكان عاصم لا يدغم ولا يرى الإدغام إلا فيما لا يجوز إظهاره",
+     "gives": [
+      {
+       "way": "separate",
+       "readers": [
+        "asim"
+       ]
+      }
+     ]
+    }
+   ],
+   "why": [],
+   "note": "Abū ʿAmr's merging is his general rule, which has its own page: texts/rules/idgham-kabir.md. The texts of this surah do not carry that rule elsewhere. This word is entered because Ruways merges it too. The merging is heard only when the two words are read without a stop between them.",
+   "together": true
   },
   {
    "id": "2.khatiatuhu",
@@ -15939,6 +17082,27 @@
      ]
     },
     {
+     "book": "sabah-dayf-1972",
+     "page": "106",
+     "quote": "الباقون: (الصِّرَٰط) بالصاد، غير أن حمزة كان يسمِّن الصاد، فيلفظ بها بين الصاد والزاى، ولا يضبطها الكتاب",
+     "gives": [
+      {
+       "way": "ishmam",
+       "readers": [
+        "hamzah"
+       ]
+      },
+      {
+       "way": "sad",
+       "rest_of": "seven",
+       "except": [
+        "ibn-kathir"
+       ]
+      }
+     ],
+     "note": "Abū ʿAmr is counted among the rest. The page before gives other reports from him. The page adds that Khallād says of his teacher Sulaym that he read this word only with ṣād, but for the prayer."
+    },
+    {
      "book": "taysir-shaghdali-1436",
      "page": "129-130",
      "paths": [
@@ -15963,7 +17127,7 @@
        "rest_of": "seven"
       }
      ],
-     "note": "Khallād has the ishmām only in the first word of al-Fātiḥah, so here he is among the rest."
+     "note": "Khallād has the ishmām only in الصراط المستقيم (1:6), so here he is among the rest."
     },
     {
      "book": "shatibiyyah-zubi-1431",
@@ -15987,7 +17151,7 @@
        ]
       }
      ],
-     "note": "For Khallād the verse gives the ishmām only to the first word, in al-Fātiḥah."
+     "note": "For Khallād the verse gives the ishmām only to the first of these words, الصراط in 1:6."
     },
     {
      "book": "tahbir-qudah-1421",
@@ -16015,7 +17179,7 @@
        "rest_of": "ten"
       }
      ],
-     "note": "Khallād has the ishmām only in the first word of al-Fātiḥah, so here he is among the rest."
+     "note": "Khallād has the ishmām only in الصراط المستقيم (1:6), so here he is among the rest."
     },
     {
      "book": "durrah-zubi-1414",
@@ -16105,7 +17269,7 @@
        ]
       }
      ],
-     "note": "Four ways are told: the ishmām in the first word of al-Fātiḥah alone, in its two words alone, in every word that has the article, or nowhere. This word has no article and is in another surah, so all four give the ṣād here. The page then tells one report from Khallād of the ishmām both with and without the article."
+     "note": "Four ways are told: the ishmām in the first ṣirāṭ of al-Fātiḥah (1:6) alone, in the two there alone, in every word that has the article, or nowhere. This word has no article and is in another surah, so all four give the ṣād here. The page then tells one report from Khallād of the ishmām both with and without the article."
     },
     {
      "book": "mabsut-hakimi-1401",
@@ -18869,6 +20033,739 @@
    "why": []
   },
   {
+   "id": "2.al-adhab-bil-maghfirah",
+   "places": {
+    "2:175:6": "وَٱلْعَذَابَ",
+    "2:175:7": "بِٱلْمَغْفِرَةِ"
+   },
+   "title": "والعذاب بالمغفرة: merged or apart",
+   "ways": [
+    {
+     "id": "separate",
+     "description": "The two letters kept apart",
+     "edits": []
+    },
+    {
+     "id": "merged",
+     "description": "The first letter loses its vowel and is merged into the second, when reading on",
+     "edits": [
+      {
+       "place": "2:175:6",
+       "from": "بَ",
+       "to": "ب"
+      },
+      {
+       "place": "2:175:7",
+       "from": "بِٱ",
+       "to": "بِّٱ"
+      }
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/275",
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "quote": "فالمشهور به والمنسوب اليه والمختص به من الأئمة العشرة هو أبو عمرو بن العلاء وليس بمنفرد به",
+     "gives": [
+      {
+       "way": "separate",
+       "rest_of": "ten",
+       "except": [
+        "abu-amr",
+        "yaqub"
+       ]
+      }
+     ],
+     "note": "The page calls the rule special to Abū ʿAmr among the ten. It adds that he is not alone in it, and names others from whom it is reported. Of these only Yaʿqūb is one of the ten, so he is treated separately. That the other eight keep the letters apart is worked out from this."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "14",
+     "verse": "14",
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "quote": "وبا الصاحب ادغم حط",
+     "gives": [
+      {
+       "way": "separate",
+       "readers": [
+        "yaqub"
+       ]
+      }
+     ],
+     "note": "The letter ḥāʾ stands for Yaʿqūb. Verses 14-16 list the words in which he or Ruways merges, and this one is not among them. So he keeps the letters apart here. That is worked out from the list."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/301",
+     "paths": [
+      "tayyibah"
+     ],
+     "quote": "وروى صاحب الإرشاد عن القاضى أيضا ادغام (العذاب بالمغفرة) ورواه أيضاً فى الكفاية عن الكارزينى وهو الذى فى التذكرة والمصباح والتلخيص عن رويس",
+     "gives": [
+      {
+       "way": "merged",
+       "readers": [
+        "yaqub.ruways"
+       ]
+      }
+     ]
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/302",
+     "paths": [
+      "tayyibah"
+     ],
+     "quote": "وروى الباقون عن رويس إظهار جميع ذلك والوجهان عنه صحيحان",
+     "gives": [
+      {
+       "way": "separate",
+       "readers": [
+        "yaqub.ruways"
+       ]
+      }
+     ],
+     "note": "\"All that\" is the fourteen places listed on p. 1/301, and this is one of them. Both ways are called sound."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/300",
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "quote": "ووافقه يعقوب على إدغام الباء فى موضع واحد وهو والصاحب بالجنب",
+     "gives": [
+      {
+       "way": "separate",
+       "readers": [
+        "yaqub.rawh"
+       ]
+      }
+     ],
+     "note": "On Rawḥ. The page names only this one word that Yaʿqūb as a whole merges here with Abū ʿAmr, and gives the others to Ruways alone. That he keeps the letters apart in this place is worked out from that."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "132",
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "quote": "فأما المثلان إذا كانا من كلمتين فإنه كان يدغم الأول في الثاني منهما سواء سكن ما قبله أو تحرّك في جميع القرآن",
+     "gives": [
+      {
+       "way": "merged",
+       "readers": [
+        "abu-amr.susi"
+       ]
+      }
+     ],
+     "note": "The page speaks of Abū ʿAmr. It is given to al-Sūsī only because al-Nashr 1/276 says that this book keeps the rule to him, and Taḥbīr al-Taysīr p. 189 says the same. Al-Nashr also finds a second way for al-Sūsī in this book, without merging."
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "10",
+     "verse": "118",
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "quote": "وما كان من مثلين فى كلمتيهما فلا بد من إدغام ما كان أولا",
+     "gives": [
+      {
+       "way": "merged",
+       "readers": [
+        "abu-amr.susi"
+       ]
+      }
+     ],
+     "note": "The poem speaks of Abū ʿAmr (verse 116). It is given to al-Sūsī only because al-Nashr 1/276 says that al-Shāṭibī kept the rule to him."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "189",
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "quote": "فلهذا [آخذ] بالإدغام من رواية السوسي لأنه لم يذكر فيما تقدم من [إسناد] قراءة أبي عمرو أنه أخذ عليه بالإدغام إلا في رواية السوسي",
+     "gives": [
+      {
+       "way": "merged",
+       "readers": [
+        "abu-amr.susi"
+       ]
+      }
+     ]
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/276",
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "quote": "ومنهم من خص به السوسى وحده كصاحب التيسير وشيخه أبى الحسن طاهر بن غلبون والشاطبى ومن تبعهم",
+     "gives": [
+      {
+       "way": "merged",
+       "readers": [
+        "abu-amr.susi"
+       ]
+      },
+      {
+       "way": "separate",
+       "readers": [
+        "abu-amr.duri"
+       ]
+      }
+     ]
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/276",
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "quote": "وأحد الوجهين فى التيسير المصرح به فى أسانيده من قراءته على فارس بن أحمد",
+     "gives": [
+      {
+       "way": "separate",
+       "readers": [
+        "abu-amr.susi"
+       ]
+      }
+     ],
+     "note": "The page is speaking of keeping the letters apart, for al-Sūsī. It adds that merging is what is practised by this path."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/276",
+     "paths": [
+      "tayyibah"
+     ],
+     "quote": "وهو أحد الأوجه الثلاثة عند جمهور العراقيين عن أبى عمرو بكماله",
+     "gives": [
+      {
+       "way": "separate",
+       "readers": [
+        "abu-amr"
+       ]
+      }
+     ],
+     "note": "The page is speaking of keeping the letters apart."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/276",
+     "paths": [
+      "tayyibah"
+     ],
+     "quote": "وهو الذى فى جميع كتب أصحاب الإدغام من روايتى الدورى والسوسى جميعاً",
+     "gives": [
+      {
+       "way": "merged",
+       "readers": [
+        "abu-amr.duri",
+        "abu-amr.susi"
+       ]
+      }
+     ],
+     "note": "The page is speaking of merging."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/302",
+     "paths": [
+      "tayyibah"
+     ],
+     "quote": "وذكر صاحب المصباح عن رويس وروح وغيرهما وجميع رواة يعقوب إدغام كل ما ادغمه أبو عمرو من حروف المعجم",
+     "gives": [
+      {
+       "way": "merged",
+       "readers": [
+        "yaqub.ruways",
+        "yaqub.rawh"
+       ]
+      }
+     ],
+     "note": "Reported from al-Miṣbāḥ. The page goes on that Abū Ḥayyān has it too, and 1/303 adds \"and so we read to his students from him, and sometimes we took it from him\", and that it is what al-Zubayrī transmits from Rawḥ, Ruways and the other companions of Yaʿqūb."
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "91",
+     "quote": "وأما المتحركة فربما أدغم وربما أظهر",
+     "gives": [
+      {
+       "way": "merged",
+       "readers": [
+        "abu-amr"
+       ]
+      },
+      {
+       "way": "separate",
+       "readers": [
+        "abu-amr"
+       ]
+      }
+     ],
+     "note": "The sentence is about Abū ʿAmr and two like or near letters that meet when the first has a vowel."
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "95",
+     "quote": "وأما الحروف المتحركة فقد قرأنا بإدغامها في رواية اليزيدي وشجاع جميعاً إلا أنه على ما وصفته عنه، ولم يوافقه عليه أحد من هؤلاء الأئمة أعني على إدغام الحروف المتحركة إلا حمزة رحمه الله فانه وافقه على ادغام قوله ( بيت طائفة )",
+     "gives": [
+      {
+       "way": "merged",
+       "readers": [
+        "abu-amr"
+       ]
+      },
+      {
+       "way": "separate",
+       "rest_of": "ten",
+       "except": [
+        "abu-amr"
+       ]
+      }
+     ],
+     "note": "\"With him\" is with Abū ʿAmr. Ḥamzah agrees only in the few words that the page names, so by the rule itself he keeps the letters apart."
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "116",
+     "quote": "وكان أبو عمرو إذا التقى الحرفان وهما من كلمتين على مثال واحد متحركين أسكن الأول وأدغمه فى الثانى",
+     "gives": [
+      {
+       "way": "merged",
+       "readers": [
+        "abu-amr"
+       ]
+      }
+     ],
+     "note": "On two like letters. Pages 117-118 go on to near letters. Al-Nashr 1/275 counts this book among those that do not mention the great idghām, but this edition has it."
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "116",
+     "quote": "وكان عاصم لا يدغم ولا يرى الإدغام إلا فيما لا يجوز إظهاره",
+     "gives": [
+      {
+       "way": "separate",
+       "readers": [
+        "asim"
+       ]
+      }
+     ]
+    }
+   ],
+   "why": [],
+   "note": "Abū ʿAmr's merging is his general rule, which has its own page: texts/rules/idgham-kabir.md. The texts of this surah do not carry that rule elsewhere. This word is entered because Ruways merges it too. The merging is heard only when the two words are read without a stop between them.",
+   "together": true
+  },
+  {
+   "id": "2.al-kitab-bil-haqq",
+   "places": {
+    "2:176:5": "ٱلْكِتَٰبَ",
+    "2:176:6": "بِٱلْحَقِّ"
+   },
+   "title": "نزل الكتاب بالحق: merged or apart",
+   "ways": [
+    {
+     "id": "separate",
+     "description": "The two letters kept apart",
+     "edits": []
+    },
+    {
+     "id": "merged",
+     "description": "The first letter loses its vowel and is merged into the second, when reading on",
+     "edits": [
+      {
+       "place": "2:176:5",
+       "from": "بَ",
+       "to": "ب"
+      },
+      {
+       "place": "2:176:6",
+       "from": "بِٱ",
+       "to": "بِّٱ"
+      }
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/275",
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "quote": "فالمشهور به والمنسوب اليه والمختص به من الأئمة العشرة هو أبو عمرو بن العلاء وليس بمنفرد به",
+     "gives": [
+      {
+       "way": "separate",
+       "rest_of": "ten",
+       "except": [
+        "abu-amr",
+        "yaqub"
+       ]
+      }
+     ],
+     "note": "The page calls the rule special to Abū ʿAmr among the ten. It adds that he is not alone in it, and names others from whom it is reported. Of these only Yaʿqūb is one of the ten, so he is treated separately. That the other eight keep the letters apart is worked out from this."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "283",
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "quote": "وكذا (نزل الكتاب بالحق وإن الذين) من هذه السورة",
+     "gives": [
+      {
+       "way": "merged",
+       "readers": [
+        "yaqub.ruways"
+       ]
+      }
+     ],
+     "note": "On Ruways. After a list of such words the page adds: with a difference in that among those who teach the readings."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "284",
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "quote": "والباقون بالإظهار في ذلك كله",
+     "gives": [
+      {
+       "way": "separate",
+       "rest_of": "ten",
+       "except": [
+        "abu-amr.susi",
+        "yaqub.ruways"
+       ]
+      }
+     ],
+     "note": "Page 283 names Ruways for this word. The rest \"keep all that apart\". Al-Sūsī is not counted among them, since p. 283 says \"like al-Sūsī\"."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "14",
+     "verse": "14-15",
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "quote": "وبا الصاحب ادغم حط وأنساب طب نسبحك نذكرك إنك جعل خلف ذا ولا بنحل قبل مع أنه النجم مع ذهب كتاب بأيديهم وبالحق أولا",
+     "gives": [
+      {
+       "way": "merged",
+       "readers": [
+        "yaqub.ruways"
+       ]
+      },
+      {
+       "way": "separate",
+       "readers": [
+        "yaqub.ruways"
+       ]
+      }
+     ],
+     "note": "The sign of Ruways, ṭāʾ, stands in verse 14, and with جعل begins what is reported from him in two ways (خلف). \"The first بالحق\" is in verse 15."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "14",
+     "verse": "14",
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "quote": "وبا الصاحب ادغم حط",
+     "gives": [
+      {
+       "way": "separate",
+       "readers": [
+        "yaqub.rawh"
+       ]
+      }
+     ],
+     "note": "The letter ḥāʾ stands for Yaʿqūb. Verses 14-16 list the words in which he or Ruways merges, and this one is given to Ruways alone. So he keeps the letters apart here. That is worked out from the list."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/301",
+     "paths": [
+      "tayyibah"
+     ],
+     "quote": "وروى النخاس فى الارشادين والمصباح وغاية أبى العلاء ادغام (نزل الكتاب بالحق وإن الذين)",
+     "gives": [
+      {
+       "way": "merged",
+       "readers": [
+        "yaqub.ruways"
+       ]
+      }
+     ],
+     "note": "On Ruways. The page goes on that al-Kārizīnī leaves this word out of the merging from al-Nakhkhās, and calls that the correct report."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/302",
+     "paths": [
+      "tayyibah"
+     ],
+     "quote": "وروى الباقون عن رويس إظهار جميع ذلك والوجهان عنه صحيحان",
+     "gives": [
+      {
+       "way": "separate",
+       "readers": [
+        "yaqub.ruways"
+       ]
+      }
+     ],
+     "note": "\"All that\" is the fourteen places listed on p. 1/301, and this is one of them. Both ways are called sound."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/300",
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "quote": "ووافقه يعقوب على إدغام الباء فى موضع واحد وهو والصاحب بالجنب",
+     "gives": [
+      {
+       "way": "separate",
+       "readers": [
+        "yaqub.rawh"
+       ]
+      }
+     ],
+     "note": "On Rawḥ. The page names only this one word that Yaʿqūb as a whole merges here with Abū ʿAmr, and gives the others to Ruways alone. That he keeps the letters apart in this place is worked out from that."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "132",
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "quote": "فأما المثلان إذا كانا من كلمتين فإنه كان يدغم الأول في الثاني منهما سواء سكن ما قبله أو تحرّك في جميع القرآن",
+     "gives": [
+      {
+       "way": "merged",
+       "readers": [
+        "abu-amr.susi"
+       ]
+      }
+     ],
+     "note": "The page speaks of Abū ʿAmr. It is given to al-Sūsī only because al-Nashr 1/276 says that this book keeps the rule to him, and Taḥbīr al-Taysīr p. 189 says the same. Al-Nashr also finds a second way for al-Sūsī in this book, without merging."
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "10",
+     "verse": "118",
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "quote": "وما كان من مثلين فى كلمتيهما فلا بد من إدغام ما كان أولا",
+     "gives": [
+      {
+       "way": "merged",
+       "readers": [
+        "abu-amr.susi"
+       ]
+      }
+     ],
+     "note": "The poem speaks of Abū ʿAmr (verse 116). It is given to al-Sūsī only because al-Nashr 1/276 says that al-Shāṭibī kept the rule to him."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "189",
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "quote": "فلهذا [آخذ] بالإدغام من رواية السوسي لأنه لم يذكر فيما تقدم من [إسناد] قراءة أبي عمرو أنه أخذ عليه بالإدغام إلا في رواية السوسي",
+     "gives": [
+      {
+       "way": "merged",
+       "readers": [
+        "abu-amr.susi"
+       ]
+      }
+     ]
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/276",
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "quote": "ومنهم من خص به السوسى وحده كصاحب التيسير وشيخه أبى الحسن طاهر بن غلبون والشاطبى ومن تبعهم",
+     "gives": [
+      {
+       "way": "merged",
+       "readers": [
+        "abu-amr.susi"
+       ]
+      },
+      {
+       "way": "separate",
+       "readers": [
+        "abu-amr.duri"
+       ]
+      }
+     ]
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/276",
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "quote": "وأحد الوجهين فى التيسير المصرح به فى أسانيده من قراءته على فارس بن أحمد",
+     "gives": [
+      {
+       "way": "separate",
+       "readers": [
+        "abu-amr.susi"
+       ]
+      }
+     ],
+     "note": "The page is speaking of keeping the letters apart, for al-Sūsī. It adds that merging is what is practised by this path."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/276",
+     "paths": [
+      "tayyibah"
+     ],
+     "quote": "وهو أحد الأوجه الثلاثة عند جمهور العراقيين عن أبى عمرو بكماله",
+     "gives": [
+      {
+       "way": "separate",
+       "readers": [
+        "abu-amr"
+       ]
+      }
+     ],
+     "note": "The page is speaking of keeping the letters apart."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/276",
+     "paths": [
+      "tayyibah"
+     ],
+     "quote": "وهو الذى فى جميع كتب أصحاب الإدغام من روايتى الدورى والسوسى جميعاً",
+     "gives": [
+      {
+       "way": "merged",
+       "readers": [
+        "abu-amr.duri",
+        "abu-amr.susi"
+       ]
+      }
+     ],
+     "note": "The page is speaking of merging."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/302",
+     "paths": [
+      "tayyibah"
+     ],
+     "quote": "وذكر صاحب المصباح عن رويس وروح وغيرهما وجميع رواة يعقوب إدغام كل ما ادغمه أبو عمرو من حروف المعجم",
+     "gives": [
+      {
+       "way": "merged",
+       "readers": [
+        "yaqub.ruways",
+        "yaqub.rawh"
+       ]
+      }
+     ],
+     "note": "Reported from al-Miṣbāḥ. The page goes on that Abū Ḥayyān has it too, and 1/303 adds \"and so we read to his students from him, and sometimes we took it from him\", and that it is what al-Zubayrī transmits from Rawḥ, Ruways and the other companions of Yaʿqūb."
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "91",
+     "quote": "وأما المتحركة فربما أدغم وربما أظهر",
+     "gives": [
+      {
+       "way": "merged",
+       "readers": [
+        "abu-amr"
+       ]
+      },
+      {
+       "way": "separate",
+       "readers": [
+        "abu-amr"
+       ]
+      }
+     ],
+     "note": "The sentence is about Abū ʿAmr and two like or near letters that meet when the first has a vowel."
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "95",
+     "quote": "وأما الحروف المتحركة فقد قرأنا بإدغامها في رواية اليزيدي وشجاع جميعاً إلا أنه على ما وصفته عنه، ولم يوافقه عليه أحد من هؤلاء الأئمة أعني على إدغام الحروف المتحركة إلا حمزة رحمه الله فانه وافقه على ادغام قوله ( بيت طائفة )",
+     "gives": [
+      {
+       "way": "merged",
+       "readers": [
+        "abu-amr"
+       ]
+      },
+      {
+       "way": "separate",
+       "rest_of": "ten",
+       "except": [
+        "abu-amr"
+       ]
+      }
+     ],
+     "note": "\"With him\" is with Abū ʿAmr. Ḥamzah agrees only in the few words that the page names, so by the rule itself he keeps the letters apart."
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "116",
+     "quote": "وكان أبو عمرو إذا التقى الحرفان وهما من كلمتين على مثال واحد متحركين أسكن الأول وأدغمه فى الثانى",
+     "gives": [
+      {
+       "way": "merged",
+       "readers": [
+        "abu-amr"
+       ]
+      }
+     ],
+     "note": "On two like letters. Pages 117-118 go on to near letters. Al-Nashr 1/275 counts this book among those that do not mention the great idghām, but this edition has it."
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "116",
+     "quote": "وكان عاصم لا يدغم ولا يرى الإدغام إلا فيما لا يجوز إظهاره",
+     "gives": [
+      {
+       "way": "separate",
+       "readers": [
+        "asim"
+       ]
+      }
+     ]
+    }
+   ],
+   "why": [],
+   "note": "Abū ʿAmr's merging is his general rule, which has its own page: texts/rules/idgham-kabir.md. The texts of this surah do not carry that rule elsewhere. This word is entered because Ruways merges it too. The merging is heard only when the two words are read without a stop between them.",
+   "together": true
+  },
+  {
    "id": "2.laysa-al-birr",
    "places": {
     "2:177:2": "ٱلْبِرَّ"
@@ -20646,7 +22543,7 @@
        ]
       }
      ],
-     "note": "The page goes on that he begins with the kasrah and then gives it a touch of the ḍammah."
+     "note": "At the end of the list of these words, after الجيوب, the page adds: he begins with the kasrah and then gives it a touch of the ḍammah."
     },
     {
      "book": "sabah-dayf-1972",

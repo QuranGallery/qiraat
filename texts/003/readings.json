@@ -15269,11 +15269,11 @@
       "sad": {
        "status": "unverified",
        "evidence": [
-        2,
-        4
+        3,
+        5
        ],
        "agrees": [
-        12
+        13
        ]
       }
      },
@@ -15285,11 +15285,11 @@
       "sad": {
        "status": "unverified",
        "evidence": [
-        2,
-        4
+        3,
+        5
        ],
        "agrees": [
-        12
+        13
        ]
       }
      },
@@ -15301,18 +15301,18 @@
       "sad": {
        "status": "unverified",
        "evidence": [
-        2,
-        4
+        3,
+        5
        ],
        "agrees": [
-        12
+        13
        ]
       }
      },
      "elsewhere": {},
      "rejected": {
       "sin": [
-       12
+       13
       ]
      }
     },
@@ -15321,21 +15321,21 @@
       "sin": {
        "status": "unverified",
        "evidence": [
-        2,
         3,
-        4
+        4,
+        5
        ],
        "agrees": []
       }
      },
      "elsewhere": {
       "sad": [
-       12
+       13
       ]
      },
      "rejected": {
       "sin": [
-       12
+       13
       ]
      }
     },
@@ -15344,11 +15344,11 @@
       "sad": {
        "status": "unverified",
        "evidence": [
-        2,
-        4
+        3,
+        5
        ],
        "agrees": [
-        12
+        13
        ]
       }
      },
@@ -15360,11 +15360,11 @@
       "sad": {
        "status": "unverified",
        "evidence": [
-        2,
-        4
+        3,
+        5
        ],
        "agrees": [
-        12
+        13
        ]
       }
      },
@@ -15376,11 +15376,11 @@
       "sad": {
        "status": "unverified",
        "evidence": [
-        2,
-        4
+        3,
+        5
        ],
        "agrees": [
-        12
+        13
        ]
       }
      },
@@ -15392,11 +15392,11 @@
       "sad": {
        "status": "unverified",
        "evidence": [
-        2,
-        4
+        3,
+        5
        ],
        "agrees": [
-        12
+        13
        ]
       }
      },
@@ -15408,11 +15408,11 @@
       "sad": {
        "status": "unverified",
        "evidence": [
-        2,
-        4
+        3,
+        5
        ],
        "agrees": [
-        12
+        13
        ]
       }
      },
@@ -15424,11 +15424,11 @@
       "sad": {
        "status": "unverified",
        "evidence": [
-        2,
-        4
+        3,
+        5
        ],
        "agrees": [
-        12
+        13
        ]
       }
      },
@@ -15440,12 +15440,12 @@
       "ishmam": {
        "status": "unverified",
        "evidence": [
-        2,
         3,
-        4
+        4,
+        5
        ],
        "agrees": [
-        9
+        10
        ]
       }
      },
@@ -15457,16 +15457,20 @@
       "sad": {
        "status": "unverified",
        "evidence": [
-        2,
-        4
+        3,
+        5
        ],
        "agrees": [
-        10,
-        11
+        11,
+        12
        ]
       }
      },
-     "elsewhere": {},
+     "elsewhere": {
+      "ishmam": [
+       2
+      ]
+     },
      "rejected": {}
     },
     "kisai.abu-al-harith": {
@@ -15474,11 +15478,11 @@
       "sad": {
        "status": "unverified",
        "evidence": [
-        2,
-        4
+        3,
+        5
        ],
        "agrees": [
-        12
+        13
        ]
       }
      },
@@ -15490,11 +15494,11 @@
       "sad": {
        "status": "unverified",
        "evidence": [
-        2,
-        4
+        3,
+        5
        ],
        "agrees": [
-        12
+        13
        ]
       }
      },
@@ -15506,10 +15510,10 @@
       "sad": {
        "status": "unverified",
        "evidence": [
-        4
+        5
        ],
        "agrees": [
-        12
+        13
        ]
       }
      },
@@ -15521,10 +15525,10 @@
       "sad": {
        "status": "unverified",
        "evidence": [
-        4
+        5
        ],
        "agrees": [
-        12
+        13
        ]
       }
      },
@@ -15536,11 +15540,11 @@
       "sin": {
        "status": "unverified",
        "evidence": [
-        4,
-        5
+        5,
+        6
        ],
        "agrees": [
-        12
+        13
        ]
       }
      },
@@ -15552,10 +15556,10 @@
       "sad": {
        "status": "unverified",
        "evidence": [
-        4
+        5
        ],
        "agrees": [
-        12
+        13
        ]
       }
      },
@@ -15567,11 +15571,11 @@
       "sad": {
        "status": "unverified",
        "evidence": [
-        4,
-        5
+        5,
+        6
        ],
        "agrees": [
-        12
+        13
        ]
       }
      },
@@ -15583,11 +15587,11 @@
       "sad": {
        "status": "unverified",
        "evidence": [
-        4,
-        5
+        5,
+        6
        ],
        "agrees": [
-        12
+        13
        ]
       }
      },
@@ -15601,7 +15605,7 @@
       "sad": {
        "status": "unverified",
        "evidence": [
-        7
+        8
        ],
        "agrees": []
       }
@@ -15614,7 +15618,7 @@
       "sad": {
        "status": "unverified",
        "evidence": [
-        7
+        8
        ],
        "agrees": []
       }
@@ -15627,7 +15631,7 @@
       "sad": {
        "status": "unverified",
        "evidence": [
-        7
+        8
        ],
        "agrees": []
       }
@@ -15635,7 +15639,7 @@
      "elsewhere": {},
      "rejected": {
       "sin": [
-       12
+       13
       ]
      }
     },
@@ -15644,14 +15648,14 @@
       "sad": {
        "status": "unverified",
        "evidence": [
-        7
+        8
        ],
        "agrees": []
       },
       "sin": {
        "status": "unverified",
        "evidence": [
-        6
+        7
        ],
        "agrees": []
       }
@@ -15659,102 +15663,11 @@
      "elsewhere": {},
      "rejected": {
       "sin": [
-       12
+       13
       ]
      }
     },
     "abu-amr.duri": {
-     "ways": {
-      "sad": {
-       "status": "unverified",
-       "evidence": [
-        7
-       ],
-       "agrees": []
-      }
-     },
-     "elsewhere": {},
-     "rejected": {}
-    },
-    "abu-amr.susi": {
-     "ways": {
-      "sad": {
-       "status": "unverified",
-       "evidence": [
-        7
-       ],
-       "agrees": []
-      }
-     },
-     "elsewhere": {},
-     "rejected": {}
-    },
-    "ibn-amir.hisham": {
-     "ways": {
-      "sad": {
-       "status": "unverified",
-       "evidence": [
-        7
-       ],
-       "agrees": []
-      }
-     },
-     "elsewhere": {},
-     "rejected": {}
-    },
-    "ibn-amir.ibn-dhakwan": {
-     "ways": {
-      "sad": {
-       "status": "unverified",
-       "evidence": [
-        7
-       ],
-       "agrees": []
-      }
-     },
-     "elsewhere": {},
-     "rejected": {}
-    },
-    "asim.shubah": {
-     "ways": {
-      "sad": {
-       "status": "unverified",
-       "evidence": [
-        7
-       ],
-       "agrees": []
-      }
-     },
-     "elsewhere": {},
-     "rejected": {}
-    },
-    "asim.hafs": {
-     "ways": {
-      "sad": {
-       "status": "unverified",
-       "evidence": [
-        7
-       ],
-       "agrees": []
-      }
-     },
-     "elsewhere": {},
-     "rejected": {}
-    },
-    "hamzah.khalaf": {
-     "ways": {
-      "ishmam": {
-       "status": "unverified",
-       "evidence": [
-        7
-       ],
-       "agrees": []
-      }
-     },
-     "elsewhere": {},
-     "rejected": {}
-    },
-    "hamzah.khallad": {
      "ways": {
       "sad": {
        "status": "unverified",
@@ -15767,12 +15680,107 @@
      "elsewhere": {},
      "rejected": {}
     },
+    "abu-amr.susi": {
+     "ways": {
+      "sad": {
+       "status": "unverified",
+       "evidence": [
+        8
+       ],
+       "agrees": []
+      }
+     },
+     "elsewhere": {},
+     "rejected": {}
+    },
+    "ibn-amir.hisham": {
+     "ways": {
+      "sad": {
+       "status": "unverified",
+       "evidence": [
+        8
+       ],
+       "agrees": []
+      }
+     },
+     "elsewhere": {},
+     "rejected": {}
+    },
+    "ibn-amir.ibn-dhakwan": {
+     "ways": {
+      "sad": {
+       "status": "unverified",
+       "evidence": [
+        8
+       ],
+       "agrees": []
+      }
+     },
+     "elsewhere": {},
+     "rejected": {}
+    },
+    "asim.shubah": {
+     "ways": {
+      "sad": {
+       "status": "unverified",
+       "evidence": [
+        8
+       ],
+       "agrees": []
+      }
+     },
+     "elsewhere": {},
+     "rejected": {}
+    },
+    "asim.hafs": {
+     "ways": {
+      "sad": {
+       "status": "unverified",
+       "evidence": [
+        8
+       ],
+       "agrees": []
+      }
+     },
+     "elsewhere": {},
+     "rejected": {}
+    },
+    "hamzah.khalaf": {
+     "ways": {
+      "ishmam": {
+       "status": "unverified",
+       "evidence": [
+        8
+       ],
+       "agrees": []
+      }
+     },
+     "elsewhere": {},
+     "rejected": {}
+    },
+    "hamzah.khallad": {
+     "ways": {
+      "sad": {
+       "status": "unverified",
+       "evidence": [
+        9
+       ],
+       "agrees": []
+      }
+     },
+     "elsewhere": {
+      "ishmam": [
+       2
+      ]
+     },
+     "rejected": {}
+    },
     "kisai.abu-al-harith": {
      "ways": {
       "sad": {
        "status": "unverified",
        "evidence": [
-        7
+        8
        ],
        "agrees": []
       }
@@ -15785,7 +15793,7 @@
       "sad": {
        "status": "unverified",
        "evidence": [
-        7
+        8
        ],
        "agrees": []
       }
@@ -15798,7 +15806,7 @@
       "sad": {
        "status": "unverified",
        "evidence": [
-        7
+        8
        ],
        "agrees": []
       }
@@ -15811,7 +15819,7 @@
       "sad": {
        "status": "unverified",
        "evidence": [
-        7
+        8
        ],
        "agrees": []
       }
@@ -15824,7 +15832,7 @@
       "sin": {
        "status": "unverified",
        "evidence": [
-        6
+        7
        ],
        "agrees": []
       }
@@ -15837,7 +15845,7 @@
       "sad": {
        "status": "unverified",
        "evidence": [
-        7
+        8
        ],
        "agrees": []
       }
@@ -15850,7 +15858,7 @@
       "sad": {
        "status": "unverified",
        "evidence": [
-        7
+        8
        ],
        "agrees": []
       }
@@ -15863,7 +15871,7 @@
       "sad": {
        "status": "unverified",
        "evidence": [
-        7
+        8
        ],
        "agrees": []
       }

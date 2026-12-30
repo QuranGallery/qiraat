@@ -510,7 +510,7 @@ By the path of al-Shāṭibiyyah and al-Durrah. A stroke separates two ways of t
 24. 3:49:16
    - ka-hayyati: the hamzah becomes a yāʾ and the two yāʾs are joined. *unverified*: *Taḥbīr al-Taysīr* p. 223; *al-Durrah* p. 17, verse 33-34.
 
-   How long Warsh by al-Azraq draws the yāʾ is told with the rules of madd. Al-Mabsūṭ, p. 105, says only that Abū Jaʿfar leaves the hamzah of this word, and not what stands in its place.
+   How long Warsh by al-Azraq draws the yāʾ is told with the rules of madd. Al-Mabsūṭ, p. 105, says that Abū Jaʿfar leaves the hamzah of this word, and prints it with a shaddah on the yāʾ.
 
 25. 3:49:17
    - aṭ-ṭāʾiri, with an alif and a hamzah. *unverified*: *Taḥbīr al-Taysīr* p. 323; *al-Durrah* p. 23, verse 87; *al-Nashr* 2/240.

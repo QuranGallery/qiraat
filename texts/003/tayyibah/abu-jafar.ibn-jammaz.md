@@ -511,7 +511,7 @@ By the path of Ṭayyibat al-Nashr. A stroke separates two ways of the same read
    - ka-hayʾati. *unverified*: *al-Nashr* 1/405.
    - ka-hayyati: the hamzah becomes a yāʾ and the two yāʾs are joined. *unverified*: *al-Nashr* 1/405.
 
-   How long Warsh by al-Azraq draws the yāʾ is told with the rules of madd. Al-Mabsūṭ, p. 105, says only that Abū Jaʿfar leaves the hamzah of this word, and not what stands in its place.
+   How long Warsh by al-Azraq draws the yāʾ is told with the rules of madd. Al-Mabsūṭ, p. 105, says that Abū Jaʿfar leaves the hamzah of this word, and prints it with a shaddah on the yāʾ.
 
    > From Ibn Wardān by the ways of Ibn Hārūn and al-Hudhalī, and from Ibn Jammāz by al-Dūrī and others. The page also has one report from Ibn Wardān of a yāʾ of middle length.
 

@@ -42,7 +42,7 @@ By the path of al-Shāṭibiyyah and al-Durrah. A stroke separates two ways of t
    The joining is heard only when reading on. All agree that the mīm has no vowel when one stops on it (al-Nashr, ed. al-Ḍabbāʿ, 1/274).
 
 6. 1:3:2, 1:4:1
-   - The two mīms kept apart. *unverified*: *al-Durrah* p. 14, verse 14.
+   - The two mīms kept apart. *unverified*: *al-Nashr* 1/300; *al-Durrah* p. 14, verse 14.
 
    The merging is heard only when the two verses are read without a stop between them. It follows from the general rule on merging a letter that has a vowel, which has its own page: texts/rules/idgham-kabir.md.
 

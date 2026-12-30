@@ -515,7 +515,7 @@ By the path of Ṭayyibat al-Nashr. A stroke separates two ways of the same read
 24. 3:49:16
    - ka-hayʾati. *unverified*: *al-Nashr* 1/405.
 
-   How long Warsh by al-Azraq draws the yāʾ is told with the rules of madd. Al-Mabsūṭ, p. 105, says only that Abū Jaʿfar leaves the hamzah of this word, and not what stands in its place.
+   How long Warsh by al-Azraq draws the yāʾ is told with the rules of madd. Al-Mabsūṭ, p. 105, says that Abū Jaʿfar leaves the hamzah of this word, and prints it with a shaddah on the yāʾ.
 
 25. 3:49:17
    - aṭ-ṭayri. *unverified*: *al-Nashr* 2/240.
@@ -534,6 +534,7 @@ By the path of Ṭayyibat al-Nashr. A stroke separates two ways of the same read
 
 28. 3:51:7, 3:101:16
    - With a pure ṣād. *unverified*: *al-Nashr* 1/272.
+   - Not of this path: With ishmām: a sound between ṣād and zāy. A book of another route has it for this reader: *al-Sabʿah* p. 106.
 
    The rule is one for the whole Quran, with and without the article. The books give it in al-Fātiḥah.
 

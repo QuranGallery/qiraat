@@ -511,7 +511,7 @@ By the path of al-Shāṭibiyyah and al-Durrah. A stroke separates two ways of t
 24. 3:49:16
    - ka-hayʾati. *unverified*: *al-Nashr* 1/405.
 
-   How long Warsh by al-Azraq draws the yāʾ is told with the rules of madd. Al-Mabsūṭ, p. 105, says only that Abū Jaʿfar leaves the hamzah of this word, and not what stands in its place.
+   How long Warsh by al-Azraq draws the yāʾ is told with the rules of madd. Al-Mabsūṭ, p. 105, says that Abū Jaʿfar leaves the hamzah of this word, and prints it with a shaddah on the yāʾ.
 
 25. 3:49:17
    - aṭ-ṭayri. *unverified*: *Taḥbīr al-Taysīr* p. 323; *al-Nashr* 2/240.

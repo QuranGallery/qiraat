@@ -713,7 +713,7 @@ Whether the yāʾ after it takes a vowel is told with the yāʾs of the speaker.
 | hamzah | Nāfiʿ, Ibn Kathīr, Abū ʿAmr, Ibn ʿĀmir, ʿĀṣim, Ḥamzah, al-Kisāʾī, Yaʿqūb, Khalaf (one of the ten) | Nāfiʿ, Ibn Kathīr, Abū ʿAmr, Ibn ʿĀmir, ʿĀṣim, Ḥamzah, al-Kisāʾī, Abū Jaʿfar, Yaʿqūb, Khalaf (one of the ten) |
 | idgham | Abū Jaʿfar | Abū Jaʿfar |
 
-How long Warsh by al-Azraq draws the yāʾ is told with the rules of madd. Al-Mabsūṭ, p. 105, says only that Abū Jaʿfar leaves the hamzah of this word, and not what stands in its place.
+How long Warsh by al-Azraq draws the yāʾ is told with the rules of madd. Al-Mabsūṭ, p. 105, says that Abū Jaʿfar leaves the hamzah of this word, and prints it with a shaddah on the yāʾ.
 
 - *Taḥbīr al-Taysīr* p. 223 (al-Shāṭibiyyah and al-Durrah). idgham: Abū Jaʿfar. From the chapter on the single hamzah, in the words added for Abū Jaʿfar. The sentence begins on page 222, and he is the one spoken of there.
   <br><span dir="rtl" lang="ar">(كهيئة) ياءً ويدغم الياء الأولى فيها وهو في آل عمران والمائدة</span>
@@ -814,7 +814,7 @@ The same in البيوت and in بيوت, wherever they come.
   <br><span dir="rtl" lang="ar">روى المسيبى وقالون: (البيوت) بكسر الباء وحدها</span>
 - *al-Sabʿah* p. 178 (its own route). damm: Warsh from Nāfiʿ.
   <br><span dir="rtl" lang="ar">وقال ورش عن نافع: إنه ضم ذلك كله والباء من (البيوت)</span>
-- *al-Sabʿah* p. 179 (its own route). kasr: Shuʿbah from ʿĀṣim. The page goes on that he begins with the kasrah and then gives it a touch of the ḍammah.
+- *al-Sabʿah* p. 179 (its own route). kasr: Shuʿbah from ʿĀṣim. At the end of the list of these words, after الجيوب, the page adds: he begins with the kasrah and then gives it a touch of the ḍammah.
   <br><span dir="rtl" lang="ar">فروى يحيى بن آدم، عن أبى بكر، عنه: أنه كسر الباء من (البيوت)</span>
 - *al-Sabʿah* p. 179 (its own route). damm: Ḥafṣ from ʿĀṣim. The author calls this report a mistake. The page goes on with another report from Ḥafṣ, with the ḍammah in all of them.
   <br><span dir="rtl" lang="ar">وروى هبيرة، عن حفص عن عاصم: أنه كان يكسر الشين من (شيوخا) وحدها ويضم الباقى</span>
@@ -841,7 +841,7 @@ The same in البيوت and in بيوت, wherever they come.
 |---|---|---|
 | sad | Nāfiʿ⁺, al-Bazzī from Ibn Kathīr⁺, [Qunbul from Ibn Kathīr], Abū ʿAmr⁺, Ibn ʿĀmir⁺, ʿĀṣim⁺, Khallād from Ḥamzah⁺, al-Kisāʾī⁺, Abū Jaʿfar⁺, Rawḥ from Yaʿqūb⁺, Khalaf (one of the ten)⁺ | Nāfiʿ, Ibn Kathīr, Abū ʿAmr, Ibn ʿĀmir, ʿĀṣim, Khallād from Ḥamzah, al-Kisāʾī, Abū Jaʿfar, Rawḥ from Yaʿqūb, Khalaf (one of the ten) |
 | sin | [al-Bazzī from Ibn Kathīr *wrong*], Qunbul from Ibn Kathīr [Qunbul from Ibn Kathīr *wrong*], Ruways from Yaʿqūb⁺ | [al-Bazzī from Ibn Kathīr *wrong*], Qunbul from Ibn Kathīr [Qunbul from Ibn Kathīr *wrong*], Ruways from Yaʿqūb |
-| ishmam | Khalaf from Ḥamzah⁺ | Khalaf from Ḥamzah |
+| ishmam | Khalaf from Ḥamzah⁺, [Khallād from Ḥamzah] | Khalaf from Ḥamzah, [Khallād from Ḥamzah] |
 
 The rule is one for the whole Quran, with and without the article. The books give it in al-Fātiḥah.
 
@@ -849,11 +849,13 @@ The rule is one for the whole Quran, with and without the article. The books giv
   <br><span dir="rtl" lang="ar">فقرأ ابن كثير: (السِّرَٰط) بالسين فى كل القرآن فى رواية القوَّاس وعُبَيْد بن عَقِيل، عن شبل</span>
 - *al-Sabʿah* p. 105 (its own route). sad: al-Bazzī from Ibn Kathīr.
   <br><span dir="rtl" lang="ar">وروى البَزِّى وعبد الوهاب بن فُلَيْح، عن أصحابهما، عن ابن كثير: بالصاد فى كل القرآن</span>
-- *al-Taysīr* p. 129-130 (al-Shāṭibiyyah and al-Durrah). ishmam: Khalaf from Ḥamzah; sin: Qunbul from Ibn Kathīr; sad: the rest of the seven, worked out by us as Nāfiʿ, Abū ʿAmr, Ibn ʿĀmir, ʿĀṣim, al-Kisāʾī, al-Bazzī from Ibn Kathīr, Khallād from Ḥamzah. Khallād has the ishmām only in the first word of al-Fātiḥah, so here he is among the rest.
+- *al-Sabʿah* p. 106 (its own route). ishmam: Ḥamzah; sad: the rest of the seven, worked out by us as Nāfiʿ, Abū ʿAmr, Ibn ʿĀmir, ʿĀṣim, al-Kisāʾī. Abū ʿAmr is counted among the rest. The page before gives other reports from him. The page adds that Khallād says of his teacher Sulaym that he read this word only with ṣād, but for the prayer.
+  <br><span dir="rtl" lang="ar">الباقون: (الصِّرَٰط) بالصاد، غير أن حمزة كان يسمِّن الصاد، فيلفظ بها بين الصاد والزاى، ولا يضبطها الكتاب</span>
+- *al-Taysīr* p. 129-130 (al-Shāṭibiyyah and al-Durrah). ishmam: Khalaf from Ḥamzah; sin: Qunbul from Ibn Kathīr; sad: the rest of the seven, worked out by us as Nāfiʿ, Abū ʿAmr, Ibn ʿĀmir, ʿĀṣim, al-Kisāʾī, al-Bazzī from Ibn Kathīr, Khallād from Ḥamzah. Khallād has the ishmām only in الصراط المستقيم (1:6), so here he is among the rest.
   <br><span dir="rtl" lang="ar">خلف: ﴿ٱلصِّرَٰطَ﴾، و﴿صِرَٰطَ﴾ حيث وقعا بإشمام الصاد الزاي، وخلّاد بإشمامها الزاي في قوله ﷿: ﴿ٱلصِّرَٰطَ ٱلْمُسْتَقِيمَ﴾ هنا خاصة، وقنبل بالسين حيث وقع. والباقون بالصاد</span>
-- *al-Shāṭibiyyah* p. 9, verse 108-109 (al-Shāṭibiyyah and al-Durrah). sin: Qunbul from Ibn Kathīr; ishmam: Khalaf from Ḥamzah. For Khallād the verse gives the ishmām only to the first word, in al-Fātiḥah.
+- *al-Shāṭibiyyah* p. 9, verse 108-109 (al-Shāṭibiyyah and al-Durrah). sin: Qunbul from Ibn Kathīr; ishmam: Khalaf from Ḥamzah. For Khallād the verse gives the ishmām only to the first of these words, الصراط in 1:6.
   <br><span dir="rtl" lang="ar">وعند سراط والسراط ل قنبلا بحيث أتى والصاد زايا أشمها لدى خلف واشمم لخلاد الاولا</span>
-- *Taḥbīr al-Taysīr* p. 186 (al-Shāṭibiyyah and al-Durrah). ishmam: Khalaf from Ḥamzah; sin: Qunbul from Ibn Kathīr, Ruways from Yaʿqūb; sad: the rest of the ten, worked out by us as Nāfiʿ, Abū ʿAmr, Ibn ʿĀmir, ʿĀṣim, al-Kisāʾī, Abū Jaʿfar, Khalaf (one of the ten), al-Bazzī from Ibn Kathīr, Khallād from Ḥamzah, Rawḥ from Yaʿqūb. Khallād has the ishmām only in the first word of al-Fātiḥah, so here he is among the rest.
+- *Taḥbīr al-Taysīr* p. 186 (al-Shāṭibiyyah and al-Durrah). ishmam: Khalaf from Ḥamzah; sin: Qunbul from Ibn Kathīr, Ruways from Yaʿqūb; sad: the rest of the ten, worked out by us as Nāfiʿ, Abū ʿAmr, Ibn ʿĀmir, ʿĀṣim, al-Kisāʾī, Abū Jaʿfar, Khalaf (one of the ten), al-Bazzī from Ibn Kathīr, Khallād from Ḥamzah, Rawḥ from Yaʿqūb. Khallād has the ishmām only in الصراط المستقيم (1:6), so here he is among the rest.
   <br><span dir="rtl" lang="ar">[وخلف عن حمزة]: الصراط وصراط حيث وقعا بإشمام الصاد [الزاي]، وخلاد بإشمامها الزاي في قوله تعالى: (الصراط المستقيم) [هنا] خاصة، وقنبل ورويس بالسين حيث وقعا، والباقون بالصاد</span>
 - *al-Durrah* p. 14, verse 10-11 (al-Shāṭibiyyah and al-Durrah). sad: Khalaf (one of the ten); sin: Ruways from Yaʿqūb. The letter fāʾ stands for Khalaf, one of the ten, and ṭāʾ for Ruways.
   <br><span dir="rtl" lang="ar">والصراط فه اسجلا وبالسين طب</span>
@@ -861,7 +863,7 @@ The rule is one for the whole Quran, with and without the article. The books giv
   <br><span dir="rtl" lang="ar">فرواه رويس حيث وقع وكيف أتى بالسين. واختلف عن قنبل فرواه عنه بالسين كذلك ابن مجاهد</span>
 - *al-Nashr* 1/272 (Ṭayyibat al-Nashr). sad: Qunbul from Ibn Kathīr; ishmam: Khalaf from Ḥamzah; sad: the rest of the ten, worked out by us as Nāfiʿ, Abū ʿAmr, Ibn ʿĀmir, ʿĀṣim, al-Kisāʾī, Abū Jaʿfar, Khalaf (one of the ten), al-Bazzī from Ibn Kathīr, Rawḥ from Yaʿqūb. For Qunbul this is the way of Ibn Shanabūdh and of the others who transmit from him. Khallād is treated in the next sentence of the page.
   <br><span dir="rtl" lang="ar">ورواه عنه ابن شنبوذ بالصاد؛ وكذلك سائر الرواة عن قنبل وبذلك قرأ الباقون إلا حمزة فروى عنه خلف بإشمام الصاد الزاى فى جميع القرآن</span>
-- *al-Nashr* 1/272 (Ṭayyibat al-Nashr). sad: Khallād from Ḥamzah. Four ways are told: the ishmām in the first word of al-Fātiḥah alone, in its two words alone, in every word that has the article, or nowhere. This word has no article and is in another surah, so all four give the ṣād here. The page then tells the ishmām both with and without the article from Khallād, by one report and by what al-Mubhij seems to say.
+- *al-Nashr* 1/272 (Ṭayyibat al-Nashr). sad: Khallād from Ḥamzah. Four ways are told: the ishmām in the first ṣirāṭ of al-Fātiḥah (1:6) alone, in the two there alone, in every word that has the article, or nowhere. This word has no article and is in another surah, so all four give the ṣād here. The page then tells the ishmām both with and without the article from Khallād, by one report and by what al-Mubhij seems to say.
   <br><span dir="rtl" lang="ar">واختلف عن خلاد فى اشمام الأول فقط أو حرفى الفاتحة خاصة أو المعروف باللام فى جميع القرآن أو لا إشمام فى شىء</span>
 - *al-Mabsūṭ* p. 86 (its own route). ishmam: Khalaf from Ḥamzah. The page names Ḥamzah in all the transmissions but one. Khallād is treated separately on p. 87.
   <br><span dir="rtl" lang="ar">قرأ حمزة وحده (الصراط) بإشمام الزاي كل القرآن في جميع الروايات عنه إلا رواية عبد الله بن صالح العجلي</span>

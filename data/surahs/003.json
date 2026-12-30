@@ -8639,7 +8639,7 @@
     }
    ],
    "why": [],
-   "note": "How long Warsh by al-Azraq draws the yāʾ is told with the rules of madd. Al-Mabsūṭ, p. 105, says only that Abū Jaʿfar leaves the hamzah of this word, and not what stands in its place."
+   "note": "How long Warsh by al-Azraq draws the yāʾ is told with the rules of madd. Al-Mabsūṭ, p. 105, says that Abū Jaʿfar leaves the hamzah of this word, and prints it with a shaddah on the yāʾ."
   },
   {
    "id": "3.al-tayr",
@@ -9194,7 +9194,7 @@
        ]
       }
      ],
-     "note": "The page goes on that he begins with the kasrah and then gives it a touch of the ḍammah."
+     "note": "At the end of the list of these words, after الجيوب, the page adds: he begins with the kasrah and then gives it a touch of the ḍammah."
     },
     {
      "book": "sabah-dayf-1972",
@@ -9360,6 +9360,27 @@
      ]
     },
     {
+     "book": "sabah-dayf-1972",
+     "page": "106",
+     "quote": "الباقون: (الصِّرَٰط) بالصاد، غير أن حمزة كان يسمِّن الصاد، فيلفظ بها بين الصاد والزاى، ولا يضبطها الكتاب",
+     "gives": [
+      {
+       "way": "ishmam",
+       "readers": [
+        "hamzah"
+       ]
+      },
+      {
+       "way": "sad",
+       "rest_of": "seven",
+       "except": [
+        "ibn-kathir"
+       ]
+      }
+     ],
+     "note": "Abū ʿAmr is counted among the rest. The page before gives other reports from him. The page adds that Khallād says of his teacher Sulaym that he read this word only with ṣād, but for the prayer."
+    },
+    {
      "book": "taysir-shaghdali-1436",
      "page": "129-130",
      "paths": [
@@ -9384,7 +9405,7 @@
        "rest_of": "seven"
       }
      ],
-     "note": "Khallād has the ishmām only in the first word of al-Fātiḥah, so here he is among the rest."
+     "note": "Khallād has the ishmām only in الصراط المستقيم (1:6), so here he is among the rest."
     },
     {
      "book": "shatibiyyah-zubi-1431",
@@ -9408,7 +9429,7 @@
        ]
       }
      ],
-     "note": "For Khallād the verse gives the ishmām only to the first word, in al-Fātiḥah."
+     "note": "For Khallād the verse gives the ishmām only to the first of these words, الصراط in 1:6."
     },
     {
      "book": "tahbir-qudah-1421",
@@ -9436,7 +9457,7 @@
        "rest_of": "ten"
       }
      ],
-     "note": "Khallād has the ishmām only in the first word of al-Fātiḥah, so here he is among the rest."
+     "note": "Khallād has the ishmām only in الصراط المستقيم (1:6), so here he is among the rest."
     },
     {
      "book": "durrah-zubi-1414",
@@ -9526,7 +9547,7 @@
        ]
       }
      ],
-     "note": "Four ways are told: the ishmām in the first word of al-Fātiḥah alone, in its two words alone, in every word that has the article, or nowhere. This word has no article and is in another surah, so all four give the ṣād here. The page then tells the ishmām both with and without the article from Khallād, by one report and by what al-Mubhij seems to say."
+     "note": "Four ways are told: the ishmām in the first ṣirāṭ of al-Fātiḥah (1:6) alone, in the two there alone, in every word that has the article, or nowhere. This word has no article and is in another surah, so all four give the ṣād here. The page then tells the ishmām both with and without the article from Khallād, by one report and by what al-Mubhij seems to say."
     },
     {
      "book": "mabsut-hakimi-1401",

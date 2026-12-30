@@ -805,7 +805,7 @@
        "rest_of": "seven"
       }
      ],
-     "note": "Khallād has ishmām only in the first word, so here he is among the rest."
+     "note": "Khallād has the ishmām only in الصراط المستقيم (1:6), so here he is among the rest."
     },
     {
      "book": "shatibiyyah-zubi-1431",
@@ -857,7 +857,7 @@
        "rest_of": "ten"
       }
      ],
-     "note": "Khallād has ishmām only in the first word, so here he is among the rest."
+     "note": "Khallād has the ishmām only in الصراط المستقيم (1:6), so here he is among the rest."
     },
     {
      "book": "durrah-zubi-1414",
@@ -1797,6 +1797,7 @@
      "book": "nashr-dabba",
      "page": "1/300",
      "paths": [
+      "shatibiyyah-durrah",
       "tayyibah"
      ],
      "quote": "ووافقه يعقوب على إدغام الباء فى موضع واحد وهو والصاحب بالجنب",
