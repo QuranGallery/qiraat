@@ -88,6 +88,20 @@ comes first.
   difference is recorded. Pause marks and verse numbers are not words. The boundaries come from the printed page, never from a dataset.
 - **Every riwāyah has its own numbers.** Its surahs, verses and words are counted on its own text, and each word also keeps its place on
   the ruler below, so that a riwāyah can be read alone or compared.
+- **One common number for every place.** Besides its own numbers, every word place and every letter place has a common number, the same
+  for all riwāyahs and all muṣḥafs, by which they are compared. These rules are fixed before the first number is given:
+  1. A place exists if any one of the twenty transmitters has a word there. Whoever has none is shown as empty there, never left out.
+     In 9:100 `مِن` has a place of its own, which is empty for all but Ibn Kathīr.
+  2. The same word in another form keeps its number: other vowels, letters or spelling are a difference inside the place, not a new place.
+  3. The number belongs to the position, not to the word that stands in it. When two words change places, as in 3:195 and 9:111, the
+     numbers stay, the words in them differ, and the two differences are linked as one.
+  4. When one reading has one word where another has two, the two places stay and the one word covers both. In 10:16 `وَلَآ أَدْرَىٰكُم` is
+     two words, and in the other reading `وَلَأَدْرَىٰكُم` is one.
+  5. Letters follow the same rules inside their word: a letter that only some have gets a place of its own, empty for the others.
+  6. The end of a verse changes no word number. Where the counting systems divide verses differently, only the verse numbers differ.
+  7. A number is permanent. It is never changed or given to something else. The order is written separately, so that a place found later
+     moves nothing.
+  8. A case that these rules do not settle is recorded as open and gets no number until a rule for it is written here.
 - **The number of words is not fixed.** A reading may have a word that another does not, or join two words into one. The format must
   allow a reading to match no word, one word or several, and a place to lie between two words. In 9:100 Ibn Kathīr reads `من تحتها`
   where the rest of the seven read `تحتها` (*al-Taysīr*, ed. Pretzl, edition not yet confirmed, p. 119).
