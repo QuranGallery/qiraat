@@ -450,7 +450,7 @@ Where: In أؤنبئكم (3:15), أأنزل (38:8) and أألقي (54:25), where
 ## Not entered yet
 
 - The words that some read as a question and others as a statement: 3:73, 7:81, 7:113, 7:123, 12:90, 19:66, 20:71, 26:49, 41:44, 43:19, 46:20, 56:66, 68:14, and the eleven passages with a question said twice. They belong to their own surahs, and are entered there as each surah comes, with who reads each.
-- أئمة and أآلهتنا as entries of their own. They are only in the notes, and will be entered at their verses.
+- أآلهتنا (43:58) as an entry of its own, and أئمة in the four places after 9:12, where it is entered. They will be entered at their verses.
 - Whether the readers not named have an alif between the two before a kasrah, by al-Taysīr and al-Nashr, or before a ḍammah, by al-Nashr. They name those who put an alif there, and we do not count silence about the rest as a statement.
 - How long the alif is when it stands between two hamzahs.
 - Why the readers differ. The pages for this chapter speak of it only in passing.

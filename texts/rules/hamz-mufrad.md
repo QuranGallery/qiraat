@@ -226,30 +226,28 @@ Where: When a hamzah with a fatḥah comes after a ḍammah and is the first let
 - **full**: The hamzah is said in full.
 - **waw**: The hamzah is turned into a wāw.
 
-A question mark means that the pages quoted here give no general statement for this reader.
-
 | Reader | By the path of al-Shāṭibiyyah and al-Durrah | By the path of Ṭayyibat al-Nashr |
 |---|---|---|
-| Qālūn from Nāfiʿ | full | **?** [full] |
+| Qālūn from Nāfiʿ | full | full |
 | Warsh from Nāfiʿ | waw | waw |
-| al-Bazzī from Ibn Kathīr | full | **?** [full] |
-| Qunbul from Ibn Kathīr | full | **?** [full] |
-| al-Dūrī from Abū ʿAmr | full | **?** |
-| al-Sūsī from Abū ʿAmr | full | **?** |
-| Hishām from Ibn ʿĀmir | full | **?** [full] |
-| Ibn Dhakwān from Ibn ʿĀmir | full | **?** [full] |
-| Shuʿbah from ʿĀṣim | full | **?** [full] |
-| Ḥafṣ from ʿĀṣim | full | **?** [full] |
-| Khalaf from Ḥamzah | full | **?** [full] |
-| Khallād from Ḥamzah | full | **?** [full] |
-| Abū al-Ḥārith from al-Kisāʾī | full | **?** [full] |
-| al-Dūrī from al-Kisāʾī | full | **?** [full] |
+| al-Bazzī from Ibn Kathīr | full | full |
+| Qunbul from Ibn Kathīr | full | full |
+| al-Dūrī from Abū ʿAmr | full | full |
+| al-Sūsī from Abū ʿAmr | full | full |
+| Hishām from Ibn ʿĀmir | full | full |
+| Ibn Dhakwān from Ibn ʿĀmir | full | full |
+| Shuʿbah from ʿĀṣim | full | full |
+| Ḥafṣ from ʿĀṣim | full | full |
+| Khalaf from Ḥamzah | full | full |
+| Khallād from Ḥamzah | full | full |
+| Abū al-Ḥārith from al-Kisāʾī | full | full |
+| al-Dūrī from al-Kisāʾī | full | full |
 | Ibn Wardān from Abū Jaʿfar | waw | waw |
 | Ibn Jammāz from Abū Jaʿfar | waw | waw |
-| Ruways from Yaʿqūb | full | **?** |
-| Rawḥ from Yaʿqūb | full | **?** |
-| Isḥāq from Khalaf (one of the ten) | full | **?** |
-| Idrīs from Khalaf (one of the ten) | full | **?** |
+| Ruways from Yaʿqūb | full | full |
+| Rawḥ from Yaʿqūb | full | full |
+| Isḥāq from Khalaf (one of the ten) | full | full |
+| Idrīs from Khalaf (one of the ten) | full | full |
 
 ### What the books say
 
@@ -273,6 +271,8 @@ A question mark means that the pages quoted here give no general statement for t
   <br><span dir="rtl" lang="ar">وأبدل يؤيد جد ونحو مؤجلا</span>
 - *al-Nashr* 1/395 (al-Shāṭibiyyah and al-Durrah, Ṭayyibat al-Nashr). waw: Abū Jaʿfar, Warsh from Nāfiʿ. The page names a difference from Ibn Wardān on يؤيد (3:13), and from Warsh on مؤذن.
   <br><span dir="rtl" lang="ar">فاتفق أبو جعفر وورش على إبدالها واواً</span>
+- *al-Nashr* 1/395 (al-Shāṭibiyyah and al-Durrah, Ṭayyibat al-Nashr). full: the rest of the ten, worked out by us as Ibn Kathīr, Abū ʿAmr, Ibn ʿĀmir, ʿĀṣim, Ḥamzah, al-Kisāʾī, Yaʿqūb, Khalaf (one of the ten), Qālūn from Nāfiʿ. This opens the seven cases of a hamzah with a vowel after a letter with a vowel. The pages then name those who lighten it. So the others say it in full. Ibn Wardān has the hamzah in يؤيد (3:13), by a difference from him, and Warsh by al-Aṣbahānī in مؤذن.
+  <br><span dir="rtl" lang="ar">فاختلفوا فى تخفيف الهمزة منه فى سبعة أحوال</span>
 - *al-Mabsūṭ* p. 104 (its own route). waw: Abū Jaʿfar. On Abū Jaʿfar, and on Shuʿbah by way of al-Aʿshā, a route that is not one of the two counted here.
   <br><span dir="rtl" lang="ar">ويتركان من الهمزة المتحركة أيضاً مثل قوله (فليُوَدِ)</span>
 - *al-Mabsūṭ* p. 108 (its own route). waw: Warsh from Nāfiʿ. On Nāfiʿ as Warsh reports him. The examples with a vowel are all of this kind.
@@ -289,30 +289,30 @@ Where: When a hamzah with a fatḥah comes after a kasrah, in the words that the
 - **full**: The hamzah is said in full.
 - **ya**: The hamzah is turned into a yāʾ.
 
-لئلا is not in this table; see the notes. Warsh by way of al-Aṣbahānī agrees with Abū Jaʿfar in three words, خاسئا (67:4), ناشئة (73:6) and ملئت (72:8), al-Nashr 1/396. A question mark means that the pages quoted here give no general statement for this reader.
+لئلا is not in this table; see the notes. Warsh by way of al-Aṣbahānī agrees with Abū Jaʿfar in three words, خاسئا (67:4), ناشئة (73:6) and ملئت (72:8), al-Nashr 1/396.
 
 | Reader | By the path of al-Shāṭibiyyah and al-Durrah | By the path of Ṭayyibat al-Nashr |
 |---|---|---|
-| Qālūn from Nāfiʿ | **?** | **?** |
-| Warsh from Nāfiʿ | **?** | **?** |
-| al-Bazzī from Ibn Kathīr | **?** | **?** |
-| Qunbul from Ibn Kathīr | **?** | **?** |
-| al-Dūrī from Abū ʿAmr | **?** | **?** |
-| al-Sūsī from Abū ʿAmr | **?** | **?** |
-| Hishām from Ibn ʿĀmir | **?** | **?** |
-| Ibn Dhakwān from Ibn ʿĀmir | **?** | **?** |
-| Shuʿbah from ʿĀṣim | **?** | **?** |
-| Ḥafṣ from ʿĀṣim | **?** | **?** |
-| Khalaf from Ḥamzah | **?** | **?** |
-| Khallād from Ḥamzah | **?** | **?** |
-| Abū al-Ḥārith from al-Kisāʾī | **?** | **?** |
-| al-Dūrī from al-Kisāʾī | **?** | **?** |
+| Qālūn from Nāfiʿ | full | full |
+| Warsh from Nāfiʿ | full | full |
+| al-Bazzī from Ibn Kathīr | full | full |
+| Qunbul from Ibn Kathīr | full | full |
+| al-Dūrī from Abū ʿAmr | full | full |
+| al-Sūsī from Abū ʿAmr | full | full |
+| Hishām from Ibn ʿĀmir | full | full |
+| Ibn Dhakwān from Ibn ʿĀmir | full | full |
+| Shuʿbah from ʿĀṣim | full | full |
+| Ḥafṣ from ʿĀṣim | full | full |
+| Khalaf from Ḥamzah | full | full |
+| Khallād from Ḥamzah | full | full |
+| Abū al-Ḥārith from al-Kisāʾī | full | full |
+| al-Dūrī from al-Kisāʾī | full | full |
 | Ibn Wardān from Abū Jaʿfar | ya | ya |
 | Ibn Jammāz from Abū Jaʿfar | ya | ya |
-| Ruways from Yaʿqūb | **?** | **?** |
-| Rawḥ from Yaʿqūb | **?** | **?** |
-| Isḥāq from Khalaf (one of the ten) | **?** | **?** |
-| Idrīs from Khalaf (one of the ten) | **?** | **?** |
+| Ruways from Yaʿqūb | full | full |
+| Rawḥ from Yaʿqūb | full | full |
+| Isḥāq from Khalaf (one of the ten) | full | full |
+| Idrīs from Khalaf (one of the ten) | full | full |
 
 ### What the books say
 
@@ -322,6 +322,8 @@ Where: When a hamzah with a fatḥah comes after a kasrah, in the words that the
   <br><span dir="rtl" lang="ar">كذاك قرى استهزى وناشية ريا نبوى يبطى شانئك خاسئا ألا</span>
 - *al-Nashr* 1/396 (al-Shāṭibiyyah and al-Durrah, Ṭayyibat al-Nashr). ya: Abū Jaʿfar. In the words that the page lists. It names a difference on موطئا (9:120). Two reporters alone give the hamzah in full from Ibn Wardān in خاطئة, الخاطئة, مئة and فئة, against the other reporters, the page says. Warsh by way of al-Aṣbahānī has the yāʾ too, but only in خاسئا, ناشئة and ملئت, and in فبأي.
   <br><span dir="rtl" lang="ar">أن تكون مفتوحة وقبلها مكسور فإن أبا جعفر يبدلها ياء</span>
+- *al-Nashr* 1/395 (al-Shāṭibiyyah and al-Durrah, Ṭayyibat al-Nashr). full: the rest of the ten, worked out by us as Nāfiʿ, Ibn Kathīr, Abū ʿAmr, Ibn ʿĀmir, ʿĀṣim, Ḥamzah, al-Kisāʾī, Yaʿqūb, Khalaf (one of the ten). This opens the seven cases of a hamzah with a vowel after a letter with a vowel. The pages then name those who lighten it. So the others say it in full. Warsh by al-Aṣbahānī has the yāʾ in three of the words. One man, Ibn Mihrān, does not tell the yāʾ from him in this whole case, al-Nashr 1/397.
+  <br><span dir="rtl" lang="ar">فاختلفوا فى تخفيف الهمزة منه فى سبعة أحوال</span>
 - *al-Mabsūṭ* p. 104 (its own route). ya: Abū Jaʿfar. On Abū Jaʿfar. The list that follows goes on to page 105, where مئة, فئة and others are printed with a yāʾ.
   <br><span dir="rtl" lang="ar">ويتركان من الهمزة المتحركة أيضاً مثل قوله</span>
 
@@ -332,30 +334,30 @@ Where: When a hamzah with a ḍammah comes after a kasrah and before a wāw, as 
 - **full**: The hamzah is said in full.
 - **dropped**: The hamzah is dropped, and the letter before it takes a ḍammah.
 
-Nāfiʿ agrees with Abū Jaʿfar in one word, الصابئون (5:69). A question mark means that the pages quoted here give no general statement for this reader.
+Nāfiʿ agrees with Abū Jaʿfar in one word, الصابئون (5:69).
 
 | Reader | By the path of al-Shāṭibiyyah and al-Durrah | By the path of Ṭayyibat al-Nashr |
 |---|---|---|
-| Qālūn from Nāfiʿ | **?** | **?** |
-| Warsh from Nāfiʿ | **?** | **?** |
-| al-Bazzī from Ibn Kathīr | **?** | **?** |
-| Qunbul from Ibn Kathīr | **?** | **?** |
-| al-Dūrī from Abū ʿAmr | **?** | **?** |
-| al-Sūsī from Abū ʿAmr | **?** | **?** |
-| Hishām from Ibn ʿĀmir | **?** | **?** |
-| Ibn Dhakwān from Ibn ʿĀmir | **?** | **?** |
-| Shuʿbah from ʿĀṣim | **?** | **?** |
-| Ḥafṣ from ʿĀṣim | **?** | **?** |
-| Khalaf from Ḥamzah | **?** | **?** |
-| Khallād from Ḥamzah | **?** | **?** |
-| Abū al-Ḥārith from al-Kisāʾī | **?** | **?** |
-| al-Dūrī from al-Kisāʾī | **?** | **?** |
+| Qālūn from Nāfiʿ | full | full |
+| Warsh from Nāfiʿ | full | full |
+| al-Bazzī from Ibn Kathīr | full | full |
+| Qunbul from Ibn Kathīr | full | full |
+| al-Dūrī from Abū ʿAmr | full | full |
+| al-Sūsī from Abū ʿAmr | full | full |
+| Hishām from Ibn ʿĀmir | full | full |
+| Ibn Dhakwān from Ibn ʿĀmir | full | full |
+| Shuʿbah from ʿĀṣim | full | full |
+| Ḥafṣ from ʿĀṣim | full | full |
+| Khalaf from Ḥamzah | full | full |
+| Khallād from Ḥamzah | full | full |
+| Abū al-Ḥārith from al-Kisāʾī | full | full |
+| al-Dūrī from al-Kisāʾī | full | full |
 | Ibn Wardān from Abū Jaʿfar | dropped | dropped |
 | Ibn Jammāz from Abū Jaʿfar | dropped | dropped |
-| Ruways from Yaʿqūb | **?** | **?** |
-| Rawḥ from Yaʿqūb | **?** | **?** |
-| Isḥāq from Khalaf (one of the ten) | **?** | **?** |
-| Idrīs from Khalaf (one of the ten) | **?** | **?** |
+| Ruways from Yaʿqūb | full | full |
+| Rawḥ from Yaʿqūb | full | full |
+| Isḥāq from Khalaf (one of the ten) | full | full |
+| Idrīs from Khalaf (one of the ten) | full | full |
 
 ### What the books say
 
@@ -365,8 +367,219 @@ Nāfiʿ agrees with Abū Jaʿfar in one word, الصابئون (5:69). A questio
   <br><span dir="rtl" lang="ar">ويحذف مستهزون والباب</span>
 - *al-Nashr* 1/397 (al-Shāṭibiyyah and al-Durrah, Ṭayyibat al-Nashr). dropped: Abū Jaʿfar. The page names a difference from Ibn Wardān on المنشئون (56:72). Both ways are sound. Nāfiʿ agrees on الصابئون (5:69). It adds that some teachers do not name أنبئوني, يتكئون and يستنبئونك, that others state them, and that no difference is seen except in what was transmitted.
   <br><span dir="rtl" lang="ar">فإن أبا جعفر يحذف الهمزة ويضم ماقبلها من أجل الواو</span>
+- *al-Nashr* 1/395 (al-Shāṭibiyyah and al-Durrah, Ṭayyibat al-Nashr). full: the rest of the ten, worked out by us as Nāfiʿ, Ibn Kathīr, Abū ʿAmr, Ibn ʿĀmir, ʿĀṣim, Ḥamzah, al-Kisāʾī, Yaʿqūb, Khalaf (one of the ten). This opens the seven cases of a hamzah with a vowel after a letter with a vowel. The pages then name those who lighten it. So the others say it in full. Nāfiʿ drops it in one word, الصابئون (5:69).
+  <br><span dir="rtl" lang="ar">فاختلفوا فى تخفيف الهمزة منه فى سبعة أحوال</span>
 - *al-Mabsūṭ* p. 105 (its own route). dropped: Abū Jaʿfar. The list that follows goes on to page 106, where مستهزئون, متكئون and others are printed without the hamzah. The page says that Nāfiʿ agrees on الصابئين and الصابئون.
   <br><span dir="rtl" lang="ar">وزاد أبو جعفر ترك الهمز من قوله</span>
+
+## The word فؤاد
+
+Where: In الفؤاد and فؤاد: 11:120, 17:36, 25:32, 28:10 and 53:11.
+
+- **full**: The hamzah is said in full.
+- **waw**: The hamzah is turned into a wāw.
+
+The plural أفئدة, as in 14:37, does not belong here.
+
+| Reader | By the path of al-Shāṭibiyyah and al-Durrah | By the path of Ṭayyibat al-Nashr |
+|---|---|---|
+| Qālūn from Nāfiʿ | full | full |
+| Warsh from Nāfiʿ | full | full / waw |
+| al-Bazzī from Ibn Kathīr | full | full |
+| Qunbul from Ibn Kathīr | full | full |
+| al-Dūrī from Abū ʿAmr | full | full |
+| al-Sūsī from Abū ʿAmr | full | full |
+| Hishām from Ibn ʿĀmir | full | full |
+| Ibn Dhakwān from Ibn ʿĀmir | full | full |
+| Shuʿbah from ʿĀṣim | full | full |
+| Ḥafṣ from ʿĀṣim | full | full |
+| Khalaf from Ḥamzah | full | full |
+| Khallād from Ḥamzah | full | full |
+| Abū al-Ḥārith from al-Kisāʾī | full | full |
+| al-Dūrī from al-Kisāʾī | full | full |
+| Ibn Wardān from Abū Jaʿfar | full | full |
+| Ibn Jammāz from Abū Jaʿfar | full | full |
+| Ruways from Yaʿqūb | full | full |
+| Rawḥ from Yaʿqūb | full | full |
+| Isḥāq from Khalaf (one of the ten) | full | full |
+| Idrīs from Khalaf (one of the ten) | full | full |
+
+### What the books say
+
+- *al-Nashr* 1/395 (al-Shāṭibiyyah and al-Durrah, Ṭayyibat al-Nashr). full: the rest of the ten, worked out by us as Nāfiʿ, Ibn Kathīr, Abū ʿAmr, Ibn ʿĀmir, ʿĀṣim, Ḥamzah, al-Kisāʾī, Abū Jaʿfar, Yaʿqūb, Khalaf (one of the ten). This opens the seven cases of a hamzah with a vowel after a letter with a vowel. The pages then name those who lighten it. So the others say it in full. Warsh by al-Azraq is among them.
+  <br><span dir="rtl" lang="ar">فاختلفوا فى تخفيف الهمزة منه فى سبعة أحوال</span>
+- *al-Nashr* 1/395 (Ṭayyibat al-Nashr). waw: Warsh from Nāfiʿ. "In a word": فؤاد. The page names the five surahs.
+  <br><span dir="rtl" lang="ar">فإن الأصبهانى عن ورش اختص بإبدالها فى حرف</span>
+- *Ṭayyibat al-Nashr* p. 45, verse 211-212 (Ṭayyibat al-Nashr). waw: Warsh from Nāfiʿ. Warsh by al-Aṣbahānī.
+  <br><span dir="rtl" lang="ar">ويبدل للاصبهاني مع فؤاد إلا مؤذن</span>
+
+## The word فبأي
+
+Where: In فبأي with its fāʾ, wherever it comes, as in 7:185.
+
+- **full**: The hamzah is said in full.
+- **ya**: The hamzah is turned into a yāʾ.
+
+| Reader | By the path of al-Shāṭibiyyah and al-Durrah | By the path of Ṭayyibat al-Nashr |
+|---|---|---|
+| Qālūn from Nāfiʿ | full | full |
+| Warsh from Nāfiʿ | full | full / ya |
+| al-Bazzī from Ibn Kathīr | full | full |
+| Qunbul from Ibn Kathīr | full | full |
+| al-Dūrī from Abū ʿAmr | full | full |
+| al-Sūsī from Abū ʿAmr | full | full |
+| Hishām from Ibn ʿĀmir | full | full |
+| Ibn Dhakwān from Ibn ʿĀmir | full | full |
+| Shuʿbah from ʿĀṣim | full | full |
+| Ḥafṣ from ʿĀṣim | full | full |
+| Khalaf from Ḥamzah | full | full |
+| Khallād from Ḥamzah | full | full |
+| Abū al-Ḥārith from al-Kisāʾī | full | full |
+| al-Dūrī from al-Kisāʾī | full | full |
+| Ibn Wardān from Abū Jaʿfar | full | full |
+| Ibn Jammāz from Abū Jaʿfar | full | full |
+| Ruways from Yaʿqūb | full | full |
+| Rawḥ from Yaʿqūb | full | full |
+| Isḥāq from Khalaf (one of the ten) | full | full |
+| Idrīs from Khalaf (one of the ten) | full | full |
+
+### What the books say
+
+- *al-Nashr* 1/395 (al-Shāṭibiyyah and al-Durrah, Ṭayyibat al-Nashr). full: the rest of the ten, worked out by us as Nāfiʿ, Ibn Kathīr, Abū ʿAmr, Ibn ʿĀmir, ʿĀṣim, Ḥamzah, al-Kisāʾī, Abū Jaʿfar, Yaʿqūb, Khalaf (one of the ten). This opens the seven cases of a hamzah with a vowel after a letter with a vowel. The pages then name those who lighten it. So the others say it in full. Warsh by al-Azraq is among them.
+  <br><span dir="rtl" lang="ar">فاختلفوا فى تخفيف الهمزة منه فى سبعة أحوال</span>
+- *al-Nashr* 1/396 (Ṭayyibat al-Nashr). ya: Warsh from Nāfiʿ. Warsh by al-Aṣbahānī. One man, Ibn Mihrān, does not tell the yāʾ from him in this whole case, al-Nashr 1/397.
+  <br><span dir="rtl" lang="ar">وزاد فأبدل (فبأى) حيث وقع منسوقاً بالفاء</span>
+- *Ṭayyibat al-Nashr* p. 46, verse 215 (Ṭayyibat al-Nashr). ya: Warsh from Nāfiʿ. Warsh by al-Aṣbahānī. "Without a difference".
+  <br><span dir="rtl" lang="ar">وزاد فبأي بالفا بلا خلف</span>
+
+## The word بأي
+
+Where: In بأي without a fāʾ, as in 31:34 and 68:6.
+
+- **full**: The hamzah is said in full.
+- **ya**: The hamzah is turned into a yāʾ.
+
+| Reader | By the path of al-Shāṭibiyyah and al-Durrah | By the path of Ṭayyibat al-Nashr |
+|---|---|---|
+| Qālūn from Nāfiʿ | full | full |
+| Warsh from Nāfiʿ | full | full / ya |
+| al-Bazzī from Ibn Kathīr | full | full |
+| Qunbul from Ibn Kathīr | full | full |
+| al-Dūrī from Abū ʿAmr | full | full |
+| al-Sūsī from Abū ʿAmr | full | full |
+| Hishām from Ibn ʿĀmir | full | full |
+| Ibn Dhakwān from Ibn ʿĀmir | full | full |
+| Shuʿbah from ʿĀṣim | full | full |
+| Ḥafṣ from ʿĀṣim | full | full |
+| Khalaf from Ḥamzah | full | full |
+| Khallād from Ḥamzah | full | full |
+| Abū al-Ḥārith from al-Kisāʾī | full | full |
+| al-Dūrī from al-Kisāʾī | full | full |
+| Ibn Wardān from Abū Jaʿfar | full | full |
+| Ibn Jammāz from Abū Jaʿfar | full | full |
+| Ruways from Yaʿqūb | full | full |
+| Rawḥ from Yaʿqūb | full | full |
+| Isḥāq from Khalaf (one of the ten) | full | full |
+| Idrīs from Khalaf (one of the ten) | full | full |
+
+### What the books say
+
+- *al-Nashr* 1/395 (al-Shāṭibiyyah and al-Durrah, Ṭayyibat al-Nashr). full: the rest of the ten, worked out by us as Nāfiʿ, Ibn Kathīr, Abū ʿAmr, Ibn ʿĀmir, ʿĀṣim, Ḥamzah, al-Kisāʾī, Abū Jaʿfar, Yaʿqūb, Khalaf (one of the ten). This opens the seven cases of a hamzah with a vowel after a letter with a vowel. The pages then name those who lighten it. So the others say it in full. Warsh by al-Azraq is among them.
+  <br><span dir="rtl" lang="ar">فاختلفوا فى تخفيف الهمزة منه فى سبعة أحوال</span>
+- *al-Nashr* 1/396 (Ṭayyibat al-Nashr). ya: Warsh from Nāfiʿ. From Warsh by al-Aṣbahānī. One man, Ibn Mihrān, does not tell the yāʾ from him in this whole case, al-Nashr 1/397.
+  <br><span dir="rtl" lang="ar">فروى الحمامى من جميع طرقه عن هبة الله والمطوعى كلاهما عنه إبدال الهمزة فيها</span>
+- *al-Nashr* 1/396 (Ṭayyibat al-Nashr). full: Warsh from Nāfiʿ. From Warsh by al-Aṣbahānī.
+  <br><span dir="rtl" lang="ar">وروى التحقيق سائر الرواة عن هبة الله عنه</span>
+- *Ṭayyibat al-Nashr* p. 46, verse 215 (Ṭayyibat al-Nashr). ya: Warsh from Nāfiʿ; full: Warsh from Nāfiʿ. "His difference" is that of Warsh by al-Aṣbahānī.
+  <br><span dir="rtl" lang="ar">وخلفه بأي</span>
+
+## Words that Warsh eases by way of al-Aṣbahānī
+
+Where: In these words: أفأصفىكم (17:40); أفأمن, أفأمنوا and أفأمنتم (7:97, 7:99, 12:107, 16:45, 17:68); أفأنت and أفأنتم; the second hamzah of لأملأن (7:18, 11:119, 32:13, 38:85); كأن and كأنما, with or without a shaddah and with all that is joined to it, as in 2:101; تأذن (7:167); واطمأنوا (10:7) and اطمأن (22:11); and the verb "to see" in رأيت and رأيتهم (12:4), رءاه and رأته (27:40, 27:44), رءاها (28:31) and رأيتهم (63:4).
+
+- **full**: The hamzah is said in full.
+- **tashil**: The hamzah is eased, between a hamzah and an alif.
+
+تأذن in 14:7 is in the next table. When رأيت comes after the hamzah of a question, as in أرءيت, the rule is another one, and it is told where the word comes. A few single reporters say the hamzah in full in some of these words, or ease more forms of the verb "to see", al-Nashr 1/399.
+
+| Reader | By the path of al-Shāṭibiyyah and al-Durrah | By the path of Ṭayyibat al-Nashr |
+|---|---|---|
+| Qālūn from Nāfiʿ | full | full |
+| Warsh from Nāfiʿ | full | full / tashil |
+| al-Bazzī from Ibn Kathīr | full | full |
+| Qunbul from Ibn Kathīr | full | full |
+| al-Dūrī from Abū ʿAmr | full | full |
+| al-Sūsī from Abū ʿAmr | full | full |
+| Hishām from Ibn ʿĀmir | full | full |
+| Ibn Dhakwān from Ibn ʿĀmir | full | full |
+| Shuʿbah from ʿĀṣim | full | full |
+| Ḥafṣ from ʿĀṣim | full | full |
+| Khalaf from Ḥamzah | full | full |
+| Khallād from Ḥamzah | full | full |
+| Abū al-Ḥārith from al-Kisāʾī | full | full |
+| al-Dūrī from al-Kisāʾī | full | full |
+| Ibn Wardān from Abū Jaʿfar | full | full |
+| Ibn Jammāz from Abū Jaʿfar | full | full |
+| Ruways from Yaʿqūb | full | full |
+| Rawḥ from Yaʿqūb | full | full |
+| Isḥāq from Khalaf (one of the ten) | full | full |
+| Idrīs from Khalaf (one of the ten) | full | full |
+
+### What the books say
+
+- *al-Nashr* 1/395 (al-Shāṭibiyyah and al-Durrah, Ṭayyibat al-Nashr). full: the rest of the ten, worked out by us as Nāfiʿ, Ibn Kathīr, Abū ʿAmr, Ibn ʿĀmir, ʿĀṣim, Ḥamzah, al-Kisāʾī, Abū Jaʿfar, Yaʿqūb, Khalaf (one of the ten). This opens the seven cases of a hamzah with a vowel after a letter with a vowel. The pages then name those who lighten it. So the others say it in full. Warsh by al-Azraq is among them. The easing of تأذن from Ibn Wardān, in both its places, is told on p. 1/399 as the report of one man alone.
+  <br><span dir="rtl" lang="ar">فاختلفوا فى تخفيف الهمزة منه فى سبعة أحوال</span>
+- *al-Nashr* 1/398 (Ṭayyibat al-Nashr). tashil: Warsh from Nāfiʿ. In أفأصفىكم, أفأمن and أفأنت. The page goes on with "likewise" for each of the other words. The first letter of تأذن is damaged or misprinted there; the King Fahd edition (1435), p. 958, says that the older print has a fāʾ in its place by mistake.
+  <br><span dir="rtl" lang="ar">واختص الأصبهانى عن ورش بتسهيل الهمزة الثانية إذا وقعت بعد همزة الاستفهام</span>
+- *al-Nashr* 1/398 (Ṭayyibat al-Nashr). tashil: Warsh from Nāfiʿ. The print has "the two hamzahs"; the King Fahd edition (1435), p. 958, has "the hamzah", and calls this a mistake of the older print.
+  <br><span dir="rtl" lang="ar">وكذلك الهمزتين من كأن كيف أتت مشددة أم مخففة</span>
+- *al-Nashr* 1/398 (Ṭayyibat al-Nashr). tashil: Warsh from Nāfiʿ. The six places are the ones listed here for this verb.
+  <br><span dir="rtl" lang="ar">وكذلك الهمزة من (رأى) فى ستة مواضع</span>
+- *Ṭayyibat al-Nashr* p. 46, verse 216 (Ṭayyibat al-Nashr). tashil: Warsh from Nāfiʿ. "From him": from Warsh by al-Aṣbahānī.
+  <br><span dir="rtl" lang="ar">وعنه سهل اطمأن وكأن أخرى فأنت فأمن لأملأن</span>
+- *Ṭayyibat al-Nashr* p. 46, verse 217-218 (Ṭayyibat al-Nashr). tashil: Warsh from Nāfiʿ. The words of the list go on. The verse then says that he has a difference in the later تأذن.
+  <br><span dir="rtl" lang="ar">أصفا رأيتهم رآها بالقصص لما رأته ورآه النمل خص رأيتهم تعجب رأيت يوسفا تأذن الأعراف</span>
+
+## The word تأذن in Ibrāhīm
+
+Where: In تأذن of 14:7.
+
+- **full**: The hamzah is said in full.
+- **tashil**: The hamzah is eased, between a hamzah and an alif.
+
+| Reader | By the path of al-Shāṭibiyyah and al-Durrah | By the path of Ṭayyibat al-Nashr |
+|---|---|---|
+| Qālūn from Nāfiʿ | full | full |
+| Warsh from Nāfiʿ | full | full / tashil |
+| al-Bazzī from Ibn Kathīr | full | full |
+| Qunbul from Ibn Kathīr | full | full |
+| al-Dūrī from Abū ʿAmr | full | full |
+| al-Sūsī from Abū ʿAmr | full | full |
+| Hishām from Ibn ʿĀmir | full | full |
+| Ibn Dhakwān from Ibn ʿĀmir | full | full |
+| Shuʿbah from ʿĀṣim | full | full |
+| Ḥafṣ from ʿĀṣim | full | full |
+| Khalaf from Ḥamzah | full | full |
+| Khallād from Ḥamzah | full | full |
+| Abū al-Ḥārith from al-Kisāʾī | full | full |
+| al-Dūrī from al-Kisāʾī | full | full |
+| Ibn Wardān from Abū Jaʿfar | full | full |
+| Ibn Jammāz from Abū Jaʿfar | full | full |
+| Ruways from Yaʿqūb | full | full |
+| Rawḥ from Yaʿqūb | full | full |
+| Isḥāq from Khalaf (one of the ten) | full | full |
+| Idrīs from Khalaf (one of the ten) | full | full |
+
+### What the books say
+
+- *al-Nashr* 1/395 (al-Shāṭibiyyah and al-Durrah, Ṭayyibat al-Nashr). full: the rest of the ten, worked out by us as Nāfiʿ, Ibn Kathīr, Abū ʿAmr, Ibn ʿĀmir, ʿĀṣim, Ḥamzah, al-Kisāʾī, Abū Jaʿfar, Yaʿqūb, Khalaf (one of the ten). This opens the seven cases of a hamzah with a vowel after a letter with a vowel. The pages then name those who lighten it. So the others say it in full. Warsh by al-Azraq is among them. The easing of this word from Ibn Wardān is told on p. 1/399 as the report of one man alone.
+  <br><span dir="rtl" lang="ar">فاختلفوا فى تخفيف الهمزة منه فى سبعة أحوال</span>
+- *al-Nashr* 1/399 (Ṭayyibat al-Nashr). full: Warsh from Nāfiʿ. From Warsh by al-Aṣbahānī.
+  <br><span dir="rtl" lang="ar">فروى صاحب المستنير وصاحب التجريد وغيرهما تحقيق الهمزة فيه</span>
+- *al-Nashr* 1/399 (Ṭayyibat al-Nashr). tashil: Warsh from Nāfiʿ. From Warsh by al-Aṣbahānī.
+  <br><span dir="rtl" lang="ar">وروى الهذلى والحافظ أبو العلاء وغيرهما تسهيلها</span>
+- *Ṭayyibat al-Nashr* p. 46, verse 218 (Ṭayyibat al-Nashr). tashil: Warsh from Nāfiʿ; full: Warsh from Nāfiʿ. "After it he has a difference": in the تأذن that comes after the one of al-Aʿrāf.
+  <br><span dir="rtl" lang="ar">تأذن الأعراف بعد اختلفا</span>
 
 ## What else the books say
 
@@ -410,7 +623,6 @@ Nāfiʿ agrees with Abū Jaʿfar in one word, الصابئون (5:69). A questio
 ## Not entered yet
 
 - Single words with their own differences: النبي and its like, هزوا and كفوا, رئيا, يأجوج ومأجوج, ضيزى, مؤصدة, يألتكم (49:14), متكأ (12:31), أرأيت, هاأنتم, اللائي, النسيء, كهيئة, ييأس, جزء and others, al-Nashr 1/394-407. They belong to their own surahs, and are entered there as each surah comes: أرأيت from 6:40 on.
-- The words that al-Aṣbahānī from Warsh eases or turns on his own, such as الفؤاد, فبأي and كأن with all that is joined to it (2:101, 4:73, 5:32 and other places), al-Nashr 1/395-399.
 - A hamzah with a ḍammah after a fatḥah, as in يطئون, or with a kasrah after a kasrah, as in متكئين. Abū Jaʿfar drops it in a few words, and Nāfiʿ agrees with him on الصابئين (2:62, 22:17), al-Nashr 1/397.
 - Why the others turn or keep the hamzah. Besides the words that Abū ʿAmr leaves out, the pages give reasons only for a few single words, such as يؤيد for Ibn Wardān and مؤذن for al-Aṣbahānī, al-Nashr 1/395.
-- The words of Ṭayyibat al-Nashr itself. For its path, al-Nashr is cited.
+- The words of Ṭayyibat al-Nashr itself for the first six tables. There al-Nashr is cited for its path.

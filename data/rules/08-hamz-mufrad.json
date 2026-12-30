@@ -1020,7 +1020,6 @@
    "id": "hamz-mufrad.fath-after-damm",
    "scope": "When a hamzah with a fatḥah comes after a ḍammah and is the first letter of the root, as in مؤجلا (3:145)",
    "title": "A fatḥah after a ḍammah",
-   "note": "A question mark means that the pages quoted here give no general statement for this reader.",
    "ways": [
     {
      "id": "full",
@@ -1209,6 +1208,26 @@
      "note": "The page names a difference from Ibn Wardān on يؤيد (3:13), and from Warsh on مؤذن."
     },
     {
+     "book": "nashr-dabba",
+     "page": "1/395",
+     "quote": "فاختلفوا فى تخفيف الهمزة منه فى سبعة أحوال",
+     "gives": [
+      {
+       "way": "full",
+       "rest_of": "ten",
+       "except": [
+        "abu-jafar",
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "This opens the seven cases of a hamzah with a vowel after a letter with a vowel. The pages then name those who lighten it. So the others say it in full. Ibn Wardān has the hamzah in يؤيد (3:13), by a difference from him, and Warsh by al-Aṣbahānī in مؤذن."
+    },
+    {
      "book": "mabsut-hakimi-1401",
      "page": "104",
      "quote": "ويتركان من الهمزة المتحركة أيضاً مثل قوله (فليُوَدِ)",
@@ -1276,7 +1295,7 @@
    "id": "hamz-mufrad.fath-after-kasr",
    "scope": "When a hamzah with a fatḥah comes after a kasrah, in the words that the books list, such as فئة (2:249)",
    "title": "A fatḥah after a kasrah",
-   "note": "لئلا is not in this table; see the notes. Warsh by way of al-Aṣbahānī agrees with Abū Jaʿfar in three words, خاسئا (67:4), ناشئة (73:6) and ملئت (72:8), al-Nashr 1/396. A question mark means that the pages quoted here give no general statement for this reader.",
+   "note": "لئلا is not in this table; see the notes. Warsh by way of al-Aṣbahānī agrees with Abū Jaʿfar in three words, خاسئا (67:4), ناشئة (73:6) and ملئت (72:8), al-Nashr 1/396.",
    "ways": [
     {
      "id": "full",
@@ -1342,6 +1361,25 @@
      "note": "In the words that the page lists. It names a difference on موطئا (9:120). Two reporters alone give the hamzah in full from Ibn Wardān in خاطئة, الخاطئة, مئة and فئة, against the other reporters, the page says. Warsh by way of al-Aṣbahānī has the yāʾ too, but only in خاسئا, ناشئة and ملئت, and in فبأي."
     },
     {
+     "book": "nashr-dabba",
+     "page": "1/395",
+     "quote": "فاختلفوا فى تخفيف الهمزة منه فى سبعة أحوال",
+     "gives": [
+      {
+       "way": "full",
+       "rest_of": "ten",
+       "except": [
+        "abu-jafar"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "This opens the seven cases of a hamzah with a vowel after a letter with a vowel. The pages then name those who lighten it. So the others say it in full. Warsh by al-Aṣbahānī has the yāʾ in three of the words. One man, Ibn Mihrān, does not tell the yāʾ from him in this whole case, al-Nashr 1/397."
+    },
+    {
      "book": "mabsut-hakimi-1401",
      "page": "104",
      "quote": "ويتركان من الهمزة المتحركة أيضاً مثل قوله",
@@ -1362,7 +1400,7 @@
    "id": "hamz-mufrad.damm-before-waw",
    "scope": "When a hamzah with a ḍammah comes after a kasrah and before a wāw, as in مستهزئون (2:14)",
    "title": "A ḍammah after a kasrah and before a wāw",
-   "note": "Nāfiʿ agrees with Abū Jaʿfar in one word, الصابئون (5:69). A question mark means that the pages quoted here give no general statement for this reader.",
+   "note": "Nāfiʿ agrees with Abū Jaʿfar in one word, الصابئون (5:69).",
    "ways": [
     {
      "id": "full",
@@ -1428,6 +1466,25 @@
      "note": "The page names a difference from Ibn Wardān on المنشئون (56:72). Both ways are sound. Nāfiʿ agrees on الصابئون (5:69). It adds that some teachers do not name أنبئوني, يتكئون and يستنبئونك, that others state them, and that no difference is seen except in what was transmitted."
     },
     {
+     "book": "nashr-dabba",
+     "page": "1/395",
+     "quote": "فاختلفوا فى تخفيف الهمزة منه فى سبعة أحوال",
+     "gives": [
+      {
+       "way": "full",
+       "rest_of": "ten",
+       "except": [
+        "abu-jafar"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "This opens the seven cases of a hamzah with a vowel after a letter with a vowel. The pages then name those who lighten it. So the others say it in full. Nāfiʿ drops it in one word, الصابئون (5:69)."
+    },
+    {
      "book": "mabsut-hakimi-1401",
      "page": "105",
      "quote": "وزاد أبو جعفر ترك الهمز من قوله",
@@ -1440,6 +1497,451 @@
       }
      ],
      "note": "The list that follows goes on to page 106, where مستهزئون, متكئون and others are printed without the hamzah. The page says that Nāfiʿ agrees on الصابئين and الصابئون."
+    }
+   ],
+   "why": []
+  },
+  {
+   "id": "hamz-mufrad.fuad",
+   "scope": "In الفؤاد and فؤاد: 11:120, 17:36, 25:32, 28:10 and 53:11",
+   "title": "The word فؤاد",
+   "note": "The plural أفئدة, as in 14:37, does not belong here.",
+   "ways": [
+    {
+     "id": "full",
+     "description": "The hamzah is said in full"
+    },
+    {
+     "id": "waw",
+     "description": "The hamzah is turned into a wāw"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/395",
+     "quote": "فاختلفوا فى تخفيف الهمزة منه فى سبعة أحوال",
+     "gives": [
+      {
+       "way": "full",
+       "rest_of": "ten"
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "This opens the seven cases of a hamzah with a vowel after a letter with a vowel. The pages then name those who lighten it. So the others say it in full. Warsh by al-Azraq is among them."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/395",
+     "quote": "فإن الأصبهانى عن ورش اختص بإبدالها فى حرف",
+     "gives": [
+      {
+       "way": "waw",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "\"In a word\": فؤاد. The page names the five surahs."
+    },
+    {
+     "book": "tayyibah-zubi-1414",
+     "page": "45",
+     "verse": "211-212",
+     "quote": "ويبدل للاصبهاني مع فؤاد إلا مؤذن",
+     "gives": [
+      {
+       "way": "waw",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "Warsh by al-Aṣbahānī."
+    }
+   ],
+   "why": []
+  },
+  {
+   "id": "hamz-mufrad.fa-bi-ayyi",
+   "scope": "In فبأي with its fāʾ, wherever it comes, as in 7:185",
+   "title": "The word فبأي",
+   "ways": [
+    {
+     "id": "full",
+     "description": "The hamzah is said in full"
+    },
+    {
+     "id": "ya",
+     "description": "The hamzah is turned into a yāʾ"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/395",
+     "quote": "فاختلفوا فى تخفيف الهمزة منه فى سبعة أحوال",
+     "gives": [
+      {
+       "way": "full",
+       "rest_of": "ten"
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "This opens the seven cases of a hamzah with a vowel after a letter with a vowel. The pages then name those who lighten it. So the others say it in full. Warsh by al-Azraq is among them."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/396",
+     "quote": "وزاد فأبدل (فبأى) حيث وقع منسوقاً بالفاء",
+     "gives": [
+      {
+       "way": "ya",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "Warsh by al-Aṣbahānī. One man, Ibn Mihrān, does not tell the yāʾ from him in this whole case, al-Nashr 1/397."
+    },
+    {
+     "book": "tayyibah-zubi-1414",
+     "page": "46",
+     "verse": "215",
+     "quote": "وزاد فبأي بالفا بلا خلف",
+     "gives": [
+      {
+       "way": "ya",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "Warsh by al-Aṣbahānī. \"Without a difference\"."
+    }
+   ],
+   "why": []
+  },
+  {
+   "id": "hamz-mufrad.bi-ayyi",
+   "scope": "In بأي without a fāʾ, as in 31:34 and 68:6",
+   "title": "The word بأي",
+   "ways": [
+    {
+     "id": "full",
+     "description": "The hamzah is said in full"
+    },
+    {
+     "id": "ya",
+     "description": "The hamzah is turned into a yāʾ"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/395",
+     "quote": "فاختلفوا فى تخفيف الهمزة منه فى سبعة أحوال",
+     "gives": [
+      {
+       "way": "full",
+       "rest_of": "ten"
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "This opens the seven cases of a hamzah with a vowel after a letter with a vowel. The pages then name those who lighten it. So the others say it in full. Warsh by al-Azraq is among them."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/396",
+     "quote": "فروى الحمامى من جميع طرقه عن هبة الله والمطوعى كلاهما عنه إبدال الهمزة فيها",
+     "gives": [
+      {
+       "way": "ya",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "From Warsh by al-Aṣbahānī. One man, Ibn Mihrān, does not tell the yāʾ from him in this whole case, al-Nashr 1/397."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/396",
+     "quote": "وروى التحقيق سائر الرواة عن هبة الله عنه",
+     "gives": [
+      {
+       "way": "full",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "From Warsh by al-Aṣbahānī."
+    },
+    {
+     "book": "tayyibah-zubi-1414",
+     "page": "46",
+     "verse": "215",
+     "quote": "وخلفه بأي",
+     "gives": [
+      {
+       "way": "ya",
+       "readers": [
+        "nafi.warsh"
+       ]
+      },
+      {
+       "way": "full",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "\"His difference\" is that of Warsh by al-Aṣbahānī."
+    }
+   ],
+   "why": []
+  },
+  {
+   "id": "hamz-mufrad.tashil",
+   "scope": "In these words: أفأصفىكم (17:40); أفأمن, أفأمنوا and أفأمنتم (7:97, 7:99, 12:107, 16:45, 17:68); أفأنت and أفأنتم; the second hamzah of لأملأن (7:18, 11:119, 32:13, 38:85); كأن and كأنما, with or without a shaddah and with all that is joined to it, as in 2:101; تأذن (7:167); واطمأنوا (10:7) and اطمأن (22:11); and the verb \"to see\" in رأيت and رأيتهم (12:4), رءاه and رأته (27:40, 27:44), رءاها (28:31) and رأيتهم (63:4)",
+   "title": "Words that Warsh eases by way of al-Aṣbahānī",
+   "note": "تأذن in 14:7 is in the next table. When رأيت comes after the hamzah of a question, as in أرءيت, the rule is another one, and it is told where the word comes. A few single reporters say the hamzah in full in some of these words, or ease more forms of the verb \"to see\", al-Nashr 1/399.",
+   "ways": [
+    {
+     "id": "full",
+     "description": "The hamzah is said in full"
+    },
+    {
+     "id": "tashil",
+     "description": "The hamzah is eased, between a hamzah and an alif"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/395",
+     "quote": "فاختلفوا فى تخفيف الهمزة منه فى سبعة أحوال",
+     "gives": [
+      {
+       "way": "full",
+       "rest_of": "ten"
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "This opens the seven cases of a hamzah with a vowel after a letter with a vowel. The pages then name those who lighten it. So the others say it in full. Warsh by al-Azraq is among them. The easing of تأذن from Ibn Wardān, in both its places, is told on p. 1/399 as the report of one man alone."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/398",
+     "quote": "واختص الأصبهانى عن ورش بتسهيل الهمزة الثانية إذا وقعت بعد همزة الاستفهام",
+     "gives": [
+      {
+       "way": "tashil",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "In أفأصفىكم, أفأمن and أفأنت. The page goes on with \"likewise\" for each of the other words. The first letter of تأذن is damaged or misprinted there; the King Fahd edition (1435), p. 958, says that the older print has a fāʾ in its place by mistake."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/398",
+     "quote": "وكذلك الهمزتين من كأن كيف أتت مشددة أم مخففة",
+     "gives": [
+      {
+       "way": "tashil",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "The print has \"the two hamzahs\"; the King Fahd edition (1435), p. 958, has \"the hamzah\", and calls this a mistake of the older print."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/398",
+     "quote": "وكذلك الهمزة من (رأى) فى ستة مواضع",
+     "gives": [
+      {
+       "way": "tashil",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "The six places are the ones listed here for this verb."
+    },
+    {
+     "book": "tayyibah-zubi-1414",
+     "page": "46",
+     "verse": "216",
+     "quote": "وعنه سهل اطمأن وكأن أخرى فأنت فأمن لأملأن",
+     "gives": [
+      {
+       "way": "tashil",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "\"From him\": from Warsh by al-Aṣbahānī."
+    },
+    {
+     "book": "tayyibah-zubi-1414",
+     "page": "46",
+     "verse": "217-218",
+     "quote": "أصفا رأيتهم رآها بالقصص لما رأته ورآه النمل خص رأيتهم تعجب رأيت يوسفا تأذن الأعراف",
+     "gives": [
+      {
+       "way": "tashil",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "The words of the list go on. The verse then says that he has a difference in the later تأذن."
+    }
+   ],
+   "why": []
+  },
+  {
+   "id": "hamz-mufrad.taadhdhana",
+   "scope": "In تأذن of 14:7",
+   "title": "The word تأذن in Ibrāhīm",
+   "ways": [
+    {
+     "id": "full",
+     "description": "The hamzah is said in full"
+    },
+    {
+     "id": "tashil",
+     "description": "The hamzah is eased, between a hamzah and an alif"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "nashr-dabba",
+     "page": "1/395",
+     "quote": "فاختلفوا فى تخفيف الهمزة منه فى سبعة أحوال",
+     "gives": [
+      {
+       "way": "full",
+       "rest_of": "ten"
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "This opens the seven cases of a hamzah with a vowel after a letter with a vowel. The pages then name those who lighten it. So the others say it in full. Warsh by al-Azraq is among them. The easing of this word from Ibn Wardān is told on p. 1/399 as the report of one man alone."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/399",
+     "quote": "فروى صاحب المستنير وصاحب التجريد وغيرهما تحقيق الهمزة فيه",
+     "gives": [
+      {
+       "way": "full",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "From Warsh by al-Aṣbahānī."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/399",
+     "quote": "وروى الهذلى والحافظ أبو العلاء وغيرهما تسهيلها",
+     "gives": [
+      {
+       "way": "tashil",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "From Warsh by al-Aṣbahānī."
+    },
+    {
+     "book": "tayyibah-zubi-1414",
+     "page": "46",
+     "verse": "218",
+     "quote": "تأذن الأعراف بعد اختلفا",
+     "gives": [
+      {
+       "way": "tashil",
+       "readers": [
+        "nafi.warsh"
+       ]
+      },
+      {
+       "way": "full",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "\"After it he has a difference\": in the تأذن that comes after the one of al-Aʿrāf."
     }
    ],
    "why": []
@@ -1576,9 +2078,8 @@
  ],
  "left": [
   "Single words with their own differences: النبي and its like, هزوا and كفوا, رئيا, يأجوج ومأجوج, ضيزى, مؤصدة, يألتكم (49:14), متكأ (12:31), أرأيت, هاأنتم, اللائي, النسيء, كهيئة, ييأس, جزء and others, al-Nashr 1/394-407. They belong to their own surahs, and are entered there as each surah comes: أرأيت from 6:40 on.",
-  "The words that al-Aṣbahānī from Warsh eases or turns on his own, such as الفؤاد, فبأي and كأن with all that is joined to it (2:101, 4:73, 5:32 and other places), al-Nashr 1/395-399.",
   "A hamzah with a ḍammah after a fatḥah, as in يطئون, or with a kasrah after a kasrah, as in متكئين. Abū Jaʿfar drops it in a few words, and Nāfiʿ agrees with him on الصابئين (2:62, 22:17), al-Nashr 1/397.",
   "Why the others turn or keep the hamzah. Besides the words that Abū ʿAmr leaves out, the pages give reasons only for a few single words, such as يؤيد for Ibn Wardān and مؤذن for al-Aṣbahānī, al-Nashr 1/395.",
-  "The words of Ṭayyibat al-Nashr itself. For its path, al-Nashr is cited."
+  "The words of Ṭayyibat al-Nashr itself for the first six tables. There al-Nashr is cited for its path."
  ]
 }
