@@ -68,6 +68,7 @@ Books found later are added when they turn up, and the mistakes found in books a
 6. **Doubt is shown.** An entry that has not passed these rules is marked `unverified`. A gap stays a visible gap.
 7. **Scholar review.** Word differences are called final only after a qualified scholar of qirāʾāt has reviewed them. Until then,
    `verified` means checked against the books, and no more than that.
+   No muṣḥaf may be printed from these texts before scholars of the readings have read all of it in the final print file.
 8. **Every link has a source.** That one person read to another is a claim like any other: it needs a book and a page. A missing link is
    shown as missing.
 9. **Mistakes are recorded, not hidden.** The words of a book are never changed silently. A mistake is recorded beside them, with the
