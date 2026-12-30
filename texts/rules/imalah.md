@@ -2927,7 +2927,7 @@ Where: When one goes on to a word that begins with a letter without a vowel, so 
 - **open**: The alif is open (fatḥ).
 - **tilted**: The alif is tilted towards a yāʾ (imālah).
 
-Here it is the fatḥah of the rāʾ that is tilted, since the alif is not said. In رأى before a stop (6:77) there is more to say, and it is left for its surah. تراءى الجمعان (26:61) and رأى before such a letter, as in رأى القمر (6:77), are not of this rule: there others tilt too (al-Nashr 2/78).
+Here it is the fatḥah of the rāʾ that is tilted, since the alif is not said. تراءى الجمعان (26:61) and رأى before such a letter, as in رأى القمر (6:77), are not of this rule: there others tilt too (al-Nashr 2/78). رأى القمر and رأى الشمس (6:77, 6:78) are among the words of al-Anʿām.
 
 | Reader | By the path of al-Shāṭibiyyah and al-Durrah | By the path of Ṭayyibat al-Nashr |
 |---|---|---|
@@ -3005,7 +3005,7 @@ Here it is the fatḥah of the rāʾ that is tilted, since the alif is not said.
 
 ## Not entered yet
 
-- رأى (6:76 and other places), أدراكم and أدراك (10:16, 69:3), تراءى (26:61), بشراي (12:19) and the letters that open surahs have their own differences, and are left for their surahs. التوراة has them too, and is entered in each surah where it comes.
+- أدراكم and أدراك (10:16, 69:3), تراءى (26:61), بشراي (12:19) and the letters that open surahs have their own differences, and are left for their surahs. التوراة and رأى have them too, and are entered in each surah where they come, رأى from 6:76 on.
 - أتى أمر الله (16:1) and يلقاه (17:13), in which al-Nashr 2/38-43 has differences, are left for their surahs.
 - Al-Nashr 2/66 has a way from al-Dūrī, from al-Kisāʾī, that tilts the alif before the last one too, in words like النصارى, أسارى, كسالى, اليتامى and سكارى. It is not in the tables.
 - The hāʾ of the feminine that al-Kisāʾī tilts when stopping has its own chapter.
