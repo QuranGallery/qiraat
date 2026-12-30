@@ -2283,6 +2283,386 @@
  ],
  "entries": [
   {
+   "id": "11.raa-opening",
+   "places": {
+    "11:1:1": "الٓر"
+   },
+   "title": "The letter rāʾ in الٓر",
+   "ways": [
+    {
+     "id": "fath",
+     "description": "rā, with the alif open",
+     "edits": []
+    },
+    {
+     "id": "taqlil",
+     "description": "The alif between the two sounds",
+     "edits": [],
+     "sign": "تقليل"
+    },
+    {
+     "id": "imalah",
+     "description": "The alif tilted towards a yāʾ",
+     "edits": [],
+     "sign": "إمالة"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "375",
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "quote": "قرأ ابن كثير وقالون وحفص: ﴿الر﴾ و ﴿المر﴾ بالفتح، وورش بين اللفظين، والباقون بالإمالة",
+     "gives": [
+      {
+       "way": "fath",
+       "readers": [
+        "ibn-kathir",
+        "nafi.qalun",
+        "asim.hafs"
+       ]
+      },
+      {
+       "way": "taqlil",
+       "readers": [
+        "nafi.warsh"
+       ]
+      },
+      {
+       "way": "imalah",
+       "rest_of": "seven"
+      }
+     ]
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "58",
+     "verse": "738",
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "quote": "وإضجاع را كل الفواتح ذكره حمى غير حفص",
+     "gives": [
+      {
+       "way": "imalah",
+       "readers": [
+        "asim.shubah",
+        "hamzah",
+        "kisai",
+        "ibn-amir",
+        "abu-amr"
+       ]
+      }
+     ],
+     "note": "\"All the openings\": all the surahs that open with this letter."
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "59",
+     "verse": "741",
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "quote": "وذو الرا لورش بين بين",
+     "gives": [
+      {
+       "way": "taqlil",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ]
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "396",
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "quote": "قرأ ابن كثير وأبو جعفر وقالون ويعقوب وحفص ألر والمر، بالفتح، وورش بين اللفظين، والباقون بالإمالة",
+     "gives": [
+      {
+       "way": "fath",
+       "readers": [
+        "ibn-kathir",
+        "abu-jafar",
+        "nafi.qalun",
+        "yaqub",
+        "asim.hafs"
+       ]
+      },
+      {
+       "way": "taqlil",
+       "readers": [
+        "nafi.warsh"
+       ]
+      },
+      {
+       "way": "imalah",
+       "rest_of": "ten"
+      }
+     ]
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/66",
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "quote": "فأمال الراء من السور الست أبو عمرو وابن عامر وحمزة والكسائى وخلف وأبو بكر",
+     "gives": [
+      {
+       "way": "imalah",
+       "readers": [
+        "abu-amr",
+        "ibn-amir",
+        "hamzah",
+        "kisai",
+        "khalaf",
+        "asim.shubah"
+       ]
+      }
+     ],
+     "note": "The six are surahs 10, 11, 12, 13, 14 and 15."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/67",
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "quote": "والصواب عن هشام هو الإمالة من جميع طرقه",
+     "gives": [
+      {
+       "way": "imalah",
+       "readers": [
+        "ibn-amir.hisham"
+       ]
+      }
+     ],
+     "note": "Before this the page tells the fatḥah from Hishām by some of the books, and here it judges between them."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/67",
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "quote": "ورواها الأزرق عن ورش بين اللفظين والباقون بالفتح",
+     "gives": [
+      {
+       "way": "taqlil",
+       "readers": [
+        "nafi.warsh"
+       ]
+      },
+      {
+       "way": "fath",
+       "rest_of": "ten",
+       "except": [
+        "abu-amr",
+        "ibn-amir",
+        "hamzah",
+        "kisai",
+        "khalaf",
+        "asim.shubah"
+       ]
+      }
+     ],
+     "note": "Warsh by al-Azraq. The page then tells single reports of a sound between the two, from Ibn ʿĀmir, Qālūn and Shuʿbah, and one of a full tilting from Qālūn."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/67",
+     "paths": [
+      "tayyibah"
+     ],
+     "quote": "والباقون بالفتح",
+     "gives": [
+      {
+       "way": "fath",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "note": "By al-Aṣbahānī: the page names only al-Azraq for the other way."
+    },
+    {
+     "book": "tayyibah-zubi-1414",
+     "page": "53",
+     "verse": "317",
+     "paths": [
+      "tayyibah"
+     ],
+     "quote": "ورا الفواتح أمل صحبة كف حلا",
+     "gives": [
+      {
+       "way": "imalah",
+       "readers": [
+        "asim.shubah",
+        "hamzah",
+        "kisai",
+        "khalaf",
+        "ibn-amir",
+        "abu-amr"
+       ]
+      }
+     ]
+    },
+    {
+     "book": "tayyibah-zubi-1414",
+     "page": "53",
+     "verse": "320",
+     "paths": [
+      "tayyibah"
+     ],
+     "quote": "وبين بين في أسف خلفهما را جد",
+     "gives": [
+      {
+       "way": "taqlil",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "note": "Warsh by al-Azraq. The words before را are about other letters."
+    },
+    {
+     "book": "tayyibah-zubi-1414",
+     "page": "53",
+     "verse": "322",
+     "paths": [
+      "tayyibah"
+     ],
+     "quote": "وغيرها للاصبهاني لم يمل",
+     "gives": [
+      {
+       "way": "fath",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "note": "By al-Aṣbahānī. The word that comes before this in the poem is توراة, the only one that he tilts."
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "322",
+     "quote": "فقرأ ابن كثير: (الر) مفتوحة الراء",
+     "gives": [
+      {
+       "way": "fath",
+       "readers": [
+        "ibn-kathir"
+       ]
+      }
+     ],
+     "note": "From Nāfiʿ the page has more than one report: an open rāʾ by al-Musayyabī, a tilted one by Ibn Jammāz, and from Warsh and Qālūn the words \"he does not make the rāʾ full\"."
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "322",
+     "quote": "وقال حفص عن عاصم: (الر) خفيف تام، لا يمد الراء فى كل القرآن، غير مكسورة",
+     "gives": [
+      {
+       "way": "fath",
+       "readers": [
+        "asim.hafs"
+       ]
+      }
+     ],
+     "note": "By kasrah the page means the tilting. By Hubayrah it tells the tilting from Ḥafṣ too."
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "322",
+     "quote": "وقرأ أبو عمرو وابن عامر وحمزة والكسائى: (الر) على الهجاء مكسورة",
+     "gives": [
+      {
+       "way": "imalah",
+       "readers": [
+        "abu-amr",
+        "ibn-amir",
+        "hamzah",
+        "kisai"
+       ]
+      }
+     ]
+    },
+    {
+     "book": "sabah-dayf-1972",
+     "page": "322",
+     "quote": "وقال أبو بكر، عن عاصم فى رواية خلف، عن يحيى بن آدم، الراء مكسوره مثل أبى عمرو",
+     "gives": [
+      {
+       "way": "imalah",
+       "readers": [
+        "asim.shubah"
+       ]
+      }
+     ]
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "231",
+     "quote": "قرأ أبو جعفر ونافع وابن كثير وعاصم ويعقوب (الر) بفتح الراء",
+     "gives": [
+      {
+       "way": "fath",
+       "readers": [
+        "abu-jafar",
+        "nafi",
+        "ibn-kathir",
+        "asim.hafs",
+        "yaqub"
+       ]
+      }
+     ],
+     "note": "The page names ʿĀṣim, and then tells Shuʿbah apart. It says that a sound between the two was told to its author from Nāfiʿ, nearer to the fatḥah."
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "231",
+     "quote": "وقرأت لابن عامر وعاصم في رواية حماد، بين الفتح والكسر",
+     "gives": [
+      {
+       "way": "taqlil",
+       "readers": [
+        "ibn-amir"
+       ]
+      }
+     ],
+     "note": "The way of ʿĀṣim by Ḥammād is not one of the ways we follow."
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "231",
+     "quote": "وقرأ أبو عمرو وحمزة والكسائي وخلف، ويحيى عن أبي بكر، بكسر الراء",
+     "gives": [
+      {
+       "way": "imalah",
+       "readers": [
+        "abu-amr",
+        "hamzah",
+        "kisai",
+        "khalaf",
+        "asim.shubah"
+       ]
+      }
+     ],
+     "note": "By kasrah the book means the tilting. From Shuʿbah this is the way of Yaḥyā."
+    }
+   ],
+   "why": [],
+   "note": "The books tell of the six openings with this letter together."
+  },
+  {
    "id": "11.tawallaw-takallam",
    "places": {
     "11:3:19": "تَوَلَّوْا",

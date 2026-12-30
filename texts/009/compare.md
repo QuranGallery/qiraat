@@ -72,7 +72,56 @@ The rule is for the whole Quran, for هو and هي after wāw, fāʾ and lām.
 - *al-Mabsūṭ* p. 128 (its own route). vowel: the rest of the ten, worked out by us as Ibn Kathīr, Ibn ʿĀmir, ʿĀṣim, Ḥamzah, Yaʿqūb, Khalaf (one of the ten).
   <br><span dir="rtl" lang="ar">الباقون يضمون الهاء فيها في كل القرآن</span>
 
-### 3. أَيْمَٰنَ (9:12:15): The first vowel of لا أيمان لهم
+### 3. أَئِمَّةَ (9:12:11): The two hamzahs in أئمة
+
+- **tahqiq**: aʾimmah, with two full hamzahs.
+- **tahqiq-alif**: Two full hamzahs, with an alif between them.
+- **tashil**: The second hamzah eased, between a hamzah and a yāʾ.
+- **tashil-alif**: The second hamzah eased, with an alif between the two.
+- **ya**: ayimmah: a hamzah and then a plain yāʾ.
+
+| Way | By the path of al-Shāṭibiyyah and al-Durrah | By the path of Ṭayyibat al-Nashr |
+|---|---|---|
+| tahqiq | Ibn ʿĀmir, ʿĀṣim, Ḥamzah, al-Kisāʾī, Rawḥ from Yaʿqūb, Khalaf (one of the ten) | Ibn ʿĀmir, ʿĀṣim, Ḥamzah, al-Kisāʾī, Rawḥ from Yaʿqūb, Khalaf (one of the ten) |
+| tahqiq-alif | Hishām from Ibn ʿĀmir | Hishām from Ibn ʿĀmir |
+| tashil | Nāfiʿ, Ibn Kathīr, Abū ʿAmr, [Abū Jaʿfar], Ruways from Yaʿqūb, [Rawḥ from Yaʿqūb] | Nāfiʿ, Ibn Kathīr, Abū ʿAmr, [Abū Jaʿfar], Ruways from Yaʿqūb, [Rawḥ from Yaʿqūb] |
+| tashil-alif | Abū Jaʿfar | Abū Jaʿfar |
+| ya |  | Nāfiʿ, Ibn Kathīr, Abū ʿAmr, Abū Jaʿfar, Ruways from Yaʿqūb |
+
+The word comes in five places: here, 21:73, 28:5, 28:41 and 32:24. Warsh by al-Aṣbahānī has the alif between the two hamzahs too, but only in 28:41 and 32:24, al-Nashr 1/380.
+
+- *al-Taysīr* p. 370 (al-Shāṭibiyyah and al-Durrah). tahqiq: ʿĀṣim, Ḥamzah, al-Kisāʾī, Ibn Dhakwān from Ibn ʿĀmir; tahqiq-alif: Hishām from Ibn ʿĀmir; tashil: the rest of the seven, worked out by us as Nāfiʿ, Ibn Kathīr, Abū ʿAmr. "A yāʾ with its kasrah snatched": al-Nashr, 1/379, says that this means the eased hamzah. The alif of Hishām is limited to what al-Dānī read with Abū al-Fatḥ.
+  <br><span dir="rtl" lang="ar">قرأ الكوفيون وابن عامر: ﴿أئمة الكفر﴾ بهمزتين حيث وقع، وأدخل هشام من قراءتي على أبي الفتح بينهما ألف، والباقون بهمزة وياء مختلسة الكسرة من غير مد</span>
+- *al-Shāṭibiyyah* p. 16, verse 199 (al-Shāṭibiyyah and al-Durrah). tahqiq: Hishām from Ibn ʿĀmir; tahqiq-alif: Hishām from Ibn ʿĀmir; tashil: Nāfiʿ, Ibn Kathīr, Abū ʿAmr. "He alone" is Hishām, whose sign is in verse 196. He has the alif "with a difference". The last words say that in grammar it is changed into another letter.
+  <br><span dir="rtl" lang="ar">وآئمة بالخلف قد مد وحده وسهل سما وصفا وفى النحو أبدلا</span>
+- *Taḥbīr al-Taysīr* p. 388 (al-Shāṭibiyyah and al-Durrah). tahqiq: ʿĀṣim, Ḥamzah, al-Kisāʾī, Khalaf (one of the ten), Ibn Dhakwān from Ibn ʿĀmir, Rawḥ from Yaʿqūb; tahqiq-alif: Hishām from Ibn ʿĀmir; tashil-alif: Abū Jaʿfar; tashil: the rest of the ten, worked out by us as Nāfiʿ, Ibn Kathīr, Abū ʿAmr, Ruways from Yaʿqūb.
+  <br><span dir="rtl" lang="ar">قرأ الكوفيون وابن عامر وروح: (أئمة الكفر) بهمزتين حيث وقع وأدخل هشام من قراءتي على أبي الفتح بينهما ألفاً والباقون بهمزة وياء مختلسة الكسرة من غير مد أي بين بين لكن أبو جعفر بالمد على أصله</span>
+- *al-Durrah* p. 15, verse 23 (al-Shāṭibiyyah and al-Durrah). tahqiq: Rawḥ from Yaʿqūb; tashil-alif: Abū Jaʿfar. On the second of two hamzahs in one word.
+  <br><span dir="rtl" lang="ar">لثانيهما حقق يمين وسهلن بمد أتى</span>
+- *al-Nashr* 1/378 (al-Shāṭibiyyah and al-Durrah, Ṭayyibat al-Nashr). tahqiq: Ibn Dhakwān from Ibn ʿĀmir, ʿĀṣim, Ḥamzah, al-Kisāʾī, Khalaf (one of the ten), Rawḥ from Yaʿqūb. Hishām is among them. What he does between the two hamzahs is told apart, on pp. 1/380-381. The easing from Rawḥ is told as the report of Ibn Mihrān alone.
+  <br><span dir="rtl" lang="ar">فحقق الهمزتين جميعاً فى الخمسة ابن عامر وعاصم وحمزة والكسائى وخلف وروح</span>
+- *al-Nashr* 1/378 (al-Shāṭibiyyah and al-Durrah, Ṭayyibat al-Nashr). tashil: Nāfiʿ, Abū ʿAmr, Ibn Kathīr, Ruways from Yaʿqūb. The print has عمرر for عمرو. The page then says that most hold it to be a sound between the two. For Abū Jaʿfar the alif is told on p. 1/380.
+  <br><span dir="rtl" lang="ar">وسهل الثانية فيها الباقون وهم: نافع. وأبو عمرر. وابن كثير. وأبو جعفر. ورويس</span>
+- *al-Nashr* 1/379 (Ṭayyibat al-Nashr). ya: Nāfiʿ, Abū ʿAmr, Ibn Kathīr, Ruways from Yaʿqūb, Abū Jaʿfar. On those who do not say the second hamzah in full. The page tells this from the books of Ibn Shurayḥ, Abū al-ʿIzz and the people of Wāsiṭ, and says that by al-Shāṭibī it is the way of the grammarians. With the plain yāʾ there is no alif between the two, p. 1/381.
+  <br><span dir="rtl" lang="ar">وذهب آخرون منهم إلى أنها تجعل ياء خالصة</span>
+- *al-Nashr* 1/380 (al-Shāṭibiyyah and al-Durrah, Ṭayyibat al-Nashr). tashil-alif: Abū Jaʿfar.
+  <br><span dir="rtl" lang="ar">فقرأ أبو جعفر بادخال الألف بينهما على أصله فى باب الهمزتين من كلمة هذا مع تسهيله الثانية</span>
+- *al-Nashr* 1/380 (al-Shāṭibiyyah and al-Durrah, Ṭayyibat al-Nashr). tahqiq-alif: Hishām from Ibn ʿĀmir. The lengthening is the alif between the two hamzahs. The page says that in al-Taysīr one route is mixed with another here.
+  <br><span dir="rtl" lang="ar">واختلف عن هشام فروى عنه المد من طريق ابن عبدان وغيره عن الحلوانى أبو العز</span>
+- *al-Nashr* 1/381 (al-Shāṭibiyyah and al-Durrah, Ṭayyibat al-Nashr). tahqiq: Hishām from Ibn ʿĀmir. From Hishām, without the alif.
+  <br><span dir="rtl" lang="ar">وروى القصر ابن سفيان والمهدوى وابن شريح وابنا غلبون ومكى وصاحب العنوان وجمهور المغاربة. وبه قرأ الدانى على أبى الحسن وعلى أبى الفتح من طريق ابن عبدان</span>
+- *Ṭayyibat al-Nashr* p. 44, verse 194-195 (Ṭayyibat al-Nashr). tashil: Abū ʿAmr, Ruways from Yaʿqūb, Nāfiʿ, Ibn Kathīr; ya: Abū ʿAmr, Ruways from Yaʿqūb, Nāfiʿ, Ibn Kathīr, Abū Jaʿfar; tahqiq-alif: Hishām from Ibn ʿĀmir; tahqiq: Hishām from Ibn ʿĀmir; tashil-alif: Abū Jaʿfar. Hishām has the alif "with a difference". Abū Jaʿfar has it when he eases.
+  <br><span dir="rtl" lang="ar">أئمة سهل أو ابدل حط غنا حرم ومد لاح بالخلف ثنا مسهلا</span>
+- *al-Sabʿah* p. 312 (its own route). The words do not settle whether this is an eased hamzah or a plain yāʾ, so no way is counted. From Nāfiʿ the page then tells other forms.
+  <br><span dir="rtl" lang="ar">فقرأ ابن كثير وأبو عمرو ونافع: (أيمة) بهمز الألف وبعدها ياء ساكنة</span>
+- *al-Sabʿah* p. 312 (its own route). tahqiq: ʿĀṣim, Ibn ʿĀmir, Ḥamzah, al-Kisāʾī.
+  <br><span dir="rtl" lang="ar">وقرأ عاصم وابن عامر وحمزة والكسائى: (أئمة) بهمزتين</span>
+- *al-Mabsūṭ* p. 225 (its own route). tashil: Abū Jaʿfar, Nāfiʿ, Ibn Kathīr, Abū ʿAmr, Yaʿqūb. Al-Nashr, 1/379, says that by "one hamzah without lengthening" Ibn Mihrān means the eased one. It gives Abū Jaʿfar an alif before it, 1/380, and calls the easing from Rawḥ a report of Ibn Mihrān alone, 1/378.
+  <br><span dir="rtl" lang="ar">قرأ أبو جعفر ونافع وابن كثير وأبو عمرو ويعقوب (أئمة الكفر) بهمزة واحدة غير ممدودة</span>
+- *al-Mabsūṭ* p. 225 (its own route). tahqiq: Ibn ʿĀmir, ʿĀṣim, Ḥamzah, al-Kisāʾī, Khalaf (one of the ten).
+  <br><span dir="rtl" lang="ar">وقرأ ابن عامر وعاصم وحمزة والكسائي وخلف (أئمة) بهمزتين</span>
+
+### 4. أَيْمَٰنَ (9:12:15): The first vowel of لا أيمان لهم
 
 - **fath**: lā aymāna: "they have no oaths".
 - **kasr**: lā īmāna: "they have no faith", or "no safe-conduct".
@@ -95,7 +144,7 @@ The rule is for the whole Quran, for هو and هي after wāw, fāʾ and lām.
 - *al-Mabsūṭ* p. 225 (its own route). kasr: Ibn ʿĀmir; fath: the rest of the ten, worked out by us as Nāfiʿ, Ibn Kathīr, Abū ʿAmr, ʿĀṣim, Ḥamzah, al-Kisāʾī, Abū Jaʿfar, Yaʿqūb, Khalaf (one of the ten).
   <br><span dir="rtl" lang="ar">قرأ ابن عامر وحده (إنهم لا إيمان لهم) بكسر الألف. وقرأ الباقون (لا أيمان لهم) بفتح الألف</span>
 
-### 4. مَسَٰجِدَ (9:17:6): مساجد in the first place, plural or singular
+### 5. مَسَٰجِدَ (9:17:6): مساجد in the first place, plural or singular
 
 - **plural**: masājida-llāh: "God's mosques".
 - **singular**: masjida-llāh: "God's mosque".
@@ -122,7 +171,7 @@ In verse 18 the word is plural in all ten readings: see the agreed words, and th
 - *al-Mabsūṭ* p. 226 (its own route). singular: Ibn Kathīr, Abū ʿAmr, Yaʿqūb; plural: the rest of the ten, worked out by us as Nāfiʿ, Ibn ʿĀmir, ʿĀṣim, Ḥamzah, al-Kisāʾī, Abū Jaʿfar, Khalaf (one of the ten).
   <br><span dir="rtl" lang="ar">قرأ ابن كثير وأبو عمرو ويعقوب (أن يعمروا مسجد الله) بغير ألف على واحد. وقرأ الباقون (مساجد الله) على الجمع</span>
 
-### 5. سِقَايَةَ وَعِمَارَةَ (9:19:2, 9:19:4): سقاية الحاج وعمارة المسجد
+### 6. سِقَايَةَ وَعِمَارَةَ (9:19:2, 9:19:4): سقاية الحاج وعمارة المسجد
 
 - **masdar**: siqāyata-l-ḥājji wa-ʿimārata-l-masjid: "giving water to the pilgrims and tending the Mosque".
 - **plural**: suqāta-l-ḥājji wa-ʿamarata-l-masjid: "those who give water to the pilgrims and those who tend the Mosque".
@@ -139,7 +188,7 @@ In verse 18 the word is plural in all ten readings: see the agreed words, and th
 - *al-Nashr* 2/278 (al-Shāṭibiyyah and al-Durrah, Ṭayyibat al-Nashr). masdar: the rest of the ten, worked out by us as Nāfiʿ, Ibn Kathīr, Abū ʿAmr, Ibn ʿĀmir, ʿĀṣim, Ḥamzah, al-Kisāʾī, Abū Jaʿfar, Yaʿqūb, Khalaf (one of the ten). The page calls the plural from Ibn Wardān a report that al-Shaṭawī alone has, from Ibn Hārūn. It adds that Maymūnah and al-Qūrusī have it from Abū Jaʿfar, and Aḥmad ibn Jubayr al-Anṭākī from Ibn Jammāz, and that the author saw both words without the alif in the old muṣḥafs. So the others here are the other reporters from Ibn Wardān too.
   <br><span dir="rtl" lang="ar">وقرأ الباقون بكسر السين وبياء مفتوحة بعد الألف وبكسر العين وبألف بعد الميم</span>
 
-### 6. يُبَشِّرُهُمْ (9:21:1): With or without a shaddah in يبشرهم
+### 7. يُبَشِّرُهُمْ (9:21:1): With or without a shaddah in يبشرهم
 
 - **shaddah**: yubashshiruhum.
 - **light**: yabshuruhum.
@@ -178,7 +227,7 @@ The books give the verb with its sisters in the other surahs in one rule. They d
 - *al-Mabsūṭ* p. 163 (its own route). shaddah: the rest of the ten, worked out by us as Nāfiʿ, Ibn ʿĀmir, ʿĀṣim, Abū Jaʿfar, Yaʿqūb, Khalaf (one of the ten). Ibn Kathīr and Abū ʿAmr are told apart before this, for 42:23; in all else they have the shaddah too.
   <br><span dir="rtl" lang="ar">وقرأ الباقون (يبشر) بالتشديد كل القرآن</span>
 
-### 7. وَرِضْوَٰنٍ وَرِضْوَٰنٌ (9:21:5, 9:72:17, 9:109:8): The vowel of the rāʾ in رضوان
+### 8. وَرِضْوَٰنٍ وَرِضْوَٰنٌ (9:21:5, 9:72:17, 9:109:8): The vowel of the rāʾ in رضوان
 
 - **kasr**: riḍwān.
 - **damm**: ruḍwān.
@@ -211,7 +260,7 @@ The rule is for the word wherever it comes. Only من اتبع رضوانه in 5
 - *al-Mabsūṭ* p. 162 (its own route). kasr: the rest of the ten, worked out by us as Nāfiʿ, Ibn Kathīr, Abū ʿAmr, Ibn ʿĀmir, Ḥamzah, al-Kisāʾī, Abū Jaʿfar, Yaʿqūb, Khalaf (one of the ten), Ḥafṣ from ʿĀṣim.
   <br><span dir="rtl" lang="ar">وقرأ الباقون (رضوان) بكسر الراء كل القرآن</span>
 
-### 8. وَعَشِيرَتُكُمْ (9:24:8): وعشيرتكم, singular or plural
+### 9. وَعَشِيرَتُكُمْ (9:24:8): وعشيرتكم, singular or plural
 
 - **singular**: wa-ʿashīratukum: "your clan".
 - **plural**: wa-ʿashīrātukum: "your clans".
@@ -236,7 +285,7 @@ In 58:22 the word is singular in all these ways, al-Nashr says on p. 2/279.
 - *al-Mabsūṭ* p. 226 (its own route). plural: Shuʿbah from ʿĀṣim; singular: the rest of the ten, worked out by us as Nāfiʿ, Ibn Kathīr, Abū ʿAmr, Ibn ʿĀmir, Ḥamzah, al-Kisāʾī, Abū Jaʿfar, Yaʿqūb, Khalaf (one of the ten), Ḥafṣ from ʿĀṣim.
   <br><span dir="rtl" lang="ar">قرأ عاصم في رواية أبي بكر (وعشيراتكم) بالألف. وقرأ الباقون (وعشيرتكم) بغير ألف</span>
 
-### 9. عُزَيْرٌ (9:30:3): عزير with or without tanwīn
+### 10. عُزَيْرٌ (9:30:3): عزير with or without tanwīn
 
 - **tanwin**: ʿuzayrun, and when going on ʿuzayruni-bnu-llāh: the tanwīn takes a kasrah.
 - **without**: ʿuzayru-bnu-llāh, with no tanwīn.
@@ -261,7 +310,7 @@ In 58:22 the word is singular in all these ways, al-Nashr says on p. 2/279.
 - *al-Mabsūṭ* p. 226 (its own route). tanwin: ʿĀṣim, al-Kisāʾī, Yaʿqūb; without: the rest of the ten, worked out by us as Nāfiʿ, Ibn Kathīr, Abū ʿAmr, Ibn ʿĀmir, Ḥamzah, Abū Jaʿfar, Khalaf (one of the ten).
   <br><span dir="rtl" lang="ar">قرأ عاصم والكسائي ويعقوب (وقالت اليهود عزير ابن) بالتنوين. وقرأ الباقون (عزير) بغير تنوين</span>
 
-### 10. يُضَٰهِـُٔونَ (9:30:14): يضاهئون with or without hamzah
+### 11. يُضَٰهِـُٔونَ (9:30:14): يضاهئون with or without hamzah
 
 - **hamzah**: yuḍāhiʾūna, with a kasrah on the hāʾ and a hamzah.
 - **without**: yuḍāhūna, with a ḍammah on the hāʾ and no hamzah.
@@ -284,7 +333,7 @@ In 58:22 the word is singular in all these ways, al-Nashr says on p. 2/279.
 - *al-Mabsūṭ* p. 226 (its own route). hamzah: ʿĀṣim; without: the rest of the ten, worked out by us as Nāfiʿ, Ibn Kathīr, Abū ʿAmr, Ibn ʿĀmir, Ḥamzah, al-Kisāʾī, Abū Jaʿfar, Yaʿqūb, Khalaf (one of the ten).
   <br><span dir="rtl" lang="ar">قرأ عاصم (يضاهئون) بالهمز وكسر الهاء. وقرأ الباقون بضم الهاء بغير همز</span>
 
-### 11. ٱثْنَا عَشَرَ (9:36:6, 9:36:7): The ʿayn of اثنا عشر
+### 12. ٱثْنَا عَشَرَ (9:36:6, 9:36:7): The ʿayn of اثنا عشر
 
 - **fath**: ithnā ʿashara.
 - **sukun**: ithnā ʿshara: no vowel on the ʿayn, and the alif before it drawn out long.
@@ -307,7 +356,7 @@ Al-Taysīr, al-Shāṭibiyyah and al-Sabʿah name no difference among the seven 
 - *al-Mabsūṭ* p. 226 (its own route). sukun: Abū Jaʿfar; fath: the rest of the ten, worked out by us as Nāfiʿ, Ibn Kathīr, Abū ʿAmr, Ibn ʿĀmir, ʿĀṣim, Ḥamzah, al-Kisāʾī, Yaʿqūb, Khalaf (one of the ten).
   <br><span dir="rtl" lang="ar">قرأ أبو جعفر وحده (إن عدة الشهور عند الله اثنا عشر شهراً) ساكنة العين. وكذلك في يوسف (إني رأيت أحد عشر كوكباً) وفي المدثر (عليها تسعة عشر) كلها باسكان العين. وقرأ الباقون بفتح العين فيها</span>
 
-### 12. ٱلنَّسِىٓءُ (9:37:2): النسيء with or without hamzah
+### 13. ٱلنَّسِىٓءُ (9:37:2): النسيء with or without hamzah
 
 - **hamzah**: al-nasīʾu, with a hamzah.
 - **idgham**: al-nasiyyu: a yāʾ with a shaddah, and no hamzah.
@@ -336,7 +385,7 @@ What Ḥamzah and Hishām do when they stop on the word is told in the rule on s
 - *al-Mabsūṭ* p. 108 (its own route). idgham: Warsh from Nāfiʿ; hamzah: Warsh from Nāfiʿ. On Warsh, from two of the author's teachers. The page says "without hamzah", with no word on the shaddah.
   <br><span dir="rtl" lang="ar">وقوله (لئلا يكون) و (إنما النسيء) قرأناه على أبي القاسم بالهمز وعلى البخاري بغير همز</span>
 
-### 13. يُضَلُّ (9:37:6): The vowels of يضل به
+### 14. يُضَلُّ (9:37:6): The vowels of يضل به
 
 - **yudallu**: yuḍallu bihi: "they are led astray by it".
 - **yudillu**: yuḍillu bihi: "they lead astray by it".
@@ -365,7 +414,7 @@ What Ḥamzah and Hishām do when they stop on the word is told in the rule on s
 - *al-Mabsūṭ* p. 227 (its own route). yudillu: Ruways from Yaʿqūb. Ūqiyyah is another transmitter from al-Yazīdī, from Abū ʿAmr.
   <br><span dir="rtl" lang="ar">وروى أوقية عن اليزيدي عن أبي عمرو، ورويس عن يعقوب (يضل به) بضم الياء وكسر الضاد</span>
 
-### 14. قِيلَ وَقِيلَ (9:38:7, 9:46:12): The first vowel of قيل
+### 15. قِيلَ وَقِيلَ (9:38:7, 9:46:12): The first vowel of قيل
 
 - **kasrah**: qīla with a pure kasrah.
 - **ishmam**: qīla with ishmām: the kasrah of the qāf is mixed with a ḍammah.
@@ -402,7 +451,7 @@ The books give one rule for قيل and its sisters in the whole Quran: غيض, �
 - *al-Sabʿah* p. 141 (its own route). kasrah: Nāfiʿ. "He says the kasrah in what is left": this word is among the rest.
   <br><span dir="rtl" lang="ar">وكان نافع يضم من ذلك حرفين: (سىء) و (سيئت) ويكسر ما بقى</span>
 
-### 15. وَكَلِمَةُ (9:40:37): The case of وكلمة الله هي العليا
+### 16. وَكَلِمَةُ (9:40:37): The case of وكلمة الله هي العليا
 
 - **raf**: wa-kalimatu-llāhi: "and God's word is the highest".
 - **nasb**: wa-kalimata-llāhi: "and [made] God's word the highest".
@@ -423,7 +472,7 @@ Al-Taysīr, al-Shāṭibiyyah and al-Sabʿah name no difference among the seven 
 - *al-Mabsūṭ* p. 227 (its own route). nasb: Yaʿqūb; raf: the rest of the ten, worked out by us as Nāfiʿ, Ibn Kathīr, Abū ʿAmr, Ibn ʿĀmir, ʿĀṣim, Ḥamzah, al-Kisāʾī, Abū Jaʿfar, Khalaf (one of the ten).
   <br><span dir="rtl" lang="ar">قرأ يعقوب وحده (وكلمة الله هي العليا) بالنصب. وقرأ الباقون بالرفع</span>
 
-### 16. تَرَبَّصُونَ (9:52:3): The shaddah on the tāʾ of هل تربصون
+### 17. تَرَبَّصُونَ (9:52:3): The shaddah on the tāʾ of هل تربصون
 
 - **light**: hal tarabbaṣūna.
 - **shaddah**: hal ttarabbaṣūna: a shaddah on the tāʾ when going on, so that two letters with no vowel meet, the lām and the first tāʾ.
@@ -454,7 +503,7 @@ One of the 31 places. If one begins with the word, the tāʾ has no shaddah.
 - *al-Nashr* 2/234 (al-Shāṭibiyyah and al-Durrah, Ṭayyibat al-Nashr). light: the rest of the ten, worked out by us as Nāfiʿ, Abū ʿAmr, Ibn ʿĀmir, ʿĀṣim, Ḥamzah, al-Kisāʾī, Abū Jaʿfar, Yaʿqūb, Khalaf (one of the ten), Qunbul from Ibn Kathīr. The page also has one report of the shaddah from Qunbul.
   <br><span dir="rtl" lang="ar">تخفيف هذه التاء من هذه المواضع المذكورة وبذلك قرأه الباقون</span>
 
-### 17. كَرْهًا (9:53:5): The vowel of the kāf in كرها
+### 18. كَرْهًا (9:53:5): The vowel of the kāf in كرها
 
 - **fath**: karhan.
 - **damm**: kurhan.
@@ -481,7 +530,7 @@ One of the 31 places. If one begins with the word, the tāʾ has no shaddah.
 - *al-Mabsūṭ* p. 177 (its own route). damm: Ḥamzah, al-Kisāʾī, Khalaf (one of the ten). The three are named just before, at 4:19.
   <br><span dir="rtl" lang="ar">وكذلك في التوبة (قل أنفقوا طوعاً أو كرهاً) وفي الأحقاف (حملته أمه كرهاً ووضعته كرهاً) بضم الكاف فيها</span>
 
-### 18. تُقْبَلَ (9:54:4): Tāʾ or yāʾ in أن تقبل
+### 19. تُقْبَلَ (9:54:4): Tāʾ or yāʾ in أن تقبل
 
 - **ta**: an tuqbala: "are accepted", the verb feminine.
 - **ya**: an yuqbala: the same, the verb masculine.
@@ -504,7 +553,7 @@ One of the 31 places. If one begins with the word, the tāʾ has no shaddah.
 - *al-Mabsūṭ* p. 227 (its own route). ya: Ḥamzah, al-Kisāʾī, Khalaf (one of the ten); ta: the rest of the ten, worked out by us as Nāfiʿ, Ibn Kathīr, Abū ʿAmr, Ibn ʿĀmir, ʿĀṣim, Abū Jaʿfar, Yaʿqūb.
   <br><span dir="rtl" lang="ar">قرأ حمزة والكسائي وخلف (أن يقبل منهم نفقاتهم) بالياء. وقرأ الباقون (أن تقبل منهم) بالتاء</span>
 
-### 19. مُدَّخَلًا (9:57:7): The form of مدخلا
+### 20. مُدَّخَلًا (9:57:7): The form of مدخلا
 
 - **muddakhal**: muddakhalan: a place to squeeze into.
 - **madkhal**: madkhalan: a place to go into.
@@ -525,7 +574,7 @@ Al-Taysīr, al-Shāṭibiyyah and al-Sabʿah name no difference among the seven 
 - *al-Mabsūṭ* p. 227 (its own route). madkhal: Yaʿqūb; muddakhal: the rest of the ten, worked out by us as Nāfiʿ, Ibn Kathīr, Abū ʿAmr, Ibn ʿĀmir, ʿĀṣim, Ḥamzah, al-Kisāʾī, Abū Jaʿfar, Khalaf (one of the ten).
   <br><span dir="rtl" lang="ar">قرأ يعقوب (أو مغارات أو مدخلاً) بفتح الميم وسكون الدال مثل قراءة الحسن وابن أبي إسحاق وغيرهم. وقرأ الباقون (مدخلاً) بضم الميم وتشديد الدال</span>
 
-### 20. يَلْمِزُكَ يَلْمِزُونَ (9:58:3, 9:79:2): The vowel of the mīm in يلمزك and يلمزون
+### 21. يَلْمِزُكَ يَلْمِزُونَ (9:58:3, 9:79:2): The vowel of the mīm in يلمزك and يلمزون
 
 - **kasr**: yalmizuka, yalmizūna.
 - **damm**: yalmuzuka, yalmuzūna.
@@ -548,7 +597,7 @@ The same in 49:11. Al-Taysīr and al-Shāṭibiyyah name no difference among the
 - *al-Mabsūṭ* p. 227 (its own route). damm: Yaʿqūb; kasr: the rest of the ten, worked out by us as Nāfiʿ, Ibn Kathīr, Abū ʿAmr, Ibn ʿĀmir, ʿĀṣim, Ḥamzah, al-Kisāʾī, Abū Jaʿfar, Khalaf (one of the ten).
   <br><span dir="rtl" lang="ar">قرأ يعقوب (ومنهم من يلمزك) بضم الميم؛ وكذلك (الذين يلمزون) وفي الحجرات (ولا تلمزوا) كل ذلك بضم الميم، وهو قراءة الحسن وأبي عبد الرحمن ومجاهد وغيرهم. وقرأ الباقون بكسر الميم فيها</span>
 
-### 21. ٱلنَّبِىَّ ٱلنَّبِىُّ لِلنَّبِىِّ ٱلنَّبِىِّ (9:61:4, 9:73:2, 9:113:3, 9:117:5): The hamzah in النبي
+### 22. ٱلنَّبِىَّ ٱلنَّبِىُّ لِلنَّبِىِّ ٱلنَّبِىِّ (9:61:4, 9:73:2, 9:113:3, 9:117:5): The hamzah in النبي
 
 - **ya**: Without hamzah: al-nabiyy.
 - **hamzah**: With hamzah: al-nabīʾ.
@@ -581,7 +630,7 @@ Two places in surah 33 are taken out for Qālūn when going on. They belong to t
 - *al-Mabsūṭ* p. 106 (its own route). hamzah: Nāfiʿ. On Nāfiʿ: "he alone has it"; so the page says of the others that they do not.
   <br><span dir="rtl" lang="ar">وتفرد بهمز (النبيء) و (الأنبئاء) و (النبيئين) و (النبوءة) كل القرآن</span>
 
-### 22. أُذُنٌ أُذُنُ (9:61:7, 9:61:9): The vowel of the dhāl in أذن
+### 23. أُذُنٌ أُذُنُ (9:61:7, 9:61:9): The vowel of the dhāl in أذن
 
 - **damm**: udhun.
 - **sukun**: udhn.
@@ -614,7 +663,7 @@ The same wherever the word comes.
 - *al-Mabsūṭ* p. 227 (its own route). sukun: Nāfiʿ.
   <br><span dir="rtl" lang="ar">وقرأ نافع (أذن) ساكنة الذال كل القرآن وقد ذكرته</span>
 
-### 23. وَرَحْمَةٌ (9:61:16): The case of ورحمة
+### 24. وَرَحْمَةٌ (9:61:16): The case of ورحمة
 
 - **raf**: wa-raḥmatun: "and he is a mercy".
 - **khafd**: wa-raḥmatin: "an ear of good and of mercy".
@@ -639,7 +688,7 @@ The same wherever the word comes.
 - *al-Mabsūṭ* p. 227 (its own route). khafd: Ḥamzah; raf: the rest of the ten, worked out by us as Nāfiʿ, Ibn Kathīr, Abū ʿAmr, Ibn ʿĀmir, ʿĀṣim, al-Kisāʾī, Abū Jaʿfar, Yaʿqūb, Khalaf (one of the ten).
   <br><span dir="rtl" lang="ar">قرأ حمزة وحده (ورحمة للذين ءامنوا) بالخفض. وقرأ الباقون (ورحمة) بالرفع</span>
 
-### 24. تُنَزَّلَ (9:64:4): The shaddah in أن تنزل عليهم
+### 25. تُنَزَّلَ (9:64:4): The shaddah in أن تنزل عليهم
 
 - **shaddah**: an tunazzala.
 - **light**: an tunzala.
@@ -684,7 +733,7 @@ The rule is for the verb in the present, beginning with yāʾ, tāʾ or nūn wit
 - *al-Mabsūṭ* p. 133 (its own route). shaddah: Ḥamzah, al-Kisāʾī, Khalaf (one of the ten); shaddah: the rest of the ten, worked out by us as Nāfiʿ, Ibn ʿĀmir, ʿĀṣim, Abū Jaʿfar.
   <br><span dir="rtl" lang="ar">وقرأ حمزة والكسائي وخلف في سورة لقمان و [حم] عسق (وينزل الغيث) بالتخفيف وسائر القرآن بالتشديد. الباقون يشددون كل القرآن</span>
 
-### 25. نَّعْفُ نُعَذِّبْ طَآئِفَةً (9:66:8, 9:66:12, 9:66:13): إن نعف عن طائفة منكم نعذب طائفة
+### 26. نَّعْفُ نُعَذِّبْ طَآئِفَةً (9:66:8, 9:66:12, 9:66:13): إن نعف عن طائفة منكم نعذب طائفة
 
 - **nun**: in naʿfu ʿan ṭāʾifatin minkum nuʿadhdhib ṭāʾifatan: "if We pardon some of you, We punish others".
 - **passive**: in yuʿfa ʿan ṭāʾifatin minkum tuʿadhdhab ṭāʾifatun: "if some of you are pardoned, others are punished".
@@ -707,7 +756,7 @@ The rule is for the verb in the present, beginning with yāʾ, tāʾ or nūn wit
 - *al-Mabsūṭ* p. 228 (its own route). nun: ʿĀṣim; passive: the rest of the ten, worked out by us as Nāfiʿ, Ibn Kathīr, Abū ʿAmr, Ibn ʿĀmir, Ḥamzah, al-Kisāʾī, Abū Jaʿfar, Yaʿqūb, Khalaf (one of the ten).
   <br><span dir="rtl" lang="ar">قرأ عاصم (إن نعف عن طآئفة منكم) بالنون (نعذب) بالنون أيضاً (طآئفةً) بالنصب. وقرأ الباقون (يعف) بالياء مضمومة (تعذب) بضم التاء (طآئفة) بالرفع</span>
 
-### 26. رُسُلُهُم (9:70:17): The sīn in رسلهم
+### 27. رُسُلُهُم (9:70:17): The sīn in رسلهم
 
 - **damm**: rusuluhum.
 - **sukun**: rusluhum.
@@ -738,7 +787,7 @@ The rule is for رسل joined to a pronoun of two letters or more: رسلنا, �
 - *al-Mabsūṭ* p. 151 (its own route). sukun: Abū ʿAmr; damm: the rest of the ten, worked out by us as Nāfiʿ, Ibn Kathīr, Ibn ʿĀmir, ʿĀṣim, Ḥamzah, al-Kisāʾī, Abū Jaʿfar, Yaʿqūb, Khalaf (one of the ten).
   <br><span dir="rtl" lang="ar">قرأ أبو عمرو (أكلها) مع الهاء والألف حيث كان، و (رسلنا) و (رسلهم) و (رسلكم) و (سبلنا) كل القرآن بالتخفيف. وقرأ الباقون جميع ذلك بالتثقيل في جميع القرآن</span>
 
-### 27. ٱلْغُيُوبِ (9:78:11): The vowel of the ghayn in الغيوب
+### 28. ٱلْغُيُوبِ (9:78:11): The vowel of the ghayn in الغيوب
 
 - **damm**: al-ghuyūb.
 - **kasr**: al-ghiyūb.
@@ -785,7 +834,7 @@ The rule is for the word wherever it comes.
 - *al-Mabsūṭ* p. 144 (its own route). damm: Abū Jaʿfar, Nāfiʿ, Abū ʿAmr, Ḥafṣ from ʿĀṣim, Yaʿqūb.
   <br><span dir="rtl" lang="ar">وقرأ أبو جعفر ونافع وأبو عمرو، وعاصم برواية حفص، ويعقوب بالضم أوائل ذلك كله</span>
 
-### 28. ٱلْمُعَذِّرُونَ (9:90:2): The shaddah in المعذرون
+### 29. ٱلْمُعَذِّرُونَ (9:90:2): The shaddah in المعذرون
 
 - **shaddah**: al-muʿadhdhirūna: "those who make excuses".
 - **light**: al-muʿdhirūna: "those who have an excuse".
@@ -806,7 +855,7 @@ Al-Taysīr, al-Shāṭibiyyah and al-Sabʿah name no difference among the seven 
 - *al-Mabsūṭ* p. 228 (its own route). light: Yaʿqūb; shaddah: the rest of the ten, worked out by us as Nāfiʿ, Ibn Kathīr, Abū ʿAmr, Ibn ʿĀmir, ʿĀṣim, Ḥamzah, al-Kisāʾī, Abū Jaʿfar, Khalaf (one of the ten). Qutaybah is another transmitter from al-Kisāʾī, and he alone has the light form from him.
   <br><span dir="rtl" lang="ar">قرأ الكسائي في رواية قتيبة وحده ويعقوب (وجآء المعذرون) ساكنة العين خفيفة الذال وهو قراءة ابن عباس وجماعة؛ وقرأ الباقون (المعذرون) بفتح العين وتشديد الذال</span>
 
-### 29. ٱلسَّوْءِ (9:98:13): The vowel of the sīn in دائرة السوء
+### 30. ٱلسَّوْءِ (9:98:13): The vowel of the sīn in دائرة السوء
 
 - **fath**: al-sawʾ.
 - **damm**: al-sūʾ.
@@ -833,7 +882,7 @@ The same in 48:6, in the second place there.
 - *al-Mabsūṭ* p. 228 (its own route). damm: Ibn Kathīr, Abū ʿAmr; fath: the rest of the ten, worked out by us as Nāfiʿ, Ibn ʿĀmir, ʿĀṣim, Ḥamzah, al-Kisāʾī, Abū Jaʿfar, Yaʿqūb, Khalaf (one of the ten).
   <br><span dir="rtl" lang="ar">قرأ ابن كثير وأبو عمرو (عليهم دائرة السوء) بضم السين وفي الفتح مثله. وقرأ الباقون بفتح السين في السورتين</span>
 
-### 30. قُرْبَةٌ (9:99:18): The vowel of the rāʾ in قربة لهم
+### 31. قُرْبَةٌ (9:99:18): The vowel of the rāʾ in قربة لهم
 
 - **sukun**: qurbatun.
 - **damm**: qurubatun.
@@ -862,7 +911,7 @@ In قربات, earlier in the same verse, the rāʾ has the ḍammah in all seve
 - *al-Mabsūṭ* p. 228 (its own route). damm: Warsh from Nāfiʿ; sukun: the rest of the ten, worked out by us as Ibn Kathīr, Abū ʿAmr, Ibn ʿĀmir, ʿĀṣim, Ḥamzah, al-Kisāʾī, Abū Jaʿfar, Yaʿqūb, Khalaf (one of the ten), Qālūn from Nāfiʿ. Ismāʿīl is another transmitter from Nāfiʿ. The print has واسماعيل for وإسماعيل.
   <br><span dir="rtl" lang="ar">قرأ نافع في رواية ورش واسماعيل (ألآ إنها قربة لهم) بضم الراء؛ وقرأ الباقون (قربة لهم) ساكنة الراء</span>
 
-### 31. وَٱلْأَنصَارِ (9:100:5): The case of والأنصار
+### 32. وَٱلْأَنصَارِ (9:100:5): The case of والأنصار
 
 - **khafd**: wa-l-anṣāri, joined to المهاجرين.
 - **raf**: wa-l-anṣāru, joined to السابقون.
@@ -883,7 +932,7 @@ Al-Taysīr, al-Shāṭibiyyah and al-Sabʿah name no difference among the seven 
 - *al-Mabsūṭ* p. 228 (its own route). raf: Yaʿqūb; khafd: the rest of the ten, worked out by us as Nāfiʿ, Ibn Kathīr, Abū ʿAmr, Ibn ʿĀmir, ʿĀṣim, Ḥamzah, al-Kisāʾī, Abū Jaʿfar, Khalaf (one of the ten).
   <br><span dir="rtl" lang="ar">قرأ يعقوب (والسابقون الأولون من المهاجرين والأنصار) بالرفع وهو قراءة الحسن وقتادة وجماعة. وقرأ الباقون (والأنصار) بالخفض</span>
 
-### 32. تَحْتَهَا (9:100:18): تجري تحتها with or without من
+### 33. تَحْتَهَا (9:100:18): تجري تحتها with or without من
 
 - **without**: taḥtahā.
 - **min**: min taḥtihā, with the word min.
@@ -908,7 +957,7 @@ The word من is written in the muṣḥafs of Makkah only.
 - *al-Mabsūṭ* p. 228 (its own route). min: Ibn Kathīr; without: the rest of the ten, worked out by us as Nāfiʿ, Abū ʿAmr, Ibn ʿĀmir, ʿĀṣim, Ḥamzah, al-Kisāʾī, Abū Jaʿfar, Yaʿqūb, Khalaf (one of the ten).
   <br><span dir="rtl" lang="ar">قرأ ابن كثير وحده (وأعد لهم جنات تجري من تحتها الأنهار) بزيادة (من) وكذلك [هي] في مصاحف مكة. وقرأ الباقون (تجري تحتها الأنهار) بغير (من) وعليه سائر المصاحف</span>
 
-### 33. صَلَوٰتَكَ (9:103:11): إن صلاتك, singular or plural
+### 34. صَلَوٰتَكَ (9:103:11): إن صلاتك, singular or plural
 
 - **singular**: inna ṣalātaka: "your prayer".
 - **plural**: inna ṣalawātika: "your prayers".
@@ -937,7 +986,7 @@ The word من is written in the muṣḥafs of Makkah only.
 - *al-Mabsūṭ* p. 229 (its own route). plural: the rest of the ten, worked out by us as Nāfiʿ, Ibn Kathīr, Abū ʿAmr, Ibn ʿĀmir, Abū Jaʿfar, Yaʿqūb, Shuʿbah from ʿĀṣim.
   <br><span dir="rtl" lang="ar">وقرأ الباقون (إن صلواتك) بالواو وكسر التاء</span>
 
-### 34. مُرْجَوْنَ (9:106:2): مرجون with or without hamzah
+### 35. مُرْجَوْنَ (9:106:2): مرجون with or without hamzah
 
 - **without**: murjawna.
 - **hamzah**: murjaʾūna.
@@ -958,7 +1007,7 @@ The word من is written in the muṣḥafs of Makkah only.
 - *al-Mabsūṭ* p. 229 (its own route). without: Abū Jaʿfar, Nāfiʿ, Ḥafṣ from ʿĀṣim, Ḥamzah, al-Kisāʾī, Khalaf (one of the ten); hamzah: Ibn Kathīr, Abū ʿAmr, Ibn ʿĀmir, Shuʿbah from ʿĀṣim, Yaʿqūb.
   <br><span dir="rtl" lang="ar">قرأ أبو جعفر ونافع، وحفص عن عاصم، وحمزة والكسائي وخلف (وءاخرون مرجون لأمر الله) بغير همز. وقرأ ابن كثير وأبو عمرو وابن عامر، وأبو بكر عن عاصم، ويعقوب (مرجئون) بالهمز</span>
 
-### 35. وَٱلَّذِينَ (9:107:1): والذين اتخذوا مسجدا with or without the wāw
+### 36. وَٱلَّذِينَ (9:107:1): والذين اتخذوا مسجدا with or without the wāw
 
 - **waw**: wa-lladhīna: "and those who".
 - **without**: alladhīna: "those who".
@@ -983,7 +1032,7 @@ The muṣḥafs of Madinah and Syria are written without the wāw, the others wi
 - *al-Mabsūṭ* p. 229 (its own route). without: Abū Jaʿfar, Nāfiʿ, Ibn ʿĀmir; waw: the rest of the ten, worked out by us as Ibn Kathīr, Abū ʿAmr, ʿĀṣim, Ḥamzah, al-Kisāʾī, Yaʿqūb, Khalaf (one of the ten).
   <br><span dir="rtl" lang="ar">قرأ أبو جعفر ونافع وابن عامر (الذين اتخذوا مسجداً) بغير واو. وقرأ الباقون (والذين) بالواو</span>
 
-### 36. أَسَّسَ بُنْيَٰنَهُۥ (9:109:2, 9:109:3, 9:109:12, 9:109:13): أسس بنيانه in both places
+### 37. أَسَّسَ بُنْيَٰنَهُۥ (9:109:2, 9:109:3, 9:109:12, 9:109:13): أسس بنيانه in both places
 
 - **active**: assasa bunyānahu: "who founded his building".
 - **passive**: ussisa bunyānuhu: "whose building was founded".
@@ -1008,7 +1057,7 @@ The muṣḥafs of Madinah and Syria are written without the wāw, the others wi
 - *al-Mabsūṭ* p. 229 (its own route). passive: Nāfiʿ, Ibn ʿĀmir; active: the rest of the ten, worked out by us as Ibn Kathīr, Abū ʿAmr, ʿĀṣim, Ḥamzah, al-Kisāʾī, Abū Jaʿfar, Yaʿqūb, Khalaf (one of the ten).
   <br><span dir="rtl" lang="ar">قرأ نافع وابن عامر (أفمن أسس) بضم الألف وكسر السين (بنيانه) بالرفع وكذلك (أم من أسس بنيانه) مثله. وقرأ الباقون (أفمن أسس) بفتح الألف والسين (بنيانه) بالنصب (أم من أسس بنيانه) مثله</span>
 
-### 37. جُرُفٍ (9:109:16): The vowel of the rāʾ in جرف
+### 38. جُرُفٍ (9:109:16): The vowel of the rāʾ in جرف
 
 - **damm**: jurufin.
 - **sukun**: jurfin.
@@ -1039,7 +1088,7 @@ The muṣḥafs of Madinah and Syria are written without the wāw, the others wi
 - *al-Mabsūṭ* p. 229 (its own route). sukun: Ibn ʿĀmir, Shuʿbah from ʿĀṣim, Ḥamzah, Khalaf (one of the ten); damm: the rest of the ten, worked out by us as Nāfiʿ, Ibn Kathīr, Abū ʿAmr, al-Kisāʾī, Abū Jaʿfar, Yaʿqūb, Ḥafṣ from ʿĀṣim. From Shuʿbah this is by Ḥammād and Yaḥyā. So the others from him are among the rest.
   <br><span dir="rtl" lang="ar">قرأ ابن عامر، وحماد ويحيى عن أبي بكر، وحمزة وخلف (على شفا جرف هار) ساكنة الراء. وقرأ الباقون (جرف) بضم الراء والجيم</span>
 
-### 38. إِلَّآ (9:110:9): إلا أن or إلى أن
+### 39. إِلَّآ (9:110:9): إلا أن or إلى أن
 
 - **illa**: illā an: "unless".
 - **ila**: ilā an: "until".
@@ -1060,7 +1109,7 @@ Al-Taysīr, al-Shāṭibiyyah and al-Sabʿah name no difference among the seven 
 - *al-Mabsūṭ* p. 230 (its own route). ila: Yaʿqūb; illa: the rest of the ten, worked out by us as Nāfiʿ, Ibn Kathīr, Abū ʿAmr, Ibn ʿĀmir, ʿĀṣim, Ḥamzah, al-Kisāʾī, Abū Jaʿfar, Khalaf (one of the ten).
   <br><span dir="rtl" lang="ar">وقرأ يعقوب (إلآ أن تقطع) خفيفة اللام. وهو قراءة الحسن والجحدري وأبي رجاء وقتادة وجماعة. وقرأ الباقون (إلا) مشددة</span>
 
-### 39. تَقَطَّعَ (9:110:11): The first vowel of تقطع قلوبهم
+### 40. تَقَطَّعَ (9:110:11): The first vowel of تقطع قلوبهم
 
 - **fath**: taqaṭṭaʿa: "their hearts fall to pieces".
 - **damm**: tuqaṭṭaʿa: "their hearts are cut to pieces".
@@ -1087,7 +1136,7 @@ Al-Taysīr, al-Shāṭibiyyah and al-Sabʿah name no difference among the seven 
 - *al-Mabsūṭ* p. 230 (its own route). fath: Abū Jaʿfar, Ibn ʿĀmir, Ḥafṣ from ʿĀṣim, Ḥamzah, Ruways from Yaʿqūb; damm: Nāfiʿ, Ibn Kathīr, Abū ʿAmr, Shuʿbah from ʿĀṣim, al-Kisāʾī, Khalaf (one of the ten). The page then has a third way from Rawḥ: see the reports. Zayd is another transmitter from Yaʿqūb.
   <br><span dir="rtl" lang="ar">قرأ أبو جعفر وابن عامر وحفص عن عاصم وحمزة ورويس عن يعقوب (أن تقطع قلوبهم) بفتح التاء. وقرأ نافع وابن كثير وأبو عمرو وأبو بكر عن عاصم والكسائي وخلف وزيد عن يعقوب (تقطع قلوبهم) بضم التاء وفتح القاف</span>
 
-### 40. فَيَقْتُلُونَ وَيُقْتَلُونَ (9:111:15, 9:111:16): فيقتلون ويقتلون: the order
+### 41. فَيَقْتُلُونَ وَيُقْتَلُونَ (9:111:15, 9:111:16): فيقتلون ويقتلون: the order
 
 - **active-first**: fa-yaqtulūna wa-yuqtalūna: "they kill and are killed".
 - **passive-first**: fa-yuqtalūna wa-yaqtulūna: "they are killed and kill".
@@ -1110,7 +1159,7 @@ Al-Taysīr, al-Shāṭibiyyah and al-Sabʿah name no difference among the seven 
 - *al-Mabsūṭ* p. 230 (its own route). passive-first: Ḥamzah, al-Kisāʾī, Khalaf (one of the ten); active-first: the rest of the ten, worked out by us as Nāfiʿ, Ibn Kathīr, Abū ʿAmr, Ibn ʿĀmir, ʿĀṣim, Abū Jaʿfar, Yaʿqūb.
   <br><span dir="rtl" lang="ar">قرأ حمزة والكسائي وخلف (فيقتلون) بضم الياء (ويقتلون) بفتح الياء. وقرأ الباقون (فيقتلون) بفتح الياء (ويقتلون) بضم الياء</span>
 
-### 41. ٱلتَّوْرَىٰةِ (9:111:21): The alif in التورية
+### 42. ٱلتَّوْرَىٰةِ (9:111:21): The alif in التورية
 
 - **open**: al-tawrāh, the alif open (fatḥ).
 - **between**: The alif between the two (taqlīl).
@@ -1157,7 +1206,7 @@ The books give one rule for the word wherever it comes. For Ibn ʿĀmir al-Sabʿ
 - *al-Mabsūṭ* p. 113 (its own route). tilted: Ibn ʿĀmir. "Of these" words, it is the only one that he tilts.
   <br><span dir="rtl" lang="ar">وابن عامر يميل منها (التورىة) حيث كان فقط</span>
 
-### 42. وَٱلْقُرْءَانِ (9:111:23): The hamzah of القرءان
+### 43. وَٱلْقُرْءَانِ (9:111:23): The hamzah of القرءان
 
 - **hamzah**: al-qurʾān.
 - **naql**: al-qurān: the vowel of the hamzah goes to the rāʾ, and the hamzah is dropped.
@@ -1180,7 +1229,7 @@ The same wherever the word comes as a noun.
 - *al-Mabsūṭ* p. 142 (its own route). naql: Ibn Kathīr; hamzah: the rest of the ten, worked out by us as Nāfiʿ, Abū ʿAmr, Ibn ʿĀmir, ʿĀṣim, Ḥamzah, al-Kisāʾī, Abū Jaʿfar, Yaʿqūb, Khalaf (one of the ten).
   <br><span dir="rtl" lang="ar">قرأ ابن كثير وحده (القران) بغير همز حيث كان والباقون يهمزون</span>
 
-### 43. إِبْرَٰهِيمَ (9:114:4, 9:114:20): إبراهيم with yāʾ or alif
+### 44. إِبْرَٰهِيمَ (9:114:4, 9:114:20): إبراهيم with yāʾ or alif
 
 - **ya**: ibrāhīm.
 - **alif**: ibrāhām.
@@ -1213,7 +1262,7 @@ The word has these two ways in 33 places. In 9:70 it has the yāʾ for all. Al-S
 - *al-Mabsūṭ* p. 135 (its own route). alif: Ibn ʿĀmir. On Ibn ʿĀmir alone, who is named before this.
   <br><span dir="rtl" lang="ar">وفي سورة التوبة كلها (إبراهام) إلا قوله (وعاد وثمود وقوم إبراهيم)</span>
 
-### 44. ٱلْعُسْرَةِ (9:117:12): The sīn in ساعة العسرة
+### 45. ٱلْعُسْرَةِ (9:117:12): The sīn in ساعة العسرة
 
 - **sukun**: al-ʿusrah.
 - **damm**: al-ʿusurah.
@@ -1234,7 +1283,7 @@ The same wherever the words come. In 51:3 the books differ on Ibn Wardān. Taḥ
 - *al-Nashr* 2/215 (al-Shāṭibiyyah and al-Durrah, Ṭayyibat al-Nashr). sukun: the rest of the ten, worked out by us as Nāfiʿ, Ibn Kathīr, Abū ʿAmr, Ibn ʿĀmir, ʿĀṣim, Ḥamzah, al-Kisāʾī, Yaʿqūb, Khalaf (one of the ten). The heading names the two ways, and the page then names only those who have one of them. So the others have the other. Here it is Abū Jaʿfar who has the ḍammah: see pages 2/226 and 2/236. On 2/216 the print names Abū ʿAmr at these two words, a slip for Abū Jaʿfar: 2/226 and 2/236 name him.
   <br><span dir="rtl" lang="ar">(واختلفوا) فى اسكان العين وضمها منهما ومما كان على وزنهما أو فى حكمهما (كالقدس، وخطوات، واليسر، والعسر</span>
 
-### 45. يَزِيغُ (9:117:17): Yāʾ or tāʾ in كاد يزيغ
+### 46. يَزِيغُ (9:117:17): Yāʾ or tāʾ in كاد يزيغ
 
 - **ya**: kāda yazīghu, the verb masculine.
 - **ta**: kāda tazīghu, the verb feminine.
@@ -1259,7 +1308,7 @@ The same wherever the words come. In 51:3 the books differ on Ibn Wardān. Taḥ
 - *al-Mabsūṭ* p. 230 (its own route). ya: Ḥamzah, Ḥafṣ from ʿĀṣim; ta: the rest of the ten, worked out by us as Nāfiʿ, Ibn Kathīr, Abū ʿAmr, Ibn ʿĀmir, al-Kisāʾī, Abū Jaʿfar, Yaʿqūb, Khalaf (one of the ten), Shuʿbah from ʿĀṣim.
   <br><span dir="rtl" lang="ar">قرأ حمزة، وحفص عن عاصم، (من بعد ما كاد يزيغ) بالياء وقرأ الباقون (تزيغ) بالتاء</span>
 
-### 46. رَءُوفٌ (9:117:26, 9:128:13): رءوف with or without a wāw after the hamzah
+### 47. رَءُوفٌ (9:117:26, 9:128:13): رءوف with or without a wāw after the hamzah
 
 - **long**: raʾūf.
 - **short**: raʾuf.
@@ -1284,7 +1333,7 @@ The books give one rule for the word wherever it comes. Al-Nashr, 1/397, adds th
 - *al-Mabsūṭ* p. 137 (its own route). long: Nāfiʿ, Ibn Kathīr, Ibn ʿĀmir, Ḥafṣ from ʿĀṣim; short: Abū ʿAmr, Shuʿbah from ʿĀṣim, Ḥamzah, al-Kisāʾī, Yaʿqūb, Khalaf (one of the ten). For Abū Jaʿfar the page says that he has it long and without hamzah in the whole Quran. Al-Burjumī, named with the first group, is another transmitter from Shuʿbah.
   <br><span dir="rtl" lang="ar">وقرأ نافع وابن كثير وابن عامر، وعاصم برواية حفص والبرجمي، (لرءوف) مثقل مهموز. وقرأ أبو عمرو وعاصم برواية أبي بكر وحمزة والكسائي ويعقوب وخلف (لرؤف) مهموز غير مشبع</span>
 
-### 47. يَطَـُٔونَ (9:120:32): ولا يطئون with or without hamzah
+### 48. يَطَـُٔونَ (9:120:32): ولا يطئون with or without hamzah
 
 - **hamzah**: yaṭaʾūna.
 - **hadhf**: yaṭawna: no hamzah, and the fatḥah of the ṭāʾ stays.
@@ -1307,7 +1356,7 @@ Al-Taysīr, al-Shāṭibiyyah and al-Sabʿah name no difference among the seven 
 - *al-Nashr* 2/281 (al-Shāṭibiyyah and al-Durrah, Ṭayyibat al-Nashr). hadhf: Abū Jaʿfar.
   <br><span dir="rtl" lang="ar">وتقدم (يطؤن) لأبى جعفر</span>
 
-### 48. مَوْطِئًا (9:120:33): موطئا with a hamzah or a yāʾ
+### 49. مَوْطِئًا (9:120:33): موطئا with a hamzah or a yāʾ
 
 - **hamzah**: mawṭiʾan, with a hamzah.
 - **ya**: mawṭiyan: the hamzah is turned into a yāʾ.
@@ -1330,7 +1379,7 @@ Al-Taysīr, al-Shāṭibiyyah and al-Sabʿah name no difference among the seven 
 - *al-Nashr* 1/395 (al-Shāṭibiyyah and al-Durrah, Ṭayyibat al-Nashr). hamzah: the rest of the ten, worked out by us as Nāfiʿ, Ibn Kathīr, Abū ʿAmr, Ibn ʿĀmir, ʿĀṣim, Ḥamzah, al-Kisāʾī, Yaʿqūb, Khalaf (one of the ten). The page opens the difference, and for this word page 1/396 names Abū Jaʿfar alone. So the others have the hamzah.
   <br><span dir="rtl" lang="ar">أما المتحرك المتحرك ماقبله فاختلفوا فى تخفيف الهمزة منه فى سبعة أحوال</span>
 
-### 49. يَرَوْنَ (9:126:2): Yāʾ or tāʾ in أولا يرون
+### 50. يَرَوْنَ (9:126:2): Yāʾ or tāʾ in أولا يرون
 
 - **ya**: a-wa-lā yarawna: "do they not see".
 - **ta**: a-wa-lā tarawna: "do you not see".
@@ -1394,6 +1443,6 @@ Page 161 adds a report by Shihāb that al-Jaḥdarī counted for Basrah not the 
 
 - The other views on why each word is read in each way. Only what al-Nashr says in its chapter is given here, and only for some words.
 - The reports of one person alone that Ibn Mujāhid, Ibn Mihrān and Ibn al-Jazarī tell in these pages. The notes speak of some of them.
-- The words of Ṭayyibat al-Nashr itself. For its path, al-Nashr is cited.
+- The words of Ṭayyibat al-Nashr itself, but for أئمة (9:12). For its path, al-Nashr is cited.
 - A comparison of each text with a printed muṣḥaf of its reading.
 - The general rules, such as the hāʾ and the mīm of the plural in إليهم عهدهم, are recorded apart. They are not applied in the texts here.

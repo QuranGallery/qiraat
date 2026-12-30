@@ -16,7 +16,58 @@ The whole text of each reader: [Qālūn from Nāfiʿ](tayyibah/nafi.qalun.md), [
 
 ## The differences, and what the books say
 
-### 1. تَوَلَّوْا تَكَلَّمُ (11:3:19, 11:57:2, 11:105:4): The shaddah on the tāʾ of وإن تولوا, فإن تولوا and لا تكلم
+### 1. الٓر (11:1:1): The letter rāʾ in الٓر
+
+- **fath**: rā, with the alif open.
+- **taqlil**: The alif between the two sounds.
+- **imalah**: The alif tilted towards a yāʾ.
+
+| Way | By the path of al-Shāṭibiyyah and al-Durrah | By the path of Ṭayyibat al-Nashr |
+|---|---|---|
+| fath | Qālūn from Nāfiʿ, [Warsh from Nāfiʿ], Ibn Kathīr, Ḥafṣ from ʿĀṣim, Abū Jaʿfar, Yaʿqūb | Nāfiʿ, Ibn Kathīr, Ḥafṣ from ʿĀṣim, Abū Jaʿfar, Yaʿqūb |
+| taqlil | Warsh from Nāfiʿ, [Ibn ʿĀmir] | Warsh from Nāfiʿ, [Ibn ʿĀmir] |
+| imalah | Abū ʿAmr, Ibn ʿĀmir, Shuʿbah from ʿĀṣim, Ḥamzah, al-Kisāʾī, Khalaf (one of the ten) | Abū ʿAmr, Ibn ʿĀmir, Shuʿbah from ʿĀṣim, Ḥamzah, al-Kisāʾī, Khalaf (one of the ten) |
+
+The books tell of the six openings with this letter together.
+
+- *al-Taysīr* p. 375 (al-Shāṭibiyyah and al-Durrah). fath: Ibn Kathīr, Qālūn from Nāfiʿ, Ḥafṣ from ʿĀṣim; taqlil: Warsh from Nāfiʿ; imalah: the rest of the seven, worked out by us as Abū ʿAmr, Ibn ʿĀmir, Ḥamzah, al-Kisāʾī, Shuʿbah from ʿĀṣim.
+  <br><span dir="rtl" lang="ar">قرأ ابن كثير وقالون وحفص: ﴿الر﴾ و ﴿المر﴾ بالفتح، وورش بين اللفظين، والباقون بالإمالة</span>
+- *al-Shāṭibiyyah* p. 58, verse 738 (al-Shāṭibiyyah and al-Durrah). imalah: Shuʿbah from ʿĀṣim, Ḥamzah, al-Kisāʾī, Ibn ʿĀmir, Abū ʿAmr. "All the openings": all the surahs that open with this letter.
+  <br><span dir="rtl" lang="ar">وإضجاع را كل الفواتح ذكره حمى غير حفص</span>
+- *al-Shāṭibiyyah* p. 59, verse 741 (al-Shāṭibiyyah and al-Durrah). taqlil: Warsh from Nāfiʿ.
+  <br><span dir="rtl" lang="ar">وذو الرا لورش بين بين</span>
+- *Taḥbīr al-Taysīr* p. 396 (al-Shāṭibiyyah and al-Durrah). fath: Ibn Kathīr, Abū Jaʿfar, Qālūn from Nāfiʿ, Yaʿqūb, Ḥafṣ from ʿĀṣim; taqlil: Warsh from Nāfiʿ; imalah: the rest of the ten, worked out by us as Abū ʿAmr, Ibn ʿĀmir, Ḥamzah, al-Kisāʾī, Khalaf (one of the ten), Shuʿbah from ʿĀṣim.
+  <br><span dir="rtl" lang="ar">قرأ ابن كثير وأبو جعفر وقالون ويعقوب وحفص ألر والمر، بالفتح، وورش بين اللفظين، والباقون بالإمالة</span>
+- *al-Nashr* 2/66 (al-Shāṭibiyyah and al-Durrah, Ṭayyibat al-Nashr). imalah: Abū ʿAmr, Ibn ʿĀmir, Ḥamzah, al-Kisāʾī, Khalaf (one of the ten), Shuʿbah from ʿĀṣim. The six are surahs 10, 11, 12, 13, 14 and 15.
+  <br><span dir="rtl" lang="ar">فأمال الراء من السور الست أبو عمرو وابن عامر وحمزة والكسائى وخلف وأبو بكر</span>
+- *al-Nashr* 2/67 (al-Shāṭibiyyah and al-Durrah, Ṭayyibat al-Nashr). imalah: Hishām from Ibn ʿĀmir. Before this the page tells the fatḥah from Hishām by some of the books, and here it judges between them.
+  <br><span dir="rtl" lang="ar">والصواب عن هشام هو الإمالة من جميع طرقه</span>
+- *al-Nashr* 2/67 (al-Shāṭibiyyah and al-Durrah, Ṭayyibat al-Nashr). taqlil: Warsh from Nāfiʿ; fath: the rest of the ten, worked out by us as Ibn Kathīr, Abū Jaʿfar, Yaʿqūb, Qālūn from Nāfiʿ, Ḥafṣ from ʿĀṣim. Warsh by al-Azraq. The page then tells single reports of a sound between the two, from Ibn ʿĀmir, Qālūn and Shuʿbah, and one of a full tilting from Qālūn.
+  <br><span dir="rtl" lang="ar">ورواها الأزرق عن ورش بين اللفظين والباقون بالفتح</span>
+- *al-Nashr* 2/67 (Ṭayyibat al-Nashr). fath: Warsh from Nāfiʿ. By al-Aṣbahānī: the page names only al-Azraq for the other way.
+  <br><span dir="rtl" lang="ar">والباقون بالفتح</span>
+- *Ṭayyibat al-Nashr* p. 53, verse 317 (Ṭayyibat al-Nashr). imalah: Shuʿbah from ʿĀṣim, Ḥamzah, al-Kisāʾī, Khalaf (one of the ten), Ibn ʿĀmir, Abū ʿAmr.
+  <br><span dir="rtl" lang="ar">ورا الفواتح أمل صحبة كف حلا</span>
+- *Ṭayyibat al-Nashr* p. 53, verse 320 (Ṭayyibat al-Nashr). taqlil: Warsh from Nāfiʿ. Warsh by al-Azraq. The words before را are about other letters.
+  <br><span dir="rtl" lang="ar">وبين بين في أسف خلفهما را جد</span>
+- *Ṭayyibat al-Nashr* p. 53, verse 322 (Ṭayyibat al-Nashr). fath: Warsh from Nāfiʿ. By al-Aṣbahānī. The word that comes before this in the poem is توراة, the only one that he tilts.
+  <br><span dir="rtl" lang="ar">وغيرها للاصبهاني لم يمل</span>
+- *al-Sabʿah* p. 322 (its own route). fath: Ibn Kathīr. From Nāfiʿ the page has more than one report: an open rāʾ by al-Musayyabī, a tilted one by Ibn Jammāz, and from Warsh and Qālūn the words "he does not make the rāʾ full".
+  <br><span dir="rtl" lang="ar">فقرأ ابن كثير: (الر) مفتوحة الراء</span>
+- *al-Sabʿah* p. 322 (its own route). fath: Ḥafṣ from ʿĀṣim. By kasrah the page means the tilting. By Hubayrah it tells the tilting from Ḥafṣ too.
+  <br><span dir="rtl" lang="ar">وقال حفص عن عاصم: (الر) خفيف تام، لا يمد الراء فى كل القرآن، غير مكسورة</span>
+- *al-Sabʿah* p. 322 (its own route). imalah: Abū ʿAmr, Ibn ʿĀmir, Ḥamzah, al-Kisāʾī.
+  <br><span dir="rtl" lang="ar">وقرأ أبو عمرو وابن عامر وحمزة والكسائى: (الر) على الهجاء مكسورة</span>
+- *al-Sabʿah* p. 322 (its own route). imalah: Shuʿbah from ʿĀṣim.
+  <br><span dir="rtl" lang="ar">وقال أبو بكر، عن عاصم فى رواية خلف، عن يحيى بن آدم، الراء مكسوره مثل أبى عمرو</span>
+- *al-Mabsūṭ* p. 231 (its own route). fath: Abū Jaʿfar, Nāfiʿ, Ibn Kathīr, Ḥafṣ from ʿĀṣim, Yaʿqūb. The page names ʿĀṣim, and then tells Shuʿbah apart. It says that a sound between the two was told to its author from Nāfiʿ, nearer to the fatḥah.
+  <br><span dir="rtl" lang="ar">قرأ أبو جعفر ونافع وابن كثير وعاصم ويعقوب (الر) بفتح الراء</span>
+- *al-Mabsūṭ* p. 231 (its own route). taqlil: Ibn ʿĀmir. The way of ʿĀṣim by Ḥammād is not one of the ways we follow.
+  <br><span dir="rtl" lang="ar">وقرأت لابن عامر وعاصم في رواية حماد، بين الفتح والكسر</span>
+- *al-Mabsūṭ* p. 231 (its own route). imalah: Abū ʿAmr, Ḥamzah, al-Kisāʾī, Khalaf (one of the ten), Shuʿbah from ʿĀṣim. By kasrah the book means the tilting. From Shuʿbah this is the way of Yaḥyā.
+  <br><span dir="rtl" lang="ar">وقرأ أبو عمرو وحمزة والكسائي وخلف، ويحيى عن أبي بكر، بكسر الراء</span>
+
+### 2. تَوَلَّوْا تَكَلَّمُ (11:3:19, 11:57:2, 11:105:4): The shaddah on the tāʾ of وإن تولوا, فإن تولوا and لا تكلم
 
 - **light**: tawallaw, takallamu.
 - **shaddah**: wa-in ttawallaw, fa-in ttawallaw, lā ttakallamu: a shaddah on the tāʾ when going on.
@@ -51,7 +102,7 @@ Three of the 31 places. If one begins with the word, the tāʾ has no shaddah. A
 - *Ṭayyibat al-Nashr* p. 67, verse 512 (Ṭayyibat al-Nashr). light: al-Bazzī from Ibn Kathīr. "There is a difference from him in all": from al-Bazzī, so the way without the shaddah is told from him too.
   <br><span dir="rtl" lang="ar">وفي الكل اختلف له</span>
 
-### 2. وَهُوَ وَهِىَ (11:4:4, 11:7:1, 11:42:1, 11:102:7): The vowel of the hāʾ in وهو and وهى
+### 3. وَهُوَ وَهِىَ (11:4:4, 11:7:1, 11:42:1, 11:102:7): The vowel of the hāʾ in وهو and وهى
 
 - **vowel**: The hāʾ keeps its vowel: wa-huwa, wa-hiya.
 - **sukun**: The hāʾ has no vowel: wahwa, wahya.
@@ -90,7 +141,7 @@ The rule is for the whole Quran, for هو and هي after wāw, fāʾ and lām.
 - *Ṭayyibat al-Nashr* p. 62, verse 438-439 (Ṭayyibat al-Nashr). sukun: al-Kisāʾī, Abū Jaʿfar, Qālūn from Nāfiʿ, Abū ʿAmr.
   <br><span dir="rtl" lang="ar">وسكن هاء هو هي بعد فا واو ولام رد ثنا بل حز</span>
 
-### 3. سِحْرٌ (11:7:30): Magic, or a magician: سحر
+### 4. سِحْرٌ (11:7:30): Magic, or a magician: سحر
 
 - **sihr**: siḥrun: "magic".
 - **sahir**: sāḥirun: "a magician".
@@ -121,7 +172,7 @@ The same in 5:110 and 61:6. In 10:2 Ibn Kathīr and ʿĀṣim have sāḥir too.
 - *Ṭayyibat al-Nashr* p. 72, verse 588 (Ṭayyibat al-Nashr). sahir: Ḥamzah, al-Kisāʾī, Khalaf (one of the ten).
   <br><span dir="rtl" lang="ar">وسحر ساحر شفا كالصف هود</span>
 
-### 4. يُضَٰعَفُ (11:20:15): With an alif or a shaddah: يضعف
+### 5. يُضَٰعَفُ (11:20:15): With an alif or a shaddah: يضعف
 
 - **alif**: yuḍāʿafu.
 - **shaddah**: yuḍaʿʿafu.
@@ -158,7 +209,7 @@ The books give one rule for the verb wherever it comes. See al-Baqarah.
 - *Ṭayyibat al-Nashr* p. 66, verse 501 (Ṭayyibat al-Nashr). shaddah: Abū Jaʿfar, Yaʿqūb, Ibn ʿĀmir, Ibn Kathīr.
   <br><span dir="rtl" lang="ar">وثقله وبابه ثوى كس دن</span>
 
-### 5. تَذَكَّرُونَ (11:24:11, 11:30:9): With or without a shaddah on the dhāl
+### 6. تَذَكَّرُونَ (11:24:11, 11:30:9): With or without a shaddah on the dhāl
 
 - **light**: tadhakkarūn.
 - **shaddah**: tadhdhakkarūn.
@@ -189,7 +240,7 @@ The same wherever the word comes with one tāʾ at its start.
 - *Ṭayyibat al-Nashr* p. 74, verse 624-625 (Ṭayyibat al-Nashr). light: Ḥamzah, al-Kisāʾī, Khalaf (one of the ten), Ḥafṣ from ʿĀṣim.
   <br><span dir="rtl" lang="ar">تذكرون صحب خففا كلا</span>
 
-### 6. إِنِّى (11:25:6): The hamzah of إنى لكم
+### 7. إِنِّى (11:25:6): The hamzah of إنى لكم
 
 - **kasr**: innī lakum: "I am to you".
 - **fath**: annī lakum: "that I am to you".
@@ -216,7 +267,7 @@ The same wherever the word comes with one tāʾ at its start.
 - *al-Mabsūṭ* p. 238 (its own route). fath: Abū Jaʿfar, Abū ʿAmr, Ibn Kathīr, al-Kisāʾī, Yaʿqūb, Khalaf (one of the ten); kasr: Nāfiʿ, Ibn ʿĀmir, ʿĀṣim, Ḥamzah.
   <br><span dir="rtl" lang="ar">قرأ أبو جعفر وأبو عمرو وابن كثير والكسائي ويعقوب وخلف (أني لكم نذير مبين) بفتح الألف، وقرأ نافع وابن عامر وعاصم وحمزة (إني لكم) بكسر الألف</span>
 
-### 7. بَادِىَ (11:27:19): A yāʾ or a hamzah at the end of بادى الرأى
+### 8. بَادِىَ (11:27:19): A yāʾ or a hamzah at the end of بادى الرأى
 
 - **ya**: bādiya: "at the first look".
 - **hamzah**: bādiʾa, with a hamzah.
@@ -245,7 +296,7 @@ The hamzah of the next word, الرأى, belongs to the rule on a single hamzah.
 - *al-Mabsūṭ* p. 238 (its own route). hamzah: Abū ʿAmr; ya: the rest of the ten, worked out by us as Nāfiʿ, Ibn Kathīr, Ibn ʿĀmir, ʿĀṣim, Ḥamzah, al-Kisāʾī, Abū Jaʿfar, Yaʿqūb, Khalaf (one of the ten). Nuṣayr is not one of the two known transmitters of al-Kisāʾī, so al-Kisāʾī is among the rest.
   <br><span dir="rtl" lang="ar">قرأ أبو عمرو ونصير عن الكسائي (بادىء الرأى) بالهمز. وقرأ الباقون (بادى) بغير همز</span>
 
-### 8. أَرَءَيْتُمْ (11:28:3, 11:63:3, 11:88:3): The second hamzah of أرأيتم
+### 9. أَرَءَيْتُمْ (11:28:3, 11:63:3, 11:88:3): The second hamzah of أرأيتم
 
 - **hamzah**: With a full hamzah: araʾaytum.
 - **tashil**: With the hamzah eased.
@@ -288,7 +339,7 @@ The rule is for this word wherever a hamzah of asking comes before its rāʾ.
 - *Ṭayyibat al-Nashr* p. 46, verse 222-223 (Ṭayyibat al-Nashr). ibdal: Warsh from Nāfiʿ. By the route of al-Azraq. "With a difference": the easing is told from him too.
   <br><span dir="rtl" lang="ar">أبدل جدا بالخلف فيهما</span>
 
-### 9. فَعُمِّيَتْ (11:28:14): The word فعميت
+### 10. فَعُمِّيَتْ (11:28:14): The word فعميت
 
 - **damm**: fa-ʿummiyat: "it has been made obscure".
 - **fath**: fa-ʿamiyat: "it is obscure".
@@ -315,7 +366,7 @@ In 28:66 all read fa-ʿamiyat, as al-Nashr says, 2/288.
 - *al-Mabsūṭ* p. 238 (its own route). damm: Ḥafṣ from ʿĀṣim, Ḥamzah, al-Kisāʾī, Khalaf (one of the ten); fath: the rest of the ten, worked out by us as Nāfiʿ, Ibn Kathīr, Abū ʿAmr, Ibn ʿĀmir, Abū Jaʿfar, Yaʿqūb, Shuʿbah from ʿĀṣim.
   <br><span dir="rtl" lang="ar">قرأ عاصم في رواية حفص، وحمزة والكسائي وخلف (فعميت عليكم) بضم العين وتشديد الميم. وقرأ الباقون (فعميت) بفتح العين وتخفيف الميم</span>
 
-### 10. تُرْجَعُونَ (11:34:18): Passive or active
+### 11. تُرْجَعُونَ (11:34:18): Passive or active
 
 - **passive**: turjaʿūna: "you are brought back".
 - **active**: tarjiʿūna: "you go back".
@@ -342,7 +393,7 @@ So whenever the word speaks of returning in the Hereafter. In 2:281 Abū ʿAmr g
 - *Ṭayyibat al-Nashr* p. 62, verse 436 (Ṭayyibat al-Nashr). active: Yaʿqūb.
   <br><span dir="rtl" lang="ar">وترجعوا الضم افتحا واكسر ظما إن كان للأخرى</span>
 
-### 11. بَرِىٓءٌ (11:35:10, 11:54:14): برىء with or without hamzah
+### 12. بَرِىٓءٌ (11:35:10, 11:54:14): برىء with or without hamzah
 
 - **hamzah**: barīʾun, with a hamzah.
 - **idgham**: bariyyun: a yāʾ with a shaddah, and no hamzah.
@@ -363,7 +414,7 @@ Al-Mabsūṭ, p. 105, gives Abū Jaʿfar no hamzah in برىء, but names other 
 - *Ṭayyibat al-Nashr* p. 46, verse 226 (Ṭayyibat al-Nashr). idgham: Abū Jaʿfar; hamzah: Abū Jaʿfar. "With a difference" is said of Abū Jaʿfar.
   <br><span dir="rtl" lang="ar">هيئة أدغم مع بري مري هني خلف ثنا</span>
 
-### 12. كُلٍّ (11:40:11): The ending of كل in من كل زوجين
+### 13. كُلٍّ (11:40:11): The ending of كل in من كل زوجين
 
 - **tanwin**: min kullin zawjayni: "of every kind, two".
 - **idafah**: min kulli zawjayni: "of every pair".
@@ -390,7 +441,7 @@ The same in 23:27.
 - *al-Mabsūṭ* p. 239 (its own route). tanwin: Ḥafṣ from ʿĀṣim; idafah: the rest of the ten, worked out by us as Nāfiʿ, Ibn Kathīr, Abū ʿAmr, Ibn ʿĀmir, Ḥamzah, al-Kisāʾī, Abū Jaʿfar, Yaʿqūb, Khalaf (one of the ten), Shuʿbah from ʿĀṣim.
   <br><span dir="rtl" lang="ar">قرأ حفص عن عاصم (قلنا احمل فيها من كل زوجين اثنين) وفي سورة قد أفلح مثله. وقرأ الباقون (من كل زوجين) غير منون في السورتين</span>
 
-### 13. مَجْرىٰهَا (11:41:6): The vowel of the mīm in مجرىها
+### 14. مَجْرىٰهَا (11:41:6): The vowel of the mīm in مجرىها
 
 - **fath**: majrāhā: "its sailing".
 - **damm**: mujrāhā: "its being made to sail".
@@ -419,7 +470,7 @@ The tilting of the alif after the rāʾ, which Ḥafṣ has in this word alone, 
 - *al-Mabsūṭ* p. 239 (its own route). fath: Ḥafṣ from ʿĀṣim, Ḥamzah, al-Kisāʾī, Khalaf (one of the ten); damm: the rest of the ten, worked out by us as Nāfiʿ, Ibn Kathīr, Abū ʿAmr, Ibn ʿĀmir, Abū Jaʿfar, Yaʿqūb, Shuʿbah from ʿĀṣim.
   <br><span dir="rtl" lang="ar">قرأ عاصم في رواية حفص، وحمزة والكسائي وخلف (بسم الله مجرىها) بفتح الميم وكسر الراء على الإمالة. وقرأ الباقون (مجرىها) بضم الميم</span>
 
-### 14. يَٰبُنَىَّ (11:42:13): The vowel of the yāʾ in يـٰبنى
+### 15. يَٰبُنَىَّ (11:42:13): The vowel of the yāʾ in يـٰبنى
 
 - **fath**: yā bunayya.
 - **kasr**: yā bunayyi.
@@ -450,7 +501,7 @@ The word also comes in 12:5, 31:13, 31:16, 31:17 and 37:102, where the readers d
 - *al-Mabsūṭ* p. 239 (its own route). fath: ʿĀṣim; kasr: the rest of the ten, worked out by us as Nāfiʿ, Ibn Kathīr, Abū ʿAmr, Ibn ʿĀmir, Ḥamzah, al-Kisāʾī, Abū Jaʿfar, Yaʿqūb, Khalaf (one of the ten).
   <br><span dir="rtl" lang="ar">قرأ عاصم (يا بني اركب معنا) بفتح الياء. وقرأ الباقون (يا بني اركب معنا) بكسر الياء</span>
 
-### 15. وَقِيلَ وَغِيضَ قِيلَ (11:44:1, 11:44:7, 11:44:14, 11:48:1): The first vowel of قيل and غيض
+### 16. وَقِيلَ وَغِيضَ قِيلَ (11:44:1, 11:44:7, 11:44:14, 11:48:1): The first vowel of قيل and غيض
 
 - **kasrah**: qīla, ghīḍa with a pure kasrah.
 - **ishmam**: qīla, ghīḍa with ishmām: the kasrah of the first letter is mixed with a ḍammah.
@@ -489,7 +540,7 @@ The books give one rule for قيل and its sisters in the whole Quran: غيض, �
 - *Ṭayyibat al-Nashr* p. 61, verse 434 (Ṭayyibat al-Nashr). ishmam: al-Kisāʾī, Ruways from Yaʿqūb, Hishām from Ibn ʿĀmir.
   <br><span dir="rtl" lang="ar">وقيل غيض جي أشم في كسرها الضم رجا غنى لزم</span>
 
-### 16. عَمَلٌ غَيْرُ (11:46:8, 11:46:9): A noun or a verb: عمل غير صـٰلح
+### 17. عَمَلٌ غَيْرُ (11:46:8, 11:46:9): A noun or a verb: عمل غير صـٰلح
 
 - **noun**: ʿamalun ghayru ṣāliḥin: "a deed that is not good".
 - **verb**: ʿamila ghayra ṣāliḥin: "he did what is not good".
@@ -516,7 +567,7 @@ The books give one rule for قيل and its sisters in the whole Quran: غيض, �
 - *al-Mabsūṭ* p. 239 (its own route). verb: al-Kisāʾī, Yaʿqūb; noun: the rest of the ten, worked out by us as Nāfiʿ, Ibn Kathīr, Abū ʿAmr, Ibn ʿĀmir, ʿĀṣim, Ḥamzah, Abū Jaʿfar, Khalaf (one of the ten).
   <br><span dir="rtl" lang="ar">قرأ الكسائي ويعقوب (إنه عمل غير صالح) بالنصب. وقرأ الباقون (إنه عمل غير صالح) بالرفع</span>
 
-### 17. تَسْـَٔلْنِ (11:46:12): The lām and the nūn of فلا تسـٔلن
+### 18. تَسْـَٔلْنِ (11:46:12): The lām and the nūn of فلا تسـٔلن
 
 - **light**: tasʾalni: no vowel on the lām, a kasrah on the nūn.
 - **kasr**: tasʾalanni: a fatḥah on the lām, a shaddah and a kasrah on the nūn.
@@ -559,7 +610,7 @@ Some readers say a yāʾ after the nūn. It is told in the rule on the added yā
 - *al-Mabsūṭ* p. 240 (its own route). light: Abū ʿAmr, Yaʿqūb, ʿĀṣim, Ḥamzah, al-Kisāʾī, Khalaf (one of the ten).
   <br><span dir="rtl" lang="ar">قرأ أبو عمرو ويعقوب (فلا تسئلني) خفيفة النون مثبتة الياء. وقرأ عاصم وحمزة والكسائي وخلف (فلا تسئلن) خفيفة النون محذوفة الياء</span>
 
-### 18. غَيْرُهُۥٓ غَيْرُهُۥ (11:50:13, 11:61:13, 11:84:13): The ending of غيره in ما لكم من إله غيره
+### 19. غَيْرُهُۥٓ غَيْرُهُۥ (11:50:13, 11:61:13, 11:84:13): The ending of غيره in ما لكم من إله غيره
 
 - **raf**: mā lakum min ilāhin ghayruhu.
 - **khafd**: mā lakum min ilāhin ghayrihi.
@@ -588,7 +639,7 @@ The same wherever من إله comes before the word.
 - *Ṭayyibat al-Nashr* p. 75, verse 636 (Ṭayyibat al-Nashr). khafd: Abū Jaʿfar, al-Kisāʾī.
   <br><span dir="rtl" lang="ar">ورا إله غيره اخفض حيث جا رفعا ثنا رد</span>
 
-### 19. صِرَٰطٍ (11:56:17): Ṣād, sīn or ishmām
+### 20. صِرَٰطٍ (11:56:17): Ṣād, sīn or ishmām
 
 - **sad**: With a pure ṣād.
 - **sin**: With sīn.
@@ -635,7 +686,7 @@ The rule is one for the whole Quran, with and without the article. The books giv
 - *Ṭayyibat al-Nashr* p. 38, verse 113 (Ṭayyibat al-Nashr). ishmam: Khalaf from Ḥamzah.
   <br><span dir="rtl" lang="ar">والصاد كالزاي ضفا</span>
 
-### 20. يَوْمِئِذٍ (11:66:13): The vowel of the mīm in ومن خزى يومئذ
+### 21. يَوْمِئِذٍ (11:66:13): The vowel of the mīm in ومن خزى يومئذ
 
 - **kasr**: yawmiʾidhin.
 - **fath**: yawmaʾidhin.
@@ -668,7 +719,7 @@ The same in 70:11. In 27:89 the readers divide in another way.
 - *al-Mabsūṭ* p. 240 (its own route). kasr: the rest of the ten, worked out by us as Ibn Kathīr, Abū ʿAmr, Ibn ʿĀmir, ʿĀṣim, Ḥamzah, Yaʿqūb, Khalaf (one of the ten). Ismāʿīl is not one of the two known transmitters of Nāfiʿ.
   <br><span dir="rtl" lang="ar">وقرأ الباقون، واسماعيل عن نافع، ومحمد بن غالب عن الأعشى (خزي يومئذ) و (عذاب يومئذ) بكسر الميم فيهما</span>
 
-### 21. ثَمُودَا (11:68:7): With or without the tanwīn in ألا إن ثمودا
+### 22. ثَمُودَا (11:68:7): With or without the tanwīn in ألا إن ثمودا
 
 - **none**: thamūda, without the tanwīn.
 - **tanwin**: thamūdan, with the tanwīn.
@@ -703,7 +754,7 @@ The same in 25:38 and 29:38, and the word also comes in 53:51, where the books t
 - *al-Mabsūṭ* p. 240 (its own route). none: Ḥamzah, Ḥafṣ from ʿĀṣim, Yaʿqūb; tanwin: the rest of the ten, worked out by us as Nāfiʿ, Ibn Kathīr, Abū ʿAmr, Ibn ʿĀmir, al-Kisāʾī, Abū Jaʿfar, Khalaf (one of the ten), Shuʿbah from ʿĀṣim.
   <br><span dir="rtl" lang="ar">قرأ حمزة، وحفص عن عاصم، ويعقوب (ألآ إن ثمود) غير منون في جميع القراآن. وقرأ الباقون (ثموداً) بالتنوين هاهنا وفي الفرقان والعنكبوت والنجم لأنه مكتوب في هذه المواضع بالألف</span>
 
-### 22. لِّثَمُودَ (11:68:12): The ending of لثمود
+### 23. لِّثَمُودَ (11:68:12): The ending of لثمود
 
 - **fath**: li-thamūda, without the tanwīn.
 - **kasr**: li-thamūdin, with a kasrah and the tanwīn.
@@ -730,7 +781,7 @@ The same in 25:38 and 29:38, and the word also comes in 53:51, where the books t
 - *al-Mabsūṭ* p. 241 (its own route). kasr: al-Kisāʾī; fath: the rest of the ten, worked out by us as Nāfiʿ, Ibn Kathīr, Abū ʿAmr, Ibn ʿĀmir, ʿĀṣim, Ḥamzah, Abū Jaʿfar, Yaʿqūb, Khalaf (one of the ten).
   <br><span dir="rtl" lang="ar">وقرأ الكسائي وحده هاهنا (ألا بعداً لثمود) بالخفض والتنوين. وقرأ الباقون (لثمود) بالفتح غير منون</span>
 
-### 23. رُسُلُنَآ رُسُلُنَا (11:69:3, 11:77:3): The sīn in رسلنا
+### 24. رُسُلُنَآ رُسُلُنَا (11:69:3, 11:77:3): The sīn in رسلنا
 
 - **damm**: rusulunā.
 - **sukun**: ruslunā.
@@ -763,7 +814,7 @@ The rule is for رسل joined to a pronoun of two letters or more: رسلنا, �
 - *Ṭayyibat al-Nashr* p. 63, verse 452 (Ṭayyibat al-Nashr). sukun: Abū ʿAmr.
   <br><span dir="rtl" lang="ar">ورسلنا مع هم وكم وسبلنا حز</span>
 
-### 24. سَلَٰمٌ (11:69:9): The word سلـٰم in قال سلـٰم
+### 25. سَلَٰمٌ (11:69:9): The word سلـٰم in قال سلـٰم
 
 - **salam**: salāmun: "peace".
 - **silm**: silmun, with no alif.
@@ -794,7 +845,7 @@ The same in 51:25. In the word before it, قالوا سلاما, the books name 
 - *al-Mabsūṭ* p. 241 (its own route). silm: Ḥamzah, al-Kisāʾī; salam: the rest of the ten, worked out by us as Nāfiʿ, Ibn Kathīr, Abū ʿAmr, Ibn ʿĀmir, ʿĀṣim, Abū Jaʿfar, Yaʿqūb, Khalaf (one of the ten).
   <br><span dir="rtl" lang="ar">قرأ حمزة والكسائي (قالوا سلاماً قال سلم) بكسر السين وسكون اللام وفي الذاريات مثله. وقرأ الباقون (قالوا سلاماً قال سلام) بالألف وفتح السين في السورتين</span>
 
-### 25. رَءَآ (11:70:2): The vowels of رءآ before a letter with a vowel
+### 26. رَءَآ (11:70:2): The vowels of رءآ before a letter with a vowel
 
 - **fath**: raʾā.
 - **both**: Both vowels tilted: reʾē.
@@ -861,7 +912,7 @@ This is for going on and for stopping. Shuʿbah has no such difference in 6:76. 
 - *Ṭayyibat al-Nashr* p. 52, verse 302 (Ṭayyibat al-Nashr). taqlil: Warsh from Nāfiʿ. The sign is that of Warsh. As in al-Nashr, this is his way by al-Azraq.
   <br><span dir="rtl" lang="ar">قللهما كلا جرى</span>
 
-### 26. يَعْقُوبَ (11:71:9): The ending of يعقوب
+### 27. يَعْقُوبَ (11:71:9): The ending of يعقوب
 
 - **nasb**: yaʿqūba, with the naṣb.
 - **raf**: yaʿqūbu, with the rafʿ.
@@ -888,7 +939,7 @@ This is for going on and for stopping. Shuʿbah has no such difference in 6:76. 
 - *al-Mabsūṭ* p. 241 (its own route). nasb: Ibn ʿĀmir, Ḥamzah, Ḥafṣ from ʿĀṣim; raf: the rest of the ten, worked out by us as Nāfiʿ, Ibn Kathīr, Abū ʿAmr, al-Kisāʾī, Abū Jaʿfar, Yaʿqūb, Khalaf (one of the ten), Shuʿbah from ʿĀṣim.
   <br><span dir="rtl" lang="ar">قرأ ابن عامر وحمزة وحفص عن عاصم (ومن ورآء إسحق يعقوب) بالنصب. وقرأ الباقون (يعقوب) بالرفع</span>
 
-### 27. سِىٓءَ (11:77:5): The first vowel of سىء بهم
+### 28. سِىٓءَ (11:77:5): The first vowel of سىء بهم
 
 - **kasrah**: sīʾa with a pure kasrah.
 - **ishmam**: sīʾa with ishmām: the kasrah of the sīn is mixed with a ḍammah.
@@ -925,7 +976,7 @@ The same in 29:33, and in سيئت in 67:27.
 - *al-Mabsūṭ* p. 127 (its own route). ishmam: Abū Jaʿfar, Nāfiʿ, Ibn ʿĀmir; kasrah: the rest of the ten, worked out by us as Ibn Kathīr, Abū ʿAmr, ʿĀṣim, Ḥamzah, Khalaf (one of the ten), Rawḥ from Yaʿqūb. "The rest say the kasrah in all of these." Al-Kisāʾī and Ruways are named before this.
   <br><span dir="rtl" lang="ar">وقرأ أبو جعفر ونافع منها (سىء) و (سيئت) بضم السين فقط. وقرأ ابن عامر (سىء) و (سيئت) و (سيق) و (حيل) بضم أوائلها والباقي بالكسر. الباقون يكسرون جميع ذلك</span>
 
-### 28. فَأَسْرِ (11:81:9): The hamzah of فأسر
+### 29. فَأَسْرِ (11:81:9): The hamzah of فأسر
 
 - **qat**: fa-asri, with a hamzah that is always said.
 - **wasl**: fa-sri, with a joining alif that is not said.
@@ -952,7 +1003,7 @@ The same in 15:65 and 44:23, and in أن أسر in 20:77 and 26:52.
 - *al-Mabsūṭ* p. 241 (its own route). wasl: Abū Jaʿfar, Nāfiʿ, Ibn Kathīr; qat: the rest of the ten, worked out by us as Abū ʿAmr, Ibn ʿĀmir, ʿĀṣim, Ḥamzah, al-Kisāʾī, Yaʿqūb, Khalaf (one of the ten).
   <br><span dir="rtl" lang="ar">قرأ أبو جعفر ونافع وابن كثير (فاسر بأهلك) موصولة الألف. وكذلك (أن اسر) بكسر النون ووصل الألف. وقرأ الباقون (فأسر بأهلك) و (أن أسر) بقطع الألف فيهما</span>
 
-### 29. ٱمْرَأَتَكَ (11:81:19): The ending of إلا امرأتك
+### 30. ٱمْرَأَتَكَ (11:81:19): The ending of إلا امرأتك
 
 - **nasb**: illā mraʾataka, with the naṣb.
 - **raf**: illā mraʾatuka, with the rafʿ.
@@ -979,7 +1030,7 @@ The same in 15:65 and 44:23, and in أن أسر in 20:77 and 26:52.
 - *al-Mabsūṭ* p. 241 (its own route). raf: Ibn Kathīr, Abū ʿAmr; nasb: the rest of the ten, worked out by us as Nāfiʿ, Ibn ʿĀmir, ʿĀṣim, Ḥamzah, al-Kisāʾī, Abū Jaʿfar, Yaʿqūb, Khalaf (one of the ten).
   <br><span dir="rtl" lang="ar">قرأ ابن كثير وأبو عمرو (ولا يلتفت منكم أحد إلا امرأتك) بالرفع. وقرأ الباقون (إلا امرأتك) بالنصب</span>
 
-### 30. أَصَلَوٰتُكَ (11:87:3): أصلوٰتك, singular or plural
+### 31. أَصَلَوٰتُكَ (11:87:3): أصلوٰتك, singular or plural
 
 - **singular**: a-ṣalātuka: "does your prayer".
 - **plural**: a-ṣalawātuka: "do your prayers".
@@ -1004,7 +1055,7 @@ Al-Mabsūṭ, p. 241, only points back to surah 9 for this word. Al-Sabʿah, p. 
 - *al-Sabʿah* p. 317 (its own route). singular: Ḥamzah, al-Kisāʾī.
   <br><span dir="rtl" lang="ar">وقرأ حمزة والكسائى: (إن صلوتك) وفى هود: (أصلوتك تأمرك) وفى المؤمنون (على صلوتهم) كله على التوحيد</span>
 
-### 31. مَكَانَتِكُمْ (11:93:4, 11:121:7): One or many: مكانتكم
+### 32. مَكَانَتِكُمْ (11:93:4, 11:121:7): One or many: مكانتكم
 
 - **one**: makānatikum.
 - **many**: makānātikum.
@@ -1033,7 +1084,7 @@ The same wherever the word comes, with "your" or "their".
 - *Ṭayyibat al-Nashr* p. 74, verse 619-620 (Ṭayyibat al-Nashr). many: Shuʿbah from ʿĀṣim.
   <br><span dir="rtl" lang="ar">مكانات جمع في الكل صف</span>
 
-### 32. سُعِدُوا (11:108:3): The vowel of the sīn in سعدوا
+### 33. سُعِدُوا (11:108:3): The vowel of the sīn in سعدوا
 
 - **damm**: suʿidū.
 - **fath**: saʿidū.
@@ -1058,7 +1109,7 @@ The same wherever the word comes, with "your" or "their".
 - *al-Mabsūṭ* p. 242 (its own route). damm: Ḥamzah, al-Kisāʾī, Ḥafṣ from ʿĀṣim, Khalaf (one of the ten); fath: the rest of the ten, worked out by us as Nāfiʿ, Ibn Kathīr, Abū ʿAmr, Ibn ʿĀmir, Abū Jaʿfar, Yaʿqūb, Shuʿbah from ʿĀṣim.
   <br><span dir="rtl" lang="ar">قرأ حمزة والكسائي، وحفص عن عاصم، وخلف (وأما الذين سعدوا ففي الجنة) بضم السين. وقرأ الباقون (سعدوا) بفتح السين</span>
 
-### 33. وَإِنَّ (11:111:1): The shaddah of وإن in وإن كلا
+### 34. وَإِنَّ (11:111:1): The shaddah of وإن in وإن كلا
 
 - **shaddah**: wa-inna kullan.
 - **light**: wa-in kullan.
@@ -1094,7 +1145,7 @@ Why, as the scholars explain it:
 - **light**: The light in is the heavy inna made light. To let it still govern the noun after it, though it is light, is a usage of some of the Arabs, as Sībawayh says in so many words. *al-Nashr* 2/291
   <br><span dir="rtl" lang="ar">ووجه تخفيف إن فى هذه السورة أنها المخففة من الثقيلة وإعمالها مع التخفيف لغة لبعض العرب كما نص عليه سيبويه</span>
 
-### 34. لَّمَّا (11:111:3): The shaddah of لما in لما ليوفينهم
+### 35. لَّمَّا (11:111:3): The shaddah of لما in لما ليوفينهم
 
 - **shaddah**: lammā.
 - **light**: la-mā.
@@ -1136,7 +1187,7 @@ Why, as the scholars explain it:
 - **shaddah**: This is the lammā that cuts the ending of the verb after it, and that verb is left out, because the meaning points to it. *al-Nashr* 2/291
   <br><span dir="rtl" lang="ar">ووجه تشديد (لما) أنها لما الجازمة وحذف الفعل المجزوم لدلالة المعنى عليه</span>
 
-### 35. وَزُلَفًا (11:114:5): The vowel of the lām in وزلفا
+### 36. وَزُلَفًا (11:114:5): The vowel of the lām in وزلفا
 
 - **fath**: zulafan.
 - **damm**: zulufan.
@@ -1166,7 +1217,7 @@ Why, as the scholars explain it:
 - **damm**: Both are forms heard from the Arabs for the plural of zulfah, which is a part of the first of the night. *al-Nashr* 2/292
   <br><span dir="rtl" lang="ar">وهما لغتان مسموعتان فى جمع (زلفة) وهى الطائفة من أول الليل</span>
 
-### 36. بَقِيَّةٍ (11:116:8): The word بقية in أولوا بقية
+### 37. بَقِيَّةٍ (11:116:8): The word بقية in أولوا بقية
 
 - **baqiyyah**: baqiyyatin.
 - **biqyah**: biqyatin: a kasrah on the bāʾ, no vowel on the qāf, and no shaddah.
@@ -1189,7 +1240,7 @@ Al-Taysīr, al-Shāṭibiyyah and al-Sabʿah name no difference among the seven 
 - *Ṭayyibat al-Nashr* p. 80, verse 698 (Ṭayyibat al-Nashr). biqyah: Ibn Jammāz from Abū Jaʿfar.
   <br><span dir="rtl" lang="ar">بقية ذق كسر وخف</span>
 
-### 37. يُرْجَعُ (11:123:6): Passive or active: يرجع الأمر
+### 38. يُرْجَعُ (11:123:6): Passive or active: يرجع الأمر
 
 - **passive**: yurjaʿu: "is brought back".
 - **active**: yarjiʿu: "goes back".
@@ -1218,7 +1269,7 @@ Al-Taysīr, al-Shāṭibiyyah and al-Sabʿah name no difference among the seven 
 - *al-Mabsūṭ* p. 242 (its own route). passive: Nāfiʿ, Ḥafṣ from ʿĀṣim; active: the rest of the ten, worked out by us as Ibn Kathīr, Abū ʿAmr, Ibn ʿĀmir, Ḥamzah, al-Kisāʾī, Abū Jaʿfar, Yaʿqūb, Khalaf (one of the ten), Shuʿbah from ʿĀṣim.
   <br><span dir="rtl" lang="ar">قرأ نافع، وحفص عن عاصم، (وإليه يرجع الأمر كله) بضم الياء وفتح الجيم. وقرأ الباقون (يرجع الأمر) بفتح الياء وكسر الجيم</span>
 
-### 38. تَعْمَلُونَ (11:123:16): Tāʾ or yāʾ in عما تعملون
+### 39. تَعْمَلُونَ (11:123:16): Tāʾ or yāʾ in عما تعملون
 
 - **ta**: taʿmalūn: "what you do".
 - **ya**: yaʿmalūn: "what they do".

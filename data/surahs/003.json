@@ -12915,6 +12915,178 @@
    "note": "The books name Ḥafṣ alone from ʿĀṣim for the yāʾ, so \"the rest\" takes in Shuʿbah."
   },
   {
+   "id": "3.mil",
+   "places": {
+    "3:91:11": "مِّلْءُ"
+   },
+   "title": "The hamzah of ملء",
+   "ways": [
+    {
+     "id": "hamzah",
+     "description": "milʾu, with a hamzah",
+     "edits": []
+    },
+    {
+     "id": "naql",
+     "description": "milu: the vowel of the hamzah is moved to the lām, and the hamzah drops",
+     "edits": [
+      {
+       "place": "3:91:11",
+       "from": "لْءُ",
+       "to": "لُ"
+      }
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "book": "durrah-zubi-1414",
+     "page": "17",
+     "verse": "36",
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "quote": "ملء به انقلا",
+     "gives": [
+      {
+       "way": "naql",
+       "readers": [
+        "abu-jafar.ibn-wardan"
+       ]
+      }
+     ]
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/414",
+     "paths": [
+      "tayyibah"
+     ],
+     "quote": "فرواه بالنقل النهروانى عن أصحابه عن ابن وردان",
+     "gives": [
+      {
+       "way": "naql",
+       "readers": [
+        "abu-jafar.ibn-wardan"
+       ]
+      }
+     ]
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/414",
+     "paths": [
+      "tayyibah"
+     ],
+     "quote": "ورواه سائر الرواة عن ابن وردان بغير نقل، والوجهان صحيحان عنه",
+     "gives": [
+      {
+       "way": "hamzah",
+       "readers": [
+        "abu-jafar.ibn-wardan"
+       ]
+      }
+     ],
+     "note": "The page sets these against al-Nahrawānī's way, so both ways are counted for the second path only. For the first, al-Durrah names him with the moved vowel."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/414",
+     "paths": [
+      "tayyibah"
+     ],
+     "quote": "وقطع للأصبهانى فيه بالنقل أبو القاسم الهذلى من جميع طرقه",
+     "gives": [
+      {
+       "way": "naql",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "note": "From Warsh."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/414",
+     "paths": [
+      "tayyibah"
+     ],
+     "quote": "ورواه سائر الرواة عنه بغير نقل، والوجهان عنه صحيحان",
+     "gives": [
+      {
+       "way": "hamzah",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "note": "From Warsh by al-Aṣbahānī."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/414",
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "quote": "وقرأ الباقون الكلمات الأربع بغير نقل",
+     "gives": [
+      {
+       "way": "hamzah",
+       "rest_of": "ten",
+       "except": [
+        "abu-jafar.ibn-wardan"
+       ]
+      }
+     ],
+     "note": "The four are this word, ردءا, القرآن and واسأل. For this one the page names only Ibn Wardān, and Warsh by al-Aṣbahānī. So Warsh by al-Azraq is among the others."
+    },
+    {
+     "book": "tayyibah-zubi-1414",
+     "page": "47",
+     "verse": "234",
+     "paths": [
+      "tayyibah"
+     ],
+     "quote": "وملء الاصبهاني مع عيسى اختلف",
+     "gives": [
+      {
+       "way": "naql",
+       "readers": [
+        "nafi.warsh",
+        "abu-jafar.ibn-wardan"
+       ]
+      },
+      {
+       "way": "hamzah",
+       "readers": [
+        "nafi.warsh",
+        "abu-jafar.ibn-wardan"
+       ]
+      }
+     ],
+     "note": "Warsh by al-Aṣbahānī. ʿĪsā is Ibn Wardān."
+    },
+    {
+     "book": "mabsut-hakimi-1401",
+     "page": "109",
+     "quote": "ووافقه ابن كثير في قوله (ملء الأرض)",
+     "gives": [
+      {
+       "way": "naql",
+       "readers": [
+        "ibn-kathir"
+       ]
+      }
+     ],
+     "note": "\"He agrees with him\": with Warsh, who moves the vowel by the route of al-Bukhārī. The books of the two paths do not tell this from Ibn Kathīr."
+    }
+   ],
+   "why": [],
+   "note": "What Ḥamzah and Hishām do when they stop on the word is told in the rule on stopping on a word with a hamzah."
+  },
+  {
    "id": "3.yunazzil",
    "places": {
     "3:93:16": "تُنَزَّلَ",
@@ -20517,7 +20689,7 @@
  "left": [
   "The other views on why each word is read in each way. Only what al-Nashr says in its chapter is given here, and only for some words.",
   "The reports of one person alone that Ibn Mujāhid, Ibn Mihrān and Ibn al-Jazarī tell in these pages. The notes speak of some of them.",
-  "The words of Ṭayyibat al-Nashr itself. For its path, al-Nashr is cited.",
+  "The words of Ṭayyibat al-Nashr itself, but for ملء (3:91). For its path, al-Nashr is cited.",
   "A comparison of each text with a printed muṣḥaf of its reading.",
   "The general rules, such as the hāʾ and the mīm of the plural in قلوبهم العجل, are recorded apart. They are not applied in the texts here."
  ]
