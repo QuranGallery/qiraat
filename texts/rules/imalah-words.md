@@ -841,6 +841,237 @@ Where: In ضعافا (4:9).
 - *al-Mabsūṭ* p. 118 (its own route). open: Khallād from Ḥamzah, al-Kisāʾī. On Ḥamzah. "Like al-Kisāʾī."
   <br><span dir="rtl" lang="ar">ولا يميله في رواية خلاد وأبي عمر ورجاء مثل الكسائي</span>
 
+## يواري and أواري (5:31)
+
+Where: In يواري and أواري (5:31).
+
+- **open**: The alif is open (fatḥ).
+- **tilted**: The alif is tilted towards a yāʾ (imālah).
+
+| Reader | By the path of al-Shāṭibiyyah and al-Durrah | By the path of Ṭayyibat al-Nashr |
+|---|---|---|
+| Qālūn from Nāfiʿ | open | **?** |
+| Warsh from Nāfiʿ | **?** | **?** |
+| al-Bazzī from Ibn Kathīr | open | **?** |
+| Qunbul from Ibn Kathīr | open | **?** |
+| al-Dūrī from Abū ʿAmr | open | **?** |
+| al-Sūsī from Abū ʿAmr | open | **?** |
+| Hishām from Ibn ʿĀmir | open | **?** |
+| Ibn Dhakwān from Ibn ʿĀmir | open | **?** |
+| Shuʿbah from ʿĀṣim | open | **?** |
+| Ḥafṣ from ʿĀṣim | open | open |
+| Khalaf from Ḥamzah | open | **?** |
+| Khallād from Ḥamzah | open | **?** |
+| Abū al-Ḥārith from al-Kisāʾī | open | **?** |
+| al-Dūrī from al-Kisāʾī | open / tilted | open / tilted |
+| Ibn Wardān from Abū Jaʿfar | open | **?** |
+| Ibn Jammāz from Abū Jaʿfar | open | **?** |
+| Ruways from Yaʿqūb | open | **?** |
+| Rawḥ from Yaʿqūb | open | **?** |
+| Isḥāq from Khalaf (one of the ten) | open | **?** |
+| Idrīs from Khalaf (one of the ten) | open | **?** |
+
+### What the books say
+
+- *al-Taysīr* p. 217 (al-Shāṭibiyyah and al-Durrah). tilted: al-Dūrī from al-Kisāʾī; open: al-Dūrī from al-Kisāʾī. Abū ʿUmar is al-Dūrī. The imālah is by Abū ʿUthmān al-Ḍarīr, the open alif by Ibn Mujāhid. "In the two places" is 5:31 and 7:26, as the editor has it.
+  <br><span dir="rtl" lang="ar">وروى لي الفارسي عن أبي الطاهر عن أبي عثمان سعيد بن عبد الرحيم الضرير؛ عن أبي عمر عن الكسائي؛ أنه أمال ﴿يوارى﴾ في الحرفين، و ﴿فأوارى﴾ في المائدة، ولم يروه غيره عنه، وبذلك آخذ في هذا الطريق، وقرأت من طريق ابن مجاهد بالفتح</span>
+- *al-Taysīr* p. 224 (al-Shāṭibiyyah and al-Durrah). open: the rest of the seven, worked out by us as Ibn Kathīr, Abū ʿAmr, Ibn ʿĀmir, ʿĀṣim, Ḥamzah, Qālūn from Nāfiʿ, Abū al-Ḥārith from al-Kisāʾī. The page leaves out what belongs to the way of Warsh with the letter rāʾ, so he is not counted here.
+  <br><span dir="rtl" lang="ar">وقرأ الباقون بإخلاص الفتح في جميع ذلك</span>
+- *Taḥbīr al-Taysīr* p. 245 (al-Shāṭibiyyah and al-Durrah). tilted: al-Dūrī from al-Kisāʾī; open: al-Dūrī from al-Kisāʾī. Abū ʿUmar is al-Dūrī. The page adds to al-Taysīr that the open alif is the way of the book.
+  <br><span dir="rtl" lang="ar">وروي لي الفارسي عن أبي طاهر عن أبي عثمان سعيد بن عبد الرحيم الضرير عن أبي عمر عن الكسائي أنه أمال (يواري وفأواري) في الحرفين في المائدة، ولم يروه غيره عنه وبذلك أخذ أبو طاهر من هذه الطريق، وقرأت من طريق ابن مجاهد بالفتح وهو طريق الكتاب</span>
+- *Taḥbīr al-Taysīr* p. 250 (al-Shāṭibiyyah and al-Durrah). open: the rest of the ten, worked out by us as Ibn Kathīr, Abū ʿAmr, Ibn ʿĀmir, ʿĀṣim, Ḥamzah, Abū Jaʿfar, Yaʿqūb, Khalaf (one of the ten), Qālūn from Nāfiʿ, Abū al-Ḥārith from al-Kisāʾī. The page leaves out the way of Warsh with the letter rāʾ, so he is not counted here.
+  <br><span dir="rtl" lang="ar">وقرأ الباقون بإخلاص الفتح في جميع ذلك إلا ما كان من مذهب ورش في الراءات</span>
+- *al-Shāṭibiyyah* p. 27, verse 329 (al-Shāṭibiyyah and al-Durrah). tilted: al-Dūrī from al-Kisāʾī; open: al-Dūrī from al-Kisāʾī. "With a difference from him." His sign, the tāʾ, stands in the verse before.
+  <br><span dir="rtl" lang="ar">يوارى أوارى فى العقود بخلفه</span>
+- *al-Durrah* p. 18, verse 45 (al-Shāṭibiyyah and al-Durrah). open: Abū Jaʿfar. The sign is that of Abū Jaʿfar: he is open in the whole chapter.
+  <br><span dir="rtl" lang="ar">وافتح الباب إذ علا</span>
+- *al-Durrah* p. 18, verse 44 (al-Shāṭibiyyah and al-Durrah). open: Yaʿqūb. Yaʿqūb tilts nothing but the first أعمى in al-Isrāʾ, and what verse 45 adds: كافرين in 27:43. In verse 45 Ruways has كافرين and الكافرين in all places, and Rawḥ the yāʾ of يس.
+  <br><span dir="rtl" lang="ar">ولا تمل حز سوى أعمى بسبحان أولا</span>
+- *al-Nashr* 2/41 (al-Shāṭibiyyah and al-Durrah, Ṭayyibat al-Nashr). open: Ḥafṣ from ʿĀṣim. "And he tilts nothing else."
+  <br><span dir="rtl" lang="ar">ووافقهم حفص على إمالة (مجراها) فى سورة هود ولم يمل غيره</span>
+- *al-Nashr* 2/39 (Ṭayyibat al-Nashr). tilted: al-Dūrī from al-Kisāʾī. On al-Dūrī, from al-Kisāʾī.
+  <br><span dir="rtl" lang="ar">واختلف عنه أيضاً فى (يوارى واوارى) فى المائدة (ويوارى) فى الأعراف (ولا تمار) فى الكهف فروى عنه أبو عثمان الضرير إمالتها</span>
+- *al-Nashr* 2/39 (Ṭayyibat al-Nashr). open: al-Dūrī from al-Kisāʾī. From al-Dūrī.
+  <br><span dir="rtl" lang="ar">وروى فتح الكلمات الثلاث جعفر بن محمد النصيبى ولم يختلف عنه أيضا فى ذلك</span>
+- *al-Nashr* 2/39 (al-Shāṭibiyyah and al-Durrah). Ibn al-Jazarī says that al-Taysīr tells this only as a report, and that the way of al-Ḍarīr is not one of its ways.
+  <br><span dir="rtl" lang="ar">وأما ماذكره الشاطبى رحمه الله (ليوارى واوارى) فى المائدة فلا أعلم له وجها سوى أنه تبع صاحب التيسير</span>
+
+## يواري (7:26)
+
+Where: In يواري (7:26).
+
+- **open**: The alif is open (fatḥ).
+- **tilted**: The alif is tilted towards a yāʾ (imālah).
+
+| Reader | By the path of al-Shāṭibiyyah and al-Durrah | By the path of Ṭayyibat al-Nashr |
+|---|---|---|
+| Qālūn from Nāfiʿ | open | **?** |
+| Warsh from Nāfiʿ | **?** | **?** |
+| al-Bazzī from Ibn Kathīr | open | **?** |
+| Qunbul from Ibn Kathīr | open | **?** |
+| al-Dūrī from Abū ʿAmr | open | **?** |
+| al-Sūsī from Abū ʿAmr | open | **?** |
+| Hishām from Ibn ʿĀmir | open | **?** |
+| Ibn Dhakwān from Ibn ʿĀmir | open | **?** |
+| Shuʿbah from ʿĀṣim | open | **?** |
+| Ḥafṣ from ʿĀṣim | open | open |
+| Khalaf from Ḥamzah | open | **?** |
+| Khallād from Ḥamzah | open | **?** |
+| Abū al-Ḥārith from al-Kisāʾī | open | **?** |
+| al-Dūrī from al-Kisāʾī | open / tilted | open / tilted |
+| Ibn Wardān from Abū Jaʿfar | open | **?** |
+| Ibn Jammāz from Abū Jaʿfar | open | **?** |
+| Ruways from Yaʿqūb | open | **?** |
+| Rawḥ from Yaʿqūb | open | **?** |
+| Isḥāq from Khalaf (one of the ten) | **?** | **?** |
+| Idrīs from Khalaf (one of the ten) | **?** | **?** |
+
+### What the books say
+
+- *al-Taysīr* p. 217 (al-Shāṭibiyyah and al-Durrah). tilted: al-Dūrī from al-Kisāʾī; open: al-Dūrī from al-Kisāʾī. Abū ʿUmar is al-Dūrī. The imālah is by Abū ʿUthmān al-Ḍarīr, the open alif by Ibn Mujāhid. "In the two places" is 5:31 and 7:26, as the editor has it. Taḥbīr, p. 245, has the two words of 5:31 only.
+  <br><span dir="rtl" lang="ar">وروى لي الفارسي عن أبي الطاهر عن أبي عثمان سعيد بن عبد الرحيم الضرير؛ عن أبي عمر عن الكسائي؛ أنه أمال ﴿يوارى﴾ في الحرفين، و ﴿فأوارى﴾ في المائدة، ولم يروه غيره عنه، وبذلك آخذ في هذا الطريق، وقرأت من طريق ابن مجاهد بالفتح</span>
+- *al-Taysīr* p. 224 (al-Shāṭibiyyah and al-Durrah). open: the rest of the seven, worked out by us as Ibn Kathīr, Abū ʿAmr, Ibn ʿĀmir, ʿĀṣim, Ḥamzah, Qālūn from Nāfiʿ, Abū al-Ḥārith from al-Kisāʾī. The page leaves out what belongs to the way of Warsh with the letter rāʾ, so he is not counted here.
+  <br><span dir="rtl" lang="ar">وقرأ الباقون بإخلاص الفتح في جميع ذلك</span>
+- *al-Durrah* p. 18, verse 45 (al-Shāṭibiyyah and al-Durrah). open: Abū Jaʿfar. The sign is that of Abū Jaʿfar: he is open in the whole chapter.
+  <br><span dir="rtl" lang="ar">وافتح الباب إذ علا</span>
+- *al-Durrah* p. 18, verse 44 (al-Shāṭibiyyah and al-Durrah). open: Yaʿqūb. Yaʿqūb tilts nothing but the first أعمى in al-Isrāʾ, and what verse 45 adds: كافرين in 27:43. In verse 45 Ruways has كافرين and الكافرين in all places, and Rawḥ the yāʾ of يس.
+  <br><span dir="rtl" lang="ar">ولا تمل حز سوى أعمى بسبحان أولا</span>
+- *al-Nashr* 2/41 (al-Shāṭibiyyah and al-Durrah, Ṭayyibat al-Nashr). open: Ḥafṣ from ʿĀṣim. "And he tilts nothing else."
+  <br><span dir="rtl" lang="ar">ووافقهم حفص على إمالة (مجراها) فى سورة هود ولم يمل غيره</span>
+- *al-Nashr* 2/39 (Ṭayyibat al-Nashr). tilted: al-Dūrī from al-Kisāʾī. On al-Dūrī, from al-Kisāʾī.
+  <br><span dir="rtl" lang="ar">واختلف عنه أيضاً فى (يوارى واوارى) فى المائدة (ويوارى) فى الأعراف (ولا تمار) فى الكهف فروى عنه أبو عثمان الضرير إمالتها</span>
+- *al-Nashr* 2/39 (Ṭayyibat al-Nashr). open: al-Dūrī from al-Kisāʾī. From al-Dūrī.
+  <br><span dir="rtl" lang="ar">وروى فتح الكلمات الثلاث جعفر بن محمد النصيبى ولم يختلف عنه أيضا فى ذلك</span>
+
+## تمار (18:22)
+
+Where: In تمار (18:22).
+
+- **open**: The alif is open (fatḥ).
+- **tilted**: The alif is tilted towards a yāʾ (imālah).
+
+| Reader | By the path of al-Shāṭibiyyah and al-Durrah | By the path of Ṭayyibat al-Nashr |
+|---|---|---|
+| Qālūn from Nāfiʿ | **?** | **?** |
+| Warsh from Nāfiʿ | **?** | **?** |
+| al-Bazzī from Ibn Kathīr | **?** | **?** |
+| Qunbul from Ibn Kathīr | **?** | **?** |
+| al-Dūrī from Abū ʿAmr | **?** | **?** |
+| al-Sūsī from Abū ʿAmr | **?** | **?** |
+| Hishām from Ibn ʿĀmir | **?** | **?** |
+| Ibn Dhakwān from Ibn ʿĀmir | **?** | **?** |
+| Shuʿbah from ʿĀṣim | **?** | **?** |
+| Ḥafṣ from ʿĀṣim | open | open |
+| Khalaf from Ḥamzah | **?** | **?** |
+| Khallād from Ḥamzah | **?** | **?** |
+| Abū al-Ḥārith from al-Kisāʾī | **?** | **?** |
+| al-Dūrī from al-Kisāʾī | **?** | open / tilted |
+| Ibn Wardān from Abū Jaʿfar | open | **?** |
+| Ibn Jammāz from Abū Jaʿfar | open | **?** |
+| Ruways from Yaʿqūb | open | **?** |
+| Rawḥ from Yaʿqūb | open | **?** |
+| Isḥāq from Khalaf (one of the ten) | **?** | **?** |
+| Idrīs from Khalaf (one of the ten) | **?** | **?** |
+
+### What the books say
+
+- *al-Durrah* p. 18, verse 45 (al-Shāṭibiyyah and al-Durrah). open: Abū Jaʿfar. The sign is that of Abū Jaʿfar: he is open in the whole chapter.
+  <br><span dir="rtl" lang="ar">وافتح الباب إذ علا</span>
+- *al-Durrah* p. 18, verse 44 (al-Shāṭibiyyah and al-Durrah). open: Yaʿqūb. Yaʿqūb tilts nothing but the first أعمى in al-Isrāʾ, and what verse 45 adds: كافرين in 27:43. In verse 45 Ruways has كافرين and الكافرين in all places, and Rawḥ the yāʾ of يس.
+  <br><span dir="rtl" lang="ar">ولا تمل حز سوى أعمى بسبحان أولا</span>
+- *al-Nashr* 2/41 (al-Shāṭibiyyah and al-Durrah, Ṭayyibat al-Nashr). open: Ḥafṣ from ʿĀṣim. "And he tilts nothing else."
+  <br><span dir="rtl" lang="ar">ووافقهم حفص على إمالة (مجراها) فى سورة هود ولم يمل غيره</span>
+- *al-Nashr* 2/39 (Ṭayyibat al-Nashr). tilted: al-Dūrī from al-Kisāʾī. On al-Dūrī, from al-Kisāʾī.
+  <br><span dir="rtl" lang="ar">واختلف عنه أيضاً فى (يوارى واوارى) فى المائدة (ويوارى) فى الأعراف (ولا تمار) فى الكهف فروى عنه أبو عثمان الضرير إمالتها</span>
+- *al-Nashr* 2/39 (Ṭayyibat al-Nashr). open: al-Dūrī from al-Kisāʾī. From al-Dūrī.
+  <br><span dir="rtl" lang="ar">وروى فتح الكلمات الثلاث جعفر بن محمد النصيبى ولم يختلف عنه أيضا فى ذلك</span>
+
+## الحواريين (5:111, 61:14)
+
+Where: In الحواريين (5:111, 61:14).
+
+- **open**: The alif is open (fatḥ).
+- **tilted**: The alif is tilted towards a yāʾ (imālah).
+
+| Reader | By the path of al-Shāṭibiyyah and al-Durrah | By the path of Ṭayyibat al-Nashr |
+|---|---|---|
+| Qālūn from Nāfiʿ | **?** | **?** |
+| Warsh from Nāfiʿ | **?** | **?** |
+| al-Bazzī from Ibn Kathīr | **?** | **?** |
+| Qunbul from Ibn Kathīr | **?** | **?** |
+| al-Dūrī from Abū ʿAmr | **?** | **?** |
+| al-Sūsī from Abū ʿAmr | **?** | **?** |
+| Hishām from Ibn ʿĀmir | **?** | **?** |
+| Ibn Dhakwān from Ibn ʿĀmir | **?** | open / tilted |
+| Shuʿbah from ʿĀṣim | **?** | **?** |
+| Ḥafṣ from ʿĀṣim | open | open |
+| Khalaf from Ḥamzah | **?** | **?** |
+| Khallād from Ḥamzah | **?** | **?** |
+| Abū al-Ḥārith from al-Kisāʾī | **?** | **?** |
+| al-Dūrī from al-Kisāʾī | **?** | **?** |
+| Ibn Wardān from Abū Jaʿfar | open | **?** |
+| Ibn Jammāz from Abū Jaʿfar | open | **?** |
+| Ruways from Yaʿqūb | open | **?** |
+| Rawḥ from Yaʿqūb | open | **?** |
+| Isḥāq from Khalaf (one of the ten) | **?** | **?** |
+| Idrīs from Khalaf (one of the ten) | **?** | **?** |
+
+### What the books say
+
+- *al-Durrah* p. 18, verse 45 (al-Shāṭibiyyah and al-Durrah). open: Abū Jaʿfar. The sign is that of Abū Jaʿfar: he is open in the whole chapter.
+  <br><span dir="rtl" lang="ar">وافتح الباب إذ علا</span>
+- *al-Durrah* p. 18, verse 44 (al-Shāṭibiyyah and al-Durrah). open: Yaʿqūb. Yaʿqūb tilts nothing but the first أعمى in al-Isrāʾ, and what verse 45 adds: كافرين in 27:43. In verse 45 Ruways has كافرين and الكافرين in all places, and Rawḥ the yāʾ of يس.
+  <br><span dir="rtl" lang="ar">ولا تمل حز سوى أعمى بسبحان أولا</span>
+- *al-Nashr* 2/41 (al-Shāṭibiyyah and al-Durrah, Ṭayyibat al-Nashr). open: Ḥafṣ from ʿĀṣim. "And he tilts nothing else."
+  <br><span dir="rtl" lang="ar">ووافقهم حفص على إمالة (مجراها) فى سورة هود ولم يمل غيره</span>
+- *al-Nashr* 2/65 (Ṭayyibat al-Nashr). tilted: Ibn Dhakwān from Ibn ʿĀmir. From Ibn Dhakwān by al-Ṣūrī. Some books have the imālah only in 61:14, the page says, and it names them.
+  <br><span dir="rtl" lang="ar">والصحيح اطلاق الإمالة فى الموضعين عنه كما ذكره الحافظ أبو العلاء</span>
+- *al-Nashr* 2/65 (Ṭayyibat al-Nashr). open: Ibn Dhakwān from Ibn ʿĀmir. The page tells of the imālah from al-Ṣūrī alone, and with a difference. So al-Akhfash, the other route from Ibn Dhakwān, has the alif open. That is worked out from the page, which does not name him for this word.
+  <br><span dir="rtl" lang="ar">فاختلف فى إمالته عن الصورى عن ابن ذكوان</span>
+
+## للشاربين (16:66, 37:46, 47:15)
+
+Where: In للشاربين (16:66, 37:46, 47:15).
+
+- **open**: The alif is open (fatḥ).
+- **tilted**: The alif is tilted towards a yāʾ (imālah).
+
+| Reader | By the path of al-Shāṭibiyyah and al-Durrah | By the path of Ṭayyibat al-Nashr |
+|---|---|---|
+| Qālūn from Nāfiʿ | **?** | **?** |
+| Warsh from Nāfiʿ | **?** | **?** |
+| al-Bazzī from Ibn Kathīr | **?** | **?** |
+| Qunbul from Ibn Kathīr | **?** | **?** |
+| al-Dūrī from Abū ʿAmr | **?** | **?** |
+| al-Sūsī from Abū ʿAmr | **?** | **?** |
+| Hishām from Ibn ʿĀmir | **?** | **?** |
+| Ibn Dhakwān from Ibn ʿĀmir | open | open / tilted |
+| Shuʿbah from ʿĀṣim | **?** | **?** |
+| Ḥafṣ from ʿĀṣim | open | open |
+| Khalaf from Ḥamzah | **?** | **?** |
+| Khallād from Ḥamzah | **?** | **?** |
+| Abū al-Ḥārith from al-Kisāʾī | **?** | **?** |
+| al-Dūrī from al-Kisāʾī | **?** | **?** |
+| Ibn Wardān from Abū Jaʿfar | open | **?** |
+| Ibn Jammāz from Abū Jaʿfar | open | **?** |
+| Ruways from Yaʿqūb | open | **?** |
+| Rawḥ from Yaʿqūb | open | **?** |
+| Isḥāq from Khalaf (one of the ten) | **?** | **?** |
+| Idrīs from Khalaf (one of the ten) | **?** | **?** |
+
+### What the books say
+
+- *al-Durrah* p. 18, verse 45 (al-Shāṭibiyyah and al-Durrah). open: Abū Jaʿfar. The sign is that of Abū Jaʿfar: he is open in the whole chapter.
+  <br><span dir="rtl" lang="ar">وافتح الباب إذ علا</span>
+- *al-Durrah* p. 18, verse 44 (al-Shāṭibiyyah and al-Durrah). open: Yaʿqūb. Yaʿqūb tilts nothing but the first أعمى in al-Isrāʾ, and what verse 45 adds: كافرين in 27:43. In verse 45 Ruways has كافرين and الكافرين in all places, and Rawḥ the yāʾ of يس.
+  <br><span dir="rtl" lang="ar">ولا تمل حز سوى أعمى بسبحان أولا</span>
+- *al-Nashr* 2/41 (al-Shāṭibiyyah and al-Durrah, Ṭayyibat al-Nashr). open: Ḥafṣ from ʿĀṣim. "And he tilts nothing else."
+  <br><span dir="rtl" lang="ar">ووافقهم حفص على إمالة (مجراها) فى سورة هود ولم يمل غيره</span>
+- *al-Nashr* 2/65 (Ṭayyibat al-Nashr). tilted: Ibn Dhakwān from Ibn ʿĀmir. On Ibn Dhakwān.
+  <br><span dir="rtl" lang="ar">فأماله عنه الصورى</span>
+- *al-Nashr* 2/65 (al-Shāṭibiyyah and al-Durrah, Ṭayyibat al-Nashr). open: Ibn Dhakwān from Ibn ʿĀmir. On Ibn Dhakwān. By al-Akhfash, whose report al-Taysīr has, it is open.
+  <br><span dir="rtl" lang="ar">وفتحه الأخفش</span>
+
 ## مشارب (36:73)
 
 Where: In مشارب (36:73).

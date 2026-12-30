@@ -3005,8 +3005,8 @@ Here it is the fatḥah of the rāʾ that is tilted, since the alif is not said.
 
 ## Not entered yet
 
-- رأى (6:76 and other places), التوراة (3:3), أدراكم and أدراك (10:16, 69:3), تراءى (26:61), بشراي (12:19) and the letters that open surahs have their own differences, and are left for their surahs.
-- يواري and أواري (5:31), تمار (18:22), أتى أمر الله (16:1), يلقاه (17:13), الحواريين (5:111, 61:14) and للشاربين (16:66, 37:46, 47:15), in which al-Nashr 2/38-43 and 2/65 has differences, are left for their surahs.
+- رأى (6:76 and other places), أدراكم and أدراك (10:16, 69:3), تراءى (26:61), بشراي (12:19) and the letters that open surahs have their own differences, and are left for their surahs. التوراة has them too, and is entered in each surah where it comes.
+- أتى أمر الله (16:1) and يلقاه (17:13), in which al-Nashr 2/38-43 has differences, are left for their surahs.
 - Al-Nashr 2/66 has a way from al-Dūrī, from al-Kisāʾī, that tilts the alif before the last one too, in words like النصارى, أسارى, كسالى, اليتامى and سكارى. It is not in the tables.
 - The hāʾ of the feminine that al-Kisāʾī tilts when stopping has its own chapter.
 - The words of Ṭayyibat al-Nashr itself. For its path, al-Nashr is cited.

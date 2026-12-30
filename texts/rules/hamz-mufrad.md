@@ -410,7 +410,7 @@ Nāfiʿ agrees with Abū Jaʿfar in one word, الصابئون (5:69). A questio
 ## Not entered yet
 
 - Single words with their own differences: النبي and its like, هزوا and كفوا, رئيا, يأجوج ومأجوج, ضيزى, مؤصدة, يألتكم (49:14), متكأ (12:31), أرأيت, هاأنتم, اللائي, النسيء, كهيئة, ييأس, جزء and others, al-Nashr 1/394-407. They belong to their own surahs.
-- The words that al-Aṣbahānī from Warsh eases or turns on his own, such as الفؤاد and فبأي, al-Nashr 1/395-399.
+- The words that al-Aṣbahānī from Warsh eases or turns on his own, such as الفؤاد, فبأي and كأن with all that is joined to it (2:101, 4:73, 5:32 and other places), al-Nashr 1/395-399.
 - A hamzah with a ḍammah after a fatḥah, as in يطئون, or with a kasrah after a kasrah, as in متكئين. Abū Jaʿfar drops it in a few words, and Nāfiʿ agrees with him on الصابئين (2:62, 22:17), al-Nashr 1/397.
 - Why the others turn or keep the hamzah. Besides the words that Abū ʿAmr leaves out, the pages give reasons only for a few single words, such as يؤيد for Ibn Wardān and مؤذن for al-Aṣbahānī, al-Nashr 1/395.
 - The words of Ṭayyibat al-Nashr itself. For its path, al-Nashr is cited.

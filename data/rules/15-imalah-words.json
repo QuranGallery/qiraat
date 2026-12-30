@@ -4121,6 +4121,697 @@
    "why": []
   },
   {
+   "id": "imalah-words.yuwari-maidah",
+   "title": "يواري and أواري (5:31)",
+   "scope": "In يواري and أواري (5:31)",
+   "ways": [
+    {
+     "id": "open",
+     "description": "The alif is open (fatḥ)"
+    },
+    {
+     "id": "tilted",
+     "description": "The alif is tilted towards a yāʾ (imālah)"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "217",
+     "quote": "وروى لي الفارسي عن أبي الطاهر عن أبي عثمان سعيد بن عبد الرحيم الضرير؛ عن أبي عمر عن الكسائي؛ أنه أمال ﴿يوارى﴾ في الحرفين، و ﴿فأوارى﴾ في المائدة، ولم يروه غيره عنه، وبذلك آخذ في هذا الطريق، وقرأت من طريق ابن مجاهد بالفتح",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "kisai.duri"
+       ]
+      },
+      {
+       "way": "open",
+       "readers": [
+        "kisai.duri"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "Abū ʿUmar is al-Dūrī. The imālah is by Abū ʿUthmān al-Ḍarīr, the open alif by Ibn Mujāhid. \"In the two places\" is 5:31 and 7:26, as the editor has it."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "224",
+     "quote": "وقرأ الباقون بإخلاص الفتح في جميع ذلك",
+     "gives": [
+      {
+       "way": "open",
+       "rest_of": "seven",
+       "except": [
+        "kisai.duri",
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The page leaves out what belongs to the way of Warsh with the letter rāʾ, so he is not counted here."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "245",
+     "quote": "وروي لي الفارسي عن أبي طاهر عن أبي عثمان سعيد بن عبد الرحيم الضرير عن أبي عمر عن الكسائي أنه أمال (يواري وفأواري) في الحرفين في المائدة، ولم يروه غيره عنه وبذلك أخذ أبو طاهر من هذه الطريق، وقرأت من طريق ابن مجاهد بالفتح وهو طريق الكتاب",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "kisai.duri"
+       ]
+      },
+      {
+       "way": "open",
+       "readers": [
+        "kisai.duri"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "Abū ʿUmar is al-Dūrī. The page adds to al-Taysīr that the open alif is the way of the book."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "250",
+     "quote": "وقرأ الباقون بإخلاص الفتح في جميع ذلك إلا ما كان من مذهب ورش في الراءات",
+     "gives": [
+      {
+       "way": "open",
+       "rest_of": "ten",
+       "except": [
+        "kisai.duri",
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The page leaves out the way of Warsh with the letter rāʾ, so he is not counted here."
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "27",
+     "verse": "329",
+     "quote": "يوارى أوارى فى العقود بخلفه",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "kisai.duri"
+       ]
+      },
+      {
+       "way": "open",
+       "readers": [
+        "kisai.duri"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "\"With a difference from him.\" His sign, the tāʾ, stands in the verse before."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "18",
+     "verse": "45",
+     "quote": "وافتح الباب إذ علا",
+     "gives": [
+      {
+       "way": "open",
+       "readers": [
+        "abu-jafar"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The sign is that of Abū Jaʿfar: he is open in the whole chapter."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "18",
+     "verse": "44",
+     "quote": "ولا تمل حز سوى أعمى بسبحان أولا",
+     "gives": [
+      {
+       "way": "open",
+       "readers": [
+        "yaqub"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "Yaʿqūb tilts nothing but the first أعمى in al-Isrāʾ, and what verse 45 adds: كافرين in 27:43. In verse 45 Ruways has كافرين and الكافرين in all places, and Rawḥ the yāʾ of يس."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/41",
+     "quote": "ووافقهم حفص على إمالة (مجراها) فى سورة هود ولم يمل غيره",
+     "gives": [
+      {
+       "way": "open",
+       "readers": [
+        "asim.hafs"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "\"And he tilts nothing else.\""
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/39",
+     "quote": "واختلف عنه أيضاً فى (يوارى واوارى) فى المائدة (ويوارى) فى الأعراف (ولا تمار) فى الكهف فروى عنه أبو عثمان الضرير إمالتها",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "kisai.duri"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "On al-Dūrī, from al-Kisāʾī."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/39",
+     "quote": "وروى فتح الكلمات الثلاث جعفر بن محمد النصيبى ولم يختلف عنه أيضا فى ذلك",
+     "gives": [
+      {
+       "way": "open",
+       "readers": [
+        "kisai.duri"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "From al-Dūrī."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/39",
+     "quote": "وأما ماذكره الشاطبى رحمه الله (ليوارى واوارى) فى المائدة فلا أعلم له وجها سوى أنه تبع صاحب التيسير",
+     "gives": [],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "Ibn al-Jazarī says that al-Taysīr tells this only as a report, and that the way of al-Ḍarīr is not one of its ways."
+    }
+   ],
+   "why": []
+  },
+  {
+   "id": "imalah-words.yuwari-araf",
+   "title": "يواري (7:26)",
+   "scope": "In يواري (7:26)",
+   "ways": [
+    {
+     "id": "open",
+     "description": "The alif is open (fatḥ)"
+    },
+    {
+     "id": "tilted",
+     "description": "The alif is tilted towards a yāʾ (imālah)"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "217",
+     "quote": "وروى لي الفارسي عن أبي الطاهر عن أبي عثمان سعيد بن عبد الرحيم الضرير؛ عن أبي عمر عن الكسائي؛ أنه أمال ﴿يوارى﴾ في الحرفين، و ﴿فأوارى﴾ في المائدة، ولم يروه غيره عنه، وبذلك آخذ في هذا الطريق، وقرأت من طريق ابن مجاهد بالفتح",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "kisai.duri"
+       ]
+      },
+      {
+       "way": "open",
+       "readers": [
+        "kisai.duri"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "Abū ʿUmar is al-Dūrī. The imālah is by Abū ʿUthmān al-Ḍarīr, the open alif by Ibn Mujāhid. \"In the two places\" is 5:31 and 7:26, as the editor has it. Taḥbīr, p. 245, has the two words of 5:31 only."
+    },
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "224",
+     "quote": "وقرأ الباقون بإخلاص الفتح في جميع ذلك",
+     "gives": [
+      {
+       "way": "open",
+       "rest_of": "seven",
+       "except": [
+        "kisai.duri",
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The page leaves out what belongs to the way of Warsh with the letter rāʾ, so he is not counted here."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "18",
+     "verse": "45",
+     "quote": "وافتح الباب إذ علا",
+     "gives": [
+      {
+       "way": "open",
+       "readers": [
+        "abu-jafar"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The sign is that of Abū Jaʿfar: he is open in the whole chapter."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "18",
+     "verse": "44",
+     "quote": "ولا تمل حز سوى أعمى بسبحان أولا",
+     "gives": [
+      {
+       "way": "open",
+       "readers": [
+        "yaqub"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "Yaʿqūb tilts nothing but the first أعمى in al-Isrāʾ, and what verse 45 adds: كافرين in 27:43. In verse 45 Ruways has كافرين and الكافرين in all places, and Rawḥ the yāʾ of يس."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/41",
+     "quote": "ووافقهم حفص على إمالة (مجراها) فى سورة هود ولم يمل غيره",
+     "gives": [
+      {
+       "way": "open",
+       "readers": [
+        "asim.hafs"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "\"And he tilts nothing else.\""
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/39",
+     "quote": "واختلف عنه أيضاً فى (يوارى واوارى) فى المائدة (ويوارى) فى الأعراف (ولا تمار) فى الكهف فروى عنه أبو عثمان الضرير إمالتها",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "kisai.duri"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "On al-Dūrī, from al-Kisāʾī."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/39",
+     "quote": "وروى فتح الكلمات الثلاث جعفر بن محمد النصيبى ولم يختلف عنه أيضا فى ذلك",
+     "gives": [
+      {
+       "way": "open",
+       "readers": [
+        "kisai.duri"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "From al-Dūrī."
+    }
+   ],
+   "why": []
+  },
+  {
+   "id": "imalah-words.tumari",
+   "title": "تمار (18:22)",
+   "scope": "In تمار (18:22)",
+   "ways": [
+    {
+     "id": "open",
+     "description": "The alif is open (fatḥ)"
+    },
+    {
+     "id": "tilted",
+     "description": "The alif is tilted towards a yāʾ (imālah)"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "durrah-zubi-1414",
+     "page": "18",
+     "verse": "45",
+     "quote": "وافتح الباب إذ علا",
+     "gives": [
+      {
+       "way": "open",
+       "readers": [
+        "abu-jafar"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The sign is that of Abū Jaʿfar: he is open in the whole chapter."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "18",
+     "verse": "44",
+     "quote": "ولا تمل حز سوى أعمى بسبحان أولا",
+     "gives": [
+      {
+       "way": "open",
+       "readers": [
+        "yaqub"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "Yaʿqūb tilts nothing but the first أعمى in al-Isrāʾ, and what verse 45 adds: كافرين in 27:43. In verse 45 Ruways has كافرين and الكافرين in all places, and Rawḥ the yāʾ of يس."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/41",
+     "quote": "ووافقهم حفص على إمالة (مجراها) فى سورة هود ولم يمل غيره",
+     "gives": [
+      {
+       "way": "open",
+       "readers": [
+        "asim.hafs"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "\"And he tilts nothing else.\""
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/39",
+     "quote": "واختلف عنه أيضاً فى (يوارى واوارى) فى المائدة (ويوارى) فى الأعراف (ولا تمار) فى الكهف فروى عنه أبو عثمان الضرير إمالتها",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "kisai.duri"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "On al-Dūrī, from al-Kisāʾī."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/39",
+     "quote": "وروى فتح الكلمات الثلاث جعفر بن محمد النصيبى ولم يختلف عنه أيضا فى ذلك",
+     "gives": [
+      {
+       "way": "open",
+       "readers": [
+        "kisai.duri"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "From al-Dūrī."
+    }
+   ],
+   "why": []
+  },
+  {
+   "id": "imalah-words.hawariyyin",
+   "title": "الحواريين (5:111, 61:14)",
+   "scope": "In الحواريين (5:111, 61:14)",
+   "ways": [
+    {
+     "id": "open",
+     "description": "The alif is open (fatḥ)"
+    },
+    {
+     "id": "tilted",
+     "description": "The alif is tilted towards a yāʾ (imālah)"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "durrah-zubi-1414",
+     "page": "18",
+     "verse": "45",
+     "quote": "وافتح الباب إذ علا",
+     "gives": [
+      {
+       "way": "open",
+       "readers": [
+        "abu-jafar"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The sign is that of Abū Jaʿfar: he is open in the whole chapter."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "18",
+     "verse": "44",
+     "quote": "ولا تمل حز سوى أعمى بسبحان أولا",
+     "gives": [
+      {
+       "way": "open",
+       "readers": [
+        "yaqub"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "Yaʿqūb tilts nothing but the first أعمى in al-Isrāʾ, and what verse 45 adds: كافرين in 27:43. In verse 45 Ruways has كافرين and الكافرين in all places, and Rawḥ the yāʾ of يس."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/41",
+     "quote": "ووافقهم حفص على إمالة (مجراها) فى سورة هود ولم يمل غيره",
+     "gives": [
+      {
+       "way": "open",
+       "readers": [
+        "asim.hafs"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "\"And he tilts nothing else.\""
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/65",
+     "quote": "والصحيح اطلاق الإمالة فى الموضعين عنه كما ذكره الحافظ أبو العلاء",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "ibn-amir.ibn-dhakwan"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "From Ibn Dhakwān by al-Ṣūrī. Some books have the imālah only in 61:14, the page says, and it names them."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/65",
+     "quote": "فاختلف فى إمالته عن الصورى عن ابن ذكوان",
+     "gives": [
+      {
+       "way": "open",
+       "readers": [
+        "ibn-amir.ibn-dhakwan"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "The page tells of the imālah from al-Ṣūrī alone, and with a difference. So al-Akhfash, the other route from Ibn Dhakwān, has the alif open. That is worked out from the page, which does not name him for this word."
+    }
+   ],
+   "why": []
+  },
+  {
+   "id": "imalah-words.sharibin",
+   "title": "للشاربين (16:66, 37:46, 47:15)",
+   "scope": "In للشاربين (16:66, 37:46, 47:15)",
+   "ways": [
+    {
+     "id": "open",
+     "description": "The alif is open (fatḥ)"
+    },
+    {
+     "id": "tilted",
+     "description": "The alif is tilted towards a yāʾ (imālah)"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "durrah-zubi-1414",
+     "page": "18",
+     "verse": "45",
+     "quote": "وافتح الباب إذ علا",
+     "gives": [
+      {
+       "way": "open",
+       "readers": [
+        "abu-jafar"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "The sign is that of Abū Jaʿfar: he is open in the whole chapter."
+    },
+    {
+     "book": "durrah-zubi-1414",
+     "page": "18",
+     "verse": "44",
+     "quote": "ولا تمل حز سوى أعمى بسبحان أولا",
+     "gives": [
+      {
+       "way": "open",
+       "readers": [
+        "yaqub"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "note": "Yaʿqūb tilts nothing but the first أعمى in al-Isrāʾ, and what verse 45 adds: كافرين in 27:43. In verse 45 Ruways has كافرين and الكافرين in all places, and Rawḥ the yāʾ of يس."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/41",
+     "quote": "ووافقهم حفص على إمالة (مجراها) فى سورة هود ولم يمل غيره",
+     "gives": [
+      {
+       "way": "open",
+       "readers": [
+        "asim.hafs"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "\"And he tilts nothing else.\""
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/65",
+     "quote": "فأماله عنه الصورى",
+     "gives": [
+      {
+       "way": "tilted",
+       "readers": [
+        "ibn-amir.ibn-dhakwan"
+       ]
+      }
+     ],
+     "paths": [
+      "tayyibah"
+     ],
+     "note": "On Ibn Dhakwān."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "2/65",
+     "quote": "وفتحه الأخفش",
+     "gives": [
+      {
+       "way": "open",
+       "readers": [
+        "ibn-amir.ibn-dhakwan"
+       ]
+      }
+     ],
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "note": "On Ibn Dhakwān. By al-Akhfash, whose report al-Taysīr has, it is open."
+    }
+   ],
+   "why": []
+  },
+  {
    "id": "imalah-words.masharib",
    "title": "مشارب (36:73)",
    "scope": "In مشارب (36:73)",
