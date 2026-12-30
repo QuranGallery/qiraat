@@ -104,7 +104,7 @@ sources.
 
 The first list comes from *al-Nashr* 1/58-98, where Ibn al-Jazarī names the books he transmits from: 57 headings. The titles are
 as our copy gives them, and different books share a title, so the author is given. 33 are in hand, 4 only in part or as a manuscript,
-1 is printed but not in hand, and 19 are still to be found. Some may survive only in manuscript, or not at all.
+2 are printed but not in hand, and 18 are still to be found. Some may survive only in manuscript, or not at all.
 
 | Title in *al-Nashr* | Author | Page | State |
 |---|---|---|---|
@@ -134,7 +134,7 @@ as our copy gives them, and different books share a title, so the author is give
 | السبعة | Ibn Mujāhid | 1/81 | in hand |
 | المستنير | Ibn Siwār | 1/82 | in hand |
 | المبهج | Sibṭ al-Khayyāṭ | 1/83 | in hand |
-| الإيجاز | Sibṭ al-Khayyāṭ | 1/83 | to be found |
+| الإيجاز | Sibṭ al-Khayyāṭ | 1/83 | printed, no copy found (Ayman Rushdī Suwayd, Dār al-Ghawthānī, 2021) |
 | إرادة الطالب | Sibṭ al-Khayyāṭ | 1/84 | to be found |
 | تبصرة المبتدي | Sibṭ al-Khayyāṭ | 1/84 | to be found |
 | المهذب في العشر | Abū Manṣūr al-Khayyāṭ | 1/84 | to be found |
