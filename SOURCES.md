@@ -62,6 +62,7 @@ section 2), so no status rests on them. *Al-Bayān* is cited for the verse ends 
 | *al-Qaṣīdah al-Ḥuṣriyyah* | al-Ḥuṣrī (488) | Tawfīq al-ʿAbqarī | Maktabat Awlād al-Shaykh | 1st, 1423/2002 |
 | *al-Mustanīr* | Ibn Siwār (496) | ʿAmmār Amīn al-Dadū | Dār al-Buḥūth, Dubai | 1st, 1426/2005 |
 | *Talkhīṣ al-ʿIbārāt* | Ibn Ballīmah (514) | Subayʿ Ḥamzah Ḥākimī | Dār al-Qiblah, Jeddah, and Muʾassasat ʿUlūm al-Qurʾān | 1st, 1409/1988 |
+| *Rawḍat al-Ḥuffāẓ* (*al-Rawḍah* in *al-Nashr*) | Mūsā ibn al-Ḥusayn al-Muʿaddil (about 500) | Khālid Ḥasan Abū al-Jūd | Dār Ibn Ḥazm, Beirut | 1st, 1436/2015, three volumes |
 | *al-Tajrīd* | Ibn al-Faḥḥām (516) | Ḍārī al-Dūrī | Dār ʿAmmār, Amman | 1st, 1422/2002 |
 | *Mufradat Yaʿqūb* | Ibn al-Faḥḥām (516) | Īhāb Fikrī, Khālid Abū al-Jūd | Aḍwāʾ al-Salaf, Riyadh | 1st, 1428/2007 |
 | *al-Kifāyah al-Kubrā* | al-Qalānisī (521) | Jamāl al-Dīn Sharaf | Dār al-Ṣaḥābah, Ṭanṭā | 1st, deposit number of 2003 |
@@ -79,7 +80,7 @@ section 2), so no status rests on them. *Al-Bayān* is cited for the verse ends 
 | *Itḥāf Fuḍalāʾ al-Bashar* | al-Bannāʾ (1117) | Shaʿbān Muḥammad Ismāʿīl | ʿĀlam al-Kutub, Beirut, and Maktabat al-Kulliyyāt al-Azhariyyah, Cairo | 1st, 1407/1987 |
 | *al-Maṣāḥif* | Ibn Abī Dāwūd (316) | Muḥibb al-Dīn Wāʿiẓ | Dār al-Bashāʾir al-Islāmiyyah, Beirut | 2nd, 1423/2002 |
 
-*Al-Rawḍah* of al-Muʿaddil and *Jamʿ al-Uṣūl* of al-Dīwānī (two manuscripts) are in hand as manuscripts, not as printed editions. So is the
+*Jamʿ al-Uṣūl* of al-Dīwānī (two manuscripts) is in hand as manuscripts, not as a printed edition. So is the
 book of Abū al-ʿAlāʾ al-ʿAṭṭār on what the transmitters of Yaʿqūb differ in; our copy stops at al-Falaq.
 
 ## Books that already compare the readings
@@ -102,7 +103,7 @@ sources.
 ## Books to find
 
 The first list comes from *al-Nashr* 1/58-98, where Ibn al-Jazarī names the books he transmits from: 57 headings. The titles are
-as our copy gives them, and different books share a title, so the author is given. 32 are in hand, 5 only in part or as a manuscript,
+as our copy gives them, and different books share a title, so the author is given. 33 are in hand, 4 only in part or as a manuscript,
 1 is printed but not in hand, and 19 are still to be found. Some may survive only in manuscript, or not at all.
 
 | Title in *al-Nashr* | Author | Page | State |
@@ -126,7 +127,7 @@ as our copy gives them, and different books share a title, so the author is give
 | التجريد | Ibn al-Faḥḥām | 1/75 | in hand |
 | مفردة يعقوب | Ibn al-Faḥḥām | 1/77 | in hand |
 | التلخيص | Abū Maʿshar al-Ṭabarī | 1/77 | in hand |
-| الروضة | al-Muʿaddil | 1/79 | manuscript |
+| الروضة | al-Muʿaddil | 1/79 | in hand |
 | الإعلان | al-Ṣafrāwī | 1/79 | in hand |
 | الإرشاد | ʿAbd al-Munʿim ibn Ghalbūn | 1/79 | in hand |
 | الوجيز | al-Ahwāzī | 1/80 | in hand |
