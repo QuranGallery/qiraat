@@ -254,8 +254,9 @@ sources.
 2. **Conclude.** Write the entry from the evidence only.
 3. **Check again from the start.** A second reader works from the pages without seeing the first result. Differences are settled
    from the page, not by a vote.
-   Every quotation is also compared with the enlarged page a second time, letter by letter, by someone other than the one who copied it:
-   all of them, never a sample. Until then it does not enter the data. A letter that cannot be read is marked as unclear, not guessed.
+   Every quotation is also read letter by letter on the enlarged page, in its final wording, by two separate readers, neither of them
+   the one who copied it: all of them, never a sample. A corrected quotation is read again by both. Until then it does not enter the
+   data. A letter that cannot be read is marked as unclear, not guessed. Two reviewers, each alone, then check the finished file.
 4. **Run the checks.**
 5. **Send to a scholar.**
 
