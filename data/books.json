@@ -124,7 +124,7 @@
    "editor": "Muḥammad Tamīm al-Zuʿbī",
    "publisher": "Maktabat Dār al-Hudā, Medina",
    "edition": "2nd, 1414/1993",
-   "confirmed": "title page",
+   "confirmed": "imprint page",
    "examined": true,
    "built_on": [
     "tahbir-qudah-1421"
@@ -231,6 +231,19 @@
    "examined": false,
    "built_on": [],
    "volumes": 6,
+   "paths": []
+  },
+  {
+   "id": "jami-sharjah-1428",
+   "title": "Jāmiʿ al-Bayān fī al-Qirāʾāt al-Sabʿ",
+   "author": "al-dani",
+   "editor": "ʿAbd al-Muhaymin ʿAbd al-Salām al-Ṭaḥḥān, Ṭalḥah Muḥammad Tawfīq, Sāmī ʿUmar Ibrāhīm, Khālid ʿAlī al-Ghāmidī",
+   "publisher": "University of Sharjah",
+   "edition": "1428/2007",
+   "confirmed": "title page",
+   "examined": false,
+   "built_on": [],
+   "volumes": 1,
    "paths": []
   }
  ]

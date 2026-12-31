@@ -3,6 +3,8 @@
 The books this project cites, and the edition each page number belongs to.
 
 **How each edition was confirmed:** `title page` means the title page of a scan was read, and page numbers and quotations are taken from that scan.
+`imprint page` means the scan lacks the title leaf; the publisher's imprint page, printed in the book with author, title, editor, edition,
+place and year, was read instead. It does not count as a title page.
 `pages compared` says how many pages of our digital copy, spread over the book, were compared with it. `title page only` means the title
 page was read but our copy has not been compared yet, so it does not count. `stated in the copy` means the digital text we
 read carries the edition's details at its start. `catalogue` means only a library catalogue gives them. By [GUIDELINES.md](GUIDELINES.md),
@@ -25,10 +27,12 @@ section 2, no entry that needs an edition can be `verified` until its title page
 | *Ṭayyibat al-Nashr* | Ibn al-Jazarī (833) | Muḥammad Tamīm al-Zuʿbī | Maktabat Dār al-Hudā, Jeddah | 1st, 1414/1994 | title page; 11 pages compared, one differs |
 | *Ṭayyibat al-Nashr* | Ibn al-Jazarī (833) | Ayman Rushdī Suwayd | Maktabat Ibn al-Jazarī, Damascus | 1st, 1433/2012 | title page and imprint; not yet compared. The poem and the notes on its manuscripts, to p. 110, are in our file; the appendix and the index after them are not |
 | *Taḥbīr al-Taysīr* | Ibn al-Jazarī (833) | Aḥmad Mufliḥ al-Quḍāh | Dār al-Furqān, Amman | 1st, 1421/2000 | title page; 9 pages compared |
-| *al-Durrah* | Ibn al-Jazarī (833) | Muḥammad Tamīm al-Zuʿbī | Maktabat Dār al-Hudā, Medina | 2nd, 1414/1993 (a catalogue gives 1421/2000 for our copy) | library card printed in the book, the scan has no title page; 8 pages compared |
+| *al-Durrah* | Ibn al-Jazarī (833) | Muḥammad Tamīm al-Zuʿbī | Maktabat Dār al-Hudā, Medina | 2nd, 1414/1993 (a catalogue gives 1421/2000 for our copy) | imprint page; the scan has no title leaf; 8 pages compared |
 | *Ghāyat al-Nihāyah* | Ibn al-Jazarī (833) | Jamāl al-Dīn Sharaf, Majdī al-Sayyid | Dār al-Ṣaḥābah, Ṭanṭā | 1st, 1429/2009 | title page; 8 pages compared |
 | *Itḥāf Fuḍalāʾ al-Bashar* | al-Bannāʾ (1117) | notes by Anas Mahrah | Dār al-Kutub al-ʿIlmiyyah, Beirut | 1st, 1419/1998 (a catalogue gives the 3rd, 1427/2006, for our copy; the pages are the same) | title page; 9 pages compared |
 | *al-Budūr al-Zāhirah* | al-Qāḍī (1403) | none | Dār al-Kitāb al-ʿArabī, Beirut | none given on the first pages (a catalogue gives the 1st, 1401/1981) | title page; 8 pages compared |
+
+"The King Fahd editor" in our notes is al-Sālim Muḥammad Maḥmūd al-Shinqīṭī, the editor of the King Fahd edition of *al-Nashr*.
 
 *Al-Sabʿah*: our digital copy comes from another printing. Of 14 pages compared with the 1972 scan, 8 begin and end in the same place
 and 6 do not (pp. 55, 69, 70, 85, 94 and 150), most of them in the introduction, where the chains are.
@@ -56,7 +60,7 @@ section 2), so no status rests on them. *Al-Bayān* is cited for the verse ends 
 | *al-Rawḍah* | Abū ʿAlī al-Mālikī (438) | Nabīl Āl Ismāʿīl | thesis, Imām Muḥammad ibn Saʿūd University | 1415; to the end of the general rules |
 | *al-Rawḍah* | Abū ʿAlī al-Mālikī (438) | Muṣṭafá ʿAdnān Muḥammad Salmān | Maktabat al-ʿUlūm wal-Ḥikam, Madinah, and Dār al-ʿUlūm wal-Ḥikam, Syria | 1st, 1424/2004; whole |
 | *Jāmiʿ al-Bayān* | al-Dānī (444) | Ṭalḥah ibn Muḥammad Tawfīq | thesis, Umm al-Qurā University | 1415; word differences to the end of al-Anʿām only; pp. 37 and 43 of the study are missing in our copy |
-| *Jāmiʿ al-Bayān* | al-Dānī (444) | four theses, by ʿAbd al-Muhaymin al-Ṭaḥḥān, Ṭalḥah Muḥammad Tawfīq, Sāmī ʿUmar Ibrāhīm and Khālid ʿAlī al-Ghāmidī | University of Sharjah | 1428/2007; whole book |
+| *Jāmiʿ al-Bayān* | al-Dānī (444) | four theses, by ʿAbd al-Muhaymin ʿAbd al-Salām al-Ṭaḥḥān, Ṭalḥah Muḥammad Tawfīq, Sāmī ʿUmar Ibrāhīm and Khālid ʿAlī al-Ghāmidī | University of Sharjah | 1428/2007; whole book |
 | *Mufradat Yaʿqūb* | al-Dānī (444) | Ḥātim Ṣāliḥ al-Ḍāmin | Dār Ibn al-Jawzī | 1st, 1429 |
 | *Mufradat Yaʿqūb* | al-Dānī (444) | Ḥusayn ibn Muḥammad al-ʿAwājī, by a library's catalogue: our file has no title page | Saudi Scientific Association for the Quran and its Sciences (Tibyān), by the same catalogue | 1436/2015, by the same catalogue |
 | *Mufradat Nāfiʿ* and *Mufradat Ibn Kathīr*, two volumes of one series | al-Dānī (444) | Ḥātim Ṣāliḥ al-Ḍāmin | Dār al-Bashāʾir, Damascus | 1st, 1428/2008 |
@@ -931,7 +935,7 @@ fortieth page, not on every page.
 | *Sirāj al-Qāriʾ*, with *Ghayth al-Nafʿ* | Ibn al-Qāṣiḥ; al-Ṣafāqusī | revised by al-Ḍabbāʿ | Muṣṭafá al-Bābī al-Ḥalabī, Cairo | 3rd, 1373/1954 |
 | *Ghayth al-Nafʿ* | al-Ṣafāqusī (1118) | Aḥmad al-Shāfiʿī al-Ḥafyān | Dār al-Kutub al-ʿIlmiyyah, Beirut | 1st, 1425/2004 |
 | *Taḥrīr Ṭayyibat al-Nashr* | Hāshim Muḥammad al-Maghribī (after 1179) | Inʿām al-Ahdal | master's research, Umm al-Qurā University | 1431; from Ṣād to the end |
-| *Sharḥ Ṭayyibat al-Nashr* | al-Nuwayrī (857) | Majdī Bāsallūm | Dār al-Kutub al-ʿIlmiyyah, Beirut | 1st, 1424/2003, two parts |
+| *Sharḥ Ṭayyibat al-Nashr* | al-Nuwayrī (857) | Majdī Muḥammad Surūr Saʿd Bāsallūm | Dār al-Kutub al-ʿIlmiyyah, Beirut | 1st, 1424/2003, two parts |
 | *Munjid al-Muqriʾīn* | Ibn al-Jazarī (833) | ʿAlī ibn Muḥammad al-ʿImrān | not printed in this copy | not printed; the editor's introduction, pp. 3-44, is missing from this copy |
 | *Munjid al-Muqriʾīn* | Ibn al-Jazarī (833) | read after printing by Muḥammad Ḥabīb Allāh al-Shinqīṭī and Aḥmad Muḥammad Shākir | Maktabat al-Qudsī, Cairo | 1350; from the copy in al-Azhar compared with one other, with a list of corrections at the end |
 | *Munjid al-Muqriʾīn* | Ibn al-Jazarī (833) | ʿAbd al-Ḥayy al-Farmāwī | Maktabat Jumhūriyyat Miṣr, Cairo | 1st, 1397/1977; p. 270, the end of the text, is blank in this copy |

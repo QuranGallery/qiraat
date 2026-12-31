@@ -50,8 +50,15 @@ before the work goes on: **finding and collecting the books**, and then **checki
 5. **The verse-counting systems.**
 6. **The full text of each riwāyah,** made from steps 3 to 5.
 7. **The chain, second part:** from the transmitters to the authors of the books, and from them to the printed muṣḥafs of today.
+8. **The second round** of the rules and the word differences: history, reasons and discussions.
 
 Steps 2 to 4 start from the books in which scholars have already compared the readings, and test them against the older books.
+
+**Steps 3 and 4 are done in two rounds.** The first round gives who reads what, on which path and under which condition, with its
+proof, and, where the page says it, how it sounds. Whatever bears on that belongs to it too: another report, a disagreement, a report that a book rejects. The second round (step 8)
+adds the rest: the history, the reasons and the discussions. A point that the first round leaves for the second is listed under `left` in the
+file, with book and page, and someone else confirms that it may wait. It is not left out, and step 8 is not finished while one is open.
+Both rounds are checked in the same way. Three parts have both rounds together: al-Fātiḥah, the istiʿādhah and the basmalah.
 
 Books found later are added when they turn up, and the mistakes found in books are recorded all the time.
 
@@ -64,7 +71,8 @@ Books found later are added when they turn up, and the mistakes found in books a
    *al-Shāṭibiyyah* and *al-Taysīr* are one, and so are the books of Ibn al-Jazarī. A printed muṣḥaf of that riwāyah is an extra check, not one of the two.
 3. **Disagreement is recorded.** Where the books differ, each view is given with its source. None is dropped or chosen silently.
 4. **Nothing overlooked.** Every page of a book we have is gone through point by point. What it says about the readings is entered, or
-   left out with a written reason that someone else has accepted. "Not important" is not a reason.
+   left out with a written reason that someone else has accepted, or listed with its page for the second round. "Not important" is not a
+   reason.
 5. **Nothing from memory.** Software and AI may find and extract passages. They never supply a reading, a name or a date without a page.
 6. **Doubt is shown.** An entry that has not passed these rules is marked `unverified`. A gap stays a visible gap.
 7. **Scholar review.** Word differences are called final only after a qualified scholar of qirāʾāt has reviewed them. Until then,

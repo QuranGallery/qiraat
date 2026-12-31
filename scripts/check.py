@@ -235,7 +235,7 @@ def check(folder):
     for b in books.values():
         if b["author"] not in people:
             errors.append(f"books: '{b['id']}' has an unknown author '{b['author']}'")
-        if b["confirmed"] not in ("title page", "title page only", "stated in the copy", "catalogue"):
+        if b["confirmed"] not in ("title page", "title page only", "imprint page", "stated in the copy", "catalogue"):
             errors.append(f"books: '{b['id']}' has an unknown 'confirmed' value")
         if b["volumes"] < 1:
             errors.append(f"books: '{b['id']}' has no volumes")

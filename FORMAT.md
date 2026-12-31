@@ -13,7 +13,7 @@ field that is not named here is an error.
 | `id` | Permanent identifier of this edition |
 | `title`, `editor`, `publisher`, `edition` | As in [SOURCES.md](SOURCES.md) |
 | `author` | A person in `people.json` |
-| `confirmed` | `title page`, `title page only`, `stated in the copy` or `catalogue`, as SOURCES.md explains |
+| `confirmed` | `title page`, `title page only`, `imprint page`, `stated in the copy` or `catalogue`, as SOURCES.md explains |
 | `examined` | `true` once we have looked for what the book was built on (GUIDELINES.md, section 2) |
 | `built_on` | Identifiers of the books it was built on |
 | `volumes` | How many volumes it has, or 1 when its pages are numbered straight through all the volumes. When there is more than one, every page carries its volume |
@@ -64,7 +64,7 @@ A link with an empty list is one that is needed and that no page read so far giv
 | `agreed` | What a book says the readers do not differ about |
 | `entries` | The word differences |
 | `reports` | Readings a book reports from someone outside the twenty, or by a route outside theirs |
-| `left` | What is known to be missing from this file |
+| `left` | What is known to be missing from this file, and what waits for the second round (GOAL.md). A line of the second kind opens with "Second round:", names book and page, and is written only after someone else has confirmed that it may wait |
 
 Places are always written with their word, `{"1:4:1": "مَٰلِكِ"}`, and the check compares it with the ruler.
 

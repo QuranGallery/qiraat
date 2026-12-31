@@ -20,11 +20,10 @@ What a book says and what we conclude from it are never mixed. If a conclusion t
 ## 2. Sources
 
 - **The edition is part of the citation.** Page numbers belong to an edition, not to a book. The words of *al-Taysīr* on
-  `مالك يوم الدين` are on p. 129 of the edition of al-Shaghdalī (1436/2015) and on p. 18 of the edition of Pretzl (1404/1984, edition not yet
-  confirmed). A page without its edition cannot be checked.
+  `مالك يوم الدين` are on p. 129 of the edition of al-Shaghdalī (1436/2015) and on p. 18 of the edition of Pretzl (1404/1984). A page without its edition cannot be checked.
 - **Edition details are read from the title page**, not taken from a catalogue or from software. [SOURCES.md](SOURCES.md) lists each
   edition and how it was confirmed. Until its title page has been read, no entry that needs that edition can be `verified`.
-  Only `title page` in that list counts; `title page only`, `stated in the copy` and `catalogue` do not.
+  Only `title page` in that list counts; `title page only`, `imprint page`, `stated in the copy` and `catalogue` do not.
 - **Cite the scan, search the copy.** Page numbers and quotations are taken from a scan of the printed page. A digital copy is for finding
   the passage. It may follow another printing, and it makes its own mistakes: at *al-Nashr* 1/87 our copy gives 529 for a year that is
   printed as 569.
@@ -157,7 +156,7 @@ comes first.
      number; if the words are open, the surah gets none until a rule for them is written here. A surah that already has its numbers keeps them, and
      only the new case waits.
 - **The number of words is not fixed.** A reading may have a word that another does not, or join two words into one. In 9:100 Ibn Kathīr reads
-  `من تحتها` where the rest of the seven read `تحتها` (*al-Taysīr*, ed. Pretzl, edition not yet confirmed, p. 119). A place between two
+  `من تحتها` where the rest of the seven read `تحتها` (*al-Taysīr*, ed. Pretzl, p. 119). A place between two
   words is checked by the word beside it, which the entry names as well. FORMAT.md says how both are written.
 - **The ruler.** Positions are counted on the text of Ḥafṣ in the Madinah muṣḥaf, with the Kufan verse count. For *al-Fātiḥah*, *al-Baqarah*, *Āl ʿImrān*, *al-Nisāʾ*, *al-Māʾidah*, *al-Anʿām*, *al-Aʿrāf*, *al-Anfāl*, *al-Tawbah*, *Yūnus*, *Hūd*, *Yūsuf* and *al-Raʿd* the words were read from the printed page and typed by us. If a file is used for another surah, its version and its checksum are fixed when it is added.
 - **No reading is the "normal" one.** The ruler only measures. The other readings are not described as departures from it.
@@ -274,6 +273,11 @@ A mistake can enter at five points, and they are not the same:
 - **The words of the book stay as they are.** The mistake is a separate record: the place, the words as they stand, the proposed
   correction, the kind, who says so, and the evidence.
 - **Start with the nearest cause.** Check the printed page before blaming the printer, and other editions before blaming the author.
+- **A scan can change a letter too.** Many scans are compressed by storing a printed shape once and using it again for shapes that look
+  nearly the same, which can exchange two marks or letters of almost the same outline. A small mark can also be lost, or a speck can look
+  like one. So before one odd letter is called a mistake of the print, its shape is compared with others of its kind on the scan. If the
+  scan itself may be the cause, the record keeps the kind `print`, says what the scan shows, and stays `suspected` until the paper has been
+  seen, or a scan that was made from it separately. A second file of the same scan proves nothing.
 - **We do not declare an author mistaken by ourselves.** Either a scholar says so, with a page, or it is recorded as a question.
 - **A mistake is `suspected`, `confirmed` or `rejected`.** Rejected ones are kept with the reason, so nobody has to do the work again.
 - **What a confirmed mistake changes.** If it is digital, in print, by a copyist or ours, what the evidence says is corrected, linked to
@@ -382,18 +386,20 @@ correct: only the books and the scholars can show that.
 ## 16. When a surah is finished
 
 Every word difference in it is recorded, all twenty transmitters are accounted for in each, the second reading (section 11) is done,
-the checks pass, and what is still `unknown`, `unverified` or `disputed` is listed. It is **final** only after scholar review.
+the checks pass, and what is still `unknown`, `unverified` or `disputed` is listed. This finishes the first round (GOAL.md, order of work);
+what waits for the second is listed under `left`. Al-Fātiḥah has both rounds together, so nothing of it waits. It is **final** only after both rounds and scholar review.
 
 ## 17. Keeping to the goal
 
 - **One step is open at a time** (GOAL.md, order of work). Work of a later step is not started, not even while waiting.
 - **A step is finished only with proof** for each of its points, confirmed by someone who did not do the work.
 - **What comes up in the middle is written down at once,** with the step it belongs to. That step cannot be finished while it is open.
+  A point listed for the second round belongs to the step of the second round.
 - **A correction is a new wording.** It is read twice again (section 11), and a changed file is reviewed again in its final form, by
   two reviewers who work apart from each other.
 - **Nothing is overlooked.** Two readers who have not seen our data each list every point of every page: readings, single reports,
-  disagreements, reasons, people, and the remarks of author and editor. Each point is then entered or left out with a reason, and a third
-  person compares that with the page. The next surah waits until this is done.
+  disagreements, reasons, people, and the remarks of author and editor. Each point is then entered, left out with a reason, or listed for
+  the second round with its page, and a third person compares that with the page. The next surah waits until this is done.
 - **Every step ends with a blind test.** Someone who has not seen our answers gets only the questions, some of them with the right answer
   "no" or "not there". Every difference is settled, and the test is repeated until two new people in a row have none.
 - **Every finding of a review is checked** before anything is changed: it can be a false alarm.
