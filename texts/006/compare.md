@@ -4,7 +4,7 @@
 
 Made by `scripts/texts.py` from `data/`. Places are surah:verse:word, on the text of Ḥafṣ with the Kufan count.
 
-**bold**: verified. *(d)*: disputed. No mark: unverified, which is every reading that rests on one family of books. **?**: not known yet. ⁺ after a reader: a book of another route, which does not depend on the books of this path, gives him this way too. A reader in square brackets does not have the way by this path: a book of another route gives it to him, or (*wrong*) mentions it from him and calls it wrong.
+**bold**: verified. *(d)*: disputed. No mark: unverified, which is every reading that rests on one family of books. **?**: not known yet. ⁺ after a reader: a book of another route, which does not depend on the books of this path, gives him this way too. A reader in square brackets does not have the way by this path: a book of another route, or a report whose route is not known, gives it to him, or (*wrong*) a book mentions it from him and calls it wrong.
 
 ## By the path of al-Shāṭibiyyah and al-Durrah
 

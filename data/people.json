@@ -660,6 +660,21 @@
    "id": "al-shatibi",
    "ar": "القاسم بن فيره الشاطبي",
    "en": "al-Qāsim ibn Fīrruh al-Shāṭibī"
+  },
+  {
+   "id": "abu-shamah",
+   "ar": "عبد الرحمن بن إسماعيل بن إبراهيم أبو شامة الدمشقي",
+   "en": "ʿAbd al-Raḥmān ibn Ismāʿīl Abū Shāmah al-Dimashqī"
+  },
+  {
+   "id": "al-nuwayri",
+   "ar": "أبو القاسم محمد بن محمد بن محمد بن علي النويري",
+   "en": "Abū al-Qāsim Muḥammad ibn Muḥammad al-Nuwayrī"
+  },
+  {
+   "id": "al-tirmidhi",
+   "ar": "أبو عيسى محمد بن عيسى الترمذي",
+   "en": "Abū ʿĪsá Muḥammad ibn ʿĪsá al-Tirmidhī"
   }
  ]
 }

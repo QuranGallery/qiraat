@@ -4,20 +4,16 @@
  "title": "The words said before reciting (al-istiʿādhah)",
  "agreed": [
   {
-   "scope": "When it is said",
-   "book": "nashr-dabba",
-   "page": "1/254",
-   "quote": "وهو قبل القراءة إجماعاً ولا يصح قول بخلافه عن أحد ممن يعتبر قوله",
-   "says": "Before the recitation. No other view is soundly reported from anyone whose word counts."
+   "id": "istiadhah.stop-or-join-tayyibah",
+   "scope": "Stopping on it or joining it",
+   "book": "tayyibah-zubi-1414",
+   "page": "38",
+   "verse": "106",
+   "quote": "وقف لهم عليه أو صل",
+   "says": "The poem: for all of them, one may stop on it or join it to what follows."
   },
   {
-   "scope": "The words",
-   "book": "nashr-dabba",
-   "page": "1/243",
-   "quote": "أن المختار لجميع القراء من حيث الرواية (أعوذ بالله من الشيطان الرجيم) كما ورد فى سورة النحل",
-   "says": "The wording chosen for all the readers is that of al-Naḥl (16:98)."
-  },
-  {
+   "id": "istiadhah.stop-or-join",
    "scope": "Stopping on it or joining it",
    "book": "nashr-dabba",
    "page": "1/257",
@@ -26,6 +22,357 @@
   }
  ],
  "entries": [
+  {
+   "id": "istiadhah.words",
+   "scope": "Whenever a recitation begins",
+   "title": "Which words",
+   "note": "The words of al-Naḥl are chosen for every reader. Al-Nashr 1/249-251 then numbers eight longer wordings. They are reports from the readers named. The page does not say whether they come by the ways of its own book, so they carry no path here and change nothing in what is counted for a reader. A reader is counted only where the page names him, or his imam without an exception that can touch him. The fifth, the sixth and the eighth longer wording are told in notes, since none of the ten or of their transmitters can be counted for them.",
+   "ways": [
+    {
+     "id": "nahl",
+     "description": "The words of al-Naḥl: I seek refuge in God from Satan the outcast"
+    },
+    {
+     "id": "sami-alim",
+     "description": "The first longer wording: I seek refuge in God, the All-Hearing, the All-Knowing, from Satan the outcast"
+    },
+    {
+     "id": "azim",
+     "description": "The second longer wording: I seek refuge in God, the Almighty, from Satan the outcast"
+    },
+    {
+     "id": "inna-allah",
+     "description": "The third longer wording: I seek refuge in God from Satan the outcast. God is the All-Hearing, the All-Knowing"
+    },
+    {
+     "id": "azim-sami-alim",
+     "description": "The fourth longer wording: I seek refuge in God, the Almighty, the All-Hearing, the All-Knowing, from Satan the outcast"
+    },
+    {
+     "id": "astaftih",
+     "description": "The seventh longer wording: I seek refuge in God from Satan the outcast, and I ask God to open, and He is the best of those who open"
+    }
+   ],
+   "evidence": [
+    {
+     "book": "taysir-shaghdali-1436",
+     "page": "123",
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "quote": "أن المستعمل عند الحذاق من أهل الأداء في لفظها: ﴿أعوذ بالله من الشيطان الرجيم﴾ دون غيره",
+     "gives": [
+      {
+       "way": "nahl",
+       "readers": [
+        "nafi",
+        "ibn-kathir",
+        "abu-amr",
+        "ibn-amir",
+        "asim",
+        "hamzah",
+        "kisai"
+       ]
+      }
+     ],
+     "note": "Al-Dānī tells it as the choice of the skilled among the teachers: they use this wording and no other. He names no reader, so it is for all seven of the book."
+    },
+    {
+     "book": "shatibiyyah-zubi-1431",
+     "page": "8",
+     "verse": "95-96",
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "quote": "إذا ما أردت الدهر تقرأ فاستعذ جهارًا من الشيطان بالله مسجلا علىٰ ما أتىٰ فى النحل يسرًا وإن تزد لربك تنزيهًا فلست مجهلا",
+     "gives": [
+      {
+       "way": "nahl",
+       "readers": [
+        "nafi",
+        "ibn-kathir",
+        "abu-amr",
+        "ibn-amir",
+        "asim",
+        "hamzah",
+        "kisai"
+       ]
+      }
+     ],
+     "note": "Said without naming a reader, so it is for all seven. The poem points to the wording of al-Naḥl (16:98) and calls it the easy one. It allows adding words that glorify God, so this is a choice, not the only wording."
+    },
+    {
+     "book": "tahbir-qudah-1421",
+     "page": "181-182",
+     "paths": [
+      "shatibiyyah-durrah"
+     ],
+     "quote": "أن المستعمل عند الحذاق من أهل الأداء في لفظها: أعوذ بالله من الشيطان الرجيم دون غيره",
+     "gives": [
+      {
+       "way": "nahl",
+       "readers": [
+        "nafi",
+        "ibn-kathir",
+        "abu-amr",
+        "ibn-amir",
+        "asim",
+        "hamzah",
+        "kisai"
+       ]
+      }
+     ],
+     "note": "The sentence is al-Dānī's, on the seven: the choice of the skilled among the teachers. Ibn al-Jazarī keeps it in his book of the ten, but no word of the page marks an addition for the three, so only the seven are counted. For the ten see al-Nashr 1/243."
+    },
+    {
+     "book": "tayyibah-zubi-1414",
+     "page": "38",
+     "verse": "103",
+     "paths": [
+      "tayyibah"
+     ],
+     "quote": "وقل أعوذ إن أردت تقرا كالنحل جهرًا لجميع القرا",
+     "gives": [
+      {
+       "way": "nahl",
+       "readers": [
+        "nafi",
+        "ibn-kathir",
+        "abu-amr",
+        "ibn-amir",
+        "asim",
+        "hamzah",
+        "kisai",
+        "abu-jafar",
+        "yaqub",
+        "khalaf"
+       ]
+      }
+     ],
+     "note": "The poem: whoever wants to recite says it as in al-Naḥl (16:98), for all the readers, who are the ten. Verse 104 allows another wording or a longer one, as far as it is soundly transmitted."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/243",
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "quote": "أن المختار لجميع القراء من حيث الرواية (أعوذ بالله من الشيطان الرجيم) كما ورد فى سورة النحل",
+     "gives": [
+      {
+       "way": "nahl",
+       "readers": [
+        "nafi",
+        "ibn-kathir",
+        "abu-amr",
+        "ibn-amir",
+        "asim",
+        "hamzah",
+        "kisai",
+        "abu-jafar",
+        "yaqub",
+        "khalaf"
+       ]
+      }
+     ],
+     "note": "Chosen for all the readers as far as transmission goes. The page names no way of transmission, so it is entered for both paths. Page 1/246 says that this is what an agreement on the wording can mean, since longer and shorter ones are transmitted."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/249",
+     "quote": "ورواه الخزاعى عن أبى عدى عن ورش أداء",
+     "gives": [
+      {
+       "way": "sami-alim",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "note": "Al-Khuzāʿī, by recitation, from Abū ʿAdī."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/249",
+     "quote": "(قلت) وقرأت أنا به فى اختيار أبى حاتم السجستانى. ورواية حفص من طريق هبيرة",
+     "gives": [
+      {
+       "way": "sami-alim",
+       "readers": [
+        "asim.hafs"
+       ]
+      }
+     ],
+     "note": "Ibn al-Jazarī recited it so himself, for Ḥafṣ by Hubayrah, and in the choice of Abū Ḥātim al-Sijistānī, who is not one of the ten."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/250",
+     "quote": "وحكاه أبو معشر الطبرى فى سوق العروس عن أهل مصر أيضاً وعن قنبل والزينبى",
+     "gives": [
+      {
+       "way": "azim",
+       "readers": [
+        "ibn-kathir.qunbul"
+       ]
+      }
+     ],
+     "note": "Abū Maʿshar, in Sūq al-ʿArūs. He has it from the people of Egypt and from al-Zaynabī too."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/250",
+     "quote": "ورواه الاهوازى عن المصريين عن ورش",
+     "gives": [
+      {
+       "way": "azim",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "note": "Al-Ahwāzī, from the Egyptians."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/250",
+     "quote": "وحكاه الخزاعى عن الزينبى عن قنبل",
+     "gives": [
+      {
+       "way": "azim",
+       "readers": [
+        "ibn-kathir.qunbul"
+       ]
+      }
+     ],
+     "note": "Al-Khuzāʿī, by al-Zaynabī."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/250",
+     "quote": "ورواه أبو العز أداء عن أبى عدى عن ورش",
+     "gives": [
+      {
+       "way": "azim",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "note": "Abū al-ʿIzz, by recitation, from Abū ʿAdī."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/250",
+     "quote": "ورواه الهذلى عن ابن كثير فى غير رواية الزينبى",
+     "gives": [],
+     "note": "Not counted: al-Hudhalī has it from Ibn Kathīr except by al-Zaynabī, and the page does not say by whom. It has the wording by al-Zaynabī too, from al-Khuzāʿī and Abū Maʿshar."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/250",
+     "quote": "(أعوذ بالله من الشيطان الرجيم. إن الله هو السميع العليم) رواه الاهوازى عن أبى عمرو",
+     "gives": [
+      {
+       "way": "inna-allah",
+       "readers": [
+        "abu-amr"
+       ]
+      }
+     ],
+     "note": "Al-Ahwāzī."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/250",
+     "quote": "ورويناه من طريق الهذلى عن أبى جعفر وشيبة ونافع فى غير رواية أبى عدى عن ورش",
+     "gives": [
+      {
+       "way": "inna-allah",
+       "readers": [
+        "abu-jafar",
+        "nafi.qalun"
+       ]
+      }
+     ],
+     "note": "By al-Hudhalī, from Abū Jaʿfar, Shaybah (not one of the ten) and Nāfiʿ, except what Abū ʿAdī has from Warsh. The exception touches only Warsh, so it is counted for Qālūn. It is not counted for Warsh, since the page does not say by whom else it comes from him."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/250",
+     "quote": "وحكاه الخزاعى وأبو الكرم الشهرزورى عن رجالهما عن أهل المدينة وابن عامر والكسائى وحمزة فى أحد وجوهه",
+     "gives": [
+      {
+       "way": "inna-allah",
+       "readers": [
+        "ibn-amir",
+        "kisai",
+        "hamzah"
+       ]
+      }
+     ],
+     "note": "Al-Khuzāʿī and Abū al-Karam al-Shahrazūrī. From Ḥamzah it is one of several ways. They have it from \"the people of Madinah\" too, whom the page does not name. The King Fahd edition of al-Nashr (1435), p. 641, note 2, points to two works. Of one of them, as we understand it the last named, al-Miṣbāḥ, it says that it does not have Ḥamzah here, but Khalaf in his own choice."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/250",
+     "quote": "(أعوذ بالله العظيم السميع العليم من الشيطان الرجيم) رواه الخزاعى عن هبيرة عن حفص",
+     "gives": [
+      {
+       "way": "azim-sami-alim",
+       "readers": [
+        "asim.hafs"
+       ]
+      }
+     ],
+     "note": "Al-Khuzāʿī, by Hubayrah."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/250",
+     "quote": "قال وكذا فى حفظى عن ابن الشارب عن الزينبى عن قنبل",
+     "gives": [
+      {
+       "way": "azim-sami-alim",
+       "readers": [
+        "ibn-kathir.qunbul"
+       ]
+      }
+     ],
+     "note": "Al-Khuzāʿī, as he remembers it, from Ibn al-Shārib, by al-Zaynabī."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/250",
+     "quote": "وذكره الهذلى عن أبى عدى عن ورش",
+     "gives": [
+      {
+       "way": "azim-sami-alim",
+       "readers": [
+        "nafi.warsh"
+       ]
+      }
+     ],
+     "note": "Al-Hudhalī, from Abū ʿAdī."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/251",
+     "quote": "أعوذ بالله من الشيطان الرجيم وأستفتح الله وهو خير الفاتحين رواه أبو الحسين الخبازى عن شيخه أبى بكر الخوارزمى عن ابن مقسم عن ادريس عن خلف عن حمزة",
+     "gives": [
+      {
+       "way": "astaftih",
+       "readers": [
+        "hamzah.khalaf"
+       ]
+      }
+     ],
+     "note": "Al-Khabbāzī, by Ibn Miqsam from Idrīs."
+    }
+   ],
+   "why": []
+  },
   {
    "id": "istiadhah.voice",
    "scope": "Whenever a recitation begins, outside the prayer",
@@ -67,7 +414,7 @@
        ]
       }
      ],
-     "note": "\"The group\" is the seven imams of the book."
+     "note": "We understand \"the group\" as the seven imams of the book. Page 126 does not agree with this on Ḥamzah: by Khalaf, he said it aloud at the start of al-Fātiḥah only. Both are entered."
     },
     {
      "book": "taysir-shaghdali-1436",
@@ -75,7 +422,7 @@
      "paths": [
       "shatibiyyah-durrah"
      ],
-     "quote": "وروى سليم عن حمزة أنه كان يجهر بها في أول أم القرآن خاصة، ويخفيها بعد ذلك في سائر القرآن، كذا قال خلف عنه، وقال خلّاد عنه: إنه كان يجيز الجهر والإخفاء جميعا، [ولا ينكر على من جهر ولا من أخفى]",
+     "quote": "وروى سليم عن حمزة أنه كان يجهر بها في أول أم القرآن خاصة، ويخفيها بعد ذلك في سائر القرآن، كذا قال خلف عنه، وقال خلاد عنه: إنه كان يجيز الجهر والإخفاء جميعا، [ولا ينكر على من جهر ولا من أخفى]",
      "gives": [
       {
        "way": "aloud-at-fatihah",
@@ -96,7 +443,7 @@
        ]
       }
      ],
-     "note": "Reported from Sulaym, from Ḥamzah. Khallād says that he allowed both."
+     "note": "Reported from Sulaym, from Ḥamzah. Khallād says that he allowed both. Page 125 has saying it aloud for \"the group\" and makes no exception for Ḥamzah."
     },
     {
      "book": "shatibiyyah-zubi-1431",
@@ -105,7 +452,7 @@
      "paths": [
       "shatibiyyah-durrah"
      ],
-     "quote": "إذا ما أردت الدهر تقرأ فاستعذ جهارا من الشيطان بالله مسجلا",
+     "quote": "إذا ما أردت الدهر تقرأ فاستعذ جهارًا من الشيطان بالله مسجلا",
      "gives": [
       {
        "way": "aloud",
@@ -128,7 +475,7 @@
      "paths": [
       "shatibiyyah-durrah"
      ],
-     "quote": "ولا اعلم خلافاً بين أهل الأداء في الجهر بها عند افتتاح القرآن وعند الابتداء برءوس الأجزاءِ وغيرها في مذهب الجماعة اتباعاً للنص واقتداءً بالسنة",
+     "quote": "ولا اعلم خلافاً بين أهل الأداء في الجهر بها عند افتتاح القرآن وعند الابتداء برءوس الأجزاء وغيرها في مذهب الجماعة اتباعاً للنص واقتداءً بالسنة",
      "gives": [
       {
        "way": "aloud",
@@ -139,14 +486,11 @@
         "ibn-amir",
         "asim",
         "hamzah",
-        "kisai",
-        "abu-jafar",
-        "yaqub",
-        "khalaf"
+        "kisai"
        ]
       }
      ],
-     "note": "The sentence is al-Dānī's, on the seven. Ibn al-Jazarī, who adds the three wherever they differ, keeps it unchanged in his book of the ten."
+     "note": "The sentence is al-Dānī's. We understand \"the group\" as the seven imams of al-Taysīr. Ibn al-Jazarī keeps the sentence in his book of the ten, but no word of the page marks an addition for the three, so only the seven are counted. For the ten see al-Nashr 1/252. Page 183 does not agree with this on Ḥamzah by Khalaf. Both are entered."
     },
     {
      "book": "tahbir-qudah-1421",
@@ -154,7 +498,7 @@
      "paths": [
       "shatibiyyah-durrah"
      ],
-     "quote": "وروى سليم عن حمزة أنه كان يجهر بها في أول أم القرآن خاصة ويخفيها بعد ذلك في سائر القرآن. كذا قال خلف عنه، وقال خلاد عنه: إنه كان يجيز الجهر والإخفاءَ جميعاً",
+     "quote": "وروى سليم عن حمزة أنه كان يجهر بها في أول أم القرآن خاصة ويخفيها بعد ذلك في سائر القرآن. كذا قال خلف عنه، وقال خلاد عنه: إنه كان يجيز الجهر والإخفاء جميعاً. ولا ينكر على من [يجهر] ولا على من [يخفي]",
      "gives": [
       {
        "way": "aloud-at-fatihah",
@@ -178,12 +522,13 @@
      "note": "Reported from Sulaym, from Ḥamzah."
     },
     {
-     "book": "nashr-dabba",
-     "page": "1/252",
+     "book": "tayyibah-zubi-1414",
+     "page": "38",
+     "verse": "103",
      "paths": [
       "tayyibah"
      ],
-     "quote": "أن المختار عند الائمة القراء هو الجهر بها عن جميع القراء لا نعلم فى ذلك خلافاً عن أحد منهم إلا ما جاء عن حمزة وغيره مما نذكره",
+     "quote": "وقل أعوذ إن أردت تقرا كالنحل جهرًا لجميع القرا",
      "gives": [
       {
        "way": "aloud",
@@ -200,7 +545,59 @@
         "khalaf"
        ]
       }
-     ]
+     ],
+     "note": "The poem says it for all the readers, and its readers are the ten. Verse 105 then gives what is said of Ḥamzah."
+    },
+    {
+     "book": "tayyibah-zubi-1414",
+     "page": "38",
+     "verse": "105",
+     "paths": [
+      "tayyibah"
+     ],
+     "quote": "وقيل يخفي حمزة حيث تلا وقيل لا فاتحة وعللا",
+     "gives": [
+      {
+       "way": "quiet",
+       "readers": [
+        "hamzah"
+       ]
+      },
+      {
+       "way": "aloud-at-fatihah",
+       "readers": [
+        "hamzah"
+       ]
+      }
+     ],
+     "note": "Both are given with \"it is said\". The poem names Ḥamzah and neither transmitter, so both ways are counted for Khalaf and for Khallād. For the second way al-Nashr 1/253 names Khalaf only. Al-Nuwayrī, in his commentary (1/287), takes the last word to mean \"called weak\", and thinks it better to understand it of both ways."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/252",
+     "paths": [
+      "shatibiyyah-durrah",
+      "tayyibah"
+     ],
+     "quote": "أن المختار عند الائمة القراء هو الجهر بها عن جميع القراء لا نعلم فى ذلك خلافاً عن أحد منهم إلا ما جاء عن حمزة وغيره مما نذكره وفى كل حال من أحوال القراءة كما نذكره",
+     "gives": [
+      {
+       "way": "aloud",
+       "readers": [
+        "nafi",
+        "ibn-kathir",
+        "abu-amr",
+        "ibn-amir",
+        "asim",
+        "hamzah",
+        "kisai",
+        "abu-jafar",
+        "yaqub",
+        "khalaf"
+       ]
+      }
+     ],
+     "note": "Chosen for every reader, and in every state of reciting, as the page tells later. The sentence itself ends \"except what comes from Ḥamzah and others\", so for Ḥamzah other ways stand beside this one. The page names no way of transmission here, so it is entered for both paths. For the limits see the notes on when quietly is better."
     },
     {
      "book": "nashr-dabba",
@@ -225,7 +622,7 @@
      "paths": [
       "tayyibah"
      ],
-     "quote": "كنا نقرأ على سليم فنخفى التعوذ ونجهر بالبسملة فى الحمد خاصة ونخفى التعوذ والبسملة فى سائر القرآن",
+     "quote": "كنا نقرأ على سليم فنخفى التعوذ ونجهر بالبسملة فى الحمد خاصة ونخفى التعوذ والبسملة فى سائر القرآن نجهر برؤوس أثمنتها وكانوا يقرأون على حمزة فيفعلون ذلك",
      "gives": [
       {
        "way": "quiet",
@@ -234,7 +631,7 @@
        ]
       }
      ],
-     "note": "Khalaf's own words, from al-Ḥulwānī. At al-Fātiḥah only the basmalah was said aloud. Al-Ḥulwānī's words on Khallād come next."
+     "note": "Al-Dānī reports it from al-Ḥulwānī, and the words are Khalaf's own. At al-Fātiḥah only the basmalah was said aloud. Elsewhere both were said quietly, but \"we said aloud the heads of its eighths\" (so printed): the page does not say what was said aloud there. They did so when they recited to Ḥamzah too. Al-Ḥulwānī's words on Khallād come next."
     },
     {
      "book": "nashr-dabba",
@@ -255,11 +652,29 @@
     },
     {
      "book": "nashr-dabba",
+     "page": "1/252-253",
+     "paths": [
+      "tayyibah"
+     ],
+     "quote": "وهو الذى لم يذكر أبو العباس المهدوى عن حمزة من روايتى خلف وخلاد سواه",
+     "gives": [
+      {
+       "way": "quiet",
+       "readers": [
+        "hamzah.khalaf",
+        "hamzah.khallad"
+       ]
+      }
+     ],
+     "note": "Al-Mahdawī mentions no other way than this one, quietly everywhere."
+    },
+    {
+     "book": "nashr-dabba",
      "page": "1/253",
      "paths": [
       "tayyibah"
      ],
-     "quote": "وقال لى كان سليم يجهر فيهما جميعا ولا ينكر على من جهر ولا على من أخفى",
+     "quote": "قال الحلوانى: وقرأت على خلاد فلم يغير على وقال لى كان سليم يجهر فيهما جميعا ولا ينكر على من جهر ولا على من أخفى",
      "gives": [
       {
        "way": "aloud",
@@ -274,7 +689,7 @@
        ]
       }
      ],
-     "note": "Khallād to al-Ḥulwānī: Sulaym, the student of Ḥamzah, said it aloud \"in both\", and objected to neither way. \"Both\" may be al-Fātiḥah and the rest of the Quran, or these words and the basmalah."
+     "note": "Al-Ḥulwānī recited to Khallād, who did not correct him, and told him that Sulaym, the student of Ḥamzah, said it aloud \"in both\", and objected to neither way. \"Both\" may be al-Fātiḥah and the rest of the Quran, or these words and the basmalah."
     },
     {
      "book": "nashr-dabba",
@@ -292,29 +707,299 @@
        ]
       }
      ],
-     "note": "The second of the two ways from Ḥamzah. The page has it from Khalaf and others from Sulaym. It does not name Khallād for it, so it is not counted for him. We understand the words \"and in his own choice\" as Khalaf's, as the tenth imam."
+     "note": "The second of the two ways from Ḥamzah. The page has it from Khalaf and others from Sulaym, and names Khalaf, not Khallād. So this record counts it for Khalaf only. Khallād has this way from two other records, al-Ṣafrāwī on the same page and Ṭayyibat al-Nashr, verse 105, which give it to Ḥamzah without naming a transmitter. We understand the words \"and in his own choice\" as Khalaf's, as the tenth imam."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/253",
+     "paths": [
+      "tayyibah"
+     ],
+     "quote": "وكذا روى الخزعى عن الحلوانى عن خلف وخلاد. وكذا ذكر الهذلى فى كامله وهى رواية إبراهيم بن زربى عن سليم عن حمزة",
+     "gives": [
+      {
+       "way": "quiet",
+       "readers": [
+        "hamzah.khalaf",
+        "hamzah.khallad"
+       ]
+      }
+     ],
+     "note": "Quietly everywhere: al-Khuzāʿī (printed الخزعى) by al-Ḥulwānī, al-Hudhalī in al-Kāmil, and Ibrāhīm ibn Zarbī from Sulaym."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/253",
+     "paths": [
+      "tayyibah"
+     ],
+     "quote": "ورواه الحافظ الكبير أبو الحسن الدارقطنى فى كتابه عن أبى الحسن بن المنادى عن الحسن بن العباس عن الحلوانى عن خلف عن سليم عن حمزة أنه كان يجهر بالاستعاذة والتسمية فى أول سورة فاتحة الكتاب ثم يخفيها بعد ذلك فى جميع القرآن",
+     "gives": [
+      {
+       "way": "aloud-at-fatihah",
+       "readers": [
+        "hamzah.khalaf"
+       ]
+      }
+     ],
+     "note": "Al-Dāraquṭnī, by al-Ḥulwānī from Khalaf. This is the same al-Ḥulwānī from whom page 1/252 has the other way for Khalaf, quietly at al-Fātiḥah too."
+    },
+    {
+     "book": "nashr-dabba",
+     "page": "1/253",
+     "paths": [
+      "tayyibah"
+     ],
+     "quote": "وقال أبو القاسم الصفراوى فى الاعلان: واختلف عنه يعنى عن حمزة أنه كان يخفيها عند فاتحة الكتاب وكسائر المواضع أو يستثنى فاتحة الكتاب فيجهر بالتعوذ عندها فروى عنه الوجهان جميعا",
+     "gives": [
+      {
+       "way": "quiet",
+       "readers": [
+        "hamzah"
+       ]
+      },
+      {
+       "way": "aloud-at-fatihah",
+       "readers": [
+        "hamzah"
+       ]
+      }
+     ],
+     "note": "Al-Ṣafrāwī, in al-Iʿlān: both ways are transmitted from Ḥamzah. He names no transmitter, so both are counted for Khalaf and for Khallād. For aloud at al-Fātiḥah the page itself names Khalaf only."
+    },
+    {
+     "book": "jamal-atiyyah-1418",
+     "page": "579",
+     "quote": "وفي رواية يونس عن ورش إخفاؤه، وكذلك روىٰ الحلواني عن خلف، عن حمزة",
+     "gives": [
+      {
+       "way": "quiet",
+       "readers": [
+        "nafi.warsh",
+        "hamzah.khalaf"
+       ]
+      }
+     ],
+     "note": "From Warsh by Yūnus, from Khalaf by al-Ḥulwānī. Al-Nashr 1/252 has the report of Yūnus from al-Ahwāzī, perhaps as his alone: see the notes."
+    },
+    {
+     "book": "jamal-atiyyah-1418",
+     "page": "579",
+     "quote": "وبالإخفاء، والإظهار معاً روىٰ الحلواني عن خلاد",
+     "gives": [
+      {
+       "way": "quiet",
+       "readers": [
+        "hamzah.khallad"
+       ]
+      },
+      {
+       "way": "aloud",
+       "readers": [
+        "hamzah.khallad"
+       ]
+      }
+     ],
+     "note": "By al-Ḥulwānī: both ways."
+    },
+    {
+     "book": "jamal-atiyyah-1418",
+     "page": "579",
+     "quote": "والجماعة يأتون بالاستعاذة جهراً",
+     "gives": [],
+     "note": "Not counted: the page does not say who \"the group\" is, the rest of the seven or of a larger number, nor how Nāfiʿ stands by his usual transmitters."
     }
    ],
    "why": [
     {
      "way": "aloud",
+     "book": "taysir-shaghdali-1436",
+     "page": "125",
+     "quote": "اتباعا للنص واقتداء بالسنة",
+     "says": "Al-Dānī: it follows the text and the example of the Prophet ﷺ."
+    },
+    {
+     "way": "aloud",
+     "book": "tahbir-qudah-1421",
+     "page": "182",
+     "quote": "اتباعاً للنص واقتداءً بالسنة",
+     "says": "The same reason, kept from al-Taysīr."
+    },
+    {
+     "way": "aloud",
      "book": "nashr-dabba",
      "page": "1/253",
-     "quote": "لأن الجهر بالتعوذ إظهار لشعائر القراءة كالجهر بالتلبية وتكبيرات العيد، ومن فوائده أن السامع ينصت للقراءة من أولها لا يفوته منها شىء",
-     "says": "Abū Shāmah, who limits saying it aloud to when someone is there to hear, and the author agrees: it announces the recitation, as the calls of the pilgrim and of the feast are said aloud, and the listener misses nothing of it."
+     "quote": "قال لأن الجهر بالتعوذ إظهار لشعائر القراءة كالجهر بالتلبية وتكبيرات العيد، ومن فوائده أن السامع ينصت للقراءة من أولها لا يفوته منها شىء. وإذا أخفى التعوذ لم يعلم السامع بالقراءة إلا بعد أن فاته من المقروء شىء",
+     "says": "Abū Shāmah gives the reason: saying it aloud shows the marks of the recitation, as the calls of the pilgrim and of the feast are said aloud. And the listener attends to the recitation from its beginning and misses nothing. If it is said quietly, he learns of the recitation only after he has missed some of it. This is said of aloud when someone is there to hear, the condition of Abū Shāmah that the notes quote."
+    },
+    {
+     "way": "quiet",
+     "book": "jamal-atiyyah-1418",
+     "page": "579",
+     "quote": "وأما الإخفاء فليفرق بين القرآن وغيره",
+     "says": "Al-Sakhāwī: so that the Quran is kept apart from what is not Quran."
     }
    ]
   }
  ],
  "notes": [
   {
+   "id": "istiadhah.words-taysir",
    "scope": "The words",
    "book": "taysir-shaghdali-1436",
    "page": "123",
-   "quote": "أن المستعمل عند الحذّاق من أهل الأداء في لفظها: ﴿أعوذ بالله من الشيطان الرجيم﴾ دون غيره",
-   "says": "Al-Dānī: this is what the skilled among the teachers use, and no other. In another book, quoted below from al-Nashr 1/249, he says that most teachers of several regions use a longer wording."
+   "quote": "أن المستعمل عند الحذاق من أهل الأداء في لفظها: ﴿أعوذ بالله من الشيطان الرجيم﴾ دون غيره، وذلك لموافقة الكتاب والسنة",
+   "says": "Al-Dānī: this is what the skilled among the teachers use, and no other, because it agrees with the Book and the Sunnah. In another book, quoted below from al-Nashr 1/249, he says that most teachers of several regions use a longer wording."
   },
   {
+   "id": "istiadhah.meaning-taysir",
+   "scope": "What the word means",
+   "book": "taysir-shaghdali-1436",
+   "page": "123",
+   "quote": "الاستعاذة: طلب الالتجاء إلى الله، ومنه (استعاذ بفلان) أي: لجأ إليه، ومادة (عوذ) بمعنى الالتجاء والتعلق به",
+   "says": "The editor: to seek refuge with God. One says it of a man when someone turns to him for shelter. The root means turning for shelter and clinging."
+  },
+  {
+   "id": "istiadhah.ahl-al-ada-taysir",
+   "scope": "The words",
+   "book": "taysir-shaghdali-1436",
+   "page": "123",
+   "quote": "أهل الأداء: هم الذين في الأسانيد من القراء، ومنه قول المصنف: الذين أدوا إليهم القراءة عن رسول الله ﷺ",
+   "says": "The editor on the \"teachers\" whom al-Dānī names (ahl al-adāʾ): the readers who stand in the chains. So al-Dānī himself speaks of those who conveyed the reading to them from the Messenger of God ﷺ."
+  },
+  {
+   "id": "istiadhah.chosen-taysir",
+   "scope": "The words",
+   "book": "taysir-shaghdali-1436",
+   "page": "123",
+   "quote": "والمختار ما ذكره المؤلف، وليس بمجمع عليه. قال ابن الجزري: \"ودعوى الإجماع على هذا اللفظ بعينه مشكلة، والظاهر أن المراد على أنه المختار، فقد ورد تغيير هذا اللفظ والزيادة عليه والنقص منه\"",
+   "says": "The editor: the wording al-Dānī gives is the one chosen, but it is not agreed upon by all. He rests this on Ibn al-Jazarī in al-Nashr: to claim that all agree on this very wording is difficult. What is apparently meant is that it is the one chosen, since changed, longer and shorter wordings are transmitted."
+  },
+  {
+   "id": "istiadhah.chosen-nawawi-taysir",
+   "scope": "The words",
+   "book": "taysir-shaghdali-1436",
+   "page": "123",
+   "quote": "وكذا قال النووي في التبيان",
+   "says": "The editor, at the end of the same footnote: al-Nawawī says the same in al-Tibyān (he gives p. 46). This stands after a list of other books, and al-Tibyān has not been compared."
+  },
+  {
+   "id": "istiadhah.transmitted-taysir",
+   "scope": "The words",
+   "book": "taysir-shaghdali-1436",
+   "page": "124",
+   "quote": "وهذه الصيغة نقلها القراء طبقة عن طبقة أكثر من غيرها",
+   "says": "The editor: the readers handed this wording down, generation after generation, more than any other."
+  },
+  {
+   "id": "istiadhah.prayer-wordings-taysir",
+   "scope": "The words, in the prayer",
+   "book": "taysir-shaghdali-1436",
+   "page": "124",
+   "quote": "والاستعاذ في الصلاة ورد فيها هذه الصيغة، وصيغة أخرى وهي: (أعوذ بالله السميع العليم من الشيطان الرجيم من همزه ونفخه ونفثه)",
+   "says": "The editor: in the prayer this wording is reported, and a longer one. The first word is printed without its last letter."
+  },
+  {
+   "id": "istiadhah.practice-taysir",
+   "scope": "The words",
+   "book": "taysir-shaghdali-1436",
+   "page": "125",
+   "quote": "وبذلك قرأت وبه آخذ",
+   "says": "Al-Dānī: so he recited to his teachers, and this he holds to. It follows directly on the proofs for the wording."
+  },
+  {
+   "id": "istiadhah.discussion-shatibiyyah",
+   "scope": "The words",
+   "book": "shatibiyyah-zubi-1431",
+   "page": "8",
+   "verse": "98",
+   "quote": "وفيه مقال فى الأصول فروعه فلا تعد منها باسقًا ومظللا",
+   "says": "The poem: there is more to say on this, and its branches are in \"al-uṣūl\"; do not pass by those that are tall and give shade. The page does not say what \"al-uṣūl\" means. Abū Shāmah explains it in Ibrāz al-Maʿānī, p. 64."
+  },
+  {
+   "id": "istiadhah.discussion-ibraz",
+   "scope": "The words",
+   "book": "ibraz-awad",
+   "page": "64",
+   "verse": "98",
+   "quote": "يشير إلى الكتب المطولة فى هذا العلم، كالإيضاح لأبى على الأهوازى، والكامل لأبى القاسم الهذلى وغيرهما",
+   "says": "Abū Shāmah on verse 98 of al-Shāṭibiyyah: \"al-uṣūl\" are the long books of this science, such as al-Īḍāḥ of al-Ahwāzī and al-Kāmil of al-Hudhalī. One should read them, and not pass by the sound and plain view in them, which the poem calls tall and giving shade."
+  },
+  {
+   "id": "istiadhah.discussion-ibraz-law",
+   "scope": "The words",
+   "book": "ibraz-awad",
+   "page": "64",
+   "verse": "98",
+   "quote": "وقيل مراده بالأصول علم أصول الفقه لأجل الكلام المتعلق بالنصوص",
+   "says": "Abū Shāmah gives a second view on verse 98, without a name: \"al-uṣūl\" is the science of the principles of law, because of what is said there on the texts of revelation."
+  },
+  {
+   "id": "istiadhah.meaning-tahbir",
+   "scope": "What the word means",
+   "book": "tahbir-qudah-1421",
+   "page": "181",
+   "quote": "الاستعاذة: طلب الإعاذة. يقال: عذت بفلان واستعذت به أي لجأت إليه، والاستعاذة بالله: اللجوء إليه والتحصن به",
+   "says": "The editor: the word means asking for protection. One says ʿudhtu or istaʿadhtu of someone, that is, I took refuge with him. To seek refuge in God is to turn to Him for shelter and protection."
+  },
+  {
+   "id": "istiadhah.best-tahbir",
+   "scope": "The words",
+   "book": "tahbir-qudah-1421",
+   "page": "181",
+   "quote": "والاستعاذة تكون قبل القراءة، ولها صيغ كثيرة أفضلها: أعوذ بالله من الشيطان الرجيم",
+   "says": "The editor: it is said before the recitation. It has many wordings, and this one is the best."
+  },
+  {
+   "id": "istiadhah.words-tahbir",
+   "scope": "The words",
+   "book": "tahbir-qudah-1421",
+   "page": "181-182",
+   "quote": "أن المستعمل عند الحذاق من أهل الأداء في لفظها: أعوذ بالله من الشيطان الرجيم دون غيره وذلك لموافقة الكتاب والسنة",
+   "says": "What the skilled among the teachers use, and no other, because it agrees with the Book and the Sunnah. The sentence is al-Dānī's, on the seven, and Ibn al-Jazarī keeps it in his book of the ten. No word of the page says whether it covers the three as well."
+  },
+  {
+   "id": "istiadhah.practice-tahbir",
+   "scope": "The words",
+   "book": "tahbir-qudah-1421",
+   "page": "182",
+   "quote": "وبذلك قرأت وبه آخذ",
+   "says": "\"So I recited, and this I hold to.\" The words are al-Dānī's in al-Taysīr. The page does not say whether Ibn al-Jazarī also speaks for himself."
+  },
+  {
+   "id": "istiadhah.wording-agreed-by",
+   "scope": "The words",
+   "book": "nashr-dabba",
+   "page": "1/243",
+   "quote": "فقد حكى الاستاذ ابو طاهر ابن سوار وأبو العز القلانسى وغيرهما الاتفاق على هذا اللفظ بعينه",
+   "says": "Ibn Siwār, Abū al-ʿIzz al-Qalānisī and others report that all agree on exactly this wording. Page 1/246 calls such a claim difficult."
+  },
+  {
+   "id": "istiadhah.wording-sakhawi",
+   "scope": "The words",
+   "book": "nashr-dabba",
+   "page": "1/243",
+   "quote": "وقال الامام أبو الحسن السخاوى فى كتابه «جمال القراء» إن الذى عليه اجماع الامة هو: (أعوذ بالله من الشيطان الرجيم)",
+   "says": "Al-Sakhāwī, in Jamāl al-Qurrāʾ: this is the wording on which the whole community agrees."
+  },
+  {
+   "id": "istiadhah.wording-dani",
+   "scope": "The words",
+   "book": "nashr-dabba",
+   "page": "1/243",
+   "quote": "وقال الحافظ ابو عمرو الدانى إنه هو المستعمل عند الحذاق دون غيره",
+   "says": "Al-Dānī: this wording, and no other, is in use among the skilled. Pages 1/249-250 quote him from his Jāmiʿ that most teachers of several lands use a longer one."
+  },
+  {
+   "id": "istiadhah.wording-jurists",
+   "scope": "The words",
+   "book": "nashr-dabba",
+   "page": "1/243",
+   "quote": "وهو المأخوذ به عند عامة الفقهاء: كالشافعى، وابى حنيفة وأحمد وغيرهم",
+   "says": "Most jurists hold to this wording, such as al-Shāfiʿī, Abū Ḥanīfah and Aḥmad."
+  },
+  {
+   "id": "istiadhah.agreement-doubted",
    "scope": "The words",
    "book": "nashr-dabba",
    "page": "1/246",
@@ -322,13 +1007,554 @@
    "says": "Ibn al-Jazarī: to claim that all agree on this very wording is difficult. What is apparently meant is that it is the one chosen, since changed, longer and shorter wordings are transmitted."
   },
   {
+   "id": "istiadhah.verb-hamzah",
+   "scope": "The words: the verb",
+   "book": "nashr-dabba",
+   "page": "1/246",
+   "quote": "(وأما أعوذ) فقد نقل عن حمزة فيه، استعيذ، ونستعيذ، واستعذت ولا يصح",
+   "says": "From Ḥamzah other forms of the verb are transmitted in place of aʿūdhu: astaʿīdhu, nastaʿīdhu and istaʿadhtu. This is not sound."
+  },
+  {
+   "id": "istiadhah.verb-hidayah",
+   "scope": "The words: the verb",
+   "book": "nashr-dabba",
+   "page": "1/246",
+   "quote": "وقد اختاره بعضهم كصاحب الهداية من الحنفية قال لمطابقة لفظ القرآن يعنى قوله تعالى (فاستعذ بالله) وليس كذلك",
+   "says": "Some chose such a form, as the author of al-Hidāyah, of the Ḥanafī school, to match the word of the Quran in 16:98. Ibn al-Jazarī: it is not so."
+  },
+  {
+   "id": "istiadhah.verb-jawhari",
+   "scope": "The words: the verb",
+   "book": "nashr-dabba",
+   "page": "1/246",
+   "quote": "وقول الجوهرى: عذت بفلان واستعذت به أى لجأت اليه، مردود عند أئمة اللسان بل لا يجزى ذلك على الصحيح كما لا يجزى: أتعوذ، ولا تعوذت",
+   "says": "Al-Jawharī said that ʿudhtu and istaʿadhtu both mean \"I took refuge\". The masters of the language reject it. In the sound view that form is not enough, and neither are ataʿawwadhu and taʿawwadhtu."
+  },
+  {
+   "id": "istiadhah.verb-naqqash",
+   "scope": "The words: the verb",
+   "book": "nashr-dabba",
+   "page": "1/246-247",
+   "quote": "وذلك لنكتة ذكرها الإمام الحافظ العلامة أبو أمامة محمد بن على بن عبد الواحد بن النقاش رحمه الله تعالى فى كتابه اللاحق السابق والناطق الصادق فى التفسير فقال: بيان الحكمة التى لأجلها لم تدخل السين والتاء فى فعل المستعيذ الماضى والمضارع فقد قيل له: استعذ، بل لا يقال الا أعوذ دون أستعيذ وأتعوذ واستعذت وتعوذت. وذلك ان السين والتاء شأنهما الدلالة على الطلب فوردتا فى الأمر إيذانا بطلب التعوذ",
+   "says": "The reason is taken from Ibn al-Naqqāsh, in his commentary on the Quran: one is told istaʿidh, yet one says only aʿūdhu, and none of the other forms. For the sīn and the tāʾ mean asking, and they stand in the command to show that refuge is to be asked for."
+  },
+  {
+   "id": "istiadhah.verb-asking",
+   "scope": "The words: the verb",
+   "book": "nashr-dabba",
+   "page": "1/247",
+   "quote": "وذلك ان السين والتاء شأنهما الدلالة على الطلب فوردتا فى الأمر إيذانا بطلب التعوذ فمعنى استعذت بالله أطلب منه أن يعيذك",
+   "says": "Ibn al-Naqqāsh: the sīn and the tāʾ mean asking. They stand in the command because refuge is to be asked for. The last words are quoted as printed, \"the meaning of istaʿadhtu: I ask Him to protect you\". The King Fahd edition of al-Nashr (1435), p. 632, has \"the meaning of istaʿidh: ask Him to protect you\", where the persons fit."
+  },
+  {
+   "id": "istiadhah.verb-obeying",
+   "scope": "The words: the verb",
+   "book": "nashr-dabba",
+   "page": "1/247",
+   "quote": "فامتثال الأمر هو أن يقول؛ أعوذ بالله. لأن قائله متعوذ أو مستعيذ قد عاذ والتجأ والقائل أستعيذ بالله ليس بعائذ إنما هو طالب العياذ به كما تقول أستخير الله أى أطلب خيرته وأستقيله أى أطلب إقالته وأستغفره أى أطلب مغفرته",
+   "says": "Ibn al-Naqqāsh: one obeys the command by saying aʿūdhu, for who says it has taken refuge. Who says astaʿīdhu has only asked for it."
+  },
+  {
+   "id": "istiadhah.verb-fleeing",
+   "scope": "The words: the verb",
+   "book": "nashr-dabba",
+   "page": "1/247",
+   "quote": "فإذا قال المأمور أعوذ بالله فقد امتثل ما طلب منه فإنه طلب منه نفس الاعتصام والالتجاء وفرق بين الاعتصام وبين طلب ذلك فلما كان المستعيذ هاربا ملتجئاً معتصما بالله أتى بالفعل الدال على طلب ذلك فتأمله",
+   "says": "Ibn al-Naqqāsh: who says aʿūdhu when he is told to has done what was asked of him, for what was asked is the holding fast and the taking refuge itself. To hold fast to God is one thing, and to ask for it another. This point ends that the one who flees to God uses the verb \"that means asking for it\". As we understand it, this does not fit what goes before, but the King Fahd edition of al-Nashr (1435), p. 632, has the same words. He then goes on with a second point, on asking forgiveness."
+  },
+  {
+   "id": "istiadhah.verb-forgiveness",
+   "scope": "The words: the verb",
+   "book": "nashr-dabba",
+   "page": "1/247",
+   "quote": "والحكمة التى لأجلها امتثل المستغفر الأمر بقوله استغفر الله أنه طلب منه أن يطلب المغفرة التى لا تتأتى إلا منه بخلاف العياذ واللجأ والاعتصام فامتثل الأمر بقوله أستغفر الله أى أطلب منه أن يغفر لى، انتهى. ولله دره ما ألطفه وأحسنه",
+   "says": "Ibn al-Naqqāsh: with forgiveness it is different. It comes only from God, so there one obeys by asking, with astaghfiru. Ibn al-Jazarī praises the explanation."
+  },
+  {
+   "id": "istiadhah.verb-tabari",
+   "scope": "The words: the verb",
+   "book": "nashr-dabba",
+   "page": "1/247",
+   "quote": "فإن قيل فما تقول فى الحديث الذى رواه الإمام أبو جعفر بن جرير الطبرى فى تفسيره: حدثنا أبو كريب. ثنا عثمان بن سعيد. ثنا بشر بن عمارة. ثنا أبو روق. عن الضحاك. عن عبد الله بن عباس قال: أول ما نزل جبريل على محمد صلى الله عليه وسلم قال: يا محمد استعذ، قال أستعيذ بالسميع العليم من الشيطان الرجيم. ثم قال بسم الله الرحمن الرحيم. اقرأ باسم ربك؟",
+   "says": "An objection: al-Ṭabarī has a hadith in his Tafsīr, his commentary on the Quran, from Abū Kurayb, from ʿUthmān ibn Saʿīd, from Bishr ibn ʿUmārah, from Abū Rawq, from al-Ḍaḥḥāk, from Ibn ʿAbbās. When Jibrīl first came down he told the Prophet ﷺ to seek refuge. He said: \"I seek refuge (astaʿīdhu) in the All-Hearing, the All-Knowing, from Satan the outcast\". Then came the basmalah, and then \"Recite in the name of your Lord\"."
+  },
+  {
+   "id": "istiadhah.verb-tabari-if-sound",
+   "scope": "The words: the verb",
+   "book": "nashr-dabba",
+   "page": "1/247",
+   "quote": "قلت ما أعظمه مساعداً لمن قال به لو صح",
+   "says": "Ibn al-Jazarī on this hadith: it would be a great support for those who hold that form, if it were sound."
+  },
+  {
+   "id": "istiadhah.verb-tabari-ibn-kathir",
+   "scope": "The words: the verb",
+   "book": "nashr-dabba",
+   "page": "1/247",
+   "quote": "فقد قال شيخنا الحافظ أبو الفداء إسماعيل بن كثير رحمه الله بعد إيراده: وهذا إسناد غريب. قال وإنما ذكرناه ليعرف. فإن فى إسناده ضعفاً وانقطاعاً",
+   "says": "The verdict of Ibn al-Jazarī's teacher Ismāʿīl ibn Kathīr on this hadith: a chain that one transmitter alone has (gharīb). He gives it only that it be known, for it is weak and broken."
+  },
+  {
+   "id": "istiadhah.verb-tabari-dani",
+   "scope": "The words: the verb",
+   "book": "nashr-dabba",
+   "page": "1/247-248",
+   "quote": "قلت ومع ضعفه وانقطاعه وكونه لا تقوم به حجة فإن الحافظ أبا عمرو الدانى رحمه الله تعالى رواه على الصواب من حديث أبى روق أيضاً عن الضحاك عن ابن عباس أنه قال: أول ما نزل جبريل عليه السلام على النبى صلى الله عليه وسلم علمه الاستعاذة. قال يا محمد قل: أعوذ بالله من الشيطان الرجيم. ثم قال قل: بسم الله الرحمن الرحيم",
+   "says": "Ibn al-Jazarī: it is weak and broken and cannot stand as proof. Al-Dānī has it rightly, from the same Abū Rawq, from al-Ḍaḥḥāk, from Ibn ʿAbbās: when Jibrīl first came down to the Prophet ﷺ he taught him to seek refuge. \"Say: I seek refuge (aʿūdhu) in God from Satan the outcast\", and then: \"Say\" the basmalah."
+  },
+  {
+   "id": "istiadhah.verb-prophet",
+   "scope": "The words: the verb",
+   "book": "nashr-dabba",
+   "page": "1/248",
+   "quote": "والقصد أن الذى تواتر عن النبى صلى الله عليه وسلم فى التعوذ للقراءة ولسائر تعوذاته من روايات لا تحصى كثرة ذكرناها فى غير هذا الموضع هو لفط: أعوذ",
+   "says": "What is transmitted from the Prophet ﷺ by so many that no doubt is left, before reciting and wherever else he sought refuge, is the word aʿūdhu. The print has لفط, without the dot, for لفظ (m0033 in the list of mistakes)."
+  },
+  {
+   "id": "istiadhah.verb-quran",
+   "scope": "The words: the verb",
+   "book": "nashr-dabba",
+   "page": "1/248",
+   "quote": "وهو الذى أمره الله تعالى به وعلمه إياه فقال «وقل رب أعوذ بك من همزات الشياطين، قل أعوذ برب الفلق، قل أعوذ برب الناس»",
+   "says": "It is the word that God commanded and taught him: 23:97, 113:1 and 114:1."
+  },
+  {
+   "id": "istiadhah.verb-musa-maryam",
+   "scope": "The words: the verb",
+   "book": "nashr-dabba",
+   "page": "1/248",
+   "quote": "وقال عن موسى عليه السلام «أعوذ بالله أن أكون من الجاهلين، إنى عذت بربى وربكم» وعن مريم عليها السلام «أعوذ بالرحمن منك»",
+   "says": "The Quran has the same verb from Mūsā (2:67 and 40:27) and Maryam (19:18). The words of the second verse stand in 44:20 too, but there with \"and\" before them."
+  },
+  {
+   "id": "istiadhah.verb-zayd",
+   "scope": "The words: the verb",
+   "book": "nashr-dabba",
+   "page": "1/248",
+   "quote": "وفى صحيح أبى عوانة عن زيد ابن ثابت رضى الله عنه أن النبى صلى الله عليه وسلم أقبل علينا بوجهه فقال: تعوذوا بالله من عذاب النار. قلنا نعوذ بالله من عذاب النار - قال: تعوذوا بالله من الفتن ما ظهر منها وما بطن. قلنا نعوذ بالله من الفتن ما ظهر منها وما بطن. قال تعوذوا بالله من فتنة الدجال. قلنا نعوذ بالله من فتنة الدجال",
+   "says": "The Prophet ﷺ told the Companions three times to seek refuge (taʿawwadhū), and each time they answered naʿūdhu. From Zayd ibn Thābit, in Abū ʿAwānah."
+  },
+  {
+   "id": "istiadhah.verb-not-the-command",
+   "scope": "The words: the verb",
+   "book": "nashr-dabba",
+   "page": "1/248",
+   "quote": "فلم يقولوا فى شىء من جوابه صلى الله عليه وسلم نتعوذ بالله ولا تعوذنا على طبق اللفظ الذى أمروا به كما أنه صلى الله عليه وسلم لم يقل أستعيذ بالله ولا استعذت على طبق اللفظ الذى أمره الله به",
+   "says": "The Companions did not answer in the form of the command, and the Prophet ﷺ did not say astaʿīdhu or istaʿadhtu after the form that God commanded him."
+  },
+  {
+   "id": "istiadhah.verb-not-left",
+   "scope": "The words: the verb",
+   "book": "nashr-dabba",
+   "page": "1/248",
+   "quote": "ولا كان صلى الله عليه وسلم وأصحابه يعدلون عن اللفظ المطابق الأول المختار إلى غيره بل كانوا هم أولى بالاتباع وأقرب إلى الصواب وأعرف بمراد الله تعالى",
+   "says": "The Prophet ﷺ and his Companions did not leave the first, matching, chosen wording for another. They are the ones to follow, nearer to what is right, and knew best what God meant."
+  },
+  {
+   "id": "istiadhah.verb-tashahhud",
+   "scope": "The words: the verb",
+   "book": "nashr-dabba",
+   "page": "1/248",
+   "quote": "كيف وقد علمنا رسول الله صلى الله عليه وسلم كيف يستعاذ فقال: إذا تشهد أحدكم فليستعذ بالله من أربع، يقول: اللهم إنى أعوذ بك من عذاب جهنم، ومن عذاب القبر، ومن فتنة المحيا والممات، ومن شر فتنة المسيح الدجال. رواه مسلم وغيره ولا أصرح من ذلك",
+   "says": "The Prophet ﷺ taught how one seeks refuge after the tashahhud: \"let him seek refuge (fal-yastaʿidh), saying: I seek refuge (aʿūdhu)\". In Muslim and others. Nothing is clearer, says the author."
+  },
+  {
+   "id": "istiadhah.name-ibn-sirin",
+   "scope": "The words: changes",
+   "book": "nashr-dabba",
+   "page": "1/248",
+   "quote": "(وأما بالله) فقد جاء عن ابن سيرين: أعوذ بالسميع العليم. وقيده بعضهم بصلاة التطوع",
+   "says": "From Ibn Sīrīn, in place of \"in God\": \"in the All-Hearing, the All-Knowing\". Some limit it to the voluntary prayer."
+  },
+  {
+   "id": "istiadhah.name-hamzah",
+   "scope": "The words: changes",
+   "book": "nashr-dabba",
+   "page": "1/248",
+   "quote": "ورواه أبو على الأهوازى عن ابن واصل وغيره عن حمزة. وفى صحة ذلك عنهما نظر",
+   "says": "Al-Ahwāzī reports the same wording from Ḥamzah, by Ibn Wāṣil and others. Ibn al-Jazarī doubts that it is sound from either of the two, Ibn Sīrīn and Ḥamzah."
+  },
+  {
+   "id": "istiadhah.rajim-ghadir",
+   "scope": "The words: changes",
+   "book": "nashr-dabba",
+   "page": "1/248-249",
+   "quote": "(وأما الرجيم) فقد ذكر الهذلى فى كامله عن شبل عن حميد يعنى ابن قيس أعوذ بالله القادر، من الشيطان الغادر",
+   "says": "Al-Hudhalī, in al-Kāmil, from Ḥumayd ibn Qays, by Shibl: \"in God the Able, from Satan the treacherous\". The page calls it unsound."
+  },
+  {
+   "id": "istiadhah.rajim-ghawi",
+   "scope": "The words: changes",
+   "book": "nashr-dabba",
+   "page": "1/249",
+   "quote": "وحكى أيضاً عن أبى زيد عن أبى السماك «أعوذ بالله القوى من الشيطان الغوى؛ وكلاهما لا يصح",
+   "says": "Al-Hudhalī, from Abū al-Sammāk (so printed), by Abū Zayd: \"in God the Strong, from Satan the misguided\". Neither this nor the wording from Ḥumayd is sound."
+  },
+  {
+   "id": "istiadhah.order-ibn-masud",
+   "scope": "The words: another order",
+   "book": "nashr-dabba",
+   "page": "1/249",
+   "quote": "(وأما تغييرهما) بتقديم وتأخير ونحوه فقد روى ابن ماجه بإسناد صحيح من حديث عبد الله بن مسعود رضى الله عنه عن النبى صلى الله عليه وعلى آله وسلم: اللهم إنى أعوذ بك من الشيطان الرجيم",
+   "says": "\"O God, I seek refuge in You from Satan the outcast\", from the Prophet ﷺ by Ibn Masʿūd, in Ibn Mājah, with a sound chain."
+  },
+  {
+   "id": "istiadhah.order-muadh",
+   "scope": "The words: another order",
+   "book": "nashr-dabba",
+   "page": "1/249",
+   "quote": "وكذا رواه أبو داود من حديث عبد الرحمن بن أبى ليلة عن معاذ بن جبل وهذا لفظه والترمذى بمعناه وقال مرسل. يعنى أن عبد الرحمن بن أبى ليلى لم يلق معاذاً لأنه مات قبل سنة عشرين",
+   "says": "The same from Muʿādh ibn Jabal, in Abū Dāwūd, and in meaning in al-Tirmidhī, who says that a link is missing. Ibn al-Jazarī explains this: Ibn Abī Laylā did not meet Muʿādh, who died before the year 20. In al-Tirmidhī himself (5/448) the words are that he did not hear from him. The print has ليلة at first, a slip for ليلى (m0034 in the list of mistakes)."
+  },
+  {
+   "id": "istiadhah.order-muadh-nuwayri",
+   "scope": "The words: another order",
+   "book": "nuwayri-basallum-1424",
+   "page": "1/284",
+   "quote": "ورواه أبو داود من حديث عبد الرحمن بن أبى ليلى عن معاذ بن جبل وهذا لفظه، والترمذى لكن بمعناه وقال: مرسل",
+   "says": "Al-Nuwayrī has the same as al-Nashr: the hadith from Muʿādh is in Abū Dāwūd in this wording, and in al-Tirmidhī in meaning, who says that a link is missing. The editor, note 11, points to al-Tirmidhī 5/447, no. 3452."
+  },
+  {
+   "id": "istiadhah.order-jubayr",
+   "scope": "The words: another order",
+   "book": "nashr-dabba",
+   "page": "1/249",
+   "quote": "ورواه ابن ماجه أيضاً بهذا اللفظ عن جبير بن مطعم واختاره بعض القراء",
+   "says": "The same from Jubayr ibn Muṭʿim, in Ibn Mājah. Some readers chose this wording. The page does not name them."
+  },
+  {
+   "id": "istiadhah.other-protect-me",
+   "scope": "The words: another order",
+   "book": "nashr-dabba",
+   "page": "1/249",
+   "quote": "وفى حديث أبى هريرة عن النبى صلى الله عليه وسلم: إذا خرج أحدكم من المسجد فليقل اللهم اعصمنى من الشيطان الرجيم. رواه ابن ماجه؛ وهذا لفظه والنسائى من غير ذكر الرجيم",
+   "says": "On leaving the mosque: \"O God, protect me from Satan the outcast\". From Abū Hurayrah, in Ibn Mājah, and in al-Nasāʾī without \"the outcast\"."
+  },
+  {
+   "id": "istiadhah.other-give-refuge",
+   "scope": "The words: another order",
+   "book": "nashr-dabba",
+   "page": "1/249",
+   "quote": "وفى كتاب ابن السنى: اللهم اعذنى من الشيطان الرجيم",
+   "says": "In the book of Ibn al-Sunnī: \"O God, give me refuge from Satan the outcast\"."
+  },
+  {
+   "id": "istiadhah.other-iblis",
+   "scope": "The words: another order",
+   "book": "nashr-dabba",
+   "page": "1/249",
+   "quote": "وفيه أيضاً عن أبى أمامة رضى الله عنه: اللهم إنى أعوذ بك من إبليس وجنوده",
+   "says": "In the same book, from Abū Umāmah: \"O God, I seek refuge in You from Iblīs and his hosts\"."
+  },
+  {
+   "id": "istiadhah.other-abu-hurayrah",
+   "scope": "The words: another order",
+   "book": "nashr-dabba",
+   "page": "1/249",
+   "quote": "وروى الشافعى فى مسنده عن أبى هريرة: أنه تعوذ فى المكتوبة رافعاً صوته: ربنا إنا نعوذ بك من الشيطان الرجيم",
+   "says": "Abū Hurayrah said aloud in an obligatory prayer: \"Our Lord, we seek refuge in You from Satan the outcast\". From the Musnad of al-Shāfiʿī. Page 1/255 says that its chain cannot stand as proof."
+  },
+  {
+   "id": "istiadhah.short-shatibi",
+   "scope": "The words: shortening",
+   "book": "nashr-dabba",
+   "page": "1/251",
+   "quote": "(وأما النقص) فلم يتعرض للتنبيه عليه أكثر ائمتنا. وكلام الشاطبى رحمه الله يقتضى عدمه",
+   "says": "Most of our leading authorities, the author says, do not speak of a shorter wording. From the words of al-Shāṭibī it follows that no shortening is allowed: so the King Fahd edition of al-Nashr (1435), p. 643, note 3, explains it."
+  },
+  {
+   "id": "istiadhah.short-ibraz",
+   "scope": "The words: shortening",
+   "book": "ibraz-awad",
+   "page": "62",
+   "verse": "96",
+   "quote": "فهذا اللفظ هو أدنى الكمال فى الخروج عن عهدة الأمر بذلك، ولو نقص منه بأن قال: أعوذ بالله من الشيطان ولم يقل الرجيم كان مستعيذا ولم يكن آتيا باللفظ الكامل فى ذلك",
+   "says": "Abū Shāmah on verse 96 of al-Shāṭibiyyah: the wording of al-Naḥl is the least that is complete in fulfilling the command. Who says less, \"I seek refuge in God from Satan\", without \"the outcast\", has sought refuge, but not with the complete wording."
+  },
+  {
+   "id": "istiadhah.short-allowed",
+   "scope": "The words: shortening",
+   "book": "nashr-dabba",
+   "page": "1/251",
+   "quote": "والصحيح جوازه لما ورد فقد نص الحلوانى فى جامعه على جواز ذلك فقال وليس للاستعاذة حد ينتهى إليه. من شاء زاد ومن شاء نقص أى بحسب الرواية كما سيأتى",
+   "says": "Ibn al-Jazarī: the sound view is that shortening is allowed, because it is transmitted. Al-Ḥulwānī, in his Jāmiʿ: the words have no fixed limit, and one may add or shorten. The author adds: as far as it is transmitted."
+  },
+  {
+   "id": "istiadhah.short-jubayr",
+   "scope": "The words: shortening",
+   "book": "nashr-dabba",
+   "page": "1/251",
+   "quote": "وفى سنن أبى داود من حديث جبير بن مطعم (أعوذ بالله من الشيطان) من غير ذكر الرجيم وكذا رواه غيره",
+   "says": "\"I seek refuge in God from Satan\", without \"the outcast\": from Jubayr ibn Muṭʿim, in Abū Dāwūd and others."
+  },
+  {
+   "id": "istiadhah.short-abu-hurayrah",
+   "scope": "The words: shortening",
+   "book": "nashr-dabba",
+   "page": "1/251",
+   "quote": "وتقدم فى حديث أبى هريرة من رواية النسائى «اللهم اعصمنى من الشيطان» من غير ذكر الرجيم",
+   "says": "\"O God, protect me from Satan\", without \"the outcast\": from Abū Hurayrah, in al-Nasāʾī."
+  },
+  {
+   "id": "istiadhah.limit-known",
+   "scope": "The words",
+   "book": "nashr-dabba",
+   "page": "1/252",
+   "quote": "فهذا الذى أعلمه ورد فى الاستعاذة من الشيطان فى حال القراءة وغيرها",
+   "says": "Ibn al-Jazarī: these are all the wordings he knows to be transmitted, for reciting and otherwise."
+  },
+  {
+   "id": "istiadhah.limit-follow",
+   "scope": "The words",
+   "book": "nashr-dabba",
+   "page": "1/252",
+   "quote": "ولا ينبغى أن يعدل عما صح منها حسبما ذكرناه مبينا ولا يعدل عما ورد عن السلف الصالح فإنما نحن متبعون لا مبتدعون",
+   "says": "One should not leave those of them that are sound, nor what comes from the first generations. We follow, and do not invent."
+  },
+  {
+   "id": "istiadhah.words-jamal",
+   "scope": "The words",
+   "book": "jamal-atiyyah-1418",
+   "page": "579",
+   "quote": "والذي عليه إجماع الأمة ﴿أعوذ بالله من الشيطان الرجيم﴾ وأما غير هذا اللفظ فغير متفق عليه",
+   "says": "Al-Sakhāwī: the whole community agrees on this wording, and any other is not agreed upon. Ibn al-Jazarī finds such a claim difficult (al-Nashr 1/246), since longer and shorter wordings are transmitted."
+  },
+  {
+   "id": "istiadhah.other-wordings-taysir",
+   "scope": "The words: additions",
+   "book": "taysir-shaghdali-1436",
+   "page": "123",
+   "quote": "والصيغ التي وردت فيها مثل: (أعوذ بالله السميع العليم من الشيطان الرجيم) و(أعوذ بالله العظيم من الشيطان الرجيم)، و (أعوذ بالله من الشيطان الرجيم إن الله هو السميع العليم)، و (أعوذ بالله العظيم السميع العليم من الشيطان الرجيم)، و(أعوذ بالله العظيم من الشيطان الرجيم إن الله هو السميع العليم)، و (أعوذ بالله من الشيطان الرجيم وأستفتح الله وهو خير الفاتحين)، و (أعوذ بالله العظيم ووجه الكريم وسلطانه القديم من الشيطان الرجيم). و (أعوذ بالله العلي من الشيطان الغوي). وغيرها مما فيه شتم للشيطان",
+   "says": "The editor lists eight other wordings and says that there are more, with words that revile Satan. He does not say here who reports each. In the seventh the print has ووجه الكريم."
+  },
+  {
+   "id": "istiadhah.words-shatibiyyah",
+   "scope": "The words: additions",
+   "book": "shatibiyyah-zubi-1431",
+   "page": "8",
+   "verse": "96",
+   "quote": "علىٰ ما أتىٰ فى النحل يسرًا وإن تزد لربك تنزيهًا فلست مجهلا",
+   "says": "The wording of al-Naḥl is the easy one. Whoever adds words that glorify God is not called ignorant."
+  },
+  {
+   "id": "istiadhah.change-tayyibah",
+   "scope": "The words: additions",
+   "book": "tayyibah-zubi-1414",
+   "page": "38",
+   "verse": "104",
+   "quote": "وإن تغير أو تزد لفظًا فلا تعد الذي قد صح مما نقلا",
+   "says": "The poem: whoever changes the wording or adds to it must not go beyond what is soundly transmitted."
+  },
+  {
+   "id": "istiadhah.add-kinds",
+   "scope": "The words: additions",
+   "book": "nashr-dabba",
+   "page": "1/249",
+   "quote": "(وأما الزيادة) فقد وردت بألفاظ منها ما يتعلق بتنزيه الله تعالى",
+   "says": "The additions are of several kinds. Some declare God above every fault: these are the eight that the page then numbers. Page 1/251 adds those that revile Satan, and those that name what one seeks refuge from."
+  },
+  {
+   "id": "istiadhah.add-1",
+   "scope": "The words: additions",
+   "book": "nashr-dabba",
+   "page": "1/249",
+   "quote": "«أعوذ بالله السميع العليم من الشيطان الرجيم» نص عليها الحافظ أبو عمرو الدانى فى جامعه وقال إن على استعماله عامة أهل الأداء من أهل الحرمين والعراقين والشام",
+   "says": "The first of the eight longer wordings that pages 1/249-251 number: \"I seek refuge in God, the All-Hearing, the All-Knowing, from Satan the outcast\". Al-Dānī has it in his Jāmiʿ, and says that most teachers of Makkah and Madinah, of the two cities of Iraq and of Syria use it."
+  },
+  {
+   "id": "istiadhah.add-1-hamzah",
+   "scope": "The words: additions",
+   "book": "nashr-dabba",
+   "page": "1/249",
+   "quote": "ورواه أبو على الأهوازى أداء عن الأزرق بن الصباح وعن الرفاعى عن سليم وكلاهما عن حمزة ونصاً عن أبى حاتم",
+   "says": "The first longer wording: al-Ahwāzī has it by recitation from Ḥamzah, through al-Azraq ibn al-Ṣabbāḥ and through al-Rifāʿī from Sulaym. He also has it as a written statement from Abū Ḥātim, who is not one of the ten. Neither al-Azraq nor al-Rifāʿī is one of the two transmitters counted for Ḥamzah, so it is not counted for him. All manuscripts of the King Fahd edition of al-Nashr (1435) have al-Azraq (p. 638, note 3). Its editor thinks that al-Mundhir ibn al-Ṣabbāḥ is meant (suspected mistake, m0035)."
+  },
+  {
+   "id": "istiadhah.add-1-hadith",
+   "scope": "The words: additions",
+   "book": "nashr-dabba",
+   "page": "1/249",
+   "quote": "وقد رواه أصحاب السنن الأربعة وأحمد عن أبى سعيد الخدرى بإسناد جيد. وقال الترمذى هو أشهر حديث فى هذا الباب",
+   "says": "The first longer wording is in a hadith of Abū Saʿīd al-Khudrī, in the four Sunan and Aḥmad, with a good chain. Al-Tirmidhī: it is the best known hadith on the subject."
+  },
+  {
+   "id": "istiadhah.add-1-maqil",
+   "scope": "The words: additions",
+   "book": "nashr-dabba",
+   "page": "1/249-250",
+   "quote": "وفى مسند أحمد بإسناد صحيح عن معقل بن يسار عن النبى صلى الله عليه وسلم قال: «من قال حين يصبح ثلاث مرات أعوذ بالله السميع العليم من الشيطان الرجيم. ثم قرأ ثلاث آيات من آخر سورة الحشر. وكل الله به سبعين الف ملك يصلون عليه حتى يمسى وإن مات فى ذلك اليوم مات شهيداً. ومن قالها حين يمسى كان بتلك المنزلة) رواه الترمذى وقال حسن غريب",
+   "says": "A hadith of Maʿqil ibn Yasār: who says the first longer wording three times in the morning and then recites the last three verses of al-Ḥashr, God sets seventy thousand angels to bless him until the evening, and if he dies on that day he dies a martyr. Who says it in the evening has the same rank. In Aḥmad, with a sound chain, says the author. Al-Tirmidhī calls it fair, and a hadith that one transmitter alone has (gharīb)."
+  },
+  {
+   "id": "istiadhah.add-2",
+   "scope": "The words: additions",
+   "book": "nashr-dabba",
+   "page": "1/250",
+   "quote": "(أعوذ بالله العظيم من الشيطان الرجيم) ذكره الدانى أيضاً فى جامعه عن أهل مصر وسائر بلاد المغرب وقال إنه استعمله منهم أكثر أهل الأداء",
+   "says": "The second longer wording: \"I seek refuge in God, the Almighty, from Satan the outcast\". Al-Dānī has it in his Jāmiʿ from the people of Egypt and all the Maghrib, and says that most of the teachers there use it."
+  },
+  {
+   "id": "istiadhah.add-2-sham",
+   "scope": "The words: additions",
+   "book": "nashr-dabba",
+   "page": "1/250",
+   "quote": "ورواه الاهوازى عن المصريين عن ورش وقال على ذلك وجدت أهل الشام فى الاستعاذة إلا أنى لم أقرأ بها عليهم من طريق الأداء عن ابن عامر وإنما هو شىء يختارونه",
+   "says": "Al-Ahwāzī, who has the second longer wording from the Egyptians from Warsh, says that he found the people of Syria using it. He did not recite it to them as a transmission from Ibn ʿĀmir: it is only something they choose."
+  },
+  {
+   "id": "istiadhah.add-2-others",
+   "scope": "The words: additions",
+   "book": "nashr-dabba",
+   "page": "1/250",
+   "quote": "ورواه أداء عن أحمد بن جبير فى اختياره وغن الزهرى وأبى بحرية وابن منادر",
+   "says": "Al-Ahwāzī has the second longer wording by recitation from Aḥmad ibn Jubayr in his own choice, and from al-Zuhrī, Abū Baḥriyyah and Ibn Munādhir. None of them is one of the twenty. The print has ابن منادر, without a dot on its fourth letter (m0037 in the list of mistakes), and وغن, a slip for وعن (m0036). The editor of the King Fahd edition does not know who Ibn Munādhir is. Ghāyat al-Nihāyah, 3/1237, has an entry on him."
+  },
+  {
+   "id": "istiadhah.ibn-munadhir-ghayah",
+   "scope": "The words: additions",
+   "book": "ghayah-sharaf-1429",
+   "page": "3/1237",
+   "quote": "محمد بن مناذر، له اختيار في القراءة خالف فيه الناس، روى عنه الأهوازي أنه أثبت البسملة بين الأنفال وبراءة",
+   "says": "Muḥammad ibn Munādhir had his own choice in reading, in which he differed from the others. Al-Ahwāzī reports from him that he kept the basmalah between al-Anfāl and al-Tawbah. It is al-Ahwāzī too who has the second longer wording from Ibn Munādhir (al-Nashr 1/250)."
+  },
+  {
+   "id": "istiadhah.add-3-egypt",
+   "scope": "The words: additions",
+   "book": "nashr-dabba",
+   "page": "1/250",
+   "quote": "وذكره أبو معشر عن أهل مصر والمغرب",
+   "says": "The third longer wording: Abū Maʿshar has it from the people of Egypt and the Maghrib. The page has the second wording from the same author and the people of Egypt too."
+  },
+  {
+   "id": "istiadhah.add-3-early",
+   "scope": "The words: additions",
+   "book": "nashr-dabba",
+   "page": "1/250",
+   "quote": "وروى عن عمر ابن الخطاب ومسلم بن يسار وابن سيرين والثورى",
+   "says": "The third longer wording is also transmitted from ʿUmar ibn al-Khaṭṭāb, Muslim ibn Yasār, Ibn Sīrīn and al-Thawrī."
+  },
+  {
+   "id": "istiadhah.add-3-amash",
+   "scope": "The words: additions",
+   "book": "nashr-dabba",
+   "page": "1/250",
+   "quote": "(وقرأت أنا) به فى قراءة الاعمش إلا أنى فى رواية الشنبوذى عنه أدغمت الهاء فى الهاء",
+   "says": "Ibn al-Jazarī recited the third longer wording in the reading of al-Aʿmash, who is not one of the ten. By al-Shanabūdhī he merged the hāʾ of \"Allāh\" into the hāʾ of \"huwa\"."
+  },
+  {
+   "id": "istiadhah.add-5",
+   "scope": "The words: additions",
+   "book": "nashr-dabba",
+   "page": "1/250",
+   "quote": "(أعوذ بالله العظيم من الشيطان الرجيم إن الله هو السميع العليم) رواه الهذلى عن الزينبى عن ابن كثير",
+   "says": "The fifth longer wording: \"I seek refuge in God, the Almighty, from Satan the outcast. God is the All-Hearing, the All-Knowing\". Al-Hudhalī has it from al-Zaynabī from Ibn Kathīr. The page does not say by which teacher of al-Zaynabī. He recited to Qunbul and to others (Ghāyat al-Nihāyah, ed. Dār al-Ṣaḥābah, 1429, entry 3488, 3/1239-1240), so it is counted for neither transmitter."
+  },
+  {
+   "id": "istiadhah.add-6",
+   "scope": "The words: additions",
+   "book": "nashr-dabba",
+   "page": "1/251",
+   "quote": "(أعوذ بالله السميع العليم من الشيطان الرجيم. إن الله هو السميع العليم) ذكره الاهوازى عن جماعة",
+   "says": "The sixth longer wording: \"I seek refuge in God, the All-Hearing, the All-Knowing, from Satan the outcast. God is the All-Hearing, the All-Knowing\". Al-Ahwāzī has it from a group. The page does not name them."
+  },
+  {
+   "id": "istiadhah.add-6-hasan",
+   "scope": "The words: additions",
+   "book": "nashr-dabba",
+   "page": "1/251",
+   "quote": "(وقرأت به) فى قراءة الحسن البصرى",
+   "says": "Ibn al-Jazarī recited the sixth longer wording in the reading of al-Ḥasan al-Baṣrī, who is not one of the ten."
+  },
+  {
+   "id": "istiadhah.add-8",
+   "scope": "The words: additions",
+   "book": "nashr-dabba",
+   "page": "1/251",
+   "quote": "(الثامن) - أعوذ بالله العظيم وبوجهه الكريم وسلطانه القديم من الشيطان الرجيم. رواه أبو داود فى الدخول إلى المسجد عن عمرو بن العاص عن النبى صلى الله عليه وسلم وقال إذا قال ذلك قال الشيطان حفظ منى سائر اليوم اسناده جيد وهو حديث حسن",
+   "says": "The eighth longer wording: \"I seek refuge in God, the Almighty, and in His noble face and His eternal authority, from Satan the outcast\". From a hadith on entering the mosque, by ʿAmr ibn al-ʿĀṣ, in Abū Dāwūd. When someone says it, Satan says: \"He is protected from me for the rest of the day\". Its chain is good and the hadith is fair, says the author."
+  },
+  {
+   "id": "istiadhah.add-insult",
+   "scope": "The words: additions",
+   "book": "nashr-dabba",
+   "page": "1/251",
+   "quote": "ووردت بالفاظ تتعلق بشتم الشيطان نحو (أعوذ بالله من الشيطان الرجيم الخبيث المخبث والرجس النجس) كما رويناه فى كتابى الدعاء لأبى القاسم الطبرانى وعمل اليوم والليلة لأبى بكر بن السنى",
+   "says": "Other additions revile Satan: \"the wicked, who makes wicked, the filth, the unclean\". Such words are transmitted in the books of al-Ṭabarānī on supplication and of Ibn al-Sunnī on the deeds of day and night."
+  },
+  {
+   "id": "istiadhah.add-insult-hadith",
+   "scope": "The words: additions",
+   "book": "nashr-dabba",
+   "page": "1/251",
+   "quote": "كما رويناه فى كتابى الدعاء لأبى القاسم الطبرانى وعمل اليوم والليلة لأبى بكر بن السنى عن ابن عمر رضى الله عنهما قال: كان رسول الله صلى الله عليه وسلم إذا دخل الخلاء قال (اللهم إنى أعوذ بك من الرجس النجس الخبيث المخبث الشيطان الرجيم) وإسناده ضعيف",
+   "says": "Such words are in a hadith of Ibn ʿUmar on entering the privy, in al-Ṭabarānī and Ibn al-Sunnī. Its chain is weak."
+  },
+  {
+   "id": "istiadhah.add-from-what",
+   "scope": "The words: additions",
+   "book": "nashr-dabba",
+   "page": "1/251",
+   "quote": "ووردت أيضاً بألفاظ تتعلق بما يستعاذ منه ففى حديث جبير بن مطعم (من الشيطان الرجيم من همزه ونفثه ونفخه) رواه ابن ماجه وهذا لفظه وأبو داود والحاكم وابن حبان فى صحيحيهما",
+   "says": "Other additions name what one seeks refuge from: \"from his goading, his spitting and his blowing\". From Jubayr ibn Muṭʿim, in Ibn Mājah, Abū Dāwūd, al-Ḥākim and Ibn Ḥibbān."
+  },
+  {
+   "id": "istiadhah.add-from-what-others",
+   "scope": "The words: additions",
+   "book": "nashr-dabba",
+   "page": "1/251",
+   "quote": "وكذا فى حديث أبى سعيد وفى حديث ابن مسعود: من الشيطان الرجيم وهمزه ونفخه ونفثه",
+   "says": "The like is in a hadith of Abū Saʿīd, and in one of Ibn Masʿūd with \"and\" and another order."
+  },
+  {
+   "id": "istiadhah.add-from-what-meaning",
+   "scope": "The words: additions",
+   "book": "nashr-dabba",
+   "page": "1/251",
+   "quote": "وفسروه فقالوا: همزه الجنون، ونفثه الشعر، ونفخه الكبر",
+   "says": "How these three words are explained: his goading is madness, his spitting is poetry, his blowing is pride."
+  },
+  {
+   "id": "istiadhah.limit-jabari",
+   "scope": "The words: additions",
+   "book": "nashr-dabba",
+   "page": "1/252",
+   "quote": "قال الجعبرى فى شرح قول الشاطبى وإن تزد لربك تنزيها فلست مجهلا. هذه الزيادة وإن أطلقها وخصها فهى مقيدة بالرواية. وعامة فى غير التنزيه",
+   "says": "Al-Jaʿbarī on the words of al-Shāṭibī \"if you add what declares your Lord above every fault, you are not called ignorant\": he set no limit to the addition and named one kind of it, but it is limited to what is transmitted, and it may be of other kinds too."
+  },
+  {
+   "id": "istiadhah.khwarizmi-ghayah",
+   "scope": "The words: additions",
+   "book": "ghayah-sharaf-1429",
+   "page": "1/71",
+   "quote": "وهو الراوي عنه عن إدريس عن خلف في قراءة حمزة «أعوذ بالله من الشيطان الرجيم وأستفتح الله وهو خير الفاتحين» تفرد بذلك",
+   "says": "Aḥmad ibn Ibrāhīm al-Khwārizmī reports the seventh longer wording from Ibn Miqsam, from Idrīs, from Khalaf, for the reading of Ḥamzah. He alone has it."
+  },
+  {
+   "id": "istiadhah.khwarizmi-kamil-ghayah",
+   "scope": "The words: additions",
+   "book": "ghayah-sharaf-1429",
+   "page": "1/71",
+   "quote": "وذكر أبو الحسين أن ابن الخوارزمي أخذ عليه: «أعوذ بالله من الشيطان الرجيم وأستفتح بالله وهو خير الفاتحين» قال: ولم يأخذ على أحد بهذا في العراق والحجاز والشام",
+   "says": "The editor quotes al-Hudhalī's al-Kāmil: Abū al-Ḥusayn said that Ibn al-Khwārizmī had him say this wording, and that it was not asked of anyone in Iraq, the Hijaz or Syria. The print has \"billāh\" after astaftiḥ here, and \"Allāh\" in the text above."
+  },
+  {
+   "id": "istiadhah.aloud-abu-amr-taysir",
    "scope": "Aloud or quietly",
    "book": "taysir-shaghdali-1436",
    "page": "125",
    "quote": "فأما الرواية بذلك؛ فوردت عن أبي عمرو أداءً من طريق أبي حمدون عن اليزيدي [عنه]، ومن طريق محمد بن غالب",
-   "says": "For saying it aloud there is a report from Abū ʿAmr, by Abū Ḥamdūn from al-Yazīdī, and by Muḥammad b. Ghālib from Shujāʿ (whom page 126 names). Neither is one of the twenty transmitters."
+   "says": "For saying it aloud there is a report from Abū ʿAmr, handed down by recitation (adāʾan), by Abū Ḥamdūn from al-Yazīdī, and by Muḥammad ibn Ghālib from Shujāʿ (whom page 126 names). Neither is one of the twenty transmitters."
   },
   {
+   "id": "istiadhah.jurists-taysir",
+   "scope": "Aloud or quietly",
+   "book": "taysir-shaghdali-1436",
+   "page": "125",
+   "quote": "وهو الذي عليه عامة الفقهاء كالشافعي وأبي حنيفة وأحمد",
+   "says": "The editor: most jurists hold this, such as al-Shāfiʿī, Abū Ḥanīfah and Aḥmad. The footnote hangs on the sentence about saying it aloud. But al-Nashr 1/243, which he cites, says this of the wording, with the same three names."
+  },
+  {
+   "id": "istiadhah.rest-taysir",
    "scope": "Aloud or quietly",
    "book": "taysir-shaghdali-1436",
    "page": "126",
@@ -336,81 +1562,1502 @@
    "says": "From the others of the seven, apart from Abū ʿAmr, Nāfiʿ and Ḥamzah, nothing is transmitted in words about it."
   },
   {
-   "scope": "Aloud or quietly, from Warsh",
-   "book": "nashr-dabba",
-   "page": "1/252",
-   "quote": "وكذلك الأهوازى عن يونس عن ورش",
-   "says": "Al-Ahwāzī reports it quietly from Warsh by Yūnus. The page mentions it beside another report that one man alone has."
-  },
-  {
+   "id": "istiadhah.quiet-nafi-taysir",
    "scope": "Aloud or quietly, from Nāfiʿ",
    "book": "taysir-shaghdali-1436",
    "page": "126",
    "quote": "وروى إسحاق المسيبي عن نافع أنه كان يخفيها في جميع القرآن",
-   "says": "A report that Nāfiʿ said it quietly, by a transmitter who is not one of the twenty."
+   "says": "Isḥāq al-Musayyabī reports that Nāfiʿ said it quietly in the whole Quran. He is not one of the twenty transmitters."
   },
   {
-   "scope": "Aloud or quietly, from Nāfiʿ",
-   "book": "nashr-dabba",
-   "page": "1/252",
-   "quote": "صح إخفاء التعوذ من رواية المسيبى عن نافع",
-   "says": "The same report. It is called sound."
+   "id": "istiadhah.variant-hamzah-taysir",
+   "scope": "Aloud or quietly, from Ḥamzah",
+   "book": "taysir-shaghdali-1436",
+   "page": "126",
+   "quote": "وفي (ط): \"في أول أم القرآن خاصة، ولا ينكر على من جهر ولا على من أخفى\"",
+   "says": "The editor: the words \"and he objected neither to one who said it aloud nor to one who said it quietly\" are not in two of the manuscripts, (أ) and (ب). The earlier print, (ط), has them after \"at the start of the Mother of the Quran only\". As we understand it, with the words of (ط) what Khallād says, that Ḥamzah allowed both ways, would hold for the start of al-Fātiḥah only."
   },
   {
-   "scope": "Aloud or quietly, from Qālūn",
-   "book": "nashr-dabba",
-   "page": "1/253",
-   "quote": "وقد انفرد أبو إسحاق إبراهيم ابن أحمد الطبرى عن الحلوانى عن قالون بإخفائها فى جميع القرآن",
-   "says": "One man alone reports it quietly from Qālūn."
+   "id": "istiadhah.variant-rest-taysir",
+   "scope": "Aloud or quietly",
+   "book": "taysir-shaghdali-1436",
+   "page": "126",
+   "quote": "في (ب) و (ط): \"شيء مخصوص\"",
+   "says": "The editor: one manuscript, (ب), and the earlier print, (ط), say of the other readers that nothing \"particular\" came from them, where the text has nothing \"in words\"."
   },
   {
+   "id": "istiadhah.quiet-shatibiyyah",
    "scope": "Aloud or quietly, from Ḥamzah and Nāfiʿ",
    "book": "shatibiyyah-zubi-1431",
    "page": "8",
    "verse": "99",
-   "quote": "وإخفاؤه فصل أباه وعاتنا وكم من فتى كالمهدوى فيه أعملا",
-   "says": "The poem speaks of saying it quietly as something that \"our custodians\" refused, and adds that some, such as al-Mahdawī, practised it. What the first words mean is explained in commentaries that have not been read yet."
+   "quote": "وإخفاؤه فصل أباه وعاتنا وكم من فتًى كالمهدوى فيه أعملا",
+   "says": "The poem speaks of saying it quietly as something that \"our custodians\" refused, and adds: \"and how many a man, such as al-Mahdawī, put his thought to work on it\". The print sets a small fāʾ over فصل and a small alif over أباه. By the key of the poem, verse 45 with verses 25-40, the letters stand for the readers in their order: fāʾ is Ḥamzah, and alif is Nāfiʿ. Al-Taysīr, p. 126, reports the quiet way from Ḥamzah and Nāfiʿ and does not reject it. Abū Shāmah explains the verse in Ibrāz al-Maʿānī, p. 64."
   },
   {
+   "id": "istiadhah.quiet-ibraz",
+   "scope": "Aloud or quietly, from Ḥamzah and Nāfiʿ",
+   "book": "ibraz-awad",
+   "page": "64",
+   "verse": "99",
+   "quote": "أى روى إخفاء التعوذ عن حمزة ونافع، لأن الفاء رمز حمزة، والألف رمز نافع",
+   "says": "Abū Shāmah on verse 99 of al-Shāṭibiyyah: saying it quietly is reported from Ḥamzah and Nāfiʿ, for the fāʾ is the letter of Ḥamzah and the alif the letter of Nāfiʿ."
+  },
+  {
+   "id": "istiadhah.quiet-ibraz-fasl",
+   "scope": "Aloud or quietly, from Ḥamzah and Nāfiʿ",
+   "book": "ibraz-awad",
+   "page": "64",
+   "verse": "99",
+   "quote": "والثانى أن يكون أشار بقوله فصل إلى بيان حكمة إخفاء التعوذ، وهو الفصل بين ما هو من القرآن وغيره",
+   "says": "Abū Shāmah gives two meanings for faṣl in verse 99. The first: saying it quietly is one of the chapters of recitation, which \"our masters\" disliked and did not take up. The second, quoted here: the word tells why it is said quietly, to separate what is Quran from what is not."
+  },
+  {
+   "id": "istiadhah.quiet-ibraz-refused",
+   "scope": "Aloud or quietly, from Ḥamzah and Nāfiʿ",
+   "book": "ibraz-awad",
+   "page": "64",
+   "verse": "99",
+   "quote": "وإنما أبا الإخفاء الوعاة، لأن الجهر به إظهار لشعار القراءة كالجهر بالتلبية وتكبيرات العيد",
+   "says": "Abū Shāmah: the custodians refused the quiet way because saying it aloud shows the mark of the recitation, as the calls of the pilgrim and of the feast are said aloud."
+  },
+  {
+   "id": "istiadhah.quiet-ibraz-mahdawi",
+   "scope": "Aloud or quietly, from Ḥamzah and Nāfiʿ",
+   "book": "ibraz-awad",
+   "page": "64",
+   "verse": "99",
+   "quote": "ثم أشار بقوله «وكم من فتى» إلى أن جماعة من المصنفين الأقوياء فى هذا العلم اختاروا الإخفاء وقرروه واحتجوا له وذكر منهم المهدوى",
+   "says": "Abū Shāmah: with \"and how many a man\" the poem points to a group of strong authors in this science who chose the quiet way, established it and argued for it. It names al-Mahdawī among them. The last word of the verse, أعملا, he explains as: put his thought to work on showing that it is sound and on establishing it. He adds that there are other explanations, which he gives in his large commentary."
+  },
+  {
+   "id": "istiadhah.aloud-abu-amr-tahbir",
+   "scope": "Aloud or quietly",
+   "book": "tahbir-qudah-1421",
+   "page": "182-183",
+   "quote": "فأما الرواية بذلك فوردت عن أبي عمرو أداءً من طريق [أبي] حمدون عن اليزيدي عنه، ومن طريق محمد بن غالب عن شجاع عنه",
+   "says": "As in al-Taysīr: for saying it aloud there is a report from Abū ʿAmr, handed down by recitation (adāʾan), by Abū Ḥamdūn from al-Yazīdī, and by Muḥammad ibn Ghālib from Shujāʿ. Neither is one of the twenty transmitters."
+  },
+  {
+   "id": "istiadhah.quiet-nafi-tahbir",
+   "scope": "Aloud or quietly, from Nāfiʿ",
+   "book": "tahbir-qudah-1421",
+   "page": "183",
+   "quote": "وروى إسحاق المسيبي عن نافع أنه كان يخفيها في جميع القرآن",
+   "says": "As in al-Taysīr: Isḥāq al-Musayyabī reports that Nāfiʿ said it quietly in the whole Quran."
+  },
+  {
+   "id": "istiadhah.rest-tahbir",
+   "scope": "Aloud or quietly",
+   "book": "tahbir-qudah-1421",
+   "page": "183",
+   "quote": "والباقون لم يأت عنهم في ذلك شىء منصوص",
+   "says": "From the others nothing is transmitted in words about it. The sentence stands in al-Taysīr, on the seven. In this book of the ten the page does not say whether it covers the three as well."
+  },
+  {
+   "id": "istiadhah.aloud-except-tahbir",
+   "scope": "Where quietly is better, for everyone",
+   "book": "tahbir-qudah-1421",
+   "page": "183",
+   "quote": "المختار عند الأئمة القراء هو الجهر بالإستعاذة في كل أحوال القراءة إلا إذا كان القارىء يقرأ سراً، أو إذا كان خالياً، أو إذا كان في الصلاة، أو كان يقرأ مع جماعة يتدارسون القرآن ولم يكن هو المبتدىء بالقراءة",
+   "says": "The editor, from al-Nashr 1/252-254: aloud is chosen, except when one recites quietly, is alone, is in the prayer, or recites in a group in turns and is not the one who begins."
+  },
+  {
+   "id": "istiadhah.voice-dani",
+   "scope": "Aloud or quietly",
+   "book": "nashr-dabba",
+   "page": "1/252",
+   "quote": "قال الحافظ أبو عمرو فى جامعه: لا أعلم خلافاً فى الجهر بالاستعاذة عند افتتاح القرآن وعند ابتداء كل قارئ بعرض أو درس أو تلقين فى جميع القرآن إلا ما جاء عن نافع وحمزة",
+   "says": "Al-Dānī, in his Jāmiʿ: he knows of no difference about saying it aloud, at the opening of the Quran and whenever a reader begins, to present his recitation, to study or to be taught, in the whole Quran, except what comes from Nāfiʿ and Ḥamzah."
+  },
+  {
+   "id": "istiadhah.voice-ibn-al-musayyabi",
+   "scope": "Aloud or quietly, from the people of Madinah",
+   "book": "nashr-dabba",
+   "page": "1/252",
+   "quote": "ثم روى عن ابن المسيبى أنه سئل عن استعاذة أهل المدينة أيجهرون بها أم يخفونها؟ قال ما كنا نجهر ولا نخفى، ما كنا نستعيذ البتة",
+   "says": "Al-Dānī reports: Ibn al-Musayyabī was asked whether the people of Madinah said it aloud or quietly. He answered: \"Neither. We did not seek refuge at all.\""
+  },
+  {
+   "id": "istiadhah.voice-al-musayyabi",
+   "scope": "Aloud or quietly, from Nāfiʿ",
+   "book": "nashr-dabba",
+   "page": "1/252",
+   "quote": "وروى عن أبيه عن نافع أنه كان يخفى الاستعاذة ويجهر بالبسملة عند افتتاح السور ورؤوس الآيات فى جميع القرآن",
+   "says": "Al-Dānī reports from Ibn al-Musayyabī, from his father, from Nāfiʿ: he said it quietly, and the basmalah aloud, at the start of surahs and of verses in the whole Quran."
+  },
+  {
+   "id": "istiadhah.nafi-quiet-sound",
+   "scope": "Aloud or quietly, from Nāfiʿ",
+   "book": "nashr-dabba",
+   "page": "1/252",
+   "quote": "صح إخفاء التعوذ من رواية المسيبى عن نافع",
+   "says": "By al-Musayyabī, Nāfiʿ said it quietly. Ibn al-Jazarī calls this sound. Al-Musayyabī is not one of the twenty transmitters."
+  },
+  {
+   "id": "istiadhah.nafi-quiet-ismail",
+   "scope": "Aloud or quietly, from Nāfiʿ",
+   "book": "nashr-dabba",
+   "page": "1/252",
+   "quote": "وانفرد به الولى عن إسماعيل عن نافع",
+   "says": "Al-Walī alone reports it quietly from Ismāʿīl from Nāfiʿ."
+  },
+  {
+   "id": "istiadhah.warsh-quiet",
+   "scope": "Aloud or quietly, from Warsh",
+   "book": "nashr-dabba",
+   "page": "1/252",
+   "quote": "وانفرد به الولى عن إسماعيل عن نافع وكذلك الأهوازى عن يونس عن ورش",
+   "says": "Al-Walī alone reports it quietly from Ismāʿīl from Nāfiʿ. \"Likewise\" al-Ahwāzī reports it quietly from Yūnus from Warsh. \"Likewise\" can mean that he too is alone in this report, or only that he reports the same."
+  },
+  {
+   "id": "istiadhah.voice-lahiq",
+   "scope": "Aloud or quietly, from Ḥamzah",
+   "book": "nashr-dabba",
+   "page": "1/253",
+   "quote": "وهى رواية محمد بن لاحق التميمى عن سليم عن حمزة",
+   "says": "Aloud at the start of al-Fātiḥah only is also what Muḥammad ibn Lāḥiq has from Sulaym from Ḥamzah."
+  },
+  {
+   "id": "istiadhah.qalun-quiet",
+   "scope": "Aloud or quietly, from Qālūn",
+   "book": "nashr-dabba",
+   "page": "1/253",
+   "quote": "وقد انفرد أبو إسحاق إبراهيم ابن أحمد الطبرى عن الحلوانى عن قالون بإخفائها فى جميع القرآن",
+   "says": "Abū Isḥāq Ibrāhīm ibn Aḥmad al-Ṭabarī alone reports, from al-Ḥulwānī from Qālūn, that it is said quietly in the whole Quran."
+  },
+  {
+   "id": "istiadhah.voice-when-heard",
+   "scope": "Aloud, with whom",
+   "book": "nashr-dabba",
+   "page": "1/253",
+   "quote": "أطلقوا اختيار الجهر فى الاستعاذة مطلقا ولا بد من تقييده وقد قيده الإمام أبو شامة رحمه الله تعالى بحضرة من يسمع قراءته ولا بد من ذلك",
+   "says": "Saying it aloud is chosen in the books without a condition, but there must be one. Abū Shāmah limits it to when someone is there to hear the recitation, and Ibn al-Jazarī agrees."
+  },
+  {
+   "id": "istiadhah.voice-when-heard-ibraz",
+   "scope": "Aloud, with whom",
+   "book": "ibraz-awad",
+   "page": "61",
+   "verse": "95",
+   "quote": "وهذا فى استعاذة القارئ على المقرئ أو بحضرة من يسمع قراءته، أما من قرأ خاليا أو فى الصلاة فالإخفاء له أولى",
+   "says": "Abū Shāmah on \"aloud\" in verse 95 of al-Shāṭibiyyah: it is meant for one who recites to a teacher, or before someone who hears him. For one who recites alone or in the prayer, quietly is better."
+  },
+  {
+   "id": "istiadhah.voice-when-heard-nuwayri",
+   "scope": "Aloud, with whom",
+   "book": "nuwayri-basallum-1424",
+   "page": "1/283",
+   "quote": "أطلقوا الجهر، وقيده أبو شامة بحضرة سامع",
+   "says": "Al-Nuwayrī too: \"aloud\" is said without a condition, and Abū Shāmah limits it to when someone is there to hear. He calls these good words that cannot be done without."
+  },
+  {
+   "id": "istiadhah.voice-as-recitation-jabari",
+   "scope": "Aloud, with whom",
+   "book": "nuwayri-basallum-1424",
+   "page": "1/283",
+   "quote": "وقال الجعبرى -رحمه الله-: «هى على سنن القراءة، إن جهرًا فجهر، وإن سرًا فسر»",
+   "says": "Al-Jaʿbarī, as al-Nuwayrī quotes him: it follows the recitation, aloud if that is aloud, quietly if that is quiet."
+  },
+  {
+   "id": "istiadhah.voice-as-recitation-nuwayri",
+   "scope": "Aloud, with whom",
+   "book": "nuwayri-basallum-1424",
+   "page": "1/283",
+   "quote": "قلت: وفيه نظر؛ لأن المأتى بها لأجله يحصل بالجهر والسر",
+   "says": "Al-Nuwayrī does not accept the words of al-Jaʿbarī as they stand: what it is said for is reached aloud and quietly. He adds that by agreement it is a supplication and not Quran, so it should be said quietly, unless a listener makes it necessary to say it aloud."
+  },
+  {
+   "id": "istiadhah.voice-listener-misses",
+   "scope": "Aloud, with whom",
+   "book": "nashr-dabba",
+   "page": "1/253",
+   "quote": "وإذا أخفى التعوذ لم يعلم السامع بالقراءة إلا بعد أن فاته من المقروء شىء",
+   "says": "Abū Shāmah: if it is said quietly, the listener learns of the recitation only after he has missed some of it."
+  },
+  {
+   "id": "istiadhah.prayer-quiet-why",
+   "scope": "Aloud or quietly, in the prayer",
+   "book": "nashr-dabba",
+   "page": "1/253",
+   "quote": "وهذا المعنى هو الفارق بين القراءة خارج الصلاة وفى الصلاة فإن المختار فى الصلاة الاخفاء لأن المأموم منصت من أول الإحرام بالصلاة",
+   "says": "Why quietly is chosen in the prayer and aloud outside it: the one who prays behind another is already listening from the opening of the prayer."
+  },
+  {
+   "id": "istiadhah.prayer-nawawi",
+   "scope": "Aloud or quietly, in the prayer",
+   "book": "nashr-dabba",
+   "page": "1/253",
+   "quote": "وقال الشيخ محيى الدين النووى رحمه الله: إذا تعوذ فى الصلاة التى يسر فيها بالقراءة أسر بالتعوذ فان تعوذ فى التى يجهر فيها بالقراءة فهل يجهر؟ فيه خلاف، من أصحابنا من قال يسر",
+   "says": "Al-Nawawī: in a prayer recited quietly it is said quietly. For a prayer recited aloud the Shāfiʿī scholars differ, and some say quietly."
+  },
+  {
+   "id": "istiadhah.prayer-shafii",
+   "scope": "Aloud or quietly, in the prayer",
+   "book": "nashr-dabba",
+   "page": "1/253-254",
+   "quote": "وقال الجمهور للشافعى فى المسألة قولان: أحدهما يستوى الجهر والإسرار وهو نصه فى الأم والثانى يسن الجهر وهو نصه فى الإملاء",
+   "says": "Al-Nawawī: most say that al-Shāfiʿī has two views on the prayer recited aloud. In al-Umm both ways are equal. In al-Imlāʾ saying it aloud is the practice to follow."
+  },
+  {
+   "id": "istiadhah.prayer-aloud",
+   "scope": "Aloud or quietly, in the prayer",
+   "book": "nashr-dabba",
+   "page": "1/254",
+   "quote": "ومنهم من قال قولان أحدهما يجهر صححه الشيخ أبو حامد الاسفرايينى إمام أصحابنا العراقيين وصاحبه المحاملى وغيره وهو الذى كان يفعله أبو هريرة",
+   "says": "Al-Nawawī: others give the two views as aloud and quietly. Abū Ḥāmid al-Isfarāyīnī, al-Maḥāmilī and others call aloud the sound one. Abū Hurayrah did so."
+  },
+  {
+   "id": "istiadhah.prayer-ibn-umar",
+   "scope": "Aloud or quietly, in the prayer",
+   "book": "nashr-dabba",
+   "page": "1/254",
+   "quote": "وكان ابن عمر رضى الله عنهما يسر وهو الأصح عند جمهور أصحابنا وهو المختار",
+   "says": "Al-Nawawī: Ibn ʿUmar said it quietly. Most of the Shāfiʿī scholars hold this to be sounder, and it is the one chosen."
+  },
+  {
+   "id": "istiadhah.prayer-bayan",
+   "scope": "Aloud or quietly, in the prayer",
+   "book": "nashr-dabba",
+   "page": "1/254",
+   "quote": "(قلت) حكى صاحب البيان القولين على وجه آخر فقال أحد القولين إنه يتخير بين الجهر والسر ولا ترجيح والثانى يستحب فيه الجهر",
+   "says": "Ibn al-Jazarī: the author of al-Bayān gives the two views otherwise. In one the choice is free, and in the other aloud is recommended."
+  },
+  {
+   "id": "istiadhah.prayer-schools",
+   "scope": "Aloud or quietly, in the prayer",
+   "book": "nashr-dabba",
+   "page": "1/254",
+   "quote": "ثم نقل عن أبى على الطبرى أنه يستحب فيه الاسرار وهذا مذهب أبى حنيفة وأحمد ومذهب مالك فى قيام رمضان",
+   "says": "The author of al-Bayān then reports from Abū ʿAlī al-Ṭabarī that saying it quietly is recommended. This is the school of Abū Ḥanīfah and Aḥmad, and that of Mālik for the night prayers of Ramadan."
+  },
+  {
+   "id": "istiadhah.quiet-places",
    "scope": "Where quietly is better, for everyone",
    "book": "nashr-dabba",
    "page": "1/254",
-   "quote": "ومن المواضع التى يستحب فيها الإخفاء إذا قرأ خالياً سواء قرأ جهراً أو سراً ومنها إذا قرأ سرا فإنه يسر أيضاً ومنها إذا قرأ فى الدور ولم يكن فى قراءته مبتدئاً يسر بالتعوذ لتتصل القراءة",
-   "says": "When reciting alone, reciting quietly, or taking turns in a circle and not being the one who begins."
+   "quote": "ومن المواضع التى يستحب فيها الإخفاء إذا قرأ خالياً سواء قرأ جهراً أو سراً ومنها إذا قرأ سرا فإنه يسر أيضاً ومنها إذا قرأ فى الدور ولم يكن فى قراءته مبتدئاً يسر بالتعوذ لتتصل القراءة ولا يتخللها أجنبى فان المعنى الذى من أجله استحب الجهر وهو الإنصات فقد فى هذه المواضع",
+   "says": "Among the places where quietly is recommended: when one recites alone, whether he recites aloud or quietly; when one recites quietly; and when one takes turns in a circle and is not the one who begins, so that the recitation stays joined and nothing foreign comes into it. The reason for saying it aloud, that others listen, is not there in these places."
   },
   {
-   "scope": "In the prayer",
-   "book": "nashr-dabba",
-   "page": "1/253",
-   "quote": "فإن المختار فى الصلاة الاخفاء",
-   "says": "In the prayer it is chosen to say it quietly. The page goes on to the views of the jurists."
-  },
-  {
+   "id": "istiadhah.quiet-means-hidden",
    "scope": "What quietly means",
    "book": "nashr-dabba",
    "page": "1/254",
-   "quote": "وقال الجمهور: المراد به الاسرار",
-   "says": "To say it in a low voice that one hears oneself. Many said that thinking it is enough. The author calls the first right."
+   "quote": "اختلف المتأخرون فى المراد بالإخفاء فقال كثير منهم هو الكتمان وعليه حمل كلام الشاطبى أكثر الشراح فعلى هذا يكفى فيه الذكر فى النفس من غير تلفظ",
+   "says": "The later scholars differ. Many say that it means to keep it hidden, and most commentaries explain al-Shāṭibī so. Then it is enough to think it without saying it."
   },
   {
-   "scope": "The words: additions",
+   "id": "istiadhah.quiet-means-low",
+   "scope": "What quietly means",
    "book": "nashr-dabba",
-   "page": "1/249",
-   "quote": "«أعوذ بالله السميع العليم من الشيطان الرجيم» نص عليها الحافظ أبو عمرو الدانى فى جامعه وقال إن على استعماله عامة أهل الأداء من أهل الحرمين والعراقين والشام",
-   "says": "The first of eight longer wordings that pages 249-251 list with those who report them."
+   "page": "1/254",
+   "quote": "وقال الجمهور: المراد به الاسرار، وعليه حمل الجعبرى كلام الشاطبى فلا يكفى فيه الا التلفظ واسماع نفسه",
+   "says": "Most say that it means a low voice, and al-Jaʿbarī explains al-Shāṭibī so. Then it must be said, and so that one hears oneself."
   },
   {
-   "scope": "The words: additions",
+   "id": "istiadhah.quiet-means-right",
+   "scope": "What quietly means",
+   "book": "nashr-dabba",
+   "page": "1/254",
+   "quote": "وهذا هو الصواب لأن نصوص المتقدمين كلها على جعله ضدا للجهر وكونه ضدا للجهر يقتضى الاسرار به",
+   "says": "Ibn al-Jazarī: the low voice is right. All the early texts set the word against saying it aloud, and the opposite of that is a low voice."
+  },
+  {
+   "id": "istiadhah.voice-ibn-al-musayyabi-meaning",
+   "scope": "Aloud or quietly, from the people of Madinah",
+   "book": "nashr-dabba",
+   "page": "1/254",
+   "quote": "(فأما قول) ابن المسيبى ما كنا نجهر ولا نخفى ما كنا نستعيذ البتة فمراده الترك رأساً كما هو مذهب مالك رحمه الله تعالى كما سيأتى",
+   "says": "Ibn al-Jazarī: Ibn al-Musayyabī means that it was left out altogether, as in the school of Mālik."
+  },
+  {
+   "id": "istiadhah.voice-abu-hurayrah",
+   "scope": "Aloud or quietly",
+   "book": "nashr-dabba",
+   "page": "1/255",
+   "quote": "فأما أبو هريرة فهو ممن عرف بالجهر بالاستعاذة",
+   "says": "Abū Hurayrah is one of those known for saying it aloud."
+  },
+  {
+   "id": "istiadhah.left-out-nafi-jamal",
+   "scope": "Aloud or quietly, from Nāfiʿ",
+   "book": "jamal-atiyyah-1418",
+   "page": "579",
+   "quote": "جاء في رواية المسيبي عن نافع ترك التعوذ في أوائل السور، وأبعاضها",
+   "says": "By al-Musayyabī, Nāfiʿ left it out, at the start of surahs and of parts of them. Al-Taysīr, p. 126, has from the same man that Nāfiʿ said it quietly. Leaving it out and saying it quietly are kept apart on this page."
+  },
+  {
+   "id": "istiadhah.quiet-warsh-jamal",
+   "scope": "Aloud or quietly, from Warsh",
+   "book": "jamal-atiyyah-1418",
+   "page": "579",
+   "quote": "وفي رواية يونس عن ورش إخفاؤه",
+   "says": "By Yūnus, Warsh said it quietly."
+  },
+  {
+   "id": "istiadhah.quiet-hamzah-jamal",
+   "scope": "Aloud or quietly, from Ḥamzah",
+   "book": "jamal-atiyyah-1418",
+   "page": "579",
+   "quote": "وكذلك روىٰ الحلواني عن خلف، عن حمزة، وابن زربي عن سليم عنه",
+   "says": "Al-Ḥulwānī, from Khalaf, reports from Ḥamzah that it is said quietly, and so does Ibn Zarbī, from Sulaym. Ibn Zarbī is not one of the twenty transmitters."
+  },
+  {
+   "id": "istiadhah.quiet-hamzah-nuwayri",
+   "scope": "Aloud or quietly, from Ḥamzah",
+   "book": "nuwayri-basallum-1424",
+   "page": "1/286-287",
+   "verse": "105",
+   "quote": "وقيل: يخفى حمزة الاستعاذة فى كل مكان تلاه من القرآن سواء كان فاتحة أو غيرها، وهذه طريقة المهدوى والخزاعى، وقيل: يخفى فى جميع (القرآن) إلا [فى] الفاتحة فيجهر بالتعوذ فى أولها، وهى طريقة «المبهج» عن سليم، وذكر الصفراوى الوجهين عن حمزة",
+   "says": "Al-Nuwayrī on verse 105 of Ṭayyibat al-Nashr: quietly everywhere is the way of al-Mahdawī and al-Khuzāʿī. Quietly except at the start of al-Fātiḥah is the way of al-Mubhij from Sulaym. Al-Ṣafrāwī has both from Ḥamzah. This is what al-Nashr 1/252-253 has."
+  },
+  {
+   "id": "istiadhah.quiet-hamzah-nuwayri-weak",
+   "scope": "Aloud or quietly, from Ḥamzah",
+   "book": "nuwayri-basallum-1424",
+   "page": "1/287",
+   "verse": "105",
+   "quote": "قوله: (وعللا) أى: ضعف، يحتمل ألفه التثنية وهو الأولى؛ لاجتماعهما فى علة التضعيف، وهو فوات السامع شيئًا، والإطلاق؛ لأن القول الثانى بأن فعلها فى الفاتحة دون غيرها تحكم؛ فهو ظاهر الضعف",
+   "says": "Al-Nuwayrī on the last word of verse 105 of Ṭayyibat al-Nashr: it means \"called weak\". Its alif can stand for two, and that is better, since both reports share the ground of weakness: the listener misses something. Or the alif only fills the metre, because the second view, to say it aloud at al-Fātiḥah and nowhere else, is arbitrary and plainly weak."
+  },
+  {
+   "id": "istiadhah.right-way-jamal",
+   "scope": "Aloud or quietly",
+   "book": "jamal-atiyyah-1418",
+   "page": "579",
+   "quote": "والوجه الإتيان بالتعوذ جهراً",
+   "says": "The author's own view: the right way is to say it, and aloud."
+  },
+  {
+   "id": "istiadhah.why-left-out-jamal",
+   "scope": "Aloud or quietly, from Nāfiʿ",
+   "book": "jamal-atiyyah-1418",
+   "page": "579",
+   "quote": "فأما إسقاط التعوذ فلئلا يتوهم أن الأمر في الآية على الوجوب",
+   "says": "The reason for leaving it out: so that nobody thinks the command in the verse makes it a duty."
+  },
+  {
+   "id": "istiadhah.mahdawi-ghayah",
+   "scope": "Aloud or quietly, from Ḥamzah and Nāfiʿ",
+   "book": "ghayah-sharaf-1429",
+   "page": "1/156",
+   "quote": "وألف التواليف منها التفسير المشهور والهداية في القراءات السبع وقد قرأت بها وشرحها في شرح لطيف وهو الذي ذكره الشاطبي في باب الاستعاذة",
+   "says": "The man whom al-Shāṭibī mentions in his chapter on seeking refuge wrote several works: a famous commentary on the Quran, al-Hidāyah on the seven readings, by which Ibn al-Jazarī recited, and a fine commentary on it. The poem, verse 99, names al-Mahdawī. The entry begins on an earlier page, so his name is not on this one."
+  },
+  {
+   "id": "istiadhah.before-tahbir",
+   "scope": "When it is said",
+   "book": "tahbir-qudah-1421",
+   "page": "181",
+   "quote": "والاستعاذة تكون قبل القراءة",
+   "says": "The editor: it is said before the recitation."
+  },
+  {
+   "id": "istiadhah.voice-everyone-ibraz",
+   "scope": "For which readers and surahs",
+   "book": "ibraz-awad",
+   "page": "61",
+   "verse": "95",
+   "quote": "ومسجلا: بمعنى مطلقا لجميع القراء فى جميع القرآن",
+   "says": "Abū Shāmah on the last word of verse 95 of al-Shāṭibiyyah: it means without restriction, for all the readers and in the whole Quran. He goes on that it is not for one reader or one surah only, unlike the basmalah. So we understand this of saying the words at all, not of saying them aloud."
+  },
+  {
+   "id": "istiadhah.everyone-nuwayri",
+   "scope": "For which readers and surahs",
+   "book": "nuwayri-basallum-1424",
+   "page": "1/283",
+   "verse": "103",
+   "quote": "والأولى أن يكون المراد: قل التعوذ ابتداء لجميع القراء؛ لأنه طعن فيما روى عن حمزة وأبى حاتم",
+   "says": "Al-Nuwayrī on \"for all the readers\" in verse 103 of Ṭayyibat al-Nashr: it is best understood as \"say the words of seeking refuge at the start, for all the readers\", because the author found fault with what is reported from Ḥamzah and Abū Ḥātim. The sentence does not say which report is meant. Al-Nashr 1/255 answers the report that these two said it after the recitation."
+  },
+  {
+   "id": "istiadhah.place",
+   "scope": "When it is said",
+   "book": "nashr-dabba",
+   "page": "1/254",
+   "quote": "وهو قبل القراءة إجماعاً ولا يصح قول بخلافه عن أحد ممن يعتبر قوله: وإنما آفة العلم التقليد",
+   "says": "Ibn al-Jazarī: before the recitation, by agreement. No other view is soundly reported from anyone whose word counts. What ruins knowledge is to repeat others without looking. Jamāl al-Qurrāʾ, p. 580, does report another view, from Dāwūd. Al-Nashr 1/255-256 answers that no book of Dāwūd's school has it."
+  },
+  {
+   "id": "istiadhah.after-named",
+   "scope": "When it is said: the view that it is after the recitation",
+   "book": "nashr-dabba",
+   "page": "1/254-255",
+   "quote": "فقد نسب إلى حمزة وأبى حاتم. ونقل عن أبى هريرة رضى الله عنه وابن سيرين وابراهيم النخعى",
+   "says": "It is ascribed to Ḥamzah and Abū Ḥātim, and reported from Abū Hurayrah, Ibn Sīrīn and Ibrāhīm al-Nakhaʿī. Page 1/255 calls all of it unsound."
+  },
+  {
+   "id": "istiadhah.after-malik-dawud",
+   "scope": "When it is said: the view that it is after the recitation",
+   "book": "nashr-dabba",
+   "page": "1/255",
+   "quote": "وحكى عن مالك وذكر أنه مذهب داود بن على الظاهرى وجماعته عملا بظاهر الآية وهو: (فإذا قرأت القرآن فاستعذ بالله) فدل على أن الاستعاذة بعد القراءة",
+   "says": "It is told of Mālik, and named as the school of Dāwūd al-Ẓāhirī and his followers, from the plain wording of 16:98: \"when you have recited the Quran, seek refuge\"."
+  },
+  {
+   "id": "istiadhah.before-and-after",
+   "scope": "When it is said: the view that it is before and after",
+   "book": "nashr-dabba",
+   "page": "1/255",
+   "quote": "وحكى قول آخر وهو الاستعاذة قبل وبعد ذكره الإمام فخر الدين الرازى فى تفسيره",
+   "says": "Another view: both before and after. Fakhr al-Dīn al-Rāzī mentions it in his commentary."
+  },
+  {
+   "id": "istiadhah.after-unsound",
+   "scope": "When it is said: the view that it is after the recitation",
+   "book": "nashr-dabba",
+   "page": "1/255",
+   "quote": "ولا يصح شىء من هذا عمن نقل عنه ولا ما استدل به لهم",
+   "says": "None of this is sound from those it is reported from, and neither is what is argued for them. This is said of the view \"before and after\" as well."
+  },
+  {
+   "id": "istiadhah.after-hudhali",
+   "scope": "When it is said: the view that it is after the recitation",
+   "book": "nashr-dabba",
+   "page": "1/255",
+   "quote": "أما حمزة وأبو حاتم فالذى ذكر ذلك عنهما هو أبو القاسم الهذلى فقال فى كامله قال حمزة فى رواية ابن قلوقا إنما يتعوذ بعد الفراغ من القرآن قال وبه قال أبو حاتم",
+   "says": "For Ḥamzah and Abū Ḥātim the source is al-Hudhalī, in al-Kāmil. By Ibn Qalūqā, Ḥamzah said: \"One seeks refuge only after finishing the Quran\". Al-Hudhalī adds that Abū Ḥātim held the same."
+  },
+  {
+   "id": "istiadhah.after-ibn-qaluqa",
+   "scope": "When it is said: the view that it is after the recitation",
+   "book": "nashr-dabba",
+   "page": "1/255",
+   "quote": "أما رواية ابن قلوقا عن حمزة فهى منقطعة فى الكامل لا يصح إسنادها",
+   "says": "Ibn Qalūqā's transmission from Ḥamzah is broken in al-Kāmil, and its chain is not sound."
+  },
+  {
+   "id": "istiadhah.after-hamzah-others",
+   "scope": "When it is said: the view that it is after the recitation",
+   "book": "nashr-dabba",
+   "page": "1/255",
+   "quote": "وكل من ذكر هذه الرواية عن حمزة من الائمة كالحافظين أبى عمرو الدانى وأبى العلاء الهمدانى وأبى طاهر بن سوار وأبى محمد سبط الخياط وغيرهم لم يذكروا ذلك عنه ولا عرجوا عليه",
+   "says": "Al-Dānī, Abū al-ʿAlāʾ, Ibn Siwār, Sibṭ al-Khayyāṭ and the others who have this transmission from Ḥamzah do not mention it, and paid it no heed."
+  },
+  {
+   "id": "istiadhah.after-abu-hatim",
+   "scope": "When it is said: the view that it is after the recitation",
+   "book": "nashr-dabba",
+   "page": "1/255",
+   "quote": "وأما أبو حاتم فان الذين ذكروا روايته واختياره كابن سوار وابن مهران وأبى معشر الطبرى والامام أبى محمد البغوى وغيرهم لم يذكروا عنه شيئاً ولا حكوه",
+   "says": "Those who have the transmission and the choice of Abū Ḥātim, as Ibn Siwār, Ibn Mihrān, Abū Maʿshar and al-Baghawī, report nothing of the kind from him."
+  },
+  {
+   "id": "istiadhah.after-abu-hurayrah",
+   "scope": "When it is said: the view that it is after the recitation",
+   "book": "nashr-dabba",
+   "page": "1/255",
+   "quote": "وأما أبو هريرة فالذى نقل عنه رواة الشافعى فى مسنده: أخبرنا إبراهيم بن محمد عن ربيعة بن عثمان عن صالح بن أبى صالح أنه سمع أبا هريرة وهو يؤم الناس رافعاً صوته (ربنا انا نعوذ بك من الشيطان الرجيم) فى المكتوبة إذا فرغ من أم القرآن",
+   "says": "For Abū Hurayrah the source is the Musnad of al-Shāfiʿī: Ibrāhīm ibn Muḥammad, from Rabīʿah ibn ʿUthmān, from Ṣāliḥ ibn Abī Ṣāliḥ, who heard Abū Hurayrah lead the people in an obligatory prayer. When he had finished al-Fātiḥah he said aloud: \"Our Lord, we seek refuge in You from Satan the outcast\"."
+  },
+  {
+   "id": "istiadhah.after-abu-hurayrah-chain",
+   "scope": "When it is said: the view that it is after the recitation",
+   "book": "nashr-dabba",
+   "page": "1/255",
+   "quote": "وهذا اسناد لا يحتج به لأن ابراهيم بن محمد هو الاسلمى وقد أجمع أهل النقل والحديث على ضعفه ولم يوثقه سوى الشافعى",
+   "says": "This chain is no proof: all scholars of hadith call Ibrāhīm ibn Muḥammad al-Aslamī weak, and only al-Shāfiʿī trusted him."
+  },
+  {
+   "id": "istiadhah.after-abu-hurayrah-abu-dawud",
+   "scope": "When it is said: the view that it is after the recitation",
+   "book": "nashr-dabba",
+   "page": "1/255",
+   "quote": "قال أبو داود: كان قدرياً رافضياً مأبوتاً كل بلاء فيه",
+   "says": "Abū Dāwūd on the same Ibrāhīm ibn Muḥammad: he held the views of the Qadariyyah and the Rāfiḍah, a man accused of evil, \"and every fault was in him\". The print has مأبوتاً. The King Fahd edition of al-Nashr (1435), p. 651, note 1, reads مأبوناً and calls the older print a slip. See m0025 in the list of mistakes."
+  },
+  {
+   "id": "istiadhah.after-abu-hurayrah-salih",
+   "scope": "When it is said: the view that it is after the recitation",
+   "book": "nashr-dabba",
+   "page": "1/255",
+   "quote": "وصالح بن أبى صالح الكوفى ضعيف واه",
+   "says": "Ṣāliḥ ibn Abī Ṣāliḥ of Kufa, in the same chain, is weak, and very feeble (wāhin)."
+  },
+  {
+   "id": "istiadhah.after-abu-hurayrah-meaning",
+   "scope": "When it is said: the view that it is after the recitation",
+   "book": "nashr-dabba",
+   "page": "1/255",
+   "quote": "وعلى تقدير صحته لا يدل على أن الاستعاذة بعد القراءة بل يدل على أنه كان يستعيذ إذا فرغ من أم القرآن أى للسورة الاخرى وذلك واضح",
+   "says": "Even if the report were sound, it would show only that Abū Hurayrah sought refuge after al-Fātiḥah for the next surah."
+  },
+  {
+   "id": "istiadhah.after-ibn-sirin",
+   "scope": "When it is said: the view that it is after the recitation",
+   "book": "nashr-dabba",
+   "page": "1/255",
+   "quote": "وأما ابن سيرين والنخعى فلا يصح عن واحد منهما عند أهل النقل",
+   "says": "From Ibn Sīrīn and al-Nakhaʿī it is not sound with those who know transmission."
+  },
+  {
+   "id": "istiadhah.after-malik",
+   "scope": "When it is said: the view that it is after the recitation",
+   "book": "nashr-dabba",
+   "page": "1/255",
+   "quote": "وأما مالك فقد حكاه عنه القاضى أبو بكر بن العربى فى المجموعة. وكفى فى الرد والشناعة على قائله",
+   "says": "From Mālik, the judge Abū Bakr ibn al-ʿArabī reported it \"in al-Majmūʿah\", and went far enough in refuting it and in denouncing whoever says it. The King Fahd edition of al-Nashr (1435), p. 651, note 5, says that the wording should be \"from al-Majmūʿah\" (ʿan), not \"in\" (fī). That book is not his. It is by Ibn ʿAbdūs, and Ibn al-ʿArabī reports the view from it (suspected mistake, m0038)."
+  },
+  {
+   "id": "istiadhah.after-dawud",
+   "scope": "When it is said: the view that it is after the recitation",
+   "book": "nashr-dabba",
+   "page": "1/255-256",
+   "quote": "وأما داود وأصحابه فهذه كتبهم موجودة لا تعد كثرة لم يذكر فيها أحد شيئاً من ذلك. ونص ابن حزم إمام أهل الظاهر على التعوذ قبل القراءة ولم يذكر غير ذلك",
+   "says": "As for Dāwūd and his followers, none of their many books mentions it. Ibn Ḥazm, the leading scholar of that school, says that it is before the recitation, and nothing else."
+  },
+  {
+   "id": "istiadhah.verse-meaning",
+   "scope": "When it is said: proof",
+   "book": "nashr-dabba",
+   "page": "1/256",
+   "quote": "(وأما الاستدلال) بظاهر الآية فغير صحيح بل هى جارية على أصل لسان العرب وعرفه وتقديرها عند الجمهور إذا أردت القراءة فاستعذ",
+   "says": "The plain wording of 16:98 is no proof for \"after\". It follows the usage of the Arabs. For most it means: when you want to recite, seek refuge."
+  },
+  {
+   "id": "istiadhah.verse-like",
+   "scope": "When it is said: proof",
+   "book": "nashr-dabba",
+   "page": "1/256",
+   "quote": "وهو كقوله تعالى (إذا قمتم إلى الصلاة فاغسلوا وجوهكم) وكقوله صلى الله عليه وسلم «من أتى الجمعة فليغتسل»",
+   "says": "It is like \"when you rise for the prayer, wash your faces\" (5:6), and like the hadith \"who comes to the Friday prayer, let him bathe\"."
+  },
+  {
+   "id": "istiadhah.verse-author",
+   "scope": "When it is said: proof",
+   "book": "nashr-dabba",
+   "page": "1/256",
+   "quote": "وعندى أن الاحسن فى تقديرها: إذا ابتدأت وشرعت كما فى حديث جبريل عليه السلام: فصلى الصبح حين طلع الفجر. أى أخذ فى الصلاة عند طلوعه. ولا يمكن القول بغير ذلك",
+   "says": "Ibn al-Jazarī prefers another explanation: when you begin to recite. So in the hadith of Jibrīl \"he prayed at dawn when the dawn broke\" means that he began the prayer then. Nothing else can be said of it, he adds."
+  },
+  {
+   "id": "istiadhah.verse-author-contrast",
+   "scope": "When it is said: proof",
+   "book": "nashr-dabba",
+   "page": "1/256",
+   "quote": "وهذا بخلاف قوله فى الحديث: ثم صلاها بالغد بعد أن أسفر. فان الصحيح أن المراد بهذا الابتداء خلافا لمن قال إن المراد الانتهاء",
+   "says": "This is unlike \"then he prayed it the next day when it had grown light\" in the same hadith. There too the beginning is meant, in the sound view. Some say the end. So printed: how the two cases differ is not said clearly."
+  },
+  {
+   "id": "istiadhah.verse-first-jamal",
+   "scope": "When it is said",
+   "book": "jamal-atiyyah-1418",
+   "page": "579",
+   "quote": "فقلت له: فقد قرأت القرآن، ولم تستعذ",
+   "says": "The author saw someone say the words of 23:97-98, which ask for refuge, before the words of seeking refuge. He told him: \"You have recited Quran without seeking refuge.\""
+  },
+  {
+   "id": "istiadhah.before-jamal",
+   "scope": "When it is said",
+   "book": "jamal-atiyyah-1418",
+   "page": "580",
+   "quote": "وأجمع المسلمون على أن الاستعاذة قبل القراءة",
+   "says": "Al-Sakhāwī: the Muslims agree that it comes before the recitation. The page itself then reports that Dāwūd differed, which al-Nashr 1/255-256 does not accept."
+  },
+  {
+   "id": "istiadhah.after-dawud-jamal",
+   "scope": "When it is said",
+   "book": "jamal-atiyyah-1418",
+   "page": "580",
+   "quote": "وقال داود: الاستعاذة بعد الفراغ من القراءة",
+   "says": "Dāwūd held that it comes after the recitation is finished. The editor's footnote: this is the school of Dāwūd ibn ʿAlī al-Ẓāhirī and his followers, by the plain sense of 16:98."
+  },
+  {
+   "id": "istiadhah.after-dawud-reason-jamal",
+   "scope": "When it is said",
+   "book": "jamal-atiyyah-1418",
+   "page": "580",
+   "quote": "وهو مذهب داود بن علي الظاهري وجماعته عملًا بظاهر الآية",
+   "says": "The editor: this is the view of Dāwūd ibn ʿAlī al-Ẓāhirī and his followers, who go by the plain sense of 16:98."
+  },
+  {
+   "id": "istiadhah.reply-dawud-jamal",
+   "scope": "When it is said",
+   "book": "jamal-atiyyah-1418",
+   "page": "580",
+   "quote": "وإنما معنىٰ قوله عز وجل: ﴿فإذا قرأت القرآن فاستعذ بالله﴾ كقوله عليه السلام: «إذا أكلت فسم بالله» فيلزمه علىٰ هذا ألا يسمي إلا بعد الأكل، فإن التزم له ذلك كان خروجاً عن السنة، وعما جاء عن رسول الله ﷺ من التسمية قبل الأكل",
+   "says": "The author's reply: the verse is like the hadith \"When you eat, say the name of God\". By his own view Dāwūd would have to say it only after eating. If he held to that, he would leave the Sunnah, and what is transmitted from the Messenger of God ﷺ, that the name of God is said before eating."
+  },
+  {
+   "id": "istiadhah.prophet-before-jamal",
+   "scope": "When it is said",
+   "book": "jamal-atiyyah-1418",
+   "page": "580",
+   "quote": "وقد روي عن رسول الله ﷺ من طرق شتىٰ الاستعاذة قبل القراءة، ولم يرو عنه ﷺ الاستعاذة بعدها",
+   "says": "By many routes it is reported that the Prophet ﷺ sought refuge before reciting, and it is not reported that he did so after."
+  },
+  {
+   "id": "istiadhah.arabs-jamal",
+   "scope": "When it is said",
+   "book": "jamal-atiyyah-1418",
+   "page": "580",
+   "quote": "ولا تفهم العرب من قول الله عز وجل: ﴿فإذا قرأت القرآن فاستعذ بالله﴾ الاستعاذة بعد القراءة، وإنما أتي داود من قبل العجمة",
+   "says": "The author: the Arabs do not understand the verse as \"after the recitation\". Dāwūd was misled because he was not at home in the language."
+  },
+  {
+   "id": "istiadhah.after-abu-hatim-ghayah",
+   "scope": "When it is said",
+   "book": "ghayah-sharaf-1429",
+   "page": "1/485",
+   "quote": "وانفرد الهذلي عنه بالاستعاذة بعد القراءة ولم يحكه عنه غيره ولا هو صحيح عنه",
+   "says": "Al-Hudhalī alone reports that Abū Ḥātim sought refuge after the recitation. Nobody else tells it of him, and it is not sound."
+  },
+  {
+   "id": "istiadhah.after-hamzah-ghayah",
+   "scope": "When it is said",
+   "book": "ghayah-sharaf-1429",
+   "page": "1/485",
+   "quote": "قال حمزة في رواية قلوقا إنما يتعوذ بعد الفراغ من القرآن وبه قال أبو حاتم",
+   "says": "The editor quotes al-Hudhalī's al-Kāmil: by Qalūqā, Ḥamzah said that one seeks refuge only after finishing the Quran, and Abū Ḥātim held the same. Al-Hudhalī adds that the others do so before. Ibn al-Jazarī, in the text above, calls the report on Abū Ḥātim unsound. Their argument, by the same quotation, is 16:98, where the fāʾ shows what comes after."
+  },
+  {
+   "id": "istiadhah.after-reason-ghayah",
+   "scope": "When it is said",
+   "book": "ghayah-sharaf-1429",
+   "page": "1/485",
+   "quote": "ذكر الاستعاذة بعد الفراغ من القرآن لأن الفاء للتعقيب، الباقون يتعوذون قبل القرآن",
+   "says": "Their proof, as al-Hudhalī gives it: in 16:98 the fāʾ puts the seeking of refuge after the recitation. The others, he says, seek refuge before the Quran."
+  },
+  {
+   "id": "istiadhah.after-reply-ghayah",
+   "scope": "When it is said",
+   "book": "ghayah-sharaf-1429",
+   "page": "1/485",
+   "quote": "وتعليلهم للاستعاذة بعد القراءة فيه نظر؛ لأن المراد إذا أردت القراءة فاستعذ",
+   "says": "The editor's reply: their reasoning is open to question. The meaning is \"when you want to recite\", as 5:6 on washing means \"when you want to rise for the prayer\"."
+  },
+  {
+   "id": "istiadhah.join-few",
+   "scope": "Stopping on it or joining it",
+   "book": "nashr-dabba",
+   "page": "1/257",
+   "quote": "فى الوقف على الاستعاذة وقل من تعرض لذلك من مؤلفى الكتب",
+   "says": "Few authors speak of stopping on the words."
+  },
+  {
+   "id": "istiadhah.join-dani",
+   "scope": "Stopping on it or joining it",
+   "book": "nashr-dabba",
+   "page": "1/257",
+   "quote": "وظاهر كلام الدانى رحمه الله أن الأولى وصلها بالبسملة لأنه قال فى كتابه «الاكتفاء» الوقف على آخر التعوذ تام وعلى آخر البسملة أتم",
+   "says": "From the words of al-Dānī it seems that joining them to the basmalah is better. In al-Iktifāʾ he calls the stop after them complete, and the stop after the basmalah more complete."
+  },
+  {
+   "id": "istiadhah.join-ibn-al-badhish",
+   "scope": "Stopping on it or joining it",
+   "book": "nashr-dabba",
+   "page": "1/257",
+   "quote": "وممن نص على هذين الوجهين الامام أبو جعفر بن الباذش ورجح الوقف لمن مذهبه الترتيل فقال فى كتابه «الاقناع» ولك أن تصلها أى الاستعاذة بالتسمية فى نفس واحد وهو أتم ولك أن تسكت عليها ولا تصلها بالتسمية وذلك أشبه بمذهب أهل الترتيل",
+   "says": "Ibn al-Bādhish, in al-Iqnāʿ, allows both. To join them to the basmalah in one breath is more complete. To stop on them suits those who recite slowly, and for them he prefers it."
+  },
+  {
+   "id": "istiadhah.join-no-basmalah",
+   "scope": "Stopping on it or joining it",
+   "book": "nashr-dabba",
+   "page": "1/257",
+   "quote": "فاما من لم يسم يعنى مع الاستعاذة فالاشبه عندى أن يسكت عليها ولا يصلها بشىء من القرآن ويجوز وصلها",
+   "says": "Ibn al-Bādhish: who does not say the basmalah should rather stop on the words, and join them to nothing of the Quran. To join them is allowed."
+  },
+  {
+   "id": "istiadhah.join-pause-meaning",
+   "scope": "Stopping on it or joining it",
+   "book": "nashr-dabba",
+   "page": "1/257",
+   "quote": "قلت وهذا أحسن ما يقال فى هذه المسألة. ومراده بالسكت الوقف لاطلاقه ولقوله فى نفس واحد",
+   "says": "Ibn al-Jazarī: nothing better is said on this. By \"pause\" (sakt) Ibn al-Bādhish means a full stop, since he sets no limit to it and says \"in one breath\" of the other way."
+  },
+  {
+   "id": "istiadhah.join-abu-hayyan",
+   "scope": "Stopping on it or joining it",
+   "book": "nashr-dabba",
+   "page": "1/257",
+   "quote": "وكذلك نظمه الاستاذ أبو حيان فى قصيدته حيث قال: وقف بعد أو صلا",
+   "says": "Abū Ḥayyān has the same in his poem: \"and stop after it, or join\"."
+  },
+  {
+   "id": "istiadhah.join-mim",
+   "scope": "Stopping on it or joining it",
+   "book": "nashr-dabba",
+   "page": "1/257",
+   "quote": "وعلى الوصل لو التقى مع الميم مثلها نحو: الرحيم ما ننسخ. ادغم لمن مذهبه الادغام",
+   "says": "When the words are joined and a mīm follows, as at 2:106, the two are merged for those whose way is to merge. The print has الرحيم, where the last word of seeking refuge, الرجيم, is meant. Al-Nuwayrī 1/287 has الرجيم in the same sentence. The King Fahd edition of al-Nashr (1435), p. 655, has الرحيم."
+  },
+  {
+   "id": "istiadhah.join-mim-nuwayri",
+   "scope": "Stopping on it or joining it",
+   "book": "nuwayri-basallum-1424",
+   "page": "1/287",
+   "quote": "وعلى الوصل لو التقى مع الميم مثلها، نحو «الرجيم ما ننسخ» أدغم لمن مذهبه الإدغام",
+   "says": "Al-Nuwayrī has the sentence of al-Nashr with الرجيم, the last word of seeking refuge: joined to a mīm, as at 2:106, the two are merged for those whose way is to merge."
+  },
+  {
+   "id": "istiadhah.join-hamzat-al-wasl",
+   "scope": "Stopping on it or joining it",
+   "book": "nashr-dabba",
+   "page": "1/257",
+   "quote": "كما يجب حذف همزة الوصل فى نحو: الرحيم. اعلموا أنما الحياة الدنيا. ونحو: الرحيم القارعة",
+   "says": "When they are joined, the hamzah that only begins a word is dropped, as at 57:20 and 101:1. The print has الرحيم twice, where the last word of seeking refuge, الرجيم, is meant. The King Fahd edition of al-Nashr (1435), p. 655, has الرحيم too."
+  },
+  {
+   "id": "istiadhah.join-abu-amr",
+   "scope": "Joining it to the basmalah, from Abū ʿAmr",
+   "book": "nashr-dabba",
+   "page": "1/257",
+   "quote": "وقد ورد من طريق أحمد بن ابراهيم القصبانى عن محمد بن غالب عن شجاع عن أبى عمرو أنه كان يخفى الميم من الرحيم عند باء: بسم الله",
+   "says": "From Abū ʿAmr, by al-Qaṣabānī from Muḥammad ibn Ghālib from Shujāʿ: he hid (ikhfāʾ) the mīm of al-rajīm before the bāʾ of the basmalah. The print has الرحيم here. Shujāʿ is not one of the twenty."
+  },
+  {
+   "id": "istiadhah.join-iraqis",
+   "scope": "Stopping on it or joining it",
+   "book": "nashr-dabba",
+   "page": "1/257",
+   "quote": "ولم يذكر ابن شيطا وأكثر العراقيين سوى وصل الاستعاذة بالبسملة كما سيأتى فى باب البسملة",
+   "says": "Ibn Shīṭā and most of the scholars of Iraq mention only joining the words to the basmalah."
+  },
+  {
+   "id": "istiadhah.tawbah-ibn-shita",
+   "scope": "Beginning al-Tawbah",
+   "book": "nashr-dabba",
+   "page": "1/264-265",
+   "quote": "وقال أبو الفتح بن شيطا ولو أن قارئاً ابتدأ قراءته من أول التوبة فاستعاذ ووصل الاستعاذة بالتسمية متبركا بها ثم تلا السورة لم يكن عليه حرج إن شاء الله تعالى، كما يجوز له إذا ابتدأ من بعض سورة أن يفعل ذلك",
+   "says": "Ibn Shīṭā: who begins at al-Tawbah may seek refuge, join it to the basmalah for its blessing, and then recite the surah, as he may when he begins inside a surah. What he wants avoided, and what Ibn al-Jazarī says could be answered, is on page 1/265."
+  },
+  {
+   "id": "istiadhah.tawbah-ibn-shita-limit",
+   "scope": "Beginning al-Tawbah",
+   "book": "nashr-dabba",
+   "page": "1/265",
+   "quote": "وإنما المحذور أن يصل آخر الأنفال بأول براءة ثم يفصل بينهما بالبسملة لأن ذلك بدعة وضلال وخرق للاجماع ومخالف للمصحف (قلت) ولقائل أن يقول له ذلك أيضاً فى البسملة أولها أنه خرق للاجماع ومخالف للمصحف",
+   "says": "Ibn Shīṭā: only one thing is to be avoided, to join the end of al-Anfāl to the start of al-Tawbah and to set the basmalah between them. That is an innovation and an error, against the agreement of all and against the muṣḥaf. Ibn al-Jazarī: one could answer him that the same holds for the basmalah at the start of the surah."
+  },
+  {
+   "id": "istiadhah.join-ibn-shita",
+   "scope": "Joining it to the basmalah",
+   "book": "nashr-dabba",
+   "page": "1/265",
+   "quote": "قال ابن شيطا اعلم أننى قرأت على جميع شيوخنا فى كل القراآت عن جميع الأئمة الفاصلين بالتسمية بين السورتين والتاركين لها عند ابتداء القراءة عليهم بالاستعاذة موصولة بالتسمية مجهوراً بهما سواء كان المبدوء به أول سورة أو بعض سورة قال ولا علمت أحداً منهم قرأ على شيوخه إلا كذلك",
+   "says": "Ibn Shīṭā: with all his teachers, in all readings, he began with these words joined to the basmalah, both aloud, at the start of a surah or inside it. He did so for all the imams, those who separate two surahs by the basmalah and those who do not. He knows of none of his teachers who recited otherwise to his own teachers."
+  },
+  {
+   "id": "istiadhah.join-ibn-shita-text",
+   "scope": "Joining it to the basmalah",
+   "book": "nashr-dabba",
+   "page": "1/265",
+   "quote": "وهو نص فى وصل الاستعاذة بالبسملة كما سيأتى",
+   "says": "Ibn al-Jazarī: these words of Ibn Shīṭā are an explicit text for joining the two."
+  },
+  {
+   "id": "istiadhah.middle-makki",
+   "scope": "Beginning in the middle of a surah",
+   "book": "nashr-dabba",
+   "page": "1/265",
+   "quote": "وقال مكى فى تبصرته: فاذا ابتدأ القارئ بغير أول سورة عوذ فقط، هذه عادة القراء، ثم قال وبترك التسمية فى غير أوائل السور قرأت",
+   "says": "Makkī, in al-Tabṣirah: who begins elsewhere than at the start of a surah says only these words, without the basmalah. This is the custom of the readers. He himself recited without the basmalah elsewhere than at the start of surahs."
+  },
+  {
+   "id": "istiadhah.middle-shatibi",
+   "scope": "Beginning in the middle of a surah",
+   "book": "nashr-dabba",
+   "page": "1/266",
+   "quote": "وقد كان الشاطبى يأمر بالبسملة بعد الاستعاذة فى قوله تعالى (الله لا إله إلا هو) وقوله (إليه يرد علم الساعة) ونحوه لما فى ذلك من البشاعة",
+   "says": "Al-Shāṭibī used to tell people to say the basmalah after these words before \"God, there is no god but He\" (as at the start of 2:255), before \"To Him is referred the knowledge of the Hour\" (41:47), and the like, because it is ugly otherwise. The page does not say more on the reason."
+  },
+  {
+   "id": "istiadhah.middle-shatibi-others",
+   "scope": "Beginning in the middle of a surah",
+   "book": "nashr-dabba",
+   "page": "1/266",
+   "quote": "وكذا كان يفعل أبو الجود غياث بن فارس وغيره وهو اختيار مكى فى غير التبصرة",
+   "says": "Abū al-Jūd Ghiyāth ibn Fāris and others did the same, and Makkī chooses it outside al-Tabṣirah."
+  },
+  {
+   "id": "istiadhah.four-ways",
+   "scope": "Stopping on it or joining it, with the basmalah",
+   "book": "nashr-dabba",
+   "page": "1/268",
+   "quote": "(ثانيها) تجوز الأوجه الأربعة فى البسملة مع الاستعاذة من الوصل بالاستعاذة والآية، ومن قطعها عن الاستعاذة والآية. ومن قطعها عن الاستعاذة ووصلها بالآية، ومن عكسه كما تقدم الإشارة إلى ذلك فى الاستعاذة",
+   "says": "The basmalah may be joined to these words and to the verse, or cut from both, or cut from these words and joined to the verse, or the reverse. All four are allowed."
+  },
+  {
+   "id": "istiadhah.four-ways-all-joined",
+   "scope": "Stopping on it or joining it, with the basmalah",
+   "book": "nashr-dabba",
+   "page": "1/268",
+   "quote": "وإلى قول ابن شيطا فى الفصل الخامس قريباً فى قطعه بوصل الجميع وهو ظاهر كلام سبط الخياط",
+   "says": "Ibn Shīṭā is definite that all three are joined, and this is what the words of Sibṭ al-Khayyāṭ seem to say."
+  },
+  {
+   "id": "istiadhah.four-ways-ibn-al-badhish",
+   "scope": "Stopping on it or joining it, with the basmalah",
+   "book": "nashr-dabba",
+   "page": "1/268",
+   "quote": "وقال ابن الباذش إن الوقف على الجميع أشبه بمذهب أهل الترتيل",
+   "says": "Ibn al-Bādhish: to stop on each of them suits those who recite slowly."
+  },
+  {
+   "id": "istiadhah.four-ways-free",
+   "scope": "Stopping on it or joining it, with the basmalah",
+   "book": "nashr-dabba",
+   "page": "1/268",
+   "quote": "(ثالثها) أن هذه الأوجه ونحوها الواردة على سبيل التخيير انما المقصود بها معرفة جواز القراءة بكل منها على وجه الإباحة لا على وجه ذكر الخلف فبأى وجه قرئ منها جاز ولا احتياج إلى الجمع بينها فى موضع واحد إذا قصد استيعاب الأوجه حالة الجمع والافراد",
+   "says": "These ways are a free choice, not a difference between readers. Whichever is recited is right. There is no need to recite them all in one place when one means to cover all the ways, in combined or in single recitation."
+  },
+  {
+   "id": "istiadhah.join-as-takbir",
+   "scope": "Joining it to the basmalah",
+   "book": "nashr-dabba",
+   "page": "2/434",
+   "quote": "لا يظهر لمنعه وجه إذ غايته أن يكون كالاستعاذة ولا شك فى جواز وصلها بالبسملة وقطع البسملة عن القراءة كما تقدم فى بابها",
+   "says": "Said of the takbīr before a surah, which is compared to these words: there is no doubt that they may be joined to the basmalah, and the basmalah cut from what follows."
+  },
+  {
+   "id": "istiadhah.ikhfa-shuja-jamal",
+   "scope": "How the words sound: joined to the basmalah",
+   "book": "jamal-atiyyah-1418",
+   "page": "580",
+   "quote": "وروىٰ شجاع عن أبي عمرو: ﴿الرجيم بسم الله﴾ بإخفاء الميم عند الباء في إدغام الكبير",
+   "says": "When the words are joined to the basmalah, Shujāʿ reports from Abū ʿAmr that the mīm of al-rajīm is hidden before the bāʾ, in the great idghām. He is not one of the twenty transmitters."
+  },
+  {
+   "id": "istiadhah.no-ikhfa-rest-jamal",
+   "scope": "How the words sound: joined to the basmalah",
+   "book": "jamal-atiyyah-1418",
+   "page": "580",
+   "quote": "والباقون لا يخفون عنه، لأن الاستعاذة ليست من القرآن",
+   "says": "The others who transmit from Abū ʿAmr do not hide that mīm, because the words of seeking refuge are not a part of the Quran."
+  },
+  {
+   "id": "istiadhah.idgham-susi-jamal",
+   "scope": "How the words sound: the longer wording",
+   "book": "jamal-atiyyah-1418",
+   "page": "580",
+   "quote": "ويروىٰ عن السوسي عن اليزيدي الإدغام في ﴿والله هو السميع العليم﴾",
+   "says": "From al-Sūsī, from al-Yazīdī, idghām is reported in these words when someone recites with the great idghām and seeks refuge in that wording. The editor gives the words as 5:76."
+  },
+  {
+   "id": "istiadhah.idgham-variant-jamal",
+   "scope": "How the words sound: the longer wording",
+   "book": "jamal-atiyyah-1418",
+   "page": "580",
+   "quote": "في صل وظ: «إن» وهو وهم",
+   "says": "The editor: both of his manuscripts, and he has only these two (pp. 26-28), have \"inna\" before the name of God. He calls it a slip, so the \"and\" in the text is his own correction. He points to 40:20. With \"inna\" the words are the end of a longer wording that the edition of al-Taysīr lists, p. 123. The question is left open here."
+  },
+  {
+   "id": "istiadhah.not-quran-tahbir",
+   "scope": "Not a part of the Quran",
+   "book": "tahbir-qudah-1421",
+   "page": "181",
+   "quote": "والاستعاذة ليست من القرآن باتفاق",
+   "says": "The editor: it is not a part of the Quran, and on this all agree."
+  },
+  {
+   "id": "istiadhah.recommended-tahbir",
+   "scope": "Duty or recommended",
+   "book": "tahbir-qudah-1421",
+   "page": "181",
+   "quote": "وهي مستحبة في قول الجمهور عند القراءة بكل حال، في الصلاة وخارجها",
+   "says": "The editor: most hold that it is recommended whenever one recites, in the prayer and outside it. They take the command in 16:98 as a recommendation. Dāwūd and his followers hold that it is a duty."
+  },
+  {
+   "id": "istiadhah.duty-tahbir",
+   "scope": "Duty or recommended",
+   "book": "tahbir-qudah-1421",
+   "page": "181",
+   "quote": "وذهب داود وأصحابه إلى وجوبها",
+   "says": "The editor: Dāwūd and his followers hold that it is a duty."
+  },
+  {
+   "id": "istiadhah.recommended-tayyibah",
+   "scope": "Duty or recommended",
+   "book": "tayyibah-zubi-1414",
+   "page": "38",
+   "verse": "106",
+   "quote": "واستحب تعوذ وقال بعضهم يجب",
+   "says": "The poem: seeking refuge is recommended, and some said that it is a duty. It does not name them. Al-Nuwayrī 1/288 names Dāwūd and his followers."
+  },
+  {
+   "id": "istiadhah.duty-nuwayri",
+   "scope": "Duty or recommended",
+   "book": "nuwayri-basallum-1424",
+   "page": "1/288",
+   "verse": "106",
+   "quote": "وقال داود وأصحابه: يجب؛ إبقاءً لصيغة «افعل» على أصلها، وجنح له الإمام فخر الدين الرازى وحكاه عن [ابن] أبى رباح",
+   "says": "Al-Nuwayrī on verse 106 of Ṭayyibat al-Nashr: Dāwūd and his followers say that it is a duty, keeping the form of the command to its first meaning. Fakhr al-Dīn al-Rāzī leans to this and reports it from Ibn Abī Rabāḥ."
+  },
+  {
+   "id": "istiadhah.cut-meaning",
+   "scope": "Breaking off and beginning again",
+   "book": "nashr-dabba",
+   "page": "1/239",
+   "quote": "فان القطع عندهم عبارة عن قطع القراءة رأساً، فهو كالانتهاء فالقارئ به كالمعرض عن القراءة والمنتقل منها إلى حالة أخرى سوى القراءة كالذى يقطع على حزب أو ورد أو عشر أو فى ركعة ثم يركع أو نحو ذلك مما يؤذن بانقضاء القراءة والانتقال منها إلى حالة أخرى",
+   "says": "What the later scholars and others who examined it mean by cutting off (qaṭʿ): to end the recitation and turn to something else, as one who stops at the end of a portion, or bows in the prayer."
+  },
+  {
+   "id": "istiadhah.cut-again",
+   "scope": "Breaking off and beginning again",
+   "book": "nashr-dabba",
+   "page": "1/239",
+   "quote": "وهو الذى يستعاذ بعده للقراءة المستأنفة ولا يكون الا على رأس آية لأن رؤوس الآى فى نفسها مقاطع",
+   "says": "After such an end, one seeks refuge again for the recitation that begins anew. Such an end is made only at the end of a verse, since the ends of verses are places to break off."
+  },
+  {
+   "id": "istiadhah.duty-not-readings",
+   "scope": "Duty or recommended",
+   "book": "nashr-dabba",
+   "page": "1/257",
+   "quote": "(الخامس) فى حكم الاستعاذة استحبابا ووجوبا وهى مسألة لا تعلق للقراآت بها. ولكن لما ذكرها شراح الشاطبية لم يخل كتابنا من ذكرها لما يترتب عليها من الفوائد. وقد تكفل أئمة التفسير والفقهاء بالكلام فيها. ونشير إلى ملخص ما ذكر فيها فى مسائل",
+   "says": "Whether it is a duty has nothing to do with the readings. Ibn al-Jazarī treats it because the commentaries on al-Shāṭibiyyah do, and for its use. The imams of Quran commentary and the jurists have treated it in full. He gives a summary, in several questions."
+  },
+  {
+   "id": "istiadhah.duty-recommended",
+   "scope": "Duty or recommended",
+   "book": "nashr-dabba",
+   "page": "1/257-258",
+   "quote": "ذهب الجمهور إلى أن الاستعاذة مستحبة فى القراءة بكل حال: فى الصلاة وخارج الصلاة؛ وحملوا الأمر فى ذلك على الندب",
+   "says": "Most hold that it is recommended for every recitation, in the prayer and outside it. They take the command in the verse as a recommendation."
+  },
+  {
+   "id": "istiadhah.duty-dawud",
+   "scope": "Duty or recommended",
+   "book": "nashr-dabba",
+   "page": "1/258",
+   "quote": "وذهب داود بن على وأصحابه إلى وجوبها حملا للأمر على الوجوب كما هو الأصل حتى أبطلوا صلاة من لم يستعذ",
+   "says": "Dāwūd ibn ʿAlī and his followers hold that it is a duty, since a command means a duty unless shown otherwise. They even call the prayer void without it."
+  },
+  {
+   "id": "istiadhah.duty-razi",
+   "scope": "Duty or recommended",
+   "book": "nashr-dabba",
+   "page": "1/258",
+   "quote": "وقد جنح الإمام فخر الدين الرازى رحمه الله إلى القول بالوجوب وحكاه عن عطاء بن أبى رباح",
+   "says": "Fakhr al-Dīn al-Rāzī leans to the view that it is a duty, and reports it from ʿAṭāʾ ibn Abī Rabāḥ."
+  },
+  {
+   "id": "istiadhah.duty-why",
+   "scope": "Duty or recommended",
+   "book": "nashr-dabba",
+   "page": "1/258",
+   "quote": "واحتج له بظاهر الآية من حيث الأمر. والأمر ظاهره الوجوب وبمواظبة النبى صلى الله عليه وسلم عليها ولأنها تدرأ شر الشيطان وما لا يتم الواجب إلا به فهو واجب، ولأن الاستعاذة أحوط وهو أحد مسالك الوجوب",
+   "says": "Al-Rāzī's reasons: the verse is a command, and a command outwardly means a duty. The Prophet ﷺ always did it. It wards off the evil of Satan, and what a duty needs is a duty. And it is the more careful course, which is one of the grounds for a duty."
+  },
+  {
+   "id": "istiadhah.duty-once",
+   "scope": "Duty or recommended",
+   "book": "nashr-dabba",
+   "page": "1/258",
+   "quote": "وقال ابن سيرين إذا تعوذ مرة واحدة فى عمره فقد كفى فى إسقاط الوجوب",
+   "says": "Ibn Sīrīn: once in a lifetime is enough to fulfil the duty. Ibn Kathīr reports this view too, as the author says after the next one."
+  },
+  {
+   "id": "istiadhah.duty-prophet",
+   "scope": "Duty or recommended",
+   "book": "nashr-dabba",
+   "page": "1/258",
+   "quote": "وقال بعضهم كانت واجبة على النبى صلى الله عليه وسلم دون أمته حكى هذا من القولين شيخنا الإمام عماد الدين بن كثير رحمه الله تعالى فى تفسيره",
+   "says": "Some say that it was a duty for the Prophet ﷺ and not for his community. Ibn Kathīr, the teacher of the author, reports in his commentary on the Quran both this view and that of Ibn Sīrīn. The print has هذا من القولين, \"this of the two views\". The King Fahd edition of al-Nashr (1435), p. 656, has هذين القولين, \"these two views\", and its note 1 names هذا من as a misprint."
+  },
+  {
+   "id": "istiadhah.prayer-for-recitation",
+   "scope": "In the prayer: for the recitation or for the prayer",
+   "book": "nashr-dabba",
+   "page": "1/258",
+   "quote": "(الثانية) الاستعاذة فى الصلاة للقراءة لا للصلاة. وهذا مذهب الجمهور كالشافعى وأبى حنيفة ومحمد بن الحسن وأحمد بن حنبل",
+   "says": "In the prayer it belongs to the recitation, not to the prayer. So most hold, as al-Shāfiʿī, Abū Ḥanīfah, Muḥammad ibn al-Ḥasan and Aḥmad."
+  },
+  {
+   "id": "istiadhah.prayer-abu-yusuf",
+   "scope": "In the prayer: for the recitation or for the prayer",
+   "book": "nashr-dabba",
+   "page": "1/258",
+   "quote": "وقال أبو يوسف هى للصلاة؛ فعلى هذا يتعوذ المأموم وإن كان لا يقرأ ويتعوذ فى العيدين بعد الإحرام وقبل تكبيرات العيد",
+   "says": "Abū Yūsuf: it belongs to the prayer. Then the one who prays behind another says it even if he does not recite, and in the prayers of the two feasts it comes after the opening takbīr and before the takbīrs of the feast."
+  },
+  {
+   "id": "istiadhah.prayer-each-rakah",
+   "scope": "In the prayer: once or in every rakʿah",
+   "book": "nashr-dabba",
+   "page": "1/258",
+   "quote": "ثم إذا قلنا بأن الاستعاذة للقراءة فهل قراءة الصلاة قراءة واحدة فتكفى الاستعاذة فى أول ركعة أو قراءة كل ركعة مستقلة بنفسها فلا يكفى؟ قولان للشافعى. وهما روايتان عن أحمد",
+   "says": "If it belongs to the recitation, is once in the first rakʿah enough, or does each rakʿah need its own? Al-Shāfiʿī has two views, and both are transmitted from Aḥmad."
+  },
+  {
+   "id": "istiadhah.prayer-once",
+   "scope": "In the prayer: once or in every rakʿah",
+   "book": "nashr-dabba",
+   "page": "1/258",
+   "quote": "والارجح الأول لحديث أبى هريرة فى الصحيح أن النبى صلى الله عليه وسلم كان إذا نهض من الركعة الثانية استفتح القراءة ولم يسكت ولأنه لم يتخلل القراءتين أجنبى بل تخللها ذكر فهى كالقراءة الواحدة حمد لله أو تسبيح أو تهليل أو نحو ذلك",
+   "says": "Ibn al-Jazarī prefers once. In a sound hadith of Abū Hurayrah the Prophet ﷺ, when he rose from the second rakʿah, used to begin the recitation without a silence. And only the remembrance of God comes between the two recitations, so they are as one."
+  },
+  {
+   "id": "istiadhah.prayer-nawawi-each",
+   "scope": "In the prayer: once or in every rakʿah",
+   "book": "nashr-dabba",
+   "page": "1/258",
+   "quote": "ورجح الإمام النووى وغيره الثانى",
+   "says": "Al-Nawawī and others prefer the second view: in every rakʿah."
+  },
+  {
+   "id": "istiadhah.prayer-malik",
+   "scope": "Duty or recommended, in the prayer",
+   "book": "nashr-dabba",
+   "page": "1/258",
+   "quote": "وأما الإمام مالك فإنه قال: لا يستعاذ إلا فى قيام رمضان فقط. وهو قول لا يعرف لمن قبله",
+   "says": "Mālik: one seeks refuge only in the night prayers of Ramadan. The author knows of no one before him who said so."
+  },
+  {
+   "id": "istiadhah.prayer-malik-why",
+   "scope": "Duty or recommended, in the prayer",
+   "book": "nashr-dabba",
+   "page": "1/258",
+   "quote": "وكأنه أخذ بظاهر الحديث الصحيح عن عائشة رضى الله عنها كان سول الله صلى الله عليه وسلم: يستفتح الصلاة بالتكبير والقراءة بالحمد لله رب العالمين. ورأى أن هذا دليل على ترك التعوذ",
+   "says": "Mālik seems to have followed the apparent sense of a sound hadith of ʿĀʾishah: the Prophet ﷺ opened the prayer with the takbīr, and the recitation with \"al-ḥamdu lillāhi rabb al-ʿālamīn\". He took this as proof for leaving out the seeking of refuge. The print has سول, for رسول. The King Fahd edition of al-Nashr (1435), p. 657, note 5, says that the words \"the Messenger of God ﷺ\" are not in its manuscripts (m0039 in the list of mistakes). The sense is the same."
+  },
+  {
+   "id": "istiadhah.prayer-malik-ramadan",
+   "scope": "Duty or recommended, in the prayer",
+   "book": "nashr-dabba",
+   "page": "1/258-259",
+   "quote": "فأما قيام رمضان فكأنه رأى أن الأغلب عليه جانب القراءة",
+   "says": "As for the night prayers of Ramadan, Mālik seems to have held that recitation outweighs in them."
+  },
+  {
+   "id": "istiadhah.group-question",
+   "scope": "When a group recites together",
+   "book": "nashr-dabba",
+   "page": "1/259",
+   "quote": "إذا قرأ جماعة جملة هل يلزم كل واحد الاستعاذة أو تكفى استعاذة بعضهم؟ لم أجد فيها نصا ويحتمل أن تكون كفاية وأن تكون عينا على كل من القولين بالوجوب والاستحباب",
+   "says": "Must each of them say it, or is it enough if some do? Ibn al-Jazarī found no text on it. Both are possible, whether one holds it a duty or recommended."
+  },
+  {
+   "id": "istiadhah.group-each",
+   "scope": "When a group recites together",
+   "book": "nashr-dabba",
+   "page": "1/259",
+   "quote": "والظاهر الاستعاذة لكل واحد لأن المقصود اعتصام القارئ والتجاؤه بالله تعالى عن شر الشيطان كما تقدم فلا يكون تعوذ واحد كافيا عن آخر كما اخترناه فى التسمية على الأكل وذكرناه فى غير هذا الموضع وأنه ليس من سنن الكفايات",
+   "says": "Ibn al-Jazarī: it seems that each says it, for each needs protection for himself. What one says is not enough for another. He chose the same for the basmalah before eating. It is not one of the practices that some do for all."
+  },
+  {
+   "id": "istiadhah.break-related",
+   "scope": "Breaking off and beginning again",
+   "book": "nashr-dabba",
+   "page": "1/259",
+   "quote": "إذا قطع القارئ القراءة لعارض من سؤال أو كلام يتعلق بالقراءة لم يعد الاستعاذة",
+   "says": "Who breaks off for a question or for talk that belongs to the recitation does not say it again."
+  },
+  {
+   "id": "istiadhah.break-other",
+   "scope": "Breaking off and beginning again",
+   "book": "nashr-dabba",
+   "page": "1/259",
+   "quote": "وذلك بخلاف ما إذا كان الكلام أجنبيا ولو رداً للسلام فإنه يستأنف الاستعاذة وكذا لو كان القطع إعراضا عن القراءة كما تقدم",
+   "says": "If the talk is about something else, even the answer to a greeting, he says it again. So too if he had turned away from the recitation."
+  },
+  {
+   "id": "istiadhah.break-always",
+   "scope": "Breaking off and beginning again",
+   "book": "nashr-dabba",
+   "page": "1/259",
+   "quote": "وقيل يستعيذ واستدل له بما ذكره أصحابنا",
+   "says": "Some say that he seeks refuge. The page does not say in which of these cases. The argument for it is what \"our companions\", as the author says, have mentioned, which the page does not repeat."
+  },
+  {
+   "id": "istiadhah.hadiths-taysir",
+   "scope": "The words: proof",
+   "book": "taysir-shaghdali-1436",
+   "page": "75",
+   "quote": "لم يذكر في كتابه إلا ثلاثة أحاديث: الأول: في الاستعاذة، حديث نافع بن جبير بن مطعم بن عدي",
+   "says": "The editor's study: al-Taysīr has only three hadiths, and the first of them is the one on seeking refuge (page 124)."
+  },
+  {
+   "id": "istiadhah.reason-taysir",
+   "scope": "The words: proof",
+   "book": "taysir-shaghdali-1436",
+   "page": "123",
+   "quote": "وذلك لموافقة الكتاب والسنة",
+   "says": "Al-Dānī's reason for this wording and no other: it agrees with the Book and the Sunnah."
+  },
+  {
+   "id": "istiadhah.proof-quran-taysir",
+   "scope": "The words: proof",
+   "book": "taysir-shaghdali-1436",
+   "page": "123",
+   "quote": "[فأما الكتاب]: فقول الله ﷿ لنبيه ﷺ: ﴿فإذا قرأت القرءان فاستعذ بالله من الشيطٰن الرجيم﴾",
+   "says": "The proof from the Book is 16:98."
+  },
+  {
+   "id": "istiadhah.proof-sunnah-taysir",
+   "scope": "The words: proof",
+   "book": "taysir-shaghdali-1436",
+   "page": "124",
+   "quote": "وأما السنة: فما رواه نافع بن جبير بن مطعم عن أبيه عن النبي ﷺ أنه استعاذ قبل القراءة بهذا اللفظ بعينه",
+   "says": "The proof from the Sunnah: Nāfiʿ ibn Jubayr ibn Muṭʿim, from his father, that the Prophet ﷺ sought refuge before reciting, in this very wording. The editor's footnotes on this page speak of the hadith with a longer wording."
+  },
+  {
+   "id": "istiadhah.hadith-sources-taysir",
+   "scope": "The words: the hadith",
+   "book": "taysir-shaghdali-1436",
+   "page": "124",
+   "quote": "الحديث رواه أبو داود وابن ماجه والطبراني في الكبير، وأبو نعيم في أخبار أصبهان، والحاكم وصححه، والذهبي من حديث ابن مسعود، والإمام أحمد من حديث أبي أمامة مسعود الباهلي، وابن خزيمة في صحيحه من حديث نافع وابن مسعود",
+   "says": "The editor on where the hadith of page 124 is found: Abū Dāwūd, Ibn Mājah, al-Ṭabarānī and Abū Nuʿaym; al-Ḥākim, who calls it sound, and al-Dhahabī, from Ibn Masʿūd; Aḥmad, from Abū Umāmah; and Ibn Khuzaymah in his Ṣaḥīḥ, from Nāfiʿ and Ibn Masʿūd. The name after أبي أمامة is as printed."
+  },
+  {
+   "id": "istiadhah.hadith-grade-taysir",
+   "scope": "The words: the hadith",
+   "book": "taysir-shaghdali-1436",
+   "page": "124",
+   "quote": "والحديث حسن لغيره، وإسناده ضعيف لضعف الراوي عن نافع بن جبير",
+   "says": "The editor's verdict: good through other reports (ḥasan li-ghayrihi). This chain itself is weak, because of the man who reports from Nāfiʿ ibn Jubayr. The same footnote says that al-Ḥākim calls the hadith sound, from Ibn Masʿūd."
+  },
+  {
+   "id": "istiadhah.hadith-name-taysir",
+   "scope": "The words: the hadith",
+   "book": "taysir-shaghdali-1436",
+   "page": "124",
+   "quote": "وفي رواية حصين السلمي سماه عباد بن عاصم، وسماه في رواية شعبة عاصما العنزي، وهو الصواب فيما ذكره الدراقطني",
+   "says": "The editor: the reports differ on the man between ʿAmr ibn Murrah and Nāfiʿ ibn Jubayr. The report of Misʿar and another one leave him unnamed. Ḥuṣayn al-Sulamī calls him ʿAbbād ibn ʿĀṣim, and Shuʿbah calls him ʿĀṣim al-ʿAnazī. Al-Dāraquṭnī says that the last is right."
+  },
+  {
+   "id": "istiadhah.hadith-asim-taysir",
+   "scope": "The words: the hadith",
+   "book": "taysir-shaghdali-1436",
+   "page": "124",
+   "quote": "وعاصم لم يوثقه إلا ابن حبان، وقال البزار: \"غير معروف\". وقال البخاري في التاريخ الكبير: \"لا يصح\". وقال ابن خزيمة: \"عاصم وعباد مجهولان لا يعرف حالهما\"",
+   "says": "The editor on ʿĀṣim: only Ibn Ḥibbān calls him trustworthy. Al-Bazzār: not known. Al-Bukhārī: not sound. Ibn Khuzaymah: he and ʿAbbād are both unknown. The other men of the chain are those of al-Bukhārī and Muslim."
+  },
+  {
+   "id": "istiadhah.hadith-core-taysir",
+   "scope": "The words: the hadith",
+   "book": "taysir-shaghdali-1436",
+   "page": "124",
+   "quote": "والذي يظهر أن المصنف أراد صلب الاستعاذة التي وردت في الحديث، أي: سنامها، وترك الزيادة، وهي \"من همزه ونفخه ونفثه\"",
+   "says": "The hadith has more words than those al-Dānī calls \"this very wording\". The editor thinks that he meant its core and left out the addition \"from his prodding, his puffing and his spittle\". The readers, he says, handed this wording down, generation after generation, more than any other."
+  },
+  {
+   "id": "istiadhah.hadith-anger-taysir",
+   "scope": "The words: proof",
+   "book": "taysir-shaghdali-1436",
+   "page": "125",
+   "quote": "وهذا النص على الاستعاذة عند الغضب، ولكن يستأنس بذلك؛ لأن النبي ﷺ اختار هذه الصيغة دون غيرها",
+   "says": "The editor on the hadith of Sulaymān ibn Ṣurad in al-Bukhārī and Muslim, which he quotes from al-Nashr: two men insulted each other, and the Prophet ﷺ said that these words would take away the anger of one of them. It is about anger, not recitation, but it gives some support, because he chose this wording."
+  },
+  {
+   "id": "istiadhah.hadith-shatibiyyah",
+   "scope": "The words: the hadith",
    "book": "shatibiyyah-zubi-1431",
    "page": "8",
-   "verse": "96",
-   "quote": "على ما أتى فى النحل يسرا وإن تزد لربك تنزيها فلست مجهلا",
-   "says": "The wording of al-Naḥl is the easy one. Whoever adds words that glorify God is not called ignorant."
+   "verse": "97",
+   "quote": "وقد ذكروا لفظ الرسول فلم يزد ولو صح هٰذا النقل لم يبق مجملا",
+   "says": "The poem: they have mentioned the wording of the Messenger ﷺ, and he added nothing to it. Had this report been sound, it would have left nothing open. So the poem does not take the report as sound, while al-Taysīr rests on such a report."
+  },
+  {
+   "id": "istiadhah.hadith-ibraz",
+   "scope": "The words: the hadith",
+   "book": "ibraz-awad",
+   "page": "63",
+   "verse": "97",
+   "quote": "وكلا الحديثين ضعيف، والأول لا أصل له فى كتب أهل الحديث",
+   "says": "Abū Shāmah on verse 97 of al-Shāṭibiyyah: he quotes two hadiths with the words of al-Naḥl, that of Ibn Masʿūd, whom the Prophet ﷺ corrected, and that of Jubayr ibn Muṭʿim. Both are weak, and the first has no basis in the books of the scholars of hadith. The scholars differ on this. Al-Nashr 1/244 has the correction of Ibn Masʿūd through al-Khuzāʿī and calls that chain good, and the editor of al-Taysīr, p. 124, calls the hadith of Jubayr good through other reports."
+  },
+  {
+   "id": "istiadhah.hadith-ibraz-jubayr",
+   "scope": "The words: the hadith",
+   "book": "ibraz-awad",
+   "page": "63",
+   "verse": "97",
+   "quote": "والثانى أخرجه أبو داود بغير هذه العبارة وهو: «أعوذ بالله من الشيطان، من نفخه ونفثه وهمزه»",
+   "says": "Abū Shāmah: the hadith of Jubayr is in Abū Dāwūd in other words: \"I seek refuge in God from Satan, from his puffing, his spitting and his goading\"."
+  },
+  {
+   "id": "istiadhah.hadith-ibraz-sounder",
+   "scope": "The words: the hadith",
+   "book": "ibraz-awad",
+   "page": "63",
+   "verse": "97",
+   "quote": "ثم يعارض كل واحد منهما بما هو أصح منهما، أخرجه أبو داود والترمذى من حديث أبى سعيد الخدرى قال",
+   "says": "Abū Shāmah: against each of the two stands what is sounder than both. Abū Dāwūd and al-Tirmidhī have from Abū Saʿīd al-Khudrī that the Prophet ﷺ, when he rose at night, said: \"I seek refuge in God, the All-Hearing, the All-Knowing, from Satan the outcast, from his goading, his puffing and his spitting\". Al-Tirmidhī, as he quotes him, calls it the best known hadith in this matter. Ibn Khuzaymah has from Ibn Masʿūd that the Prophet ﷺ used to say: \"O God, I seek refuge in You from Satan the outcast, and his puffing, his goading and his spitting\". With \"had this report been sound\", in verse 97, the poem points to its not being sound, he says."
+  },
+  {
+   "id": "istiadhah.any-wording-ibraz",
+   "scope": "The words",
+   "book": "ibraz-awad",
+   "page": "63",
+   "verse": "97",
+   "quote": "وذلك أن آية النحل لا تقتضى إلا طلب أن يستعيذ القارئ بالله من الشيطان الرجيم، فبأى لفظ فعل المخاطب فقد حصل المقصود",
+   "says": "Abū Shāmah on verse 97 of al-Shāṭibiyyah: the verse of al-Naḥl (16:98) asks only that the reciter seek refuge in God from Satan the outcast. In whatever wording he does it, what is meant is reached. It is the same with 4:32, \"ask God of His bounty\", which sets no wording for the asking."
+  },
+  {
+   "id": "istiadhah.reason-tahbir",
+   "scope": "The words: proof",
+   "book": "tahbir-qudah-1421",
+   "page": "182",
+   "quote": "وذلك لموافقة الكتاب والسنة",
+   "says": "The reason why the skilled use \"I seek refuge in God from Satan the outcast\" and no other wording: it agrees with the Book and the Sunnah."
+  },
+  {
+   "id": "istiadhah.proof-quran-tahbir",
+   "scope": "The words: proof",
+   "book": "tahbir-qudah-1421",
+   "page": "182",
+   "quote": "الكتاب فقوله تعالى لنبيه [ﷺ]: (فإذا قرأت القرءان فاستعذ بالله من الشيطان الرجيم)",
+   "says": "The proof from the Book is 16:98."
+  },
+  {
+   "id": "istiadhah.proof-sunnah-tahbir",
+   "scope": "The words: proof",
+   "book": "tahbir-qudah-1421",
+   "page": "182",
+   "quote": "وأما السنة فما رواه نافع بن جبير بن مطعم عن أبيه عن النبي صلى الله [تعالى] عليه وسلم أنه استعاذ قبل القراءة بهذا اللفظ بعينه",
+   "says": "The proof from the Sunnah, as in al-Taysīr: the Prophet ﷺ sought refuge before reciting, in this very wording. The hadith as the editor gives it in his footnote has other words."
+  },
+  {
+   "id": "istiadhah.hadith-tahbir",
+   "scope": "The words: the hadith",
+   "book": "tahbir-qudah-1421",
+   "page": "182",
+   "quote": "رواه أبو داود وابن ماجه من حديث شعبة عن عمرو بن مرة عن عاصم الغزي عن نافع بن جبير بن مطعم عن أبيه قال: «رأيت رسول الله ﷺ حين دخل في الصلاة قال: الله أكبر كبيراً ثلاثاً الحمد لله كثيراً ثلاثاً، سبحان الله بكرة وأصيلاً ثلاثاً. اللهم إني أعوذ بك من الشيطان من همزه ونفثه ونفخه»",
+   "says": "The editor gives the hadith that the text rests on. It is about entering the prayer, and its words are not those of 16:98, although the text says \"this very wording\". ʿĀṣim is printed here with the name الغزي; the edition of al-Taysīr, p. 124, has العنزي."
+  },
+  {
+   "id": "istiadhah.hadith-ibn-masud-tahbir",
+   "scope": "The words: the hadith",
+   "book": "tahbir-qudah-1421",
+   "page": "182",
+   "quote": "ورواه ابن ماجه بسنده عن ابن مسعود أيضاً بهذا اللفظ",
+   "says": "The editor: Ibn Mājah also has it from Ibn Masʿūd in this wording, that is, the wording of the hadith in the footnote."
+  },
+  {
+   "id": "istiadhah.hadith-sulayman",
+   "scope": "The words: proof",
+   "book": "nashr-dabba",
+   "page": "1/243-244",
+   "quote": "وقد ورد النص بذلك عن النبى صلى الله عليه وسلم، ففى الصحيحين من حديث سليمان بن صرد رضى الله عنه قال: استب رجلان عند رسول الله صلى الله عليه وسلم ونحن عنده جلوس وأحدهما يسب صاحبه مغضبا قد احمر وجهه. فقال النبى صلى الله عليه وسلم انى لأعلم كلمة لو قالها لذهب عنه ما يجده - لو قال - أعوذ بالله من الشيطان الرجيم. الحديث لفظ البخارى فى باب الحذر من الغضب فى كتاب الأدب",
+   "says": "Two men insulted each other before the Prophet ﷺ, and one of them was red with anger. The Prophet ﷺ said of him to those present: \"I know a word that would take away what he feels, if he said it\", and named this wording. In the two Ṣaḥīḥs, from Sulaymān ibn Ṣurad. The words quoted are those of al-Bukhārī."
+  },
+  {
+   "id": "istiadhah.hadith-ubayy",
+   "scope": "The words: proof",
+   "book": "nashr-dabba",
+   "page": "1/244",
+   "quote": "ورواه أبو يعلى الموصلى فى مسنده عن أبى بن كعب رضى الله عنه وكذا رواه الامام أحمد والنسائى فى عمل اليوم والليلة وهذا لفظه نصا. وأبو داود",
+   "says": "The same hadith from Ubayy ibn Kaʿb, in Abū Yaʿlā, Aḥmad, al-Nasāʾī (this is his wording too) and Abū Dāwūd. The print has نصا, \"in so many words\". The King Fahd edition of al-Nashr (1435), p. 626, note 1, has أيضا, \"too\", from one of its manuscripts and names the misprint (m0040 in the list of mistakes)."
+  },
+  {
+   "id": "istiadhah.hadith-muadh",
+   "scope": "The words: proof",
+   "book": "nashr-dabba",
+   "page": "1/244",
+   "quote": "ورواه أيضاً الترمذى من حديث معاذ بن جبل بمعناه",
+   "says": "Al-Tirmidhī has the same hadith in meaning from Muʿādh ibn Jabal. The author says so again on page 1/249, with what al-Tirmidhī says of its chain. It is there: al-Jāmiʿ al-Kabīr, no. 3452, 5/447-448. So the note in the King Fahd edition of al-Nashr (1435), p. 626, note 2, that al-Tirmidhī does not have it from Muʿādh, neither in these words nor in meaning, is mistaken."
+  },
+  {
+   "id": "istiadhah.hadith-muadh-tirmidhi",
+   "scope": "The words: proof",
+   "book": "tirmidhi-maruf-1996",
+   "page": "5/447",
+   "quote": "إني لأعلم كلمةً لو قالها لذهب غضبه: أعوذ بالله من الشيطان الرجيم",
+   "says": "Al-Tirmidhī, in the chapter on what to say when angry, from ʿAbd al-Raḥmān ibn Abī Laylā from Muʿādh ibn Jabal: two men insulted each other before the Prophet ﷺ until anger showed in the face of one of them. He said: \"I know words that would take away his anger if he said them: I seek refuge in God from Satan the outcast\"."
+  },
+  {
+   "id": "istiadhah.hadith-muadh-tirmidhi-grade",
+   "scope": "The words: proof",
+   "book": "tirmidhi-maruf-1996",
+   "page": "5/448",
+   "quote": "وهذا حديث مرسل؛ عبدالرحمن بن أبي ليلى لم يسمع من معاذ بن جبل، ومات معاذ في خلافة عمر بن الخطاب",
+   "says": "Al-Tirmidhī: a link is missing in this hadith. Ibn Abī Laylā did not hear from Muʿādh, who died when ʿUmar was caliph."
+  },
+  {
+   "id": "istiadhah.hadith-jubayr",
+   "scope": "The words: proof",
+   "book": "nashr-dabba",
+   "page": "1/244",
+   "quote": "وروى هذا اللفظ من التعوذ أيضا من حديث جبير بن مطعم ومن حديث عطاء بن السائب عن السلمى عن ابن مسعود",
+   "says": "This wording is also transmitted from Jubayr ibn Muṭʿim, and by ʿAṭāʾ ibn al-Sāʾib from al-Sulamī from Ibn Masʿūd."
+  },
+  {
+   "id": "istiadhah.chain-khuzai",
+   "scope": "The words: a chain of correction",
+   "book": "nashr-dabba",
+   "page": "1/244",
+   "quote": "وقد روى أبو الفضل الخزاعى عن المطوعى عن الفضل بن الحباب عن روح بن عبد المؤمن: قال قرأت على يعقوب الحضرمى فقلت: أعوذ بالسميع العليم. فقال لى قل (أعوذ بالله من الشيطان الرجيم) فانى قرأت على سلام بن المنذر فقلت: أعوذ بالسميع العليم فقال لى قل (أعوذ بالله من الشيطان الرجيم) فانى قرأت على عاصم بن بهدلة فقلت أعوذ بالسميع العليم، فقال لى قل (أعوذ بالله من الشيطان الرجيم) فإنى قرأت على زر بن حبيش فقلت: أعوذ بالسميع العليم فقال لى قل (أعوذ بالله من الشيطان الرجيم)",
+   "says": "Rawḥ began before Yaʿqūb with \"I seek refuge in the All-Hearing, the All-Knowing\", and Yaʿqūb told him to say the words of al-Naḥl. Yaʿqūb had been corrected in the same way by Sallām, Sallām by ʿĀṣim, and ʿĀṣim by Zirr. Al-Khuzāʿī transmits this from al-Muṭṭawwiʿī, from al-Faḍl ibn al-Ḥubāb, from Rawḥ. The print has \"Sallām ibn al-Mundhir\". He is Sallām Abū al-Mundhir: by the King Fahd edition of al-Nashr (1435), p. 626, note 4, this is his kunyah, a name made with Abū, \"father of\", and not the name of his father. The slip stands at 1/245 too (m0031 in the list of mistakes)."
+  },
+  {
+   "id": "istiadhah.chain-khuzai-prophet",
+   "scope": "The words: a chain of correction",
+   "book": "nashr-dabba",
+   "page": "1/244",
+   "quote": "فانى قرأت على عبد الله بن مسعود فقلت: أعوذ بالسميع العليم فقال لى قل (أعوذ بالله من الشيطان الرجيم) فانى قرأت على النبى صلى الله عليه وسلم فقلت، أعوذ بالسميع العليم فقال لى يا ابن ام عبد قل (أعوذ بالله من الشيطان الرجيم) هكذا أخذته عن جبريل عن ميكائيل عن اللوح المحفوظ",
+   "says": "The end of the same chain: Zirr was corrected by Ibn Masʿūd, and Ibn Masʿūd by the Prophet ﷺ, who said that he had taken it so from Jibrīl, from Mīkāʾīl, from the Preserved Tablet."
+  },
+  {
+   "id": "istiadhah.chain-khuzai-verdict",
+   "scope": "The words: a chain of correction",
+   "book": "nashr-dabba",
+   "page": "1/244",
+   "quote": "حديث غريب جيد الاسناد من هذا الوجه",
+   "says": "Ibn al-Jazarī on this chain: a hadith that one transmitter alone has (gharīb), with a good chain by this way. The King Fahd edition of al-Nashr (1435), p. 627, note 2, explains the word so."
+  },
+  {
+   "id": "istiadhah.chain-author",
+   "scope": "The words: a chain of correction",
+   "book": "nashr-dabba",
+   "page": "1/244",
+   "quote": "(ورويناه مسلسلا) من طريق روح أيضا قرأت على الشيخ الامام العالم العارف الزاهد جمال الدين أبى محمد، محمد ابن محمد بن محمد بن محمد بن محمد الجمالى النسائى مشافهة فقلت أعوذ بالله السميع العليم فقال لى قل: أعوذ بالله من الشيطان الرجيم. فانى قرأت على الشيخ الامام شيخ السنة سعد الدين محمد بن مسعود ابن محمد الكارزينى فقلت: أعوذ بالله السميع العليم فقال لى قل: أعوذ بالله من الشيطان الرجيم. فانى قرأت على أبى الربيع على بن عبد الصمد بن أبى الجيش: أعوذ بالله السميع العليم فقال لى قل: أعوذ بالله من الشيطان الرجيم. فانى قرأت على والدى أعوذ بالله السميع العليم. فقال لى قل: أعوذ بالله من الشيطان الرجيم",
+   "says": "Ibn al-Jazarī's own chain, by Rawḥ too, in which every pupil says only \"I seek refuge in God, the All-Hearing, the All-Knowing\" and is told: \"Say: I seek refuge in God from Satan the outcast\". The men are: himself, from Jamāl al-Dīn al-Jamālī al-Nasāʾī, from Saʿd al-Dīn al-Kārazīnī (so printed), from Abū al-Rabīʿ ibn Abī al-Jaysh, from his father. The words here have \"in God\", which the chain of al-Khuzāʿī does not. The King Fahd edition of al-Nashr (1435), p. 627, notes 5 and 6, has Saʿīd al-Dīn Muḥammad ibn Masʿūd ibn Muḥammad al-Kāzarūnī, and names Saʿd and al-Kārazīnī as misprints. See m0024 in the list of mistakes."
+  },
+  {
+   "id": "istiadhah.chain-author-2",
+   "scope": "The words: a chain of correction",
+   "book": "nashr-dabba",
+   "page": "1/244-245",
+   "quote": "فانى قرأت على محيى الدين أبى محمد يوسف بن عبد الرحمن بن على بن محمد بن الجوزى أعوذ بالله السميع العليم فقال لى قل: أعوذ بالله من الشيطان الرجيم فانى قرأت على والدى أعوذ بالله السميع العليم فقال لى قل: أعوذ بالله من الشيطان الرجيم. فانى قرأت على أبى الحسن على بن يحيى البغدادى أعوذ بالله السميع العليم. فقال لى قل: أعوذ بالله من الشيطان الرجيم فانى قرأت على أبى بكر محمد بن عبد الباقى الانصارى. أعوذ بالله السميع العليم. فقال لى قل أعوذ بالله من الشيطان الرجيم؛ فإنى قرأت على هناد بن ابراهيم النسفى. أعوذ بالله السميع العليم فقال لى قل أعوذ بالله من الشيطان الرجيم",
+   "says": "The chain goes on: Muḥyī al-Dīn Yūsuf ibn al-Jawzī, from his father, from ʿAlī ibn Yaḥyā al-Baghdādī, from Abū Bakr al-Anṣārī, from Hannād al-Nasafī."
+  },
+  {
+   "id": "istiadhah.chain-author-3",
+   "scope": "The words: a chain of correction",
+   "book": "nashr-dabba",
+   "page": "1/245",
+   "quote": "فإنى قرأت على محمود بن المثنى بن المغيرة. أعوذ بالله السميع العليم فقال لى قل: أعوذ بالله من الشيطان الرجيم. فانى قرأت على أبى عصمة محمد بن أحمد السجزى. أعوذ بالله السميع العليم. فقال لى قل: أعوذ بالله من الشيطان الرجيم. فإنى قرأت على أبى محمد عبد الله بن عجلان بن عبد الله الزنجانى أعوذ بالله السميع العليم فقال لى قل: أعوذ بالله من الشيطان الرجيم. فإنى قرأت على أبى عثمان سعيد بن عبد الرحمن الأهوازى أعوذ بالله السميع العليم. فقال لى قل: أعوذ بالله من الشيطان الرجيم فإنى قرأت على محمد بن عبد الله بن بسطام. أعوذ بالله السميع العليم. فقال لى قل: أعوذ بالله من الشيطان الرجيم",
+   "says": "The chain goes on: Maḥmūd ibn al-Muthannā, from Abū ʿIṣmah al-Sijzī, from ʿAbd Allāh ibn ʿAjlān al-Zanjānī, from Saʿīd ibn ʿAbd al-Raḥmān al-Ahwāzī, from Muḥammad ibn ʿAbd Allāh ibn Bisṭām."
+  },
+  {
+   "id": "istiadhah.chain-author-4",
+   "scope": "The words: a chain of correction",
+   "book": "nashr-dabba",
+   "page": "1/245",
+   "quote": "فإنى قرأت على روح بن عبد المؤمن أعوذ بالله السميع العليم. فقال لى قل: أعوذ بالله من الشيطان الرجيم. فإنى قرأت على يعقوب بن إسحاق الحضرمى أعوذ بالله السميع العليم فقال لى قل: أعوذ بالله من الشيطان الرجيم. فإنى قرأت على سلام بن المنذر أعوذ بالله السميع العليم. فقالى لى قل: أعوذ بالله من الشيطان الرجيم فإنى قرأت على عاصم بن أبى النجود، أعوذ بالله السميع العليم، فقال لى قل أعوذ بالله من الشيطان الرجيم، فإنى قرأت على زر بن حبيش أعوذ بالله السميع العليم، فقال لى قل: أعوذ بالله من الشيطان الرجيم",
+   "says": "The chain goes on: Rawḥ, from Yaʿqūb, from Sallām Abū al-Mundhir, from ʿĀṣim, from Zirr. The print has \"ibn al-Mundhir\" (m0031 in the list of mistakes) and فقالى, a slip for فقال (m0032)."
+  },
+  {
+   "id": "istiadhah.chain-author-prophet",
+   "scope": "The words: a chain of correction",
+   "book": "nashr-dabba",
+   "page": "1/245-246",
+   "quote": "فإنى قرأت على عبد الله بن مسعود أعوذ بالله السميع العليم. فقال لى قل: أعوذ بالله من الشيطان الرجيم فإنى قرأت على رسول الله صلى الله عليه وسلم. أعوذ بالله السميع العليم. فقال لى قل: أعوذ بالله من الشيطان الرجيم، فإنى قرأت على جبريل: أعوذ بالله السميع العليم؛ فقال لى قل: أعوذ بالله من الشيطان الرجيم؛ ثم قال لى جبريل هكذا أخذت عن ميكائيل وأخذها ميكائيل عن اللوح المحفوظ",
+   "says": "The end of the author's chain: Ibn Masʿūd, from the Messenger of God ﷺ, who was himself corrected in the same way by Jibrīl. Jibrīl said that he had it so from Mīkāʾīl, and he from the Preserved Tablet. In the chain of al-Khuzāʿī the Prophet ﷺ only says that he took it so."
+  },
+  {
+   "id": "istiadhah.chain-higher",
+   "scope": "The words: a chain of correction",
+   "book": "nashr-dabba",
+   "page": "1/246",
+   "quote": "(وقد أخبرنى) بهذا الحديث أعلى من هذا شيخاى الإمامان، الولى الصالح أبو العباس أحمد بن رجب المقرئ وقرأت عليه، أعوذ بالله من الشيطان الرجيم، والمقرئ المحدث الكبير يوسف بن محمد السرمرى البغداديان فيما شافهنى به، وقرأ على أبى الربيع بن أبى الجيش المذكور",
+   "says": "The same hadith by a shorter chain: from Aḥmad ibn Rajab and Yūsuf ibn Muḥammad al-Surramarrī, both of Baghdad, from Abū al-Rabīʿ ibn Abī al-Jaysh. Ibn al-Jazarī recited to Aḥmad ibn Rajab \"I seek refuge in God from Satan the outcast\". Al-Surramarrī told it to him by word of mouth. The print says \"he read\" where two men are named."
+  },
+  {
+   "id": "istiadhah.chain-highest",
+   "scope": "The words: a chain of correction",
+   "book": "nashr-dabba",
+   "page": "1/246",
+   "quote": "وأخبرنى به عاليا جدا جماعة من الثقات منهم أبو حفص عمر بن الحسن بن مزيد بن أميلة المراغى، وقرأت عليه أعوذ بالله من الشيطان الرجيم، عن شيخه الإمام أبى الحسن على بن أحمد بن عبد الواحد ابن البخارى، قال أخبرنا الامام أبو الفرج عبد الرحمن بن على بن محمد بن الجوزى فى كتابه فذكره باسناده",
+   "says": "By a very high chain, that is, with few men in it. The author has it from a group of trustworthy men, of whom he names Ibn Umaylah al-Marāghī. Ibn al-Jazarī recited to him \"I seek refuge in God from Satan the outcast\". Ibn Umaylah has it from his teacher Ibn al-Bukhārī, who said: Abū al-Faraj ibn al-Jawzī told us \"fī kitābihi\" (in his book, or by letter: the words allow both), and gave it with his chain."
+  },
+  {
+   "id": "istiadhah.chain-ubayy",
+   "scope": "The words: a chain of correction",
+   "book": "nashr-dabba",
+   "page": "1/246",
+   "quote": "وروى الخزاعى ايضا فى كتابه المنتهى باسناد غريب عن عبد الله بن مسلم بن يسار قال قرأت على ابى ابن كعب فقلت اعوذ بالله السميع العليم فقال يابنى عمن اخذت هذا؟ قل اعوذ بالله من الشيطان الرجيم كما أمرك الله عز وجل",
+   "says": "Al-Khuzāʿī, in al-Muntahā: ʿAbd Allāh ibn Muslim ibn Yasār began before Ubayy ibn Kaʿb with \"I seek refuge in God, the All-Hearing, the All-Knowing\". Ubayy asked from whom he had this, and told him to say \"I seek refuge in God from Satan the outcast\", \"as God has commanded you\". The author calls it a chain that one transmitter alone has (gharīb)."
+  },
+  {
+   "id": "istiadhah.purpose-mouth",
+   "scope": "What it is for",
+   "book": "nashr-dabba",
+   "page": "1/256",
+   "quote": "ثم إن المعنى الذى شرعت الاستعاذة له يقتضى أن تكون قبل القراءة لأنها طهارة الفم مما كان يتعاطاه من اللغو والرفث وتطييب له. وتهيؤ لتلاوة كلام الله تعالى",
+   "says": "Its purpose too requires that it comes before: it cleans the mouth of idle and indecent talk and perfumes it, and makes ready for reciting the word of God."
+  },
+  {
+   "id": "istiadhah.purpose-refuge",
+   "scope": "What it is for",
+   "book": "nashr-dabba",
+   "page": "1/256",
+   "quote": "فهى التجاء إلى الله تعالى واعتصام بجنابه من خلل يطرأ عليه أو خطإ يحصل منه فى القراءة وغيرها وإقرار له بالقدرة. واعتراف للعبد بالضعف والعجز عن هذا العدو الباطن الذى لا يقدر على دفعه ومنعه إلا الله الذى خلقه",
+   "says": "It is to turn to God for protection from faults and mistakes in reciting and otherwise. It owns that He has the power, and that the servant is too weak against this enemy within, whom none can repel but God who created him."
+  },
+  {
+   "id": "istiadhah.purpose-enemy",
+   "scope": "What it is for",
+   "book": "nashr-dabba",
+   "page": "1/256",
+   "quote": "فهو لا يقبل مصانعة ولا يدارى باحسان ولا يقبل رشوة ولا يؤثر فيه جميل بخلاف العدو الظاهر من جنس الانسان",
+   "says": "That enemy accepts no flattery and no bribe, and no kindness or favour moves him, unlike the visible enemy among people."
+  },
+  {
+   "id": "istiadhah.purpose-verses",
+   "scope": "What it is for",
+   "book": "nashr-dabba",
+   "page": "1/256",
+   "quote": "كما دلت عليه الآى الثلاث من القرآن التى أرشد فيها إلى رد العدو الانسانى والشيطانى فقال تعالى فى الاعراف (خذ العفو وأمر بالعرف وأعرض عن الجاهلين) فهذا ما يتعلق بالعدو الانسانى ثم قال (وإما ينزغنك من الشيطان نزغ فاستعذ بالله) الآية. وقال فى المؤمنون (ادفع بالتى هى أحسن السيئة) ثم قال (وقل رب أعوذ بك) الآية. وقال فى فصلت (ادفع بالتى هى أحسن فاذا الذى بينك وبينه عداوة) الآيات",
+   "says": "Three places in the Quran show this: 7:199-200, 23:96-97 and 41:34-36. A human enemy is answered with what is better, and from Satan one seeks refuge."
+  },
+  {
+   "id": "istiadhah.purpose-poem",
+   "scope": "What it is for",
+   "book": "nashr-dabba",
+   "page": "1/256-257",
+   "quote": "وقلت فى ذلك وفيه أحسن الاكتفاء وأملح الاقتفاء: شيطاننا المغوى عدو فاعتصم بالله منه والتجى وتعوذ وعدوك الإنسى دار وداده تملكه وادفع بالتى فإذا الذى",
+   "says": "Two verses by Ibn al-Jazarī on this. Satan is an enemy: hold to God against him and seek refuge. With your human enemy be gentle, and you will win him, and answer with what is better. The second verse breaks off at the words of 41:34. He praises his own verses for this breaking off (iktifāʾ) and for the way they follow the Quran (iqtifāʾ)."
+  },
+  {
+   "id": "istiadhah.ibn-mihran-book-ghayah",
+   "scope": "Books on it",
+   "book": "ghayah-sharaf-1429",
+   "page": "1/92",
+   "quote": "مؤلف كتاب الغاية في العشر ومذهب حمزة في الهمز في الوقف وكتاب طبقات القراء وكتاب المدات وكتاب الاستعاذة بحججها وكتاب الشامل",
+   "says": "Ibn Mihrān (Aḥmad ibn al-Ḥusayn) wrote a book on seeking refuge, with its proofs. The page names his other works too: al-Ghāyah on the ten readings, the way of Ḥamzah in stopping on the hamzah, Ṭabaqāt al-Qurrāʾ, al-Maddāt and al-Shāmil."
+  },
+  {
+   "id": "istiadhah.hamzah-light-tayyibah",
+   "scope": "How the words sound: the hamzah",
+   "book": "tayyibah-zubi-1414",
+   "page": "36",
+   "verse": "85-86",
+   "quote": "فرققن مستفلًا من أحرف وحاذرن تفخيم لفظ الألف كهمز ألحمد أعوذ إهدنا ألله",
+   "says": "The poem names the hamzah of aʿūdhu among the letters to be kept light, with that of al-ḥamd, ihdinā and Allāh. It names the word aʿūdhu in general. It does not speak of seeking refuge before a recitation."
+  },
+  {
+   "id": "istiadhah.hamzah-light",
+   "scope": "How the words sound: the hamzah",
+   "book": "nashr-dabba",
+   "page": "1/216",
+   "quote": "فإن كان حرفا مجانسها أو مقاربها كان التحفظ بسهولتها أشد، وبترقيقها أوكد نحو: اهدنا، أعوذ، أعطى، أحطت، أحق، فكثير من الناس ينطق بها فى ذلك كالمتهوع",
+   "says": "The hamzah that begins aʿūdhu stands before a letter that is sounded close to it. It needs more care there to be said easily and lightly. Many people say it like one who retches."
+  },
+  {
+   "id": "istiadhah.imalah-warsh-jamal",
+   "scope": "How the words sound: imālah",
+   "book": "jamal-atiyyah-1418",
+   "page": "580",
+   "quote": "وروي عن ورش الإمالة في أعوذ بالله، وليس ذلك من رواية المصريين، ولا المدنيين عنه",
+   "says": "Imālah in aʿūdhu billāh is reported from Warsh, but not by his Egyptian or Madinan transmitters."
+  },
+  {
+   "id": "istiadhah.imalah-kisai-jamal",
+   "scope": "How the words sound: imālah",
+   "book": "jamal-atiyyah-1418",
+   "page": "580",
+   "quote": "وكذلك روي عن الكسائي في بعض طرق قتيبة عنه",
+   "says": "The same imālah is reported from al-Kisāʾī by some of the routes of Qutaybah, who is not one of the twenty transmitters."
   }
  ],
  "left": [
-  "Who reports each of the eight longer wordings, in al-Nashr, pages 1/249-251.",
-  "What the commentaries say on verse 99 of al-Shāṭibiyyah.",
-  "The words of Ṭayyibat al-Nashr itself. For its path, al-Nashr is cited."
+  "Whether the longer wordings of al-Nashr 1/249-251 come by the ways of that book.",
+  "Who al-Azraq ibn al-Ṣabbāḥ is, from whom al-Nashr 1/249 has the first longer wording (m0035).",
+  "Whether the works from which al-Nashr 1/250 has the third longer wording give it to Ḥamzah or to Khalaf in his own choice. The editor of the King Fahd edition says the second of one of them.",
+  "What was said aloud at \"the heads of its eighths\" (al-Nashr 1/252).",
+  "Whether \"likewise\" at al-Nashr 1/252 means that al-Ahwāzī too is alone in his report from Warsh.",
+  "Whether \"in his own choice\" at al-Nashr 1/253 is the choice of Khalaf, as we understand it.",
+  "What \"both\" means in the report of Khallād (al-Nashr 1/253): al-Fātiḥah and the rest of the Quran, or these words and the basmalah.",
+  "The report from Mālik in Aḥkām al-Qurʾān of Ibn al-ʿArabī has not been compared (al-Nashr 1/255, m0038).",
+  "How the two cases of the hadith of Jibrīl differ (al-Nashr 1/256).",
+  "In which case one seeks refuge again by the view told last at al-Nashr 1/259, and what is argued for it.",
+  "Whether the sentences of al-Dānī that Taḥbīr al-Taysīr keeps, pp. 181-183, on the words, on the practice and on the other readers, cover the three as well.",
+  "Whom \"the group\" means in Jamāl al-Qurrāʾ, p. 579.",
+  "Whether \"inna\" in both manuscripts of Jamāl al-Qurrāʾ, p. 580, is a slip or the end of a longer wording.",
+  "What al-Nawawī says of the wording in al-Tibyān, to which the editor of al-Taysīr points (p. 123)."
  ]
 }

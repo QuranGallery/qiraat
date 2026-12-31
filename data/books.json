@@ -193,6 +193,45 @@
    "built_on": [],
    "volumes": 1,
    "paths": []
+  },
+  {
+   "id": "ibraz-awad",
+   "title": "Ibrāz al-Maʿānī min Ḥirz al-Amānī",
+   "author": "abu-shamah",
+   "editor": "Ibrāhīm ʿAṭwah ʿAwaḍ",
+   "publisher": "Dār al-Kutub al-ʿIlmiyyah",
+   "edition": "no year printed",
+   "confirmed": "title page",
+   "examined": false,
+   "built_on": [],
+   "volumes": 1,
+   "paths": []
+  },
+  {
+   "id": "nuwayri-basallum-1424",
+   "title": "Sharḥ Ṭayyibat al-Nashr fī al-Qirāʾāt al-ʿAshr",
+   "author": "al-nuwayri",
+   "editor": "Majdī Muḥammad Surūr Saʿd Bāsallūm",
+   "publisher": "Dār al-Kutub al-ʿIlmiyyah, Beirut",
+   "edition": "1st, 1424/2003",
+   "confirmed": "title page",
+   "examined": false,
+   "built_on": [],
+   "volumes": 2,
+   "paths": []
+  },
+  {
+   "id": "tirmidhi-maruf-1996",
+   "title": "al-Jāmiʿ al-Kabīr",
+   "author": "al-tirmidhi",
+   "editor": "Bashshār ʿAwwād Maʿrūf",
+   "publisher": "Dār al-Gharb al-Islāmī, Beirut",
+   "edition": "1st, 1996",
+   "confirmed": "title page",
+   "examined": false,
+   "built_on": [],
+   "volumes": 6,
+   "paths": []
   }
  ]
 }

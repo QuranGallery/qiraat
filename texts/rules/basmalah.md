@@ -4,7 +4,7 @@
 
 Made by `scripts/texts.py` from `data/`.
 
-**bold**: verified. *(d)*: disputed. No mark: unverified, which is every reading that rests on one family of books. **?**: not known yet. ⁺ after a way: a book of another route, which does not depend on the books of this path, gives it too. Ways in square brackets are not of this path: a book of another route gives them to this reader, or (*wrong*) mentions them and calls them wrong.
+**bold**: verified. *(d)*: disputed. No mark: unverified, which is every reading that rests on one family of books. **?**: not known yet. ⁺ after a way: a book of another route, which does not depend on the books of this path, gives it too. Ways in square brackets are not of this path: a book of another route, or a report whose route is not known, gives them to this reader, or (*wrong*) a book mentions them and calls them wrong.
 
 ## What is said between two surahs
 

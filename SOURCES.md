@@ -95,6 +95,7 @@ section 2), so no status rests on them. *Al-Bayān* is cited for the verse ends 
 | *Itḥāf Fuḍalāʾ al-Bashar* | al-Bannāʾ (1117) | Shaʿbān Muḥammad Ismāʿīl | ʿĀlam al-Kutub, Beirut, and Maktabat al-Kulliyyāt al-Azhariyyah, Cairo | 1st, 1407/1987 |
 | *al-Maṣāḥif* | Ibn Abī Dāwūd (316) | Muḥibb al-Dīn Wāʿiẓ | Dār al-Bashāʾir al-Islāmiyyah, Beirut | 2nd, 1423/2002 |
 | *Irshād al-Mubtadī wa-Tadhkirat al-Muntahī* | al-Qalānisī (521) | ʿUmar Ḥamdān al-Kubaysī | master's thesis, Umm al-Qurā University, Makkah | 1403-1404 |
+| *al-Jāmiʿ al-Kabīr*, a collection of hadith | al-Tirmidhī (279) | Bashshār ʿAwwād Maʿrūf | Dār al-Gharb al-Islāmī, Beirut | 1st, 1996, six volumes; the title pages of volumes 1, 5 and 6 have been read |
 
 ### Manuscripts
 

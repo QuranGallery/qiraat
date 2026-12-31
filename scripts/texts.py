@@ -15,10 +15,10 @@ LABEL = ("**A draft. Not for recitation, teaching or printing.** No scholar has 
 RULE_LABEL = "**A draft.** No scholar has reviewed this page."
 KEY = ("**bold**: verified. *(d)*: disputed. No mark: unverified, which is every reading that rests on one family of books. **?**: not known yet. "
        "⁺ after a way: a book of another route, which does not depend on the books of this path, gives it too. "
-       "Ways in square brackets are not of this path: a book of another route gives them to this reader, or (*wrong*) mentions them and calls them wrong.")
+       "Ways in square brackets are not of this path: a book of another route, or a report whose route is not known, gives them to this reader, or (*wrong*) a book mentions them and calls them wrong.")
 LONG_KEY = KEY.replace("after a way:", "after a reader:").replace("gives it too.", "gives him this way too.").replace(
-    "Ways in square brackets are not of this path: a book of another route gives them to this reader, or (*wrong*) mentions them and calls them wrong.",
-    "A reader in square brackets does not have the way by this path: a book of another route gives it to him, or (*wrong*) mentions it from him and calls it wrong.")
+    "Ways in square brackets are not of this path: a book of another route, or a report whose route is not known, gives them to this reader, or (*wrong*) a book mentions them and calls them wrong.",
+    "A reader in square brackets does not have the way by this path: a book of another route, or a report whose route is not known, gives it to him, or (*wrong*) a book mentions it from him and calls it wrong.")
 NAMES = {
     "nafi": "Nāfiʿ", "ibn-kathir": "Ibn Kathīr", "abu-amr": "Abū ʿAmr", "ibn-amir": "Ibn ʿĀmir", "asim": "ʿĀṣim", "hamzah": "Ḥamzah",
     "kisai": "al-Kisāʾī", "abu-jafar": "Abū Jaʿfar", "yaqub": "Yaʿqūb", "khalaf": "Khalaf (one of the ten)",
