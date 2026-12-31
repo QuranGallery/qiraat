@@ -286,7 +286,7 @@ fortieth page, not on every page.
 | *Sharḥ ʿAqīlat Atrāb al-Qaṣāʾid* | Muḥammad ibn al-Qaffāl (alive in 628) | ʿAbd Allāh ibn Ḥasan al-Shatwī al-Maghribī | none: a typed copy of a manuscript of King Saud University | finished in 1432 |
 | *Risālah fī Ḥukm al-Samāʿ wa-fī Wujūb Kitābat al-Muṣḥaf bil-Rasm al-ʿUthmānī* | ʿAlī al-Nūrī al-Ṣafāqusī (1118) | Muḥammad Maḥfūẓ | Dār al-Gharb al-Islāmī, Beirut | 1406/1986 |
 | *Fatḥ al-Mannān al-Marwī bi-Mawrid al-Ẓamʾān* | ʿAbd al-Wāḥid ibn ʿĀshir (1040) | ʿAbd al-Karīm Būghazālah | Dār Ibn al-Ḥafṣī | 1st, 1436/2016, two volumes |
-| *Fatḥ al-Mannān*, the same book: the study and the first section of part one | ʿAbd al-Wāḥid ibn ʿĀshir (1040) | ʿAbd al-Salām al-Habṭī al-Idrīsī | thesis, Mohammed V University, Rabat | 1995-1996 |
+| *Fatḥ al-Mannān*, the same book: the study and the first section of part one | ʿAbd al-Wāḥid ibn ʿĀshir (1040) | ʿAbd al-Salām al-Habṭī al-Idrīsī | thesis, Mohammed V University, Rabat | 1995-1996; p. 91 is missing in our copy |
 | *Mawrid al-Ẓamʾān*, with *al-Dhayl* on vowel signs, and *al-Iʿlān* of Ibn ʿĀshir, another edition, with a list of the readings of the copies | al-Kharrāz | Ashraf Muḥammad Fuʾād Ṭalʿat | Maktabat al-Imām al-Bukhārī, Cairo | 2nd, 1434/2013 |
 | *Ḥullat al-Aʿyān ʿalá ʿUmdat al-Bayān*, on the poem of al-Kharrāz on the vowel signs | al-Shūshāwī (899) | Būbakr al-Ṣiddīq Dhahabī | doctoral thesis, University of El Oued | 1444-1445/2023-2024 |
 | *Dhayl Mawrid al-Ẓamʾān*, the part on the vowel signs | al-Kharrāz (718) | Muṣṭafá al-Baḥyāwī | Muʾassasat Muḥammad al-Sādis li-Nashr al-Muṣḥaf al-Sharīf, Mohammedia | 1st, 1435/2013 |
@@ -304,6 +304,7 @@ fortieth page, not on every page.
 | *Mubayyin al-Mashhūr wal-Khaṭaʾ fī al-Masṭūr*, a poem of 323 lines | Aḥmad ibn Muḥammad al-Ḥājī (1251) | Sakīnah al-Dhahabī | typescript, no publisher | finished in 1441; the editor took lines 92-323 from the author's commentary and from single leaves |
 | Three poems on spelling and vowel signs: *al-Jawhar al-Munaẓẓam*, a poem on the signs, and *al-Qawl al-Muʿadd* | Aḥmad ibn Muḥammad al-Ḥājī al-ʿAbdalī (1251) | Jumʿah ibn ʿAbd Allāh al-Kaʿbī | Dār al-Isrāʾ, Nouakchott | 1st, 1444/2023 |
 | *Matn al-Danfāsī fī al-Rasm wal-Ḍabṭ*, a poem of 397 lines | Muḥammad Ibrāhīm al-Danfāsī | written out by Yūsuf Ramaḍān al-Hinshīrī | Shukrī Aḥmad Ḥammādī | dated 25 December 1984; pp. 105-133 of a larger volume |
+| *al-Tashīl fī Rasm wa-Ḍabṭ Baʿḍ Kalimāt al-Tanzīl*, with three poems: *Tadhkirat al-Wildān fī Ḥadhf al-Ishārah li-Kalimāt al-Qurʾān* of Aḥmad Muḥammad Ḥammādī al-Hinshīrī, finished in Rajab 1366, on the spelling of al-Dānī; *al-Jawhar al-Laṭīf fī Maʿrifat al-Maḥdhūf min al-Ālīf* of ʿAlī al-Jakānī; and the poem of al-Danfāsī | Shukrī Aḥmad Ḥammādī | written out by Yūsuf Ramaḍān al-Hinshīrī | World Islamic Call Society; printed in Casablanca | no year of printing; 129 pages; p. 75 is missing in our copy, but its lines stand in our separate copy of *Tadhkirat al-Wildān* |
 | *Kitāb al-Khaṭṭ*, on Arabic spelling | Abū Bakr ibn al-Sarrāj (316) | ʿAbd al-Ḥusayn Muḥammad | a journal not named on the pages, pp. 103-134 | not printed |
 | *Turāth al-Farrāʾ fī Rasm al-Muṣḥaf al-Sharīf*, collected from his *Maʿānī al-Qurʾān*, a study | Ḥātim ibn ʿAbd al-Raḥīm Āl Jalāl al-Tamīmī | none | *Tibyān*, no. 13, pp. 343-408 | 1434 |
 | *Ẓawāhir al-Rasm al-Mukhtalaf fīhā*, on the spellings in which today's muṣḥafs of the East and of the Maghrib differ, a study | Muḥammad Shafāʿat Rabbānī | none | *Tibyān*, no. 19, pp. 469-532 | 1436 |
@@ -401,7 +402,7 @@ fortieth page, not on every page.
 | *al-Muktafá fī al-Waqf wal-Ibtidā* | al-Dānī (444) | Yūsuf al-Marʿashlī | Muʾassasat al-Risālah, Beirut | 2nd, 1407/1987 |
 | *al-Muktafá fī al-Waqf wal-Ibtidā* | al-Dānī (444) | Jamāl al-Dīn Sharaf | Dār al-Ṣaḥābah, Ṭanṭā | 1427/2006 |
 | *Niẓām al-Adāʾ fī al-Waqf wal-Ibtidāʾ* | Ibn al-Ṭaḥḥān | ʿAlī Ḥusayn al-Bawwāb | Maktabat al-Maʿārif, Riyadh | not printed |
-| *al-Murshid* | al-ʿUmānī | Hind bint Manṣūr al-ʿAbdalī; Muḥammad ibn Ḥamūd ibn Muḥammad al-Azwarī | two master's theses, Umm al-Qurā University | 1423; our copy has the start to al-Baqarah 209 and al-Māʾidah to the end; al-Baqarah 210 to the end of al-Nisāʾ is missing |
+| *al-Murshid* | al-ʿUmānī | Hind bint Manṣūr al-ʿAbdalī; Muḥammad ibn Ḥamūd ibn Muḥammad al-Azwarī | two master's theses, Umm al-Qurā University | 1423; our copy has the start to al-Baqarah 209 and al-Māʾidah to the end; al-Baqarah 210 to the end of al-Nisāʾ is missing; pp. 153 (al-Aʿrāf 150-156), 325 (al-Naḥl 52-56) and 693 (al-Jāthiyah 9-17) of the second thesis are missing in both of our copies |
 | *ʿIlal al-Wuqūf* | al-Sajāwandī (560) | Muḥammad al-ʿĪdī | Maktabat al-Rushd, Riyadh | 2nd, 1427/2006 |
 | *Mukhtaṣar al-Muktafá* | al-Jūbānī (856) | Marām Yankṣār | master's thesis, Umm al-Qurā University | 1433-1434; from al-Kahf to the end |
 | *Mukhtaṣar al-Muktafá* | al-Jūbānī (856) | Ālāʾ al-Barakātī | master's thesis, Umm al-Qurā University | 1433-1434; from the start to al-Isrāʾ |
@@ -637,7 +638,7 @@ fortieth page, not on every page.
 | *al-Tamhīd fī Maʿrifat al-Tajwīd* | Abū al-ʿAlāʾ al-ʿAṭṭār (569) | Ghānim Qaddūrī al-Ḥamad | Dār ʿAmmār, Amman | 1st, 1420/2000 |
 | *al-Mūḍiḥ fī al-Tajwīd* | ʿAbd al-Wahhāb al-Qurṭubī (461) | Ghānim Qaddūrī al-Ḥamad | Dār ʿAmmār, Amman | 1st, 1421/2000 |
 | *Jamāl al-Qurrāʾ* | al-Sakhāwī (643) | ʿAlī Ḥusayn al-Bawwāb | Maktabat al-Turāth, Makkah | 1st, 1408/1987, two parts |
-| *ʿAlam al-Dīn al-Sakhāwī wa-Kitābuh Jamāl al-Qurrāʾ*, a study | ʿAbd Allāh al-Muʿaytiq | none | master's thesis, Umm al-Qurā University | 1421 |
+| *ʿAlam al-Dīn al-Sakhāwī wa-Kitābuh Jamāl al-Qurrāʾ*, a study | ʿAbd Allāh al-Muʿaytiq | none | master's thesis, Umm al-Qurā University | 1421; pp. 218-219 are missing in our copy |
 | *al-Ishārāt fī Shawādhdh al-Qirāʾāt* | al-Suyūṭī (911) | ʿAbd al-Ḥakīm al-Anīs | *Majallat al-Aḥmadiyyah*, no. 17 | Jumādá I 1425 |
 | *Juzʾ fīh Qirāʾāt al-Nabī* | Abū ʿUmar al-Dūrī (246) | Ḥikmat Bashīr Yāsīn | Maktabat al-Dār, Madinah | 1st, 1408/1988 |
 | *Kitāb al-Ḥujaj*, what is left of it in quotations | Abū Maʿshar al-Ṭabarī (478) | Ghānim Qaddūrī al-Ḥamad | Dār ʿAmmār, Amman | 1st, 1431/2010 |
