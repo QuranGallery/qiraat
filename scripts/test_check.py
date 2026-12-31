@@ -9,7 +9,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
 import surahs  # noqa: E402
 import texts  # noqa: E402
-from check import READINGS, check, independent, link_status, open_ends, same_page, stated_type  # noqa: E402
+from check import READINGS, check, independent, link_status, open_ends, page_error, same_page, stated_type  # noqa: E402
 
 DATA = Path(__file__).parent.parent / "data"
 
@@ -1372,6 +1372,9 @@ class Checks(unittest.TestCase):
     def test_pages(self):
         for a, b, same in (("1/133", "1/133-134", True), ("70", "70", True), ("1/70", "2/70", False), ("1/133-134", "1/135", False), ("70", "1/70", False)):
             self.assertEqual(same_page(a, b), same, (a, b))
+        plain, study = {"id": "x", "volumes": 1}, {"id": "x", "volumes": 1, "study": True}
+        for page, book, right in (("1/175", study, True), ("175", study, True), ("2/175", study, False), ("1/175", plain, False), ("175", plain, True)):
+            self.assertEqual(page_error(page, book) is None, right, (page, book))
 
     def test_type(self):
         link = lambda *e: {"evidence": [dict(zip(("says", "reported", "denies"), x)) for x in e]}

@@ -28,7 +28,7 @@ READINGS = {  # the ten and their twenty transmitters: identifier -> person
 }
 STATUSES = {"unknown", "disputed", "verified", "unverified"}
 FIELDS = {  # file: (required, optional)
-    "books": ({"id", "title", "author", "editor", "publisher", "edition", "confirmed", "examined", "built_on", "volumes", "paths"}, set()),
+    "books": ({"id", "title", "author", "editor", "publisher", "edition", "confirmed", "examined", "built_on", "volumes", "paths"}, {"study"}),
     "people": ({"id", "ar", "en"}, set()),
     "readings": ({"id", "person"}, set()),
     "links": ({"from", "to", "type", "evidence", "status"}, set()),
@@ -68,6 +68,8 @@ def page_error(text, book):
     volume, first, last = pages(text)
     if first > last:
         return f"'{text}' runs backwards"
+    if book.get("study") and volume == "1":
+        return None
     if (book["volumes"] > 1) != bool(volume) or (volume and int(volume) > book["volumes"]):
         return f"'{text}' has the wrong volume for '{book['id']}'"
     return None
@@ -183,7 +185,7 @@ def check(folder):
         for f in sorted(item.keys() - required - optional):
             errors.append(f"{where}: unknown field '{f}'")
         for f, v in item.items():
-            kind = int if f == "volumes" else list if f in ("evidence", "built_on", "paths") and not where.startswith("mistakes") else bool if f in ("examined", "denies", "reported") else str
+            kind = int if f == "volumes" else list if f in ("evidence", "built_on", "paths") and not where.startswith("mistakes") else bool if f in ("examined", "denies", "reported", "study") else str
             if type(v) is not kind or (kind is str and not v.strip()) or (f in ("built_on", "paths") and not all(isinstance(x, str) for x in v)):
                 errors.append(f"{where}: '{f}' is empty or of the wrong type")
             elif kind is str and text_error(v):

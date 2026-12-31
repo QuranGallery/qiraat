@@ -100,6 +100,8 @@ section 2), so no status rests on them. *Al-Bayān* is cited for the verse ends 
 | *al-Maṣāḥif* | Ibn Abī Dāwūd (316) | Muḥibb al-Dīn Wāʿiẓ | Dār al-Bashāʾir al-Islāmiyyah, Beirut | 2nd, 1423/2002 |
 | *Irshād al-Mubtadī wa-Tadhkirat al-Muntahī* | al-Qalānisī (521) | ʿUmar Ḥamdān al-Kubaysī | master's thesis, Umm al-Qurā University, Makkah | 1403-1404 |
 | *al-Jāmiʿ al-Kabīr*, a collection of hadith | al-Tirmidhī (279) | Bashshār ʿAwwād Maʿrūf | Dār al-Gharb al-Islāmī, Beirut | 1st, 1996, six volumes; the title pages of volumes 1, 5 and 6 have been read |
+| *Sunan Abī Dāwūd*, a collection of hadith | Abū Dāwūd al-Sijistānī (275) | Muḥammad Muḥyī al-Dīn ʿAbd al-Ḥamīd | al-Maktabah al-ʿAṣriyyah, Sidon and Beirut | no edition number or year on the title pages; four volumes; the title pages of volumes 1 and 4 have been read |
+| *Sunan Abī Dāwūd*, a collection of hadith | Abū Dāwūd al-Sijistānī (275) | Shuʿayb al-Arnaʾūṭ and Muḥammad Kāmil Qarah Balalī; in volume 7 also ʿAbd al-Laṭīf Ḥirz Allāh | Dār al-Risālah al-ʿĀlamiyyah | 1st, a special printing, 1430/2009; the title pages of volumes 1 and 7 have been read |
 
 ### Manuscripts
 
