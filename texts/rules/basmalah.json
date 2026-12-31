@@ -11,7 +11,7 @@
        "evidence": [
         0,
         3,
-        9
+        12
        ],
        "agrees": []
       }
@@ -24,8 +24,8 @@
       "basmalah": {
        "status": "unverified",
        "evidence": [
-        11,
-        18
+        14,
+        21
        ],
        "agrees": []
       },
@@ -35,8 +35,9 @@
         1,
         4,
         5,
-        10,
-        17
+        8,
+        13,
+        20
        ],
        "agrees": []
       },
@@ -44,8 +45,8 @@
        "status": "unverified",
        "evidence": [
         5,
-        10,
-        16
+        13,
+        19
        ],
        "agrees": []
       }
@@ -60,7 +61,7 @@
        "evidence": [
         0,
         3,
-        9
+        12
        ],
        "agrees": []
       }
@@ -75,7 +76,7 @@
        "evidence": [
         0,
         3,
-        9
+        12
        ],
        "agrees": []
       }
@@ -91,8 +92,9 @@
         1,
         4,
         5,
-        10,
-        13
+        8,
+        13,
+        16
        ],
        "agrees": []
       },
@@ -100,8 +102,9 @@
        "status": "unverified",
        "evidence": [
         5,
-        10,
-        12
+        9,
+        13,
+        15
        ],
        "agrees": []
       }
@@ -117,8 +120,9 @@
         1,
         4,
         5,
-        10,
-        13
+        8,
+        13,
+        16
        ],
        "agrees": []
       },
@@ -126,8 +130,9 @@
        "status": "unverified",
        "evidence": [
         5,
-        10,
-        12
+        9,
+        13,
+        15
        ],
        "agrees": []
       }
@@ -150,8 +155,9 @@
         1,
         4,
         5,
-        10,
-        15
+        8,
+        13,
+        18
        ],
        "agrees": []
       },
@@ -159,8 +165,8 @@
        "status": "unverified",
        "evidence": [
         5,
-        10,
-        14
+        13,
+        17
        ],
        "agrees": []
       }
@@ -183,8 +189,9 @@
         1,
         4,
         5,
-        10,
-        15
+        8,
+        13,
+        18
        ],
        "agrees": []
       },
@@ -192,8 +199,8 @@
        "status": "unverified",
        "evidence": [
         5,
-        10,
-        14
+        13,
+        17
        ],
        "agrees": []
       }
@@ -208,7 +215,7 @@
        "evidence": [
         0,
         3,
-        9
+        12
        ],
        "agrees": []
       }
@@ -223,7 +230,7 @@
        "evidence": [
         0,
         3,
-        9
+        12
        ],
        "agrees": []
       }
@@ -238,7 +245,7 @@
        "evidence": [
         1,
         4,
-        10
+        13
        ],
        "agrees": []
       }
@@ -253,7 +260,7 @@
        "evidence": [
         1,
         4,
-        10
+        13
        ],
        "agrees": []
       }
@@ -268,7 +275,7 @@
        "evidence": [
         0,
         3,
-        9
+        12
        ],
        "agrees": []
       }
@@ -283,7 +290,7 @@
        "evidence": [
         0,
         3,
-        9
+        12
        ],
        "agrees": []
       }
@@ -297,7 +304,7 @@
        "status": "unverified",
        "evidence": [
         3,
-        19
+        22
        ],
        "agrees": []
       }
@@ -311,7 +318,7 @@
        "status": "unverified",
        "evidence": [
         3,
-        19
+        22
        ],
        "agrees": []
       }
@@ -326,7 +333,7 @@
        "evidence": [
         4,
         5,
-        21
+        24
        ],
        "agrees": []
       },
@@ -334,7 +341,7 @@
        "status": "unverified",
        "evidence": [
         5,
-        21
+        24
        ],
        "agrees": []
       }
@@ -349,7 +356,7 @@
        "evidence": [
         4,
         5,
-        21
+        24
        ],
        "agrees": []
       },
@@ -357,7 +364,7 @@
        "status": "unverified",
        "evidence": [
         5,
-        21
+        24
        ],
        "agrees": []
       }
@@ -371,7 +378,7 @@
        "status": "unverified",
        "evidence": [
         4,
-        21
+        24
        ],
        "agrees": []
       }
@@ -385,7 +392,7 @@
        "status": "unverified",
        "evidence": [
         4,
-        21
+        24
        ],
        "agrees": []
       }
@@ -400,7 +407,9 @@
       "basmalah": {
        "status": "unverified",
        "evidence": [
-        22
+        25,
+        29,
+        33
        ],
        "agrees": []
       }
@@ -413,22 +422,29 @@
       "basmalah": {
        "status": "unverified",
        "evidence": [
-        22,
-        24
+        25,
+        27,
+        29,
+        33,
+        36
        ],
        "agrees": []
       },
       "sakt": {
        "status": "unverified",
        "evidence": [
-        24
+        27,
+        31,
+        36
        ],
        "agrees": []
       },
       "wasl": {
        "status": "unverified",
        "evidence": [
-        24
+        27,
+        30,
+        36
        ],
        "agrees": []
       }
@@ -441,7 +457,9 @@
       "basmalah": {
        "status": "unverified",
        "evidence": [
-        22
+        25,
+        29,
+        33
        ],
        "agrees": []
       }
@@ -454,7 +472,9 @@
       "basmalah": {
        "status": "unverified",
        "evidence": [
-        22
+        25,
+        29,
+        33
        ],
        "agrees": []
       }
@@ -467,21 +487,28 @@
       "basmalah": {
        "status": "unverified",
        "evidence": [
-        24
+        27,
+        29,
+        36
        ],
        "agrees": []
       },
       "sakt": {
        "status": "unverified",
        "evidence": [
-        24
+        27,
+        31,
+        36
        ],
        "agrees": []
       },
       "wasl": {
        "status": "unverified",
        "evidence": [
-        24
+        27,
+        30,
+        32,
+        36
        ],
        "agrees": []
       }
@@ -494,21 +521,28 @@
       "basmalah": {
        "status": "unverified",
        "evidence": [
-        24
+        27,
+        29,
+        36
        ],
        "agrees": []
       },
       "sakt": {
        "status": "unverified",
        "evidence": [
-        24
+        27,
+        31,
+        36
        ],
        "agrees": []
       },
       "wasl": {
        "status": "unverified",
        "evidence": [
-        24
+        27,
+        30,
+        32,
+        36
        ],
        "agrees": []
       }
@@ -521,21 +555,28 @@
       "basmalah": {
        "status": "unverified",
        "evidence": [
-        24
+        27,
+        29,
+        36
        ],
        "agrees": []
       },
       "sakt": {
        "status": "unverified",
        "evidence": [
-        24
+        27,
+        31,
+        36
        ],
        "agrees": []
       },
       "wasl": {
        "status": "unverified",
        "evidence": [
-        24
+        27,
+        30,
+        32,
+        36
        ],
        "agrees": []
       }
@@ -548,21 +589,28 @@
       "basmalah": {
        "status": "unverified",
        "evidence": [
-        24
+        27,
+        29,
+        36
        ],
        "agrees": []
       },
       "sakt": {
        "status": "unverified",
        "evidence": [
-        24
+        27,
+        31,
+        36
        ],
        "agrees": []
       },
       "wasl": {
        "status": "unverified",
        "evidence": [
-        24
+        27,
+        30,
+        32,
+        36
        ],
        "agrees": []
       }
@@ -575,7 +623,9 @@
       "basmalah": {
        "status": "unverified",
        "evidence": [
-        22
+        25,
+        29,
+        33
        ],
        "agrees": []
       }
@@ -588,7 +638,9 @@
       "basmalah": {
        "status": "unverified",
        "evidence": [
-        22
+        25,
+        29,
+        33
        ],
        "agrees": []
       }
@@ -601,7 +653,10 @@
       "wasl": {
        "status": "unverified",
        "evidence": [
-        22
+        25,
+        30,
+        32,
+        34
        ],
        "agrees": []
       }
@@ -614,7 +669,10 @@
       "wasl": {
        "status": "unverified",
        "evidence": [
-        22
+        25,
+        30,
+        32,
+        34
        ],
        "agrees": []
       }
@@ -627,7 +685,9 @@
       "basmalah": {
        "status": "unverified",
        "evidence": [
-        22
+        25,
+        29,
+        33
        ],
        "agrees": []
       }
@@ -640,7 +700,9 @@
       "basmalah": {
        "status": "unverified",
        "evidence": [
-        22
+        25,
+        29,
+        33
        ],
        "agrees": []
       }
@@ -653,7 +715,9 @@
       "basmalah": {
        "status": "unverified",
        "evidence": [
-        22
+        25,
+        29,
+        33
        ],
        "agrees": []
       }
@@ -666,7 +730,9 @@
       "basmalah": {
        "status": "unverified",
        "evidence": [
-        22
+        25,
+        29,
+        33
        ],
        "agrees": []
       }
@@ -679,21 +745,28 @@
       "basmalah": {
        "status": "unverified",
        "evidence": [
-        24
+        27,
+        29,
+        36
        ],
        "agrees": []
       },
       "sakt": {
        "status": "unverified",
        "evidence": [
-        24
+        27,
+        31,
+        36
        ],
        "agrees": []
       },
       "wasl": {
        "status": "unverified",
        "evidence": [
-        24
+        27,
+        30,
+        32,
+        36
        ],
        "agrees": []
       }
@@ -706,21 +779,28 @@
       "basmalah": {
        "status": "unverified",
        "evidence": [
-        24
+        27,
+        29,
+        36
        ],
        "agrees": []
       },
       "sakt": {
        "status": "unverified",
        "evidence": [
-        24
+        27,
+        31,
+        36
        ],
        "agrees": []
       },
       "wasl": {
        "status": "unverified",
        "evidence": [
-        24
+        27,
+        30,
+        32,
+        36
        ],
        "agrees": []
       }
@@ -733,14 +813,20 @@
       "sakt": {
        "status": "unverified",
        "evidence": [
-        23
+        26,
+        28,
+        31,
+        35
        ],
        "agrees": []
       },
       "wasl": {
        "status": "unverified",
        "evidence": [
-        23
+        26,
+        30,
+        32,
+        35
        ],
        "agrees": []
       }
@@ -753,14 +839,20 @@
       "sakt": {
        "status": "unverified",
        "evidence": [
-        23
+        26,
+        28,
+        31,
+        35
        ],
        "agrees": []
       },
       "wasl": {
        "status": "unverified",
        "evidence": [
-        23
+        26,
+        30,
+        32,
+        35
        ],
        "agrees": []
       }
