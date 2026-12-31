@@ -23,13 +23,13 @@
   },
   {
    "id": "m0003",
-   "kind": "copyist",
+   "kind": "author",
    "book": "nashr-dabba",
    "page": "1/155",
    "as_it_stands": "أبى عمرو حفص بن سليمان",
    "correction": "أبى عمر حفص بن سليمان",
    "state": "suspected",
-   "evidence": "al-Sabʿah (1972), p. 96: أبى عمر البزاز وهو حفص بن سليمان. The King Fahd edition of al-Nashr (1435), p. 413, has عمرو too, and its note 6 says that all the manuscripts have it, while the books on his life have أبو عمر. So it is not a mistake of the print."
+   "evidence": "al-Sabʿah (1972), p. 96: أبى عمر البزاز وهو حفص بن سليمان. The King Fahd edition of al-Nashr (1435), p. 413, has عمرو too, and its note 6 says that all the manuscripts have it, while the books on his life have أبو عمر. So it is not a mistake of the print. No manuscript that differs is known, so it is entered as a question about the author's own wording."
   },
   {
    "id": "m0004",
@@ -103,13 +103,13 @@
   },
   {
    "id": "m0011",
-   "kind": "copyist",
+   "kind": "author",
    "book": "nashr-dabba",
    "page": "1/165",
    "as_it_stands": "الحارث بن عبد الله الهمذانى",
    "correction": "الحارث بن عبد الله الهمدانى",
    "state": "suspected",
-   "evidence": "The same author in Ghāyat al-Nihāyah (Dār al-Ṣaḥābah) 1/311: الحارث بن عبد الله الهمداني الكوفي الأعور. The King Fahd edition of al-Nashr (1435), p. 443, has الهمذاني too, without a note. So it is not a mistake of the print alone."
+   "evidence": "The same author in Ghāyat al-Nihāyah (Dār al-Ṣaḥābah) 1/311: الحارث بن عبد الله الهمداني الكوفي الأعور. The King Fahd edition of al-Nashr (1435), p. 443, has الهمذاني too, and its note 3, on the man's life, says nothing of the spelling. So it is not a mistake of the print alone. No manuscript has been compared, so it is not known whether it comes from a copyist or from the author."
   },
   {
    "id": "m0012",
@@ -129,7 +129,7 @@
    "as_it_stands": "وعبد الرحمن بن أبي ليلى",
    "correction": "ومحمد بن عبد الرحمن بن أبي ليلى",
    "state": "suspected",
-   "evidence": "The page makes Ḥamzah recite to ʿAbd al-Raḥmān ibn Abī Laylá. The editor's footnote 4 says that this is unlikely, because ʿAbd al-Raḥmān died in 83 and Ḥamzah was born in 80, and that words may have been lost: Ḥamzah transmitted from his son Muḥammad. The same book, p. 68, has محمد بن عبد الرحمن بن أبي ليلى. No manuscript has been compared, so no link is entered from these words."
+   "evidence": "The page makes Ḥamzah recite to ʿAbd al-Raḥmān ibn Abī Laylá. The editor's footnote 4 says that this is unlikely, because ʿAbd al-Raḥmān died in 83 and Ḥamzah was born in 80, and that words may have been lost: Ḥamzah transmitted from his son Muḥammad. The same book, p. 68, has محمد بن عبد الرحمن بن أبي ليلى. No manuscript has been compared, so no link is entered from these words. That the words were lost in copying is the editor's guess."
   },
   {
    "id": "m0014",
@@ -139,7 +139,7 @@
    "as_it_stands": "وأبو عمرو يسقطهما معا",
    "correction": "وأبو عمرو يسقطها",
    "state": "suspected",
-   "evidence": "On two hamzahs in two words with the same vowel. The print says that Abū ʿAmr drops both. Taḥbīr al-Taysīr, ed. al-Quḍāh, p. 213, which follows this book, has يسقطها, the first only. Al-Nashr 1/382 also gives him the dropping of the first. No other edition of al-Taysīr has been compared yet."
+   "evidence": "On two hamzahs in two words with the same vowel. The print says that Abū ʿAmr drops both. Taḥbīr al-Taysīr, ed. al-Quḍāh, p. 213, which follows this book, has يسقطها, the first only. Al-Nashr 1/382 also gives him the dropping of the first of the two. No other edition of al-Taysīr has been compared yet."
   },
   {
    "id": "m0015",
@@ -159,7 +159,7 @@
    "as_it_stands": "خففت فى مذهب من يبدلها ولم تبدل لحركتها",
    "correction": "حققت فى مذهب من يبدلها ولم تبدل لحركتها",
    "state": "confirmed",
-   "evidence": "On a vowelless hamzah that takes a vowel from the next word. The sentence goes on: \"and is not turned, because of its vowel\", which asks for \"said in full\" and not for \"made light\". The King Fahd edition of al-Nashr (1435), p. 977, has حققت, and its note 5 names the misprint."
+   "evidence": "On a vowelless hamzah that is given a vowel because the next word begins with a vowelless letter, as in 6:39 and 42:24. The sentence goes on: \"and is not turned, because of its vowel\", which asks for \"said in full\" and not for \"made light\". The King Fahd edition of al-Nashr (1435), p. 977, has حققت, and its note 5 names the misprint."
   },
   {
    "id": "m0017",
@@ -189,7 +189,7 @@
    "as_it_stands": "ووال. وبان",
    "correction": "ووال وباق",
    "state": "confirmed",
-   "evidence": "Ibn Kathīr's four words with a yāʾ in stopping. The fourth is باق (16:96), named on page 136. The King Fahd edition of al-Nashr (1435), p. 1440, has باق, and its note 1 names the misprint."
+   "evidence": "Ibn Kathīr's four words with a yāʾ in stopping. The fourth is باق (16:96), which the same page lists before among the words of this kind. The King Fahd edition of al-Nashr (1435), p. 1440, has باق, and its note 1 names the misprint."
   },
   {
    "id": "m0020",
@@ -209,27 +209,197 @@
    "as_it_stands": "على سبيل الاضطرار والاختيار",
    "correction": "على سبيل الاضطرار والاختبار",
    "state": "confirmed",
-   "evidence": "The page says that one may not stop at these places by choice, so والاختيار, \"and by choice\", goes against its own words. The King Fahd edition of al-Nashr (1435), p. 1486, has والاختبار, \"and to be tested\", and its note 1 names the misprint."
+   "evidence": "The page says that one may not stop at these places by choice, so والاختيار, \"and by choice\", goes against its own words. The King Fahd edition of al-Nashr (1435), p. 1486, has والاختبار, \"and to be tested\", and its note 1 names the misprint. The note adds that one manuscript has the same slip. The word stands a second time lower on the page, in على وجه الاضطرار والاختيار; there too the King Fahd edition, p. 1487, has والاختبار, and its note 1 names the misprint."
   },
   {
    "id": "m0022",
    "kind": "print",
    "book": "nashr-dabba",
    "page": "2/130",
-   "as_it_stands": "وفى الفرقان (آمنون)",
-   "correction": "وفي الغرفات آمنون",
+   "as_it_stands": "وفى الفرقان (آمنون) وفى سبأ",
+   "correction": "وفي الغرفات آمنون في سبأ",
    "state": "confirmed",
-   "evidence": "The word is from 34:37, not from the surah al-Furqān. The King Fahd edition of al-Nashr (1435), p. 1424, has الغرفات آمنون, and its note 4 names the misprint."
+   "evidence": "The word is from 34:37, not from the surah al-Furqān. The King Fahd edition of al-Nashr (1435), p. 1424, has ﴿في الغرفات ءامنون﴾ في سبأ, and its note 4 names the misprint, with the second وفي as part of it."
   },
   {
    "id": "m0023",
-   "kind": "copyist",
+   "kind": "author",
    "book": "nashr-dabba",
    "page": "2/273",
    "as_it_stands": "فقرأ المدنيان وابن كثير وأبو عمرو وابن عامر بالنون",
    "correction": "فقرأ المدنيان وابن كثير وابن عامر بالنون",
    "state": "suspected",
    "evidence": "On ويذرهم (7:186). The same author gives Abū ʿAmr the yāʾ in Taḥbīr al-Taysīr, p. 381, and in Ṭayyibat al-Nashr, p. 76, verse 652. So do al-Taysīr p. 365, al-Shāṭibiyyah p. 56, al-Sabʿah p. 298 and al-Mabsūṭ p. 217. The King Fahd edition of al-Nashr (1435), p. 1713, names Abū ʿAmr too, without a note. So it is not a mistake of the print alone. No manuscript has been compared, so it is not known whether it comes from a copyist or from the author."
+  },
+  {
+   "id": "m0024",
+   "kind": "print",
+   "book": "nashr-dabba",
+   "page": "1/244",
+   "as_it_stands": "سعد الدين محمد بن مسعود ابن محمد الكارزينى",
+   "correction": "سعيد الدين محمد بن مسعود بن محمد الكازروني",
+   "state": "confirmed",
+   "evidence": "The King Fahd edition of al-Nashr (1435), p. 627, has Saʿīd al-Dīn and al-Kāzarūnī. Its notes 5 and 6 name both misprints."
+  },
+  {
+   "id": "m0025",
+   "kind": "print",
+   "book": "nashr-dabba",
+   "page": "1/255",
+   "as_it_stands": "مأبوتاً",
+   "correction": "مأبوناً",
+   "state": "confirmed",
+   "evidence": "The King Fahd edition of al-Nashr (1435), p. 651, has مأبوناً, and its note 1 names the misprint. It is a word of blame from Abū Dāwūd on Ibrāhīm ibn Muḥammad al-Aslamī, a narrator in the chain of a report about Abū Hurayrah."
+  },
+  {
+   "id": "m0026",
+   "kind": "print",
+   "book": "nashr-dabba",
+   "page": "1/262",
+   "as_it_stands": "وليس أحد يروى البسملة لأصحاب الوصل",
+   "correction": "وليس أحد يرى البسملة لأصحاب الوصل",
+   "state": "confirmed",
+   "evidence": "The King Fahd edition of al-Nashr (1435), p. 666, has يرى, and its note 1 names the misprint. The sentence says that no one holds this view, not that no one transmits it."
+  },
+  {
+   "id": "m0027",
+   "kind": "print",
+   "book": "nashr-dabba",
+   "page": "1/264",
+   "as_it_stands": "فانه لا يجوز أن يبتدأ بها من أول براءة",
+   "correction": "فإنه يجوز أن يبتدأ بها من أول براءة",
+   "state": "confirmed",
+   "evidence": "The King Fahd edition of al-Nashr (1435), p. 670, has يجوز, and its note 1 calls لا يجوز a mistake. The misprint reverses the sense. Al-Mahdawī makes an exception here for those who say the basmalah when they begin inside a surah: they may say it at the start of Barāʾah too, in the view of those who count it and al-Anfāl as one surah."
+  },
+  {
+   "id": "m0028",
+   "kind": "print",
+   "book": "nashr-dabba",
+   "page": "1/265",
+   "as_it_stands": "فى كتابه الإيضاح",
+   "correction": "في كتابه الاتضاح",
+   "state": "confirmed",
+   "evidence": "The King Fahd edition of al-Nashr (1435), p. 670, has الاتضاح, and its note 3 names the misprint. The same note says that al-Ahwāzī wrote a book of each name."
+  },
+  {
+   "id": "m0029",
+   "kind": "print",
+   "book": "ghayah-sharaf-1429",
+   "page": "1/71",
+   "as_it_stands": "من أهل حيان",
+   "correction": "من أهل جيان",
+   "state": "suspected",
+   "evidence": "Entry 149. The edition of Dār al-Luʾluʾah (1438/2017), made from seven manuscripts, has جيان (1/163), without a note on the word. By the same entry the man died in Granada."
+  },
+  {
+   "id": "m0030",
+   "kind": "print",
+   "book": "ghayah-sharaf-1429",
+   "page": "1/92",
+   "as_it_stands": "ويحيى بن أحمد القضباني",
+   "correction": "ويحيى بن أحمد القصباني",
+   "state": "suspected",
+   "evidence": "Entry 208, Ibn Mihrān. The edition of Dār al-Luʾluʾah (1438/2017), made from seven manuscripts, has القصباني (1/197), without a note on the name. Against it stands Ibn Mihrān's own book: al-Mabsūṭ p. 68 prints القضباني for this teacher, and its editor found no entry on him in other books. So the right form is open."
+  },
+  {
+   "id": "m0031",
+   "kind": "print",
+   "book": "nashr-dabba",
+   "page": "1/245",
+   "as_it_stands": "فإنى قرأت على سلام بن المنذر",
+   "correction": "فإني قرأت على سلام أبي المنذر",
+   "state": "confirmed",
+   "evidence": "The King Fahd edition of al-Nashr (1435), p. 629, has سلام أبي المنذر, and its note 6 calls ابن a mistake of the print. The print has the same slip on 1/244, in another chain; there the King Fahd edition, p. 626, note 4, adds that Abū al-Mundhir is what he was called, not his father's name. He is the Sallām from whom Yaʿqūb recites in these chains."
+  },
+  {
+   "id": "m0032",
+   "kind": "print",
+   "book": "nashr-dabba",
+   "page": "1/245",
+   "as_it_stands": "فقالى لى قل",
+   "correction": "فقال لي قل",
+   "state": "confirmed",
+   "evidence": "The King Fahd edition of al-Nashr (1435), p. 629, has فقال لي. The same words stand rightly in the other links of the chain on both pages."
+  },
+  {
+   "id": "m0033",
+   "kind": "print",
+   "book": "nashr-dabba",
+   "page": "1/248",
+   "as_it_stands": "هو لفط",
+   "correction": "هو لفظ",
+   "state": "confirmed",
+   "evidence": "The King Fahd edition of al-Nashr (1435), p. 634, has لفظ. The word in the print lacks only the dot."
+  },
+  {
+   "id": "m0034",
+   "kind": "print",
+   "book": "nashr-dabba",
+   "page": "1/249",
+   "as_it_stands": "عبد الرحمن بن أبى ليلة عن معاذ بن جبل",
+   "correction": "عبد الرحمن بن أبي ليلى عن معاذ بن جبل",
+   "state": "confirmed",
+   "evidence": "The King Fahd edition of al-Nashr (1435), p. 636, has ليلى. The print itself has the name rightly in the next line."
+  },
+  {
+   "id": "m0035",
+   "kind": "author",
+   "book": "nashr-dabba",
+   "page": "1/249",
+   "as_it_stands": "عن الأزرق بن الصباح",
+   "correction": "عن المنذر بن الصباح",
+   "state": "suspected",
+   "evidence": "The King Fahd edition of al-Nashr (1435), p. 638, note 3: all its manuscripts have al-Azraq. The editor thinks it a slip of the author for al-Mundhir ibn al-Ṣabbāḥ of Kufa, who took the reading from Ḥamzah. He adds that two others called al-Azraq, Ibrāhīm ibn ʿAlī and Isḥāq ibn Yūsuf, are named in the author's entry on Ḥamzah, and that probably neither is meant here."
+  },
+  {
+   "id": "m0036",
+   "kind": "print",
+   "book": "nashr-dabba",
+   "page": "1/250",
+   "as_it_stands": "وغن الزهرى",
+   "correction": "وعن الزهري",
+   "state": "confirmed",
+   "evidence": "The King Fahd edition of al-Nashr (1435), p. 640, has وعن. The word in the print has a dot too many."
+  },
+  {
+   "id": "m0037",
+   "kind": "print",
+   "book": "nashr-dabba",
+   "page": "1/250",
+   "as_it_stands": "وابن منادر",
+   "correction": "وابن مناذر",
+   "state": "confirmed",
+   "evidence": "The King Fahd edition of al-Nashr (1435), p. 640, has ابن مناذر, and its note 5 names the misprint. The editor does not know who the man is."
+  },
+  {
+   "id": "m0038",
+   "kind": "author",
+   "book": "nashr-dabba",
+   "page": "1/255",
+   "as_it_stands": "حكاه عنه القاضى أبو بكر بن العربى فى المجموعة",
+   "correction": "حكاه عنه القاضي أبو بكر بن العربي عن المجموعة",
+   "state": "suspected",
+   "evidence": "The King Fahd edition of al-Nashr (1435), p. 651, note 5: the wording sounds as if al-Majmūʿah were a book of Ibn al-ʿArabī. It is a book on Mālikī law by Muḥammad ibn Ibrāhīm ibn ʿAbdūs (d. 260), and Ibn al-ʿArabī reports from it in Aḥkām al-Qurʾān, 3/1175-1176. That book has not been compared here."
+  },
+  {
+   "id": "m0039",
+   "kind": "print",
+   "book": "nashr-dabba",
+   "page": "1/258",
+   "as_it_stands": "كان سول الله صلى الله عليه وسلم: يستفتح الصلاة",
+   "correction": "كان يستفتح الصلاة",
+   "state": "confirmed",
+   "evidence": "The King Fahd edition of al-Nashr (1435), p. 657, has كان يستفتح, and its note 5 says that the words رسول الله ﷺ are in the print but not in its manuscripts. In the print the first of them also lacks its first letter. The sense is the same."
+  },
+  {
+   "id": "m0040",
+   "kind": "print",
+   "book": "nashr-dabba",
+   "page": "1/244",
+   "as_it_stands": "وهذا لفظه نصا",
+   "correction": "وهذا لفظه أيضا",
+   "state": "confirmed",
+   "evidence": "On the wording of a hadith in al-Nasāʾī. The King Fahd edition of al-Nashr (1435), p. 626, has أيضا from one of its manuscripts, and its note 1 calls نصا of the print a misprint."
   }
  ]
 }
