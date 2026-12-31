@@ -1522,7 +1522,8 @@ them commentaries on *al-Taysīr* and *al-Shāṭibiyyah* that he received throu
 **Still needed, and not covered by that list:**
 
 - a check of how far *Maʿrifat al-Qurrāʾ* of al-Dhahabī and *Ghāyat al-Nihāyah* are independent, since both record the links;
-- printed muṣḥafs, with their closing pages, of the riwāyāt that the table under "Printed muṣḥafs" does not have;
+- printed muṣḥafs with closing pages for nine riwāyāt that the table under "Printed muṣḥafs in hand" has with such pages only in the margin of another riwāyah:
+  Qunbul, Ibn Dhakwān, Khallād, al-Dūrī from al-Kisāʾī, Ibn Wardān, Ibn Jammāz, Ruways, Isḥāq and Idrīs; their own muṣḥafs in that table have none;
 - the parts still missing of works in hand: *al-Shifāʾ* before al-Raʿd in an edition, *al-Ishārah* from al-Furqān on in a legible edition,
   and whole copies of the books whose missing pages are named above;
 - parts two and three of *Nujūm al-Bayān* of al-Samarqandī (780), al-Aʿrāf to al-Nās, in a copy in which the quoted words of the Quran can be read;
