@@ -1293,7 +1293,7 @@ sources.
 ## Books to find
 
 The first list comes from *al-Nashr* 1/58-98, where Ibn al-Jazarī names the books he transmits from: 57 headings. The titles are
-as our copy gives them, and different books share a title, so the author is given. 41 are in hand,
+as our copy gives them, and different books share a title, so the author is given. 41 are in hand, one of them, *al-Jāmiʿ* of al-Fārisī, with gaps that its row names;
 1 is in hand in part, 1 is printed but we found no copy, 6 are known to us only as manuscripts we have not seen, and for 8 no trace was found. "No trace found" means that no copy, edition, thesis or listed manuscript turned up in our search. It does not mean that the book
 is lost.
 
@@ -1378,9 +1378,29 @@ them commentaries on *al-Taysīr* and *al-Shāṭibiyyah* that he received throu
 **Still needed, and not covered by that list:**
 
 - a check of how far *Maʿrifat al-Qurrāʾ* of al-Dhahabī and *Ghāyat al-Nihāyah* are independent, since both record the links;
-- printed muṣḥafs, with their closing pages, of the riwāyāt that the table above does not have;
+- printed muṣḥafs, with their closing pages, of the riwāyāt that the table under "Printed muṣḥafs" does not have;
 - the parts still missing of works in hand: *al-Shifāʾ* before al-Raʿd in an edition, *al-Ishārah* from al-Furqān on in a legible edition,
   and whole copies of the books whose missing pages are named above;
+- parts of works of which no whole copy is in hand: *Nujūm al-Bayān* of al-Samarqandī (780), parts two and three;
+  *al-Waqf wal-Ibtidāʾ* of Ibn al-Ghazzāl (516) after al-Kahf; the text and study of the Paris muṣḥaf no. 399 by Bashīr al-Ḥimyarī after Hūd;
+  *Sharḥ ʿUqūd al-Jumān* of Muḥammad Āyt ʿImrān, volumes two and three; *al-Hādī* of Abū al-ʿAlāʾ al-ʿAṭṭār (569) after al-Anʿām;
+  *al-Intiṣār* of al-Bāqillānī (403), the second volume; *al-Amālī al-Marḍiyyah* of Ibn al-Qāṣiḥ (801) after al-Aʿrāf;
+  *Taqrīb Ḥuṣūl al-Maqāṣid* of al-Izmīrī (1155) after the rules of Abū ʿAmr; and, though another edition is in hand, the fourth volume of *al-Kāmil* of al-Hudhalī (465)
+  in the edition of ʿUmar Ḥamdān;
+- the rest of works that are in hand in theses or first parts only, as their rows say: *al-Murshid* of al-ʿUmānī, al-Baqarah 210 to the end of al-Nisāʾ;
+  *al-Taqrīb wal-Bayān* of al-Ṣafrāwī (636) after al-Jāthiyah; *al-Minhāj* of al-Maghāzilī after al-Aʿrāf; *Majmaʿ al-Qirāʾah* of Abū Bakr al-Ghaznawī after al-Raʿd;
+  *Baḥr al-Jawāmiʿ* before the lesser *idghām* and after al-Māʾidah; *Mubriz al-Maʿānī* before al-Aʿrāf and after al-Muʾminūn; *al-Fayḍ al-Rabbānī*, Āl ʿImrān to al-Naḥl;
+  *al-Ishārāt al-ʿUmariyyah*, from the *idghām* of near letters to the chapter on *imālah*, and after al-Baqarah; *Safīnat al-Maʿānī* after the added *yāʾ*s;
+  *Saṭaʿāt Lamaʿāt Anwār Ḍiyāʾ al-Fajr* after the chapter on the *hāʾ* of the feminine; *al-Jāmiʿ al-Muqaddam* after the *alif* left out after *mīm*;
+  the fourth question of *al-Luʾluʾ al-Manthūr*; and the sayings of Muḥammad ibn ʿĪsá (253) on the stops after al-Kahf;
+- *al-Īḍāḥ* of al-Andarābī (470) as a whole, of which only the second chapter is in hand: an edition by Khālid Ḥasan Abū al-Jūd in five parts, 1439, and a thesis by
+  Munā ʿAdnān Ghanī, Tikrit, 2002, to chapter 38, are reported;
+- works named in lists only, of which no copy arrived: *al-Jāmiʿ al-Mufīd li-Aḥkām al-Rasm wal-Ḍabṭ wal-Qirāʾah wal-Tajwīd* of ʿAbd al-Raḥmān ibn al-Qāḍī (1082);
+  *Bahjat al-Naẓar wal-ʿIyān fī Ḥall ʿUmdat al-Bayān*, under the name of ʿAbd al-ʿĀlī Maʿkūl; *ʿUddat al-Ṭullāb*, on the spelling after al-Dānī, of ʿAbd Allāh Ijmāl (the name as listed);
+  a study by Muḥammad Shafāʿat Rabbānī on the *alif*s on which *al-Muqniʿ* is silent; a poem of al-Mutawallī (1313) on the riwāyah of Warsh;
+  a poem on the *nūn* without a vowel and *tanwīn* ascribed to al-Khāqānī (325); *Minḥat Dhī al-Jalāl*, on *Tuḥfat al-Aṭfāl*, of ʿAlī Muḥammad al-Ḍabbāʿ;
+  *al-Hidāyah fī ʿUlūm al-Riwāyah* of Ibn al-Jazarī (833), on hadith; a study by Aḥmad Wisām Shākir on the muṣḥaf ascribed to ʿUthmān in the National Library in Cairo;
+  and two replies in a dispute on a chain, by Yaḥyá al-Ḥakamī al-Fayfī and Hishām Rājiḥ;
 - books reported as edited or printed, of which we found no copy: the book of al-Anṭākī (377) on the verse counts, ed. Muḥammad al-Ṭabarānī,
   al-Furqān, London, 1432/2011; that of ʿUmar ibn ʿAlī al-Ṭabarī (4th century), ed. Hārūn Kaḥīl, Islamic University of Madinah, 1434; that of Ibn ʿAlwān, ed. Khālid al-Maghribī,
   Dār al-Kutub al-ʿIlmiyyah, 1435/2014, whose manuscript in the author's hand is listed above;
