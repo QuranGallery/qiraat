@@ -32,8 +32,8 @@ RECORDS = {
 }
 RULE_TOP = ({"format", "rule", "title", "agreed", "entries", "notes", "left"}, set())
 RULE_RECORDS = {  # a rule has a stated scope where a word difference has its places
-    "agreed": ({"scope", "book", "page", "quote", "says"}, {"verse"}),
-    "note": ({"scope", "book", "page", "quote", "says"}, {"verse"}),
+    "agreed": ({"scope", "book", "page", "quote", "says"}, {"verse", "id"}),
+    "note": ({"scope", "book", "page", "quote", "says"}, {"verse", "id"}),
     "entry": ({"id", "scope", "title", "ways", "evidence", "why"}, {"note"}),
     "way": ({"id", "description"}, set()),
 }
@@ -256,6 +256,7 @@ def check_doc(name, doc, books, readings, mistakes, tools, rule=False):
                 last = d["after"] in {f"{doc['surah']}:{v}:{len(x)}" for v, x in enumerate(verses, 1)}
                 if last != ("kufi" in d["counted_by"]):
                     errors.append(f"{name} verse_ends: {d['after']} does not fit the ruler, which has the Kufan count")
+    seen = set()
     for kind, items in (("agreed", doc["agreed"]), ("note", doc["notes"]) if rule else ("report", doc["reports"])):
         for i, x in enumerate(items):
             where = f"{name} {kind}[{i}]"
@@ -263,8 +264,12 @@ def check_doc(name, doc, books, readings, mistakes, tools, rule=False):
                 if not rule:
                     placed(where, x["places"])
                 cited(where, x)
+                if "id" in x:
+                    if x["id"] in seen or not tools.ID.fullmatch(x["id"]) or not x["id"].startswith(f"{doc['rule']}."):
+                        errors.append(f"{where}: '{x['id']}' is not a valid identifier, or used twice")
+                    seen.add(x["id"])
 
-    seen, order = set(), []
+    order = []
     for i, entry in enumerate(doc["entries"]):
         where = f"{name} entries[{i}]"
         if not record(where, entry, "entry"):

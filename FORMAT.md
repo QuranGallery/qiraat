@@ -107,6 +107,7 @@ the order of the chapters in the books. The file is built like a surah, with the
 - An entry has a `scope`, in words, where a word difference has its `places`. Its ways have only an `id` and a `description`.
 - What is in `agreed` has a `scope` too. `notes` takes the place of `reports`: what else the books say, such as the preference of some
   teachers or a report that is called unsound. Neither changes who reads what.
+- Each item of `agreed` and `notes` may have an `id` like that of an entry, by which it can be cited. A file gets them when it is checked again.
 
 ## The texts
 
