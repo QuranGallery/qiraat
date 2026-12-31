@@ -50,18 +50,22 @@ def cites(evidence, numbers, books):
 
 
 def combinations(doc, cells):
-    """Every form of each word this reader has: {place: [form, ...]}, the forms of one entry kept together."""
+    """Every form of each word this reader has: {place: [form, ...]}, the forms of one entry kept together. Where the ways do not have the
+    same number of words, the first place has the whole phrase in each way, and the others have none."""
     ruler = surahs.ruler_words(doc)
     forms = {p: [word] for p, word in ruler.items()}
     if not all(cells[e["id"]]["ways"] for e in doc["entries"]):
         return None
     for group in surahs.groups(doc["entries"]):
         found = {p: [] for e in group for p in e["places"]}
+        phrases = surahs.phrases(group)
         for combo in surahs.itertools.product(*([(e, w) for w in e["ways"] if w["id"] in cells[e["id"]]["ways"]] for e in group)):
             words = surahs.apply([x for _, w in combo for x in w["edits"]], {p: ruler[p] for p in found})
             for e, w in combo:
-                for p in e["places"] if "sign" in w else ():
+                for p in filter(words.get, e["places"] if "sign" in w else ()):
                     words[p] += f"<sup>{w['sign']}</sup>"
+            for first, *others in phrases:
+                words[first] = " ".join(filter(None, [words[first], *(words.pop(p) for p in others)]))
             for place, word in words.items():
                 if word not in found[place]:
                     found[place].append(word)
@@ -70,13 +74,14 @@ def combinations(doc, cells):
 
 
 def lines(doc, forms, numbers):
-    out = []
-    for v, verse in enumerate(doc["ruler"]["verses"], 1):
+    out, order = [], sorted(forms, key=surahs.position)
+    phrases = {places[0]: places for places in surahs.phrases(doc["entries"])}
+    for v, places in surahs.itertools.groupby(order, lambda p: surahs.position(p)[1]):
         parts = []
-        for w in range(1, len(verse) + 1):
-            place = f"{doc['surah']}:{v}:{w}"
-            marks = "".join(f"[{n}]" for n in numbers.get(place, ()))
-            parts.append(" / ".join(forms[place]) + (f"<sup>{marks}</sup>" if marks else ""))
+        for place in places:
+            if forms[place]:
+                marks = "".join(f"[{n}]" for n in sorted({n for p in phrases.get(place, [place]) for n in numbers.get(p, ())}))
+                parts.append(" / ".join(forms[place]) + (f"<sup>{marks}</sup>" if marks else ""))
         out.append(" ".join(parts) + f" ({v})")
     return "\n\n".join(out)
 
@@ -174,8 +179,9 @@ def build(folder=ROOT / "data"):
         for n, e in enumerate(entries, 1):
             for p in e["places"]:
                 numbers.setdefault(p, []).append(n)
+        ruler = surahs.ruler_words(doc)
         places = lambda e: ", ".join(e["places"])
-        word = lambda e: " ".join(dict.fromkeys(surahs.ruler_words(doc)[p] for p in e["places"]))
+        word = lambda e: " ".join(filter(None, dict.fromkeys(ruler[p] for p in e["places"])))
 
         long = len(entries) > 12  # one table for the whole surah would be too wide to read
         whole = lambda path, t: all(result[e["id"]][path][t]["ways"] for e in entries)
@@ -208,7 +214,7 @@ def build(folder=ROOT / "data"):
         both += [] if not doc["reports"] else ["## Reports from outside the twenty transmitters", "They are recorded because the books have them. They are not among the readings above.", listed(doc["reports"])]
         ends = doc["verse_ends"]
         both += ["## Where the counts end a verse differently",
-                 "\n".join(f"- After {d['after']} ({surahs.ruler_words(doc)[d['after']]}): counted by the {', '.join(COUNTS[c] for c in d['counted_by'])}; not by the "
+                 "\n".join(f"- After {d['after']} ({ruler[d['after']]}): counted by the {', '.join(COUNTS[c] for c in d['counted_by'])}; not by the "
                            f"{', '.join(COUNTS[c] for c in COUNTS if c not in d['counted_by'])}." for d in ends["differences"]) or "In no place.",
                  "\n".join(f"{cite(c, books)}\n<br><span dir=\"rtl\" lang=\"ar\">{c['quote']}</span>" + (f"\n\n{c['note']}" if "note" in c else "") for c in ends["evidence"]),
                  "## Not entered yet", "\n".join(f"- {x}" for x in doc["left"])]
@@ -230,8 +236,8 @@ def build(folder=ROOT / "data"):
                     for way, c in cells[e["id"]]["ways"].items():
                         described = next(w for w in e["ways"] if w["id"] == way)["description"]
                         if e.get("together") and len(cells[e["id"]]["ways"]) > 1:
-                            read_so = surahs.forms(e, way, surahs.apply(single, surahs.ruler_words(doc)))
-                            described += f" (read together: {' … '.join(read_so.values())})"
+                            read_so = surahs.forms(e, way, surahs.apply(single, dict(ruler)))
+                            described += f" (read together: {' … '.join(filter(None, read_so.values()))})"
                         also = f" The same way, by another route: {cites(e['evidence'], c['agrees'], books)}." if c["agrees"] else ""
                         rows.append(f"   - {described}. *{c['status']}*: {cites(e['evidence'], c['evidence'], books)}.{also}")
                     for key, say in (("elsewhere", "Not of this path: {}. A book of another route has it for this reader"), ("rejected", "Called wrong: {}. A book of another route mentions this way and calls it wrong")):

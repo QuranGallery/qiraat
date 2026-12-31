@@ -932,7 +932,7 @@ Al-Taysīr, al-Shāṭibiyyah and al-Sabʿah name no difference among the seven 
 - *al-Mabsūṭ* p. 228 (its own route). raf: Yaʿqūb; khafd: the rest of the ten, worked out by us as Nāfiʿ, Ibn Kathīr, Abū ʿAmr, Ibn ʿĀmir, ʿĀṣim, Ḥamzah, al-Kisāʾī, Abū Jaʿfar, Khalaf (one of the ten).
   <br><span dir="rtl" lang="ar">قرأ يعقوب (والسابقون الأولون من المهاجرين والأنصار) بالرفع وهو قراءة الحسن وقتادة وجماعة. وقرأ الباقون (والأنصار) بالخفض</span>
 
-### 33. تَحْتَهَا (9:100:18): تجري تحتها with or without من
+### 33. تَحْتَهَا (9:100:17+, 9:100:18): تجري تحتها with or without من
 
 - **without**: taḥtahā.
 - **min**: min taḥtihā, with the word min.
@@ -953,7 +953,7 @@ The word من is written in the muṣḥafs of Makkah only.
 - *al-Nashr* 2/280 (al-Shāṭibiyyah and al-Durrah, Ṭayyibat al-Nashr). min: Ibn Kathīr; without: the rest of the ten, worked out by us as Nāfiʿ, Abū ʿAmr, Ibn ʿĀmir, ʿĀṣim, Ḥamzah, al-Kisāʾī, Abū Jaʿfar, Yaʿqūb, Khalaf (one of the ten).
   <br><span dir="rtl" lang="ar">فقرأ ابن كثير بزيادة كلمة «من» وخفض تاء (تحتها) وكذلك هى فى المصاحف المكية وقرأ الباقون بحذف لفظ من وفتح التاء وكذلك هى فى مصاحفهم</span>
 - *al-Sabʿah* p. 317 (its own route). min: Ibn Kathīr; without: the rest of the seven, worked out by us as Nāfiʿ, Abū ʿAmr, Ibn ʿĀmir, ʿĀṣim, Ḥamzah, al-Kisāʾī.
-  <br><span dir="rtl" lang="ar">كلهم قرأ عند رأس المائة: (تجرى تحتها الأنهر) غير ابن كثير وأهل مكة فإنهم قرأوا: (تجرى من تحتها) بزيادة (من) وكذلك هى فى مصاحف أهل مكة خاصة</span>
+  <br><span dir="rtl" lang="ar">كلهم قرأ عند رأس المائة: (تجرى تحتها الأنهٰر) غير ابن كثير وأهل مكة فإنهم قرأوا: (تجرى من تحتها) بزيادة (من) وكذلك هى فى مصاحف أهل مكة خاصة</span>
 - *al-Mabsūṭ* p. 228 (its own route). min: Ibn Kathīr; without: the rest of the ten, worked out by us as Nāfiʿ, Abū ʿAmr, Ibn ʿĀmir, ʿĀṣim, Ḥamzah, al-Kisāʾī, Abū Jaʿfar, Yaʿqūb, Khalaf (one of the ten).
   <br><span dir="rtl" lang="ar">قرأ ابن كثير وحده (وأعد لهم جنات تجري من تحتها الأنهار) بزيادة (من) وكذلك [هي] في مصاحف مكة. وقرأ الباقون (تجري تحتها الأنهار) بغير (من) وعليه سائر المصاحف</span>
 

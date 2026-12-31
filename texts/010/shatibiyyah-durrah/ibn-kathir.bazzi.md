@@ -36,7 +36,7 @@ By the path of al-Shāṭibiyyah and al-Durrah. A stroke separates two ways of t
 
 وَإِذَا تُتْلَىٰ عَلَيْهِمْ ءَايَاتُنَا بَيِّنَٰتٍ قَالَ ٱلَّذِينَ لَا يَرْجُونَ لِقَآءَنَا ٱئْتِ بِقُرَانٍ<sup>[9]</sup> غَيْرِ هَٰذَآ أَوْ بَدِّلْهُ قُلْ مَا يَكُونُ لِىٓ أَنْ أُبَدِّلَهُۥ مِن تِلْقَآئِ نَفْسِىٓ إِنْ أَتَّبِعُ إِلَّا مَا يُوحَىٰٓ إِلَىَّ إِنِّىٓ أَخَافُ إِنْ عَصَيْتُ رَبِّى عَذَابَ يَوْمٍ عَظِيمٍ (15)
 
-قُل لَّوْ شَآءَ ٱللَّهُ مَا تَلَوْتُهُۥ عَلَيْكُمْ وَلَآ / <sup>[10]</sup> أَدْرَىٰكُم / وَلَأَدْرَىٰكُم<sup>[10][11]</sup> بِهِۦ فَقَدْ لَبِثْتُ فِيكُمْ عُمُرًا مِّن قَبْلِهِۦٓ أَفَلَا تَعْقِلُونَ (16)
+قُل لَّوْ شَآءَ ٱللَّهُ مَا تَلَوْتُهُۥ عَلَيْكُمْ وَلَآ أَدْرَىٰكُم / وَلَأَدْرَىٰكُم<sup>[10][11]</sup> بِهِۦ فَقَدْ لَبِثْتُ فِيكُمْ عُمُرًا مِّن قَبْلِهِۦٓ أَفَلَا تَعْقِلُونَ (16)
 
 فَمَنْ أَظْلَمُ مِمَّنِ ٱفْتَرَىٰ عَلَى ٱللَّهِ كَذِبًا أَوْ كَذَّبَ بِـَٔايَٰتِهِۦٓ إِنَّهُۥ لَا يُفْلِحُ ٱلْمُجْرِمُونَ (17)
 
@@ -271,7 +271,7 @@ By the path of al-Shāṭibiyyah and al-Durrah. A stroke separates two ways of t
 
 10. 10:16:8, 10:16:9
    - wa-lā adrākum: "nor would He have made it known to you" (read together: وَلَآ … أَدْرَىٰكُم). *unverified*: *al-Shāṭibiyyah* p. 59, verse 744; *al-Nashr* 2/282.
-   - wa-la-adrākum: "and He would have made it known to you" (read together:  … وَلَأَدْرَىٰكُم). *unverified*: *al-Taysīr* p. 376; *al-Shāṭibiyyah* p. 59, verse 744; *Taḥbīr al-Taysīr* p. 397; *al-Nashr* 2/282.
+   - wa-la-adrākum: "and He would have made it known to you" (read together: وَلَأَدْرَىٰكُم). *unverified*: *al-Taysīr* p. 376; *al-Shāṭibiyyah* p. 59, verse 744; *Taḥbīr al-Taysīr* p. 397; *al-Nashr* 2/282.
 
    Al-Sabʿah does not speak of this difference. The alif after the rāʾ has its own entry.
 

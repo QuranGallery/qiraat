@@ -15,7 +15,7 @@ COUNTS = ("madani-first", "madani-last", "makki", "basri", "shami", "kufi")
 PLACE = re.compile(r"([1-9][0-9]{0,2}):([1-9][0-9]{0,2}):([1-9][0-9]{0,2})")
 VERSE = re.compile(r"[1-9][0-9]{0,3}(-[1-9][0-9]{0,3})?")
 QURAN = re.compile(r"[\u0621-\u063a\u0640-\u0655\u0670\u0671\u06e5-\u06e7]+")
-READ = re.compile(rf"{QURAN.pattern}(?: {QURAN.pattern})*")  # a reading may put two words in one place: من تحتها (9:100)
+GAP = re.compile(r"([1-9][0-9]{0,2}):([1-9][0-9]{0,2}):(0|[1-9][0-9]{0,2})\+")  # after this word, for a word the ruler does not have: من in 9:100
 TOP = ({"format", "surah", "ruler", "verse_ends", "agreed", "entries", "reports", "left"}, set())
 RECORDS = {
     "ruler": ({"source", "verses"}, set()),
@@ -26,7 +26,7 @@ RECORDS = {
     "report": ({"places", "book", "page", "quote", "says"}, set()),
     "entry": ({"id", "places", "title", "ways", "evidence", "why"}, {"note", "together"}),
     "way": ({"id", "description", "edits"}, {"sign"}),
-    "edit": ({"place", "from", "to"}, set()),
+    "edit": ({"place", "from", "to"}, {"joined_to"}),
     "evidence": ({"book", "page", "quote", "gives"}, {"verse", "paths", "note"}),
     "why": ({"way", "book", "page", "quote", "says"}, set()),
 }
@@ -125,7 +125,7 @@ def forms(entry, way, words):
     """The words at the places of this entry when it is read this way: {place: word}"""
     way = next(w for w in entry["ways"] if w["id"] == way)
     read = apply(way["edits"], dict(words))
-    return {p: read[p] + (f" ({way['sign']})" if "sign" in way else "") for p in entry["places"]}
+    return {p: read[p] + (f" ({way['sign']})" if "sign" in way and read[p] else "") for p in entry["places"]}
 
 
 def groups(entries):
@@ -138,7 +138,39 @@ def groups(entries):
 
 
 def ruler_words(doc):
-    return {f"{doc['surah']}:{v}:{w}": word for v, verse in enumerate(doc["ruler"]["verses"], 1) for w, word in enumerate(verse, 1)}
+    """{place: word}, and an empty word at each place that an entry has between two words of the ruler."""
+    verses = doc["ruler"]["verses"]
+    words = {f"{doc['surah']}:{v}:{w}": word for v, verse in enumerate(verses, 1) for w, word in enumerate(verse, 1)}
+    named = [p for e in doc["entries"] if isinstance(e, dict) and isinstance(e.get("places"), dict) for p in e["places"]]
+    for surah, v, w in (m.groups() for m in map(GAP.fullmatch, named) if m):
+        if int(surah) == doc["surah"] and int(v) <= len(verses) and int(w) <= len(verses[int(v) - 1]):
+            words[f"{surah}:{v}:{w}+"] = ""
+    return words
+
+
+def position(place):
+    """For sorting: a place between two words comes after the first of them."""
+    return *map(int, place.rstrip("+").split(":")), place.endswith("+")
+
+
+def neighbours(words, a, b):
+    order = sorted(words, key=position)
+    return a in words and b in words and position(a)[:2] == position(b)[:2] and abs(order.index(a) - order.index(b)) == 1
+
+
+def phrase(entry):
+    """The places of an entry that is printed as one phrase, since its ways do not have the same number of words there."""
+    uneven = any(p.endswith("+") for p in entry["places"]) or any(x["to"] == "" and x["from"] == entry["places"].get(x["place"]) for w in entry["ways"] for x in w["edits"])
+    return sorted(entry["places"], key=position) if uneven else []
+
+
+def phrases(entries):
+    """The phrases of these entries; two that share a place are one."""
+    out = []
+    for new in filter(None, map(phrase, entries)):
+        near = [p for p in out if set(p) & set(new)]
+        out = [p for p in out if p not in near] + [sorted({*new, *itertools.chain(*near)}, key=position)]
+    return out
 
 
 def load(folder, kind="surahs"):
@@ -157,7 +189,7 @@ def check_doc(name, doc, books, readings, mistakes, tools, rule=False):
         bad = [f"missing field '{f}'" for f in sorted(required - item.keys())] + [f"unknown field '{f}'" for f in sorted(item.keys() - required - optional)]
         for f, v in item.items():
             want = int if f in ("format", "surah") else bool if f == "together" else dict if f in ("ruler", "verse_ends", "places") else list if f in LISTS else str
-            if type(v) is not want or (want is str and not v.strip() and f != "to"):
+            if type(v) is not want or (want is str and not v.strip() and f not in ("from", "to")):
                 bad.append(f"'{f}' is empty or of the wrong type")
             elif want is str and tools.text_error(v):
                 bad.append(f"'{f}' {tools.text_error(v)}")
@@ -258,10 +290,28 @@ def check_doc(name, doc, books, readings, mistakes, tools, rule=False):
                     errors.append(f"{where}: two ways are described the same")
                 continue
             for x in w["edits"]:
-                if record(where, x, "edit") and (x["place"] not in entry["places"] or not QURAN.fullmatch(x["from"]) or not (READ.fullmatch(x["to"]) or x["to"] == "")):
+                if not record(where, x, "edit"):
+                    continue
+                gap = x["place"].endswith("+")
+                if x["place"] not in entry["places"] or not (x["from"] == "" if gap else QURAN.fullmatch(x["from"])) or not (QURAN.fullmatch(x["to"]) or x["to"] == ""):
                     errors.append(f"{where}: way '{w['id']}' has a wrong edit")
+                elif "joined_to" in x and not (x["to"] == "" and x["from"] == words.get(x["place"]) and neighbours(words, x["place"], x["joined_to"])
+                                               and any(isinstance(y, dict) and y.get("place") == x["joined_to"] and y.get("to") and (gap or y["to"] != y.get("from")) for y in w["edits"])):
+                    errors.append(f"{where}: way '{w['id']}' joins a word to a place that is not beside it, or that has no joined word")
+            if any(x.get("to") == "" and [y.get("place") for y in w["edits"]].count(x.get("place")) > 1 for x in w["edits"] if len(errors) == before):
+                errors.append(f"{where}: way '{w['id']}' takes a word away in more than one edit")
             if w["edits"] and len(errors) == before and {x["place"] for x in w["edits"]} != set(entry["places"]):
                 errors.append(f"{where}: way '{w['id']}' does not reach every place")
+        if not rule and len(errors) == before and (places := phrase(entry)):
+            if len(places) < 2 or not all(neighbours(words, a, b) for a, b in zip(places, places[1:])):
+                errors.append(f"{where}: its ways differ in the number of words, so it needs two places or more that stand side by side")
+            else:
+                try:
+                    read = [forms(entry, w, words) for w in ways]
+                except ValueError:  # an edit that does not fit its word is reported below
+                    read = []
+                if any(p.endswith("+") and not any(x[p] for x in read) for p in places if read) or not all(any(x.values()) for x in read):
+                    errors.append(f"{where}: no way has a word at a place, or a way has no word at all")
         if len(set(ways)) != len(ways) or len(ways) < 2:
             errors.append(f"{where}: fewer than two ways, or one used twice")
         for j, e in enumerate(entry["evidence"]):

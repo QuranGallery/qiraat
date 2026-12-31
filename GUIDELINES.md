@@ -87,43 +87,78 @@ comes first.
   never put under one number. Words written joined are one word, as `يَٰٓأَيُّهَا` is. Where the muṣḥafs or the books differ on joining, the
   difference is recorded. Pause marks and verse numbers are not words. The boundaries come from the printed page, never from a dataset.
 - **Every riwāyah has its own numbers.** Its surahs, verses, words and the letters of each word are counted on its own text, and each
-  word also keeps its place on the ruler below, so that a riwāyah can be read alone or compared.
+  word also keeps its place on the ruler below, so that a riwāyah can be read alone or compared. They are written `surah:verse:word:letter`, as
+  far as needed: `2:255`, `2:255:3`, `2:255:3:1`, always with the riwāyah and its counting system named beside them.
+- **Numbers end at the letter.** Its vowel, shaddah, sukūn and other signs, and the rules of its sound, are named fields of the letter and have no
+  numbers: they differ between readings and between muṣḥafs, and the order in which a computer stores them is not part of the text.
 - **One common number for every place.** Besides its own numbers, every word place and every letter place has a common number, the same
   for all riwāyahs and all muṣḥafs, by which they are compared. Common places are for comparing only: words are counted by the
   riwāyah's own numbers, never by common places. These rules are fixed before the first number is given:
-  1. **When a place exists.** If any one of the twenty transmitters reads a word there, or any muṣḥaf we record writes one. For
-     each reading the place says separately whether the word is read and whether its muṣḥaf writes it. Whoever has none is shown as empty there, never left out. A word that the ruler lacks has its place between two places of the
-     ruler: in 9:100 `مِن` has a place of its own, empty for all but Ibn Kathīr.
+  1. **When a place exists.** If any way of the twenty transmitters, by either path, has a word there, or any muṣḥaf we record writes one, except what
+     rule 8 leaves out. Two different words between the same neighbours, which no source has together, are two forms in one place. A
+     disputed way counts; a way that every page calls wrong does not. For each reading the place says separately whether the word is read and
+     whether the muṣḥaf of that reading writes it; what the muṣḥafs of the early cities write is recorded beside it. Whoever has no word is
+     shown as empty there, never left out. In 9:100 `مِن` has a place of its own, empty for all but Ibn Kathīr.
   2. **Another form of the word** keeps the number. Other vowels, letters or spelling are a difference inside the place. In 9:111 the
      two verbs only exchange their vowels, so nothing moves.
   3. **Words that change places.** The number belongs to the position, not to the word in it. In 3:195 the two verbs are read in either
      order: the numbers stay, the words in them differ, and the two differences are linked as one.
-  4. **One word against two.** Places follow the finest division: if any reading or muṣḥaf has two words, there are two places, also
-     where a reading finds two words inside one written word. A joined
-     word is recorded once, as covering both, and neither is called empty. In 10:16 `وَلَآ أَدْرَىٰكُم` is two words and `وَلَأَدْرَىٰكُم` one. Two
-     words never stand in one place.
-  5. **What a letter is.** Each letter that is written or read has a place, the small letters added later and the hamzah included. The seat
-     of a hamzah, vowels, tanwīn, shaddah, maddah and pause signs belong to their letter and have no place of their own; a difference in
-     them is recorded on that letter. A letter that only some have is empty for the others. A letter with shaddah is one place, unless
-     another reading has two letters there; then it covers both.
-  6. **Which letter stands against which.** Where the letters of two readings differ, first as many identical letters as possible are matched, in
-     their order; then as few letters as possible are left without a partner; where two matches are still equally good, the one nearest the
-     start of the word is taken. In 2:116, `قَالُوا` against `وَقَالُوا`, only the `و` is left without a partner. A script does it the same way
-     for every word, and a person checks the result. Letters in another order are treated as words are in
-     rule 3.
-  7. **Verses.** The end of a verse changes no common number. Words that stand in no verse of a counting system, as the basmalah where it
-     is not counted, are given as verse 0 of the surah in that system. The basmalah written at the head of a surah has places there;
-     the words of seeking refuge and the takbīr have none, since they are not written in the muṣḥaf.
-  8. **Permanent.** A word's common number is its surah and a number in that surah; a letter's adds a number within the word. It does not
-     contain the verse, is never changed, and is never given to something else; one given by mistake is
-     withdrawn and stays withdrawn. The order is written separately, so that a place found later moves nothing.
-     When one place turns out to be two, its number stays with the first part and the second gets a new one. The letters
-     of the second part get new numbers under the new word, and their old numbers are withdrawn.
-  9. **Cases not settled here** stay listed as open, with the readings concerned, and get no number until a rule for them is written here.
-- **The number of words is not fixed.** A reading may have a word that another does not, or join two words into one. The format must
-  allow a reading to have no word at a place, or one word that covers several places, and a place to lie between two words. In 9:100 Ibn Kathīr reads `من تحتها`
-  where the rest of the seven read `تحتها` (*al-Taysīr*, ed. Pretzl, edition not yet confirmed, p. 119).
-  A place between two words is checked by the words on either side of it.
+  4. **One word against two.** A written word has two places only if a muṣḥaf we record writes it as two, or if a reading makes of it two
+     words where another has one, as the reading `يَا ٱسْجُدُوا` of `يَسْجُدُوا` in 27:25. The parts that grammar sees in a word, as in `أَلَّا` or
+     `يَٰٓأَيُّهَا`, do not divide it, and neither does a stop that is allowed inside it; that stop is recorded in the rules on stopping. A joined
+     word covers both places, and neither is called empty. Its letters are laid against those of the two words as one run, and each belongs to the
+     word whose letter it stands against. A word covers both places if, laid so, it has a letter against each of the two words, as `وَأَن` against
+     `أَوْ أَن` in 40:26; if not, the other place is empty. A letter that is
+     alike only by chance, being part of a different word, does not count; that is decided by a person and noted. The same holds for three words, and also
+     where the joined word is the ruler's own, as in 27:25. Where the boundary moves, whatever else differs, as in `وَلَا تَحِينَ` for `وَلَاتَ حِينَ` in 38:3, each letter stays in the
+     place of the ruler's word. A line end inside a word, or the gap after a letter that never joins the next, does not by itself show that words are
+     written apart. In
+     10:16 `وَلَآ أَدْرَىٰكُم` is two words and `وَلَأَدْرَىٰكُم` one. Two words never stand in one place.
+  5. **What a letter is.** Each letter that a muṣḥaf we record writes has a place, and each letter that some read and others do not. The small
+     alif, wāw, yāʾ and nūn added later are letters, and so is the hamzah, with or without a seat. A `ى` or `و` that has
+     no vowel of its own and carries the small alif, as in `هُدَىٰ` and `صَلَوٰة`, is a seat; the seat and the small alif are two letters. In `وَٰعَدْنَا` the `وَ`
+     is no seat. A sound that all read and no muṣḥaf writes, as the long vowel in `ٱللَّه` or the names of the opening letters,
+     has no place; it is recorded on the letter before it. The seat of a hamzah, vowels, tanwīn, shaddah, maddah, pause signs, and small
+     letters that only tell how another is said, as the sīn over a ṣād, belong to their letter and have no place of their own.
+  6. **A letter with shaddah** is one place. It covers two only when another reading has both of the letters that it stands for: the same letter
+     twice, as `يَرْتَدَّ` and `يَرْتَدِدْ` in 5:54, or a letter that was merged into it, as the hamzah in `بَرِىٌّ` beside `بَرِىٓءٌ`. It is then written in both
+     places, and neither is called empty. That a letter was merged is taken from a book and recorded with its page. A letter that only stands beside it is not covered, as the alif of `يُضَٰعِفُ` beside
+     `يُضَعِّفُ`. This rule comes before the next one.
+  7. **Which letter stands against which.** The places begin as the letters of the ruler's word. The other forms are matched with
+     the places one after another, the form with the most letters first, and of forms with equally many the one whose first reader comes first
+     in `readings.json`. Matching is always in order, never crossing:
+     - A letter is compared without its shape. Every hamzah is the same letter; a small letter is the same as the full one; `ٱ` and `آ` are an alif;
+       a dotless yāʾ is a yāʾ. A seat is identical only with a seat of the same letter. `ت`, `ة` and `ه` are three letters.
+       A letter is identical with a place if any form matched before has that letter there.
+     - As many identical letters as possible are matched. Of several ways to do so, the one that matches the most letters other than alif, wāw
+       and yāʾ is taken; then the one whose matches lie nearest the end of the word, since what Arabic adds to a word it mostly adds in front.
+     - Letters left over between two matched ones, or before the first or after the last of them, take the places left over there, one for one from the first. What then still has no place gets
+       a new one after them; a place that then still has no letter is empty for this form.
+
+     In 2:116, `قَالُوا` against `وَقَالُوا`, only the `و` has a place that is empty for the other. A script does it the same way for every word, and a person checks
+     the result.
+  8. **Verses.** The end of a verse changes no common number. The basmalah at the head of every surah but al-Tawbah is its first four places,
+     for everyone; who reads it between two surahs and who leaves it out is recorded in the rule on the basmalah, not in the places. Al-Tawbah has no such places.
+     Where it is not counted as a verse, its words are verse 0 of the surah in that system, and verse 1 begins after them; so also in
+     *al-Fātiḥah* for the counts that end no verse after it. Seeking refuge, and the takbīr with the words of praise said
+     with it, have no places, even where a reading has them, since they are not written in the muṣḥaf.
+  9. **How numbers are given.** A surah gets its numbers once, when the word boundaries of its ruler are checked and all its differences
+     are entered. Its places are then numbered 1, 2, 3 and so on in the order of reading, a place between two words of the ruler after the
+     first of them; the letters of each word in the same way, a letter that the ruler lacks after the ruler's letter before it.
+  10. **Permanent.** A word's common number is its surah and a number in that surah; a letter's adds a number within the word. It is written
+     `w2-17`, and `w2-17-3` for a letter, so that nobody takes it for a verse, as `2:17` would be. It does not
+     contain the verse, since the counts end verses at different words. It is never changed, and is never given to something else; one given by mistake is
+     withdrawn and stays withdrawn. The order is written separately. A place found later takes the next number not yet used, and its
+     order says where it stands, so that nothing moves; places found together are numbered in the order of reading. When one place turns out to be two, its number stays with the first part and the
+     second gets a new one. The letters of the second part get new numbers under the new word, and their old numbers are withdrawn.
+     When two places turn out to be one, the one read first keeps its number and the other is withdrawn; the letters of the other get new numbers under
+     the first.
+  11. **Cases not settled here** stay listed as open, with the readings concerned. If the letters are open, only the letters of that word get no
+     number; if the words are open, the surah gets none until a rule for them is written here. A surah that already has its numbers keeps them, and
+     only the new case waits.
+- **The number of words is not fixed.** A reading may have a word that another does not, or join two words into one. In 9:100 Ibn Kathīr reads
+  `من تحتها` where the rest of the seven read `تحتها` (*al-Taysīr*, ed. Pretzl, edition not yet confirmed, p. 119). A place between two
+  words is checked by the word beside it, which the entry names as well. FORMAT.md says how both are written.
 - **The ruler.** Positions are counted on the text of Ḥafṣ in the Madinah muṣḥaf, with the Kufan verse count. For *al-Fātiḥah*, *al-Baqarah*, *Āl ʿImrān*, *al-Nisāʾ*, *al-Māʾidah*, *al-Anʿām*, *al-Aʿrāf*, *al-Anfāl*, *al-Tawbah*, *Yūnus*, *Hūd*, *Yūsuf* and *al-Raʿd* the words were read from the printed page and typed by us. If a file is used for another surah, its version and its checksum are fixed when it is added.
 - **No reading is the "normal" one.** The ruler only measures. The other readings are not described as departures from it.
 - **Two different counts.** The counting system a reader is associated with, and the one a printed muṣḥaf of his reading uses, are

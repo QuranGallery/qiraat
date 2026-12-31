@@ -418,7 +418,7 @@ By the path of Ṭayyibat al-Nashr. A stroke separates two ways of the same read
 
    Al-Taysīr, al-Shāṭibiyyah and al-Sabʿah name no difference among the seven here.
 
-33. 9:100:18
+33. 9:100:17+, 9:100:18
    - taḥtahā. *unverified*: *al-Nashr* 2/280.
 
    The word من is written in the muṣḥafs of Makkah only.

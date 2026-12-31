@@ -46,7 +46,7 @@ A link with an empty list is one that is needed and that no page read so far giv
   the Prophet ﷺ. The other pupils of an imam are added later.
 
 - `page` is the number printed on the page, with the volume where there is one: `70`, `101-102`, `1/155`.
-- `quote` is spelled as printed. The editor's footnote numbers and the leaf numbers of the manuscript are left out. Vowel marks may be left out. Nothing else is changed.
+- `quote` is spelled as printed. The editor's footnote numbers, verse numbers in brackets and the leaf numbers of the manuscript are left out. Vowel marks may be left out. Nothing else is changed.
 
 **`mistakes.json`**: `id`, `kind` (`digital`, `print`, `copyist`, `author`, `ours`), `book`, `page`, `as_it_stands`, `correction`,
 `state` (`suspected`, `confirmed`, `rejected`) and `evidence`, in words.
@@ -66,11 +66,21 @@ A link with an empty list is one that is needed and that no page read so far giv
 
 Places are always written with their word, `{"1:4:1": "مَٰلِكِ"}`, and the check compares it with the ruler.
 
-An entry has an `id`, its `places`, a `title`, sometimes a `note`, `together: true` when one way is a single sound that runs over all its
-places, and:
+A word that the ruler does not have gets a place of its own: `9:100:17+` is the place directly after `9:100:17`, and its word is `""`. A word
+before the first word of a verse stands after word `0` of that verse.
+
+An entry has an `id`, its `places`, a `title`, sometimes a `note`, `together: true` when its places are read as one: the form at one of them
+goes only with the form of the same way at the others, as the books say or as one sound runs over them all, and:
 
 - `ways`: each way of reading, with a `description` and the `edits` that turn the words of the ruler into it: at this `place`, `from`
-  these letters `to` those. A way with no edits is written like the ruler. When the
+  these letters `to` those. A way with no edits is written like the ruler. In a way with edits every place of the entry has one, so that none
+  is forgotten; where the word stays the same, `from` and `to` are equal. No edit puts two words in one place. An empty `to` for a whole word
+  means that this way has no word there, unless the edit has `joined_to`: then the word is written as one with the word at the place named
+  there, and that word covers both places, as in 10:16. For this, `from` is the whole word, the place named is the next one on either side in the same
+  verse, and the same way has an edit there that writes the joined word. At a place that the ruler does not have, `from` is always empty: `to` is
+  the word, or empty in a way without it. If the ruler's own word is the joined one, its way has an edit there with `from` and `to` empty and
+  `joined_to` the ruler's word. Where the ways differ in the number of words, the entry has two places or more, side by side in one verse; every way
+  has a word at one of them at least, and every place has a word in one way at least. The texts show each way as a whole phrase. When the
   letters cannot show the sound, the way has a `sign`, a word such as إشمام that the texts put beside it. Two ways may never look the same.
 - `evidence`: `book`, `page`, `quote`, for a poem the `verse`, sometimes a `note`, and `gives`: which way the page gives to which
   `readers`. An empty `gives` is a page that is recorded and not counted, and its `note` says why.

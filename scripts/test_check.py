@@ -141,6 +141,67 @@ class Checks(unittest.TestCase):
             with self.subTest(i=i, expected=expected):
                 self.assertIn(expected, self.broken_surah(change))
 
+    def test_places_with_another_number_of_words(self):
+        """A word the ruler does not have (9:100), and two of its words read as one (10:16)."""
+        edits = lambda d, name: next(e for e in d["entries"] if e["id"] == name)["ways"][1]["edits"]
+        places = lambda d, name: next(e for e in d["entries"] if e["id"] == name)["places"]
+        min_, lam = "9.min-tahtiha", "10.wa-la-adrakum"
+        for file, change, expected in (
+            ("009", lambda d: None, ""),
+            ("009", lambda d: edits(d, min_)[0].update(to=""), "no way has a word at a place"),
+            ("009", lambda d: (places(d, min_).pop("9:100:18"), edits(d, min_).pop()), "needs two places or more"),
+            ("009", lambda d: (places(d, min_).pop("9:100:17+"), places(d, min_).update({"9:100:18": d["ruler"]["verses"][99][17]}), edits(d, min_).pop(0),
+                               edits(d, min_)[0].update({"from": d["ruler"]["verses"][99][17], "to": ""})), "needs two places or more"),
+            ("009", lambda d: edits(d, min_)[0].update({"from": "\u0645"}), "wrong edit"),
+            ("009", lambda d: edits(d, min_)[1].update({"from": ""}), "wrong edit"),
+            ("009", lambda d: edits(d, min_)[1].update(to="\u0645\u0650\u0646 \u062a\u064e\u062d\u0652\u062a\u0650\u0647\u064e\u0627"), "wrong edit"),
+            ("009", lambda d: places(d, min_).update({"9:100:17+": "\u0645\u0650\u0646"}), "the word at 9:100:17+ is ''"),
+            ("009", lambda d: places(d, min_).update({"9:100:90+": ""}), "unknown place '9:100:90+'"),
+            ("009", lambda d: places(d, min_).update({"9:100:19": d["ruler"]["verses"][99][18]}), "does not reach every place"),
+            ("009", lambda d: (places(d, min_).pop("9:100:17+"), places(d, min_).update({"9:100:16+": ""}), edits(d, min_)[0].update(place="9:100:16+")), "that stand side by side"),
+            ("010", lambda d: None, ""),
+            ("010", lambda d: edits(d, lam)[0].update(joined_to="10:16:10"), "not beside it"),
+            ("010", lambda d: edits(d, lam)[0].update(joined_to="10:16:8"), "not beside it"),
+            ("010", lambda d: edits(d, lam)[0].update(to="\u0648\u064e"), "not beside it"),
+            ("010", lambda d: edits(d, lam)[0].update({"from": "\u0648\u064e"}), "not beside it"),
+            ("010", lambda d: edits(d, lam)[1].update(to=edits(d, lam)[1]["from"]), "no joined word"),
+            ("010", lambda d: edits(d, lam)[0].pop("joined_to") and edits(d, lam).insert(0, {"place": edits(d, lam)[0]["place"], "from": "\u0648", "to": "\u0648"}), "in more than one edit"),
+        ):
+            with self.subTest(file=file, expected=expected):
+                found = self.broken_surah(change, f"surahs/{file}.json")
+                self.assertIn(expected, found) if expected else self.assertEqual(found, "")
+
+    def test_neighbours_are_in_one_verse(self):
+        words = {"1:1:1": "a", "1:1:1+": "", "1:1:2": "b", "1:2:1": "c"}
+        self.assertTrue(surahs.neighbours(words, "1:1:1", "1:1:1+") and surahs.neighbours(words, "1:1:2", "1:1:1+"))
+        self.assertFalse(surahs.neighbours(words, "1:1:1", "1:1:2") or surahs.neighbours(words, "1:1:2", "1:2:1"))
+
+    def test_a_word_less_and_phrases_that_meet(self):
+        """A word that some leave out (as in 57:24), a joined word of the ruler (as in 27:25), and two entries that share a word."""
+        entry = lambda name, places, *ways: {"id": name, "places": places, "ways": [{"id": str(n), "edits": [dict(zip(("place", "from", "to", "joined_to"), x)) for x in w]}
+                                                                                 for n, w in enumerate(ways)]}
+        def read(entries, **ways):
+            doc = {"surah": 1, "ruler": {"verses": [["a", "b", "c", "d"]]}, "entries": entries}
+            forms = texts.combinations(doc, {e["id"]: {"ways": dict.fromkeys(ways[e["id"]])} for e in entries})
+            return texts.lines(doc, forms, {})
+        less = entry("less", {"1:1:2": "b", "1:1:3": "c"}, [], [("1:1:2", "b", ""), ("1:1:3", "c", "c")])
+        self.assertEqual([read([less], less=w) for w in ("0", "1", "01")], ["a b c d (1)", "a c d (1)", "a b c / c d (1)"])
+        more = entry("more", {"1:1:3": "c", "1:1:3+": ""}, [], [("1:1:3", "c", "c"), ("1:1:3+", "", "x")])
+        self.assertEqual(read([less, more], less="1", more="1"), "a c x d (1)")
+        self.assertEqual(read([less, more], less="01", more="1"), "a b c x / c x d (1)")
+        apart = entry("apart", {"1:1:1+": "", "1:1:2": "b"}, [("1:1:1+", "", "", "1:1:2"), ("1:1:2", "b", "b")], [("1:1:1+", "", "x"), ("1:1:2", "b", "y")])
+        self.assertEqual([read([apart], apart=w) for w in ("0", "1", "01")], ["a b c d (1)", "a x y c d (1)", "a b / x y c d (1)"])
+
+    def test_phrases_are_printed_whole(self):
+        files = texts.build()
+        line = lambda surah, reader, verse: next(x for x in files[f"{surah}/shatibiyyah-durrah/{reader}.md"].split("\n") if x.endswith(f"({verse})"))
+        plain = lambda x: re.sub(r"<sup>.*?</sup>", "", x)
+        self.assertIn("وَلَآ أَدْرَىٰكُم / وَلَأَدْرَىٰكُم بِهِۦ", plain(line("010", "ibn-kathir.bazzi", 16)))
+        self.assertIn("عَلَيْكُمْ وَلَآ أَدْرَىٰكُم بِهِۦ", plain(line("010", "asim.hafs", 16)))
+        self.assertIn("تَجْرِى مِن تَحْتِهَا ٱلْأَنْهَٰرُ", plain(line("009", "ibn-kathir.qunbul", 100)))
+        self.assertIn("تَجْرِى تَحْتَهَا ٱلْأَنْهَٰرُ", plain(line("009", "asim.hafs", 100)))
+        self.assertEqual([n for n, x in files.items() if n.endswith(".md") and re.search(r"/ <sup>|  <sup>|/ /", x)], [])
+
     def test_each_break_of_a_rule_is_noticed(self):
         entry = lambda d: d["entries"][0]
         for change, expected in (
@@ -802,7 +863,7 @@ class Checks(unittest.TestCase):
             ("9.al-muadhdhirun", "light", ["ٱلْمُعْذِرُونَ"]),
             ("9.al-saw", "damm", ["ٱلسُّوٓءِ"]),
             ("9.wa-l-ansar", "raf", ["وَٱلْأَنصَارُ"]),
-            ("9.min-tahtiha", "min", ["مِن تَحْتِهَا"]),
+            ("9.min-tahtiha", "min", ["مِن", "تَحْتِهَا"]),
             ("9.salatak", "plural", ["صَلَوَٰتِكَ"]),
             ("9.murjawna", "hamzah", ["مُرْجَـُٔونَ"]),
             ("9.walladhina", "without", ["ٱلَّذِينَ"]),

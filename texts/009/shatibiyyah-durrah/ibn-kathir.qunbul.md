@@ -410,7 +410,7 @@ By the path of al-Shāṭibiyyah and al-Durrah. A stroke separates two ways of t
 
    Al-Taysīr, al-Shāṭibiyyah and al-Sabʿah name no difference among the seven here.
 
-33. 9:100:18
+33. 9:100:17+, 9:100:18
    - min taḥtihā, with the word min. *unverified*: *al-Taysīr* p. 373; *al-Shāṭibiyyah* p. 58, verse 733; *Taḥbīr al-Taysīr* p. 393; *al-Nashr* 2/280.
 
    The word من is written in the muṣḥafs of Makkah only.
