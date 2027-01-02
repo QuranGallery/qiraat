@@ -2390,6 +2390,1896 @@
    "correction": "وأما استدلال ابن بصخان بأن القارئ",
    "state": "suspected",
    "evidence": "On whether a breath may be taken in the short silence (sakt). al-Nashr (al-Ḍabbāʿ), 1/242, which this book follows here, gives the argument to Ibn Baṣkhān. The editor's note 16 says that copy د has ابن بضحان, the same name with its dots misplaced."
+  },
+  {
+   "id": "m0245",
+   "kind": "print",
+   "book": "nashr-dabba",
+   "page": "1/217",
+   "as_it_stands": "والحق قالوا",
+   "correction": "بالحق قالوا",
+   "state": "confirmed",
+   "evidence": "In a list of Quranic words where two like letters follow each other. The words are 'bi-l-ḥaqqi qālū' (6:30), with bāʾ, not wāw; the King Fahd edition of al-Nashr (1435), p. 570, prints it so."
+  },
+  {
+   "id": "m0246",
+   "kind": "print",
+   "book": "nashr-dabba",
+   "page": "1/217",
+   "as_it_stands": "واعبدوه هذا",
+   "correction": "فاعبدوه هذا",
+   "state": "confirmed",
+   "evidence": "In a list of Quranic words where two like letters follow each other. The verse (19:36) has fa-ʿbudūhu, with fāʾ; the King Fahd edition of al-Nashr (1435), p. 570, prints it so."
+  },
+  {
+   "id": "m0247",
+   "kind": "print",
+   "book": "nashr-dabba",
+   "page": "1/275",
+   "as_it_stands": "ومن تبعهم كابن الكندى",
+   "correction": "ومن تبعهم كابن الكدى",
+   "state": "confirmed",
+   "evidence": "On the authors whose books do not mention the greater merging. The name is Ibn al-Kaddī; the King Fahd edition of al-Nashr (1435), p. 695, note 2, gives that form and notes the print's al-Kindī."
+  },
+  {
+   "id": "m0248",
+   "kind": "print",
+   "book": "nashr-dabba",
+   "page": "1/275",
+   "as_it_stands": "وابن زريق والكمال",
+   "correction": "وابن زريق والكال",
+   "state": "confirmed",
+   "evidence": "In the same list of authors. The name is al-Kāl; the King Fahd edition of al-Nashr (1435), p. 695, note 3, gives that form against the print's al-Kamāl."
+  },
+  {
+   "id": "m0249",
+   "kind": "print",
+   "book": "nashr-dabba",
+   "page": "1/275",
+   "as_it_stands": "ثم إن لمؤافى الكتب",
+   "correction": "ثم إن لمؤلفى الكتب",
+   "state": "confirmed",
+   "evidence": "On how the authors of the books treat the greater merging. What stands is no word; the King Fahd edition of al-Nashr (1435), p. 695, reads muʾallifī al-kutub, 'the authors of the books'."
+  },
+  {
+   "id": "m0250",
+   "kind": "print",
+   "book": "nashr-dabba",
+   "page": "1/277",
+   "as_it_stands": "وهو وهم عنه عن ابن هاشم",
+   "correction": "وهو وهم منه على ابن هاشم",
+   "state": "confirmed",
+   "evidence": "In the answer to al-Hudhalī's report, on a mistake that is said to be al-Hudhalī's about Ibn Hāshim. The King Fahd edition of al-Nashr (1435), p. 698, note 5, reads 'a mistake of his against Ibn Hāshim' (minhu ʿalā) and notes the print."
+  },
+  {
+   "id": "m0251",
+   "kind": "print",
+   "book": "nashr-dabba",
+   "page": "1/277",
+   "as_it_stands": "كالاستاذ أبى عمرو الطلمنكى",
+   "correction": "كالاستاذ أبى عمر الطلمنكى",
+   "state": "confirmed",
+   "evidence": "The kunyah of al-Ṭalamankī is Abū ʿUmar. The King Fahd edition of al-Nashr (1435), p. 699, note 1, says that the printed edition has ʿAmr and that this is a mistake."
+  },
+  {
+   "id": "m0252",
+   "kind": "print",
+   "book": "nashr-dabba",
+   "page": "1/277",
+   "as_it_stands": "وكذلك أعرب القاضى أبو العلاء",
+   "correction": "وكذلك أغرب القاضى أبو العلاء",
+   "state": "confirmed",
+   "evidence": "On a report that only al-Qāḍī Abū al-ʿAlāʾ gives. The verb is aghraba, 'reported something strange', with a dotted ghayn; the King Fahd edition of al-Nashr (1435), p. 700, note 1, gives that form and notes the print."
+  },
+  {
+   "id": "m0253",
+   "kind": "print",
+   "book": "nashr-dabba",
+   "page": "1/278",
+   "as_it_stands": "ويخرج نحو (نرزقكم) وسببه",
+   "correction": "ويخرج نحو (نرزقك) وسببه",
+   "state": "confirmed",
+   "evidence": "On the condition that the qāf and the kāf stand in one word and a mīm follows: the example of what falls outside it must have no mīm. The King Fahd edition of al-Nashr (1435), p. 702, note 1, says that the printed edition has the plural narzuqukum and that this is a mistake."
+  },
+  {
+   "id": "m0254",
+   "kind": "print",
+   "book": "nashr-dabba",
+   "page": "1/279",
+   "as_it_stands": "(الحق كن)",
+   "correction": "(الحق كمن)",
+   "state": "confirmed",
+   "evidence": "In the examples of doubled letters that are not merged. The words are 'al-ḥaqqu ka-man' (13:19); the King Fahd edition of al-Nashr (1435), p. 702, note 4, has the mīm that the print lacks."
+  },
+  {
+   "id": "m0255",
+   "kind": "print",
+   "book": "nashr-dabba",
+   "page": "1/279",
+   "as_it_stands": "وفى المنجانسين (ولتأت طائفة)",
+   "correction": "وفى المتجانسين (ولتأت طائفة)",
+   "state": "suspected",
+   "evidence": "On two letters of one place of articulation, with 4:102 as the example. The term is al-mutajānisayn; what stands, with nūn for tāʾ, is no word here. The King Fahd edition of al-Nashr (1435), p. 703, prints al-mutajānisayn. The fault is one missing dot, and a dot can also be lost in the scan, so it stays suspected."
+  },
+  {
+   "id": "m0256",
+   "kind": "print",
+   "book": "nashr-dabba",
+   "page": "1/280",
+   "as_it_stands": "(جباههم ووجهم. وأتحاجوننا",
+   "correction": "(جباههم ووجوههم. وأتحاجوننا",
+   "state": "confirmed",
+   "evidence": "In a list of words where two like letters meet in one word. The word is wujūhuhum (3:106); the King Fahd edition of al-Nashr (1435), p. 705, note 1, gives it and notes the print."
+  },
+  {
+   "id": "m0257",
+   "kind": "print",
+   "book": "nashr-dabba",
+   "page": "1/280",
+   "as_it_stands": "(النكاح حتى، ولا أبرح حتى)",
+   "correction": "(النكاح حتى) فى البقرة (ولا أبرح حتى)",
+   "state": "confirmed",
+   "evidence": "On the two places where ḥāʾ meets ḥāʾ: the first is in al-Baqarah (2:235), the second in al-Kahf (18:60), and the print names only al-Kahf. The King Fahd edition of al-Nashr (1435), p. 706, note 4, says that the words fī al-Baqarah are lacking in the printed edition."
+  },
+  {
+   "id": "m0258",
+   "kind": "print",
+   "book": "nashr-dabba",
+   "page": "1/281",
+   "as_it_stands": "والحسين بن شريك الآدمى",
+   "correction": "والحسين بن شيرك الآدمى",
+   "state": "confirmed",
+   "evidence": "A name in a chain. The King Fahd edition of al-Nashr (1435), p. 710, note 4, reads Ibn Shīrak, with the yāʾ before the rāʾ, and notes the print."
+  },
+  {
+   "id": "m0259",
+   "kind": "print",
+   "book": "nashr-dabba",
+   "page": "1/282",
+   "as_it_stands": "وابن واقد عن ابن عباس كلاهما",
+   "correction": "وابن واقد عن عباس كلاهما",
+   "state": "confirmed",
+   "evidence": "The transmitter from Abū ʿAmr meant here is ʿAbbās (ibn al-Faḍl), not Ibn ʿAbbās. The King Fahd edition of al-Nashr (1435), p. 710, note 6, gives ʿan ʿAbbās and notes the print."
+  },
+  {
+   "id": "m0260",
+   "kind": "print",
+   "book": "nashr-dabba",
+   "page": "1/282",
+   "as_it_stands": "طرقه إلا أن العطار وابن شيطا",
+   "correction": "طرقه إلا العطار وابن شيطا",
+   "state": "confirmed",
+   "evidence": "An exception: all the routes 'except al-ʿAṭṭār and Ibn Shīṭā'. The word an does not belong; the King Fahd edition of al-Nashr (1435), p. 712, note 4, lacks it and notes the print."
+  },
+  {
+   "id": "m0261",
+   "kind": "print",
+   "book": "nashr-dabba",
+   "page": "1/282",
+   "as_it_stands": "فارس بن أحمد طاهر بن غلبون",
+   "correction": "فارس بن أحمد وطاهر بن غلبون",
+   "state": "suspected",
+   "evidence": "Two of al-Dānī's teachers are named as those to whom this was read: Fāris ibn Aḥmad and Ṭāhir ibn Ghalbūn. The print lacks the 'and', which runs them into one name; the King Fahd edition of al-Nashr (1435), p. 713, has it."
+  },
+  {
+   "id": "m0262",
+   "kind": "print",
+   "book": "nashr-dabba",
+   "page": "1/282",
+   "as_it_stands": "يؤثر الاظهار فيه للتغبير الذى",
+   "correction": "يؤثر الاظهار فيه للتغيير الذى",
+   "state": "suspected",
+   "evidence": "On preferring to keep the letters apart because of the change the word has undergone (al-taghyīr). In the scan we read one dot under the letter where two are needed; the King Fahd edition of al-Nashr (1435), p. 711, has al-taghyīr."
+  },
+  {
+   "id": "m0263",
+   "kind": "print",
+   "book": "nashr-dabba",
+   "page": "1/283",
+   "as_it_stands": "فلا خوف فى ادغام الواو",
+   "correction": "فلا خلاف فى ادغام الواو",
+   "state": "confirmed",
+   "evidence": "The sentence says that there is no disagreement about merging the wāw, so the word is khilāf, not khawf ('fear'). The King Fahd edition of al-Nashr (1435), p. 714, note 2, gives khilāf, as in Jāmiʿ al-Bayān, and notes the print."
+  },
+  {
+   "id": "m0264",
+   "kind": "print",
+   "book": "nashr-dabba",
+   "page": "1/284",
+   "as_it_stands": "وروى أبو زيد أيضاً عن أبى عمرو",
+   "correction": "وروى أبو زيد نصاً عن أبى عمرو",
+   "state": "confirmed",
+   "evidence": "On what Abū Zayd reported from Abū ʿAmr in express wording (naṣṣan), not 'also'. The King Fahd edition of al-Nashr (1435), p. 717, note 3, gives naṣṣan and notes the print."
+  },
+  {
+   "id": "m0265",
+   "kind": "print",
+   "book": "nashr-dabba",
+   "page": "1/285",
+   "as_it_stands": "أصل هذه الكلمة اللاى كما قرأ",
+   "correction": "أصل هذه الكلمة اللائى كما قرأ",
+   "state": "suspected",
+   "evidence": "On the original form of al-lāʾi, as Ibn ʿĀmir and the Kufans read it, with a hamzah. In the scan we read no hamzah; the King Fahd edition of al-Nashr (1435), p. 719, has it. A small mark may not have printed."
+  },
+  {
+   "id": "m0266",
+   "kind": "print",
+   "book": "nashr-dabba",
+   "page": "1/286",
+   "as_it_stands": "وهو فى موضع واحدة",
+   "correction": "وهو فى موضع واحد",
+   "state": "suspected",
+   "evidence": "'In one place': mawḍiʿ is masculine, so the numeral is wāḥid. The King Fahd edition of al-Nashr (1435), p. 722, has wāḥid."
+  },
+  {
+   "id": "m0267",
+   "kind": "print",
+   "book": "nashr-dabba",
+   "page": "1/289",
+   "as_it_stands": "والسين، والشين، والصاد",
+   "correction": "والسين، والشين، والضاد",
+   "state": "suspected",
+   "evidence": "In the list of letters into which the thāʾ is merged. The examples on the same page give a ḍād, not a ṣād, and the King Fahd edition of al-Nashr (1435), p. 731, prints al-ḍād. The fault is one missing dot, and a dot can also be lost in the scan, so it stays suspected."
+  },
+  {
+   "id": "m0268",
+   "kind": "print",
+   "book": "nashr-dabba",
+   "page": "1/289",
+   "as_it_stands": "وفى الذال حروف واحد",
+   "correction": "وفى الذال حرف واحد",
+   "state": "suspected",
+   "evidence": "On the one word in which the thāʾ meets the dhāl. The plural ḥurūf cannot take 'one'; the King Fahd edition of al-Nashr (1435), p. 731, has ḥarf wāḥid."
+  },
+  {
+   "id": "m0269",
+   "kind": "print",
+   "book": "nashr-dabba",
+   "page": "1/290",
+   "as_it_stands": "الدانى عن أضحاب الادغام",
+   "correction": "الدانى عن أصحاب الادغام",
+   "state": "rejected",
+   "evidence": "Rejected: this was entered as confirmed, but the mark over the ṣād of aṣḥāb is less than half the size of most dots on the same page, and with a dotted ḍād it is no word, so we take it as a speck, not as a letter set by the printer."
+  },
+  {
+   "id": "m0270",
+   "kind": "print",
+   "book": "nashr-dabba",
+   "page": "1/290",
+   "as_it_stands": "لكونها من مخرج السين",
+   "correction": "لكونها من مخرج الشين",
+   "state": "confirmed",
+   "evidence": "On why the jīm is merged into the tāʾ: it shares the place of articulation of the shīn. The King Fahd edition of al-Nashr (1435), p. 732, note 7, says that the printed edition has the undotted letter and that this is a miswriting."
+  },
+  {
+   "id": "m0271",
+   "kind": "print",
+   "book": "nashr-dabba",
+   "page": "1/292",
+   "as_it_stands": "وقال الشذائى أخذه ابن مجاهد أولا",
+   "correction": "وقال الشذائى أخذه على ابن مجاهد أولا",
+   "state": "confirmed",
+   "evidence": "Al-Shadhāʾī says that Ibn Mujāhid had him read it at first with the letters apart and later merged. The word ʿalayya, which makes al-Shadhāʾī the one who read, is lacking; the King Fahd edition of al-Nashr (1435), p. 738, note 1, says that it was dropped."
+  },
+  {
+   "id": "m0272",
+   "kind": "print",
+   "book": "nashr-dabba",
+   "page": "1/292",
+   "as_it_stands": "والشين تدغم فى موضع واحد",
+   "correction": "والشين تدغم فى السين فى موضع واحد",
+   "state": "confirmed",
+   "evidence": "On the one place where the shīn is merged into the sīn (17:42). The words 'into the sīn' are lacking; the King Fahd edition of al-Nashr (1435), p. 738, note 5, has them and notes the print."
+  },
+  {
+   "id": "m0273",
+   "kind": "print",
+   "book": "nashr-dabba",
+   "page": "1/294",
+   "as_it_stands": "وفى يونس (فما نحن لكما)",
+   "correction": "وفى يونس (وما نحن لكما)",
+   "state": "confirmed",
+   "evidence": "A quotation of Yūnus 10:78, which has wa-mā, not fa-mā. The King Fahd edition of al-Nashr (1435), p. 743, note 1, notes the print."
+  },
+  {
+   "id": "m0274",
+   "kind": "print",
+   "book": "nashr-dabba",
+   "page": "1/295",
+   "as_it_stands": "لكون ماقبل النون طرداً",
+   "correction": "لسكون ماقبل النون طرداً",
+   "state": "confirmed",
+   "evidence": "The reason given is that what stands before the nūn has no vowel (li-sukūni). The King Fahd edition of al-Nashr (1435), p. 743, note 6, gives that form and notes the print."
+  },
+  {
+   "id": "m0275",
+   "kind": "print",
+   "book": "nashr-dabba",
+   "page": "1/295",
+   "as_it_stands": "من كلمة وكلمتين وخمسمائة حرف",
+   "correction": "من كلمة وكلمتين خمسمائة حرف",
+   "state": "confirmed",
+   "evidence": "A total of five hundred and some places, in one word and in two words together. The 'and' before the number does not belong; the King Fahd edition of al-Nashr (1435), p. 744, note 3, lacks it and notes the print."
+  },
+  {
+   "id": "m0276",
+   "kind": "print",
+   "book": "nashr-dabba",
+   "page": "1/298",
+   "as_it_stands": "هذا) مالم يشر إلى",
+   "correction": "هذا) لم يشر إلى",
+   "state": "confirmed",
+   "evidence": "In Abū al-Karam's own view in al-Miṣbāḥ: where a ḍammah or a long wāw stands next to the letter, the vowel of the merged letter is not hinted at (lam yushir). The King Fahd edition of al-Nashr (1435), p. 750, note 4, has lam without mā, and notes the print."
+  },
+  {
+   "id": "m0277",
+   "kind": "print",
+   "book": "nashr-dabba",
+   "page": "1/298",
+   "as_it_stands": "ونحن له) اشارة إلى الحركة",
+   "correction": "ونحن له) أشار إلى الحركة",
+   "state": "confirmed",
+   "evidence": "In the same report: where no such sound stands next to the letter, as at naḥnu lahu (2:133), the vowel is hinted at (ashāra); the verb is needed, not the noun. The King Fahd edition of al-Nashr (1435), p. 750, note 5, gives ashāra and notes the print."
+  },
+  {
+   "id": "m0279",
+   "kind": "print",
+   "book": "nashr-dabba",
+   "page": "1/299",
+   "as_it_stands": "وهو الروم للمتقدم ويعبر",
+   "correction": "وهو الروم المتقدم ويعبر",
+   "state": "suspected",
+   "evidence": "'It is the rawm mentioned before': the extra lām does not fit the sentence. The King Fahd edition of al-Nashr (1435), p. 752, has al-mutaqaddim."
+  },
+  {
+   "id": "m0280",
+   "kind": "print",
+   "book": "nashr-dabba",
+   "page": "1/300",
+   "as_it_stands": "وكذا فى فى الروضة",
+   "correction": "وكذا فى الروضة",
+   "state": "confirmed",
+   "evidence": "The word fī is printed twice, at the end of one line and at the start of the next."
+  },
+  {
+   "id": "m0281",
+   "kind": "print",
+   "book": "nashr-dabba",
+   "page": "1/300",
+   "as_it_stands": "مواضع (ولا قبل لهم بها)",
+   "correction": "مواضع (لا قبل لهم بها)",
+   "state": "confirmed",
+   "evidence": "A quotation of al-Naml 27:37, which has lā qibala lahum bihā without 'and'; the King Fahd edition of al-Nashr (1435), p. 755, prints it so."
+  },
+  {
+   "id": "m0282",
+   "kind": "print",
+   "book": "nashr-dabba",
+   "page": "1/300",
+   "as_it_stands": "فى المستنير والارشاد والمبهج",
+   "correction": "فى المستنير والارشادين والمبهج",
+   "state": "confirmed",
+   "evidence": "In a list of books that do not give this merging, two books named al-Irshād are meant (the dual). The King Fahd edition of al-Nashr (1435), p. 756, note 1, says that the singular of the printed edition is a corruption."
+  },
+  {
+   "id": "m0283",
+   "kind": "print",
+   "book": "nashr-dabba",
+   "page": "1/301",
+   "as_it_stands": "ونص عليه الحمامى فى الكامل",
+   "correction": "ونص عليه للحمامى فى الكامل",
+   "state": "suspected",
+   "evidence": "Al-Kāmil is al-Hudhalī's book, so it states this as the reading for al-Ḥammāmī; al-Ḥammāmī is not its author. The King Fahd edition of al-Nashr (1435), p. 757, note 7, prints li-l-Ḥammāmī from one manuscript and says that the others are corrupted."
+  },
+  {
+   "id": "m0284",
+   "kind": "print",
+   "book": "nashr-dabba",
+   "page": "1/303",
+   "as_it_stands": "الكلام على بابها فى الزوائد",
+   "correction": "الكلام على يائها فى الزوائد",
+   "state": "confirmed",
+   "evidence": "The discussion promised for the chapter of the added yāʾs is about the yāʾ of this word. The King Fahd edition of al-Nashr (1435), p. 763, note 2, reads yāʾihā and notes the print."
+  },
+  {
+   "id": "m0285",
+   "kind": "print",
+   "book": "nashr-dabba",
+   "page": "1/303",
+   "as_it_stands": "عمن أدغمها فى مد الألف",
+   "correction": "عمن أدغمهما فى مد الألف",
+   "state": "confirmed",
+   "evidence": "The sentence speaks of two words, so the pronoun is dual. The King Fahd edition of al-Nashr (1435), p. 763, note 4, gives the dual and notes the print."
+  },
+  {
+   "id": "m0286",
+   "kind": "print",
+   "book": "nashr-dabba",
+   "page": "1/304",
+   "as_it_stands": "من الجلة وبه ورد النص",
+   "correction": "من الجلة قال وبه ورد النص",
+   "state": "confirmed",
+   "evidence": "At the end of a quotation from al-Dānī, on the nūn of taʾmannā. The King Fahd edition of al-Nashr (1435), p. 764, note 3, says that the word qāla ('he said') was dropped from the printed edition."
+  },
+  {
+   "id": "m0287",
+   "kind": "print",
+   "book": "nashr-dabba",
+   "page": "1/314",
+   "as_it_stands": "وكنتم تؤمنون: وفظلتم تفكهون)",
+   "correction": "وكنتم تمنون: وفظلتم تفكهون)",
+   "state": "confirmed",
+   "evidence": "In the examples of al-Bazzī's doubled tāʾ. The verse (3:143) has tamannawna, 'you were wishing', not tuʾminūn; the King Fahd edition of al-Nashr (1435), p. 787, note 1, notes the print."
+  },
+  {
+   "id": "m0288",
+   "kind": "print",
+   "book": "nashr-dabba",
+   "page": "1/336",
+   "as_it_stands": "يعنى الشاطبى فى باب المد",
+   "correction": "يعنى الشاطبى فى باب المد المد",
+   "state": "confirmed",
+   "evidence": "In a quotation from al-Jaʿbarī: what is understood from al-Shāṭibī's wording in the chapter of lengthening is lengthening, so al-madd stands twice. The King Fahd edition of al-Nashr (1435), p. 829, note 3, says that the second was dropped from the printed edition."
+  },
+  {
+   "id": "m0289",
+   "kind": "print",
+   "book": "nashr-dabba",
+   "page": "1/337",
+   "as_it_stands": "من (أتأمرونى) وتاآت البزى",
+   "correction": "من (تأمرونى) وتاآت البزى",
+   "state": "confirmed",
+   "evidence": "The word meant is taʾmurūnī (39:64) as it follows the question, without the hamzah of question. The King Fahd edition of al-Nashr (1435), p. 830, notes that the hamzah in the printed edition is a mistake."
+  },
+  {
+   "id": "m0290",
+   "kind": "print",
+   "book": "nashr-dabba",
+   "page": "1/392",
+   "as_it_stands": "فحكى أبو عمرو وعامر الموصلى",
+   "correction": "فحكى أبو عمر وعامر الموصلى",
+   "state": "confirmed",
+   "evidence": "The man named is Abū ʿUmar (al-Dūrī), not Abū ʿAmr. The King Fahd edition of al-Nashr (1435), p. 940, note 3, gives Abū ʿUmar and notes the print."
+  },
+  {
+   "id": "m0291",
+   "kind": "print",
+   "book": "nashr-dabba",
+   "page": "2/73",
+   "as_it_stands": "من طريق بن حبش",
+   "correction": "من طريق ابن حبش",
+   "state": "suspected",
+   "evidence": "Ibn between 'the route of' and a name is written with alif, and the same page writes ṭarīq Ibn Ḥabash so elsewhere."
+  },
+  {
+   "id": "m0292",
+   "kind": "print",
+   "book": "nashr-dabba",
+   "page": "2/126",
+   "as_it_stands": "ونعما، وبهدى، ويخصمون)",
+   "correction": "ونعما، ويهدى، ويخصمون)",
+   "state": "suspected",
+   "evidence": "In a list of words read with a doubled letter after a shortened vowel. The word is yahiddī (10:35), with yāʾ; the same page speaks of the hāʾ of yahiddī, and the King Fahd edition of al-Nashr (1435), p. 1416, prints it with yāʾ. The fault is one dot in place of two, and a dot can also be lost in the scan, so it stays suspected."
+  },
+  {
+   "id": "m0293",
+   "kind": "print",
+   "book": "nashr-dabba",
+   "page": "2/126",
+   "as_it_stands": "فى كتابه التجريد أن الاخفاء",
+   "correction": "فى كتابه التحديد أن الاخفاء",
+   "state": "confirmed",
+   "evidence": "The book of al-Dānī meant is al-Taḥdīd; al-Tajrīd is Ibn al-Faḥḥām's. The King Fahd edition of al-Nashr (1435), p. 1416, note 1, says that the printed edition has al-Tajrīd and that this is a miswriting."
+  },
+  {
+   "id": "m0294",
+   "kind": "print",
+   "book": "nashr-dabba",
+   "page": "2/208",
+   "as_it_stands": "عمرو فى إدغام (وخلقكم) وشبهه",
+   "correction": "عمرو فى إدغام (خلقكم) وشبهه",
+   "state": "confirmed",
+   "evidence": "On the merging of khalaqakum and the like; the word at 2:21 has no 'and' of its own here. The King Fahd edition of al-Nashr (1435), p. 1592, note 3, says that the printed edition has wa-khalaqakum and that this is a mistake."
+  },
+  {
+   "id": "m0295",
+   "kind": "print",
+   "book": "nashr-dabba",
+   "page": "2/218",
+   "as_it_stands": "عمرو فى إدغام (الذكاة) ثم",
+   "correction": "عمرو فى إدغام (الزكاة) ثم",
+   "state": "confirmed",
+   "evidence": "The words are al-zakāta thumma (2:83), with zay. The King Fahd edition of al-Nashr (1435), p. 1611, note 1, says that the printed edition has dhāl and that this is a miswriting."
+  },
+  {
+   "id": "m0296",
+   "kind": "print",
+   "book": "nashr-dabba",
+   "page": "2/234",
+   "as_it_stands": "الزائدتين أو المضارع اجتلبت",
+   "correction": "الزائدتين أول المضارع اجتلبت",
+   "state": "confirmed",
+   "evidence": "On one of the two added tāʾs at the start (awwal) of the imperfect verb. The King Fahd edition of al-Nashr (1435), p. 1640, note 2, gives awwal and notes the print."
+  },
+  {
+   "id": "m0297",
+   "kind": "print",
+   "book": "nashr-dabba",
+   "page": "2/234",
+   "as_it_stands": "وصل فى أول المضاع",
+   "correction": "وصل فى أول المضارع",
+   "state": "confirmed",
+   "evidence": "The word is al-muḍāriʿ, the imperfect verb; without the rāʾ it is no word here. The King Fahd edition of al-Nashr (1435), p. 1640, note 5, has it."
+  },
+  {
+   "id": "m0298",
+   "kind": "author",
+   "book": "nashr-dabba",
+   "page": "2/234",
+   "as_it_stands": "واذا أردت التحقيق فى الابتداء",
+   "correction": "واذا أردت التخفيف فى الابتداء",
+   "state": "suspected",
+   "evidence": "In words quoted from Ibn Hishām's al-Tawḍīḥ on starting at a word with two tāʾs: the sense is lightening, by dropping one of them. The King Fahd edition of al-Nashr (1435), p. 1640, note 6, says that al-Tawḍīḥ has al-takhfīf; its own text of al-Nashr also prints al-taḥqīq."
+  },
+  {
+   "id": "m0299",
+   "kind": "print",
+   "book": "nashr-dabba",
+   "page": "2/236",
+   "as_it_stands": "وروى الوجهين جميعاً عنه الحافظ",
+   "correction": "وروى الوجهين جميعاً عنهم الحافظ",
+   "state": "confirmed",
+   "evidence": "Al-Dānī reported both ways from more than one person, so the pronoun is plural. The King Fahd edition of al-Nashr (1435), p. 1644, note 4, says that the printed edition has ʿanhu and that this is a mistake and a corruption."
+  },
+  {
+   "id": "m0300",
+   "kind": "author",
+   "book": "nashr-dabba",
+   "page": "2/236",
+   "as_it_stands": "اختاره الامام أبو عبيدة أحد",
+   "correction": "اختاره الامام أبو عبيد أحد",
+   "state": "suspected",
+   "evidence": "The choice is known to be that of Abū ʿUbayd al-Qāsim ibn Sallām, as al-Zajjāj, Abū Shāmah and Abū Ḥayyān give it. The King Fahd edition of al-Nashr (1435), p. 1644, note 2, says that all its copies have Abū ʿUbaydah, perhaps a slip of a copyist or of the author."
+  },
+  {
+   "id": "m0301",
+   "kind": "print",
+   "book": "nashr-dabba",
+   "page": "2/316",
+   "as_it_stands": "(واختلفوا) فى (فما استطاعوا)",
+   "correction": "(واختلفوا) فى (فما اسطاعوا)",
+   "state": "confirmed",
+   "evidence": "The heading of the disagreement is the word without the letter tāʾ (18:97), which Ḥamzah reads with the ṭāʾ doubled. The King Fahd edition of al-Nashr (1435), p. 1794, note 1, gives the heading so and notes the print."
+  },
+  {
+   "id": "m0302",
+   "kind": "print",
+   "book": "nashr-shinqiti-1435",
+   "page": "75",
+   "as_it_stands": "بحذف همزة «ألى» وجعل",
+   "correction": "بحذف همزة «إلى» وجعل",
+   "state": "suspected",
+   "evidence": "In the editor's note 4: the word whose hamzah is meant is ilā in khalaw ilā, which the same page prints with the hamzah below the alif."
+  },
+  {
+   "id": "m0303",
+   "kind": "print",
+   "book": "nashr-shinqiti-1435",
+   "page": "722",
+   "as_it_stands": "عن أبي طاهر عن مجاهد",
+   "correction": "عن أبي طاهر عن ابن مجاهد",
+   "state": "suspected",
+   "evidence": "In the editor's note 2, a chain: Abū Ṭāhir (ibn Abī Hāshim) reports from Ibn Mujāhid; the word Ibn is lacking."
+  },
+  {
+   "id": "m0304",
+   "kind": "print",
+   "book": "nashr-shinqiti-1435",
+   "page": "722",
+   "as_it_stands": "﴿بورقكم﴾ ﴿صدقكم﴾ ﴿خلقك﴾",
+   "correction": "﴿بورقكم﴾ ﴿صديقكم﴾ ﴿خلقك﴾",
+   "state": "suspected",
+   "evidence": "In the examples of words that are all read without merging. Ṣadaqakum (3:152), which the edition prints with its verse number, meets the conditions for merging; al-Nashr (al-Ḍabbāʿ), 1/286, has ṣadīqikum here and counts ṣadaqakum among the merged words."
+  },
+  {
+   "id": "m0305",
+   "kind": "print",
+   "book": "nashr-shinqiti-1435",
+   "page": "730",
+   "as_it_stands": "أنه قرأه علي أبي شعيب",
+   "correction": "أنه قرأه على أبي شعيب",
+   "state": "suspected",
+   "evidence": "In the editor's note 2: 'he read it to Abū Shuʿayb' needs the preposition ʿalā; the print has two dots under its last letter, which gives the name ʿAlī."
+  },
+  {
+   "id": "m0306",
+   "kind": "print",
+   "book": "nashr-shinqiti-1435",
+   "page": "1714",
+   "as_it_stands": "راويه يرويه مع الإدغام الكبير",
+   "correction": "راويه يرويه مع عدم الإدغام الكبير",
+   "state": "suspected",
+   "evidence": "On why a word cannot belong to the greater merging: its transmitter gives it without the greater merging. Al-Nashr (al-Ḍabbāʿ), 2/274, has maʿa ʿadam ('without') here, and the words that follow fit only that."
+  },
+  {
+   "id": "m0307",
+   "kind": "print",
+   "book": "ghayah-sharaf-1429",
+   "page": "2/969",
+   "as_it_stands": "محمد بن أحمد بن بضحان",
+   "correction": "محمد بن أحمد بن بصخان",
+   "state": "suspected",
+   "evidence": "The name at the head of this man's life in Ghāyat al-Nihāyah. Al-Nashr (al-Ḍabbāʿ), 1/241-242, calls the same man Ibn Baṣkhān; the print repeats the other spelling on p. 970."
+  },
+  {
+   "id": "m0308",
+   "kind": "print",
+   "book": "ghayah-sharaf-1429",
+   "page": "3/1303",
+   "as_it_stands": "وكان لأبي عمران اختيارت يخالف",
+   "correction": "وكان لأبي عمران اختيارات يخالف",
+   "state": "confirmed",
+   "evidence": "The sentence says that Abū ʿImrān had choices of his own in which he differed. The alif of the plural is lacking; what stands is no word."
+  },
+  {
+   "id": "m0309",
+   "kind": "print",
+   "book": "sabah-dayf-1972",
+   "page": "118",
+   "as_it_stands": "ولا يدغ إذا كانا",
+   "correction": "ولا يدغم إذا كانا",
+   "state": "suspected",
+   "evidence": "On the qāf and the kāf in one word, which Abū ʿAmr does not merge outside a few words. In the scan we read no mīm at the end of the verb."
+  },
+  {
+   "id": "m0310",
+   "kind": "print",
+   "book": "sabah-dayf-1972",
+   "page": "122",
+   "as_it_stands": "والذى صوبه ابن الجزى ألف",
+   "correction": "والذى صوبه ابن الجزرى ألف",
+   "state": "confirmed",
+   "evidence": "In the editor's note 4. The name is Ibn al-Jazarī, and the same note writes it rightly; a letter is lacking here."
+  },
+  {
+   "id": "m0311",
+   "kind": "print",
+   "book": "sabah-dayf-1972",
+   "page": "482",
+   "as_it_stands": "بياء فى فى الوصل",
+   "correction": "بياء فى الوصل",
+   "state": "confirmed",
+   "evidence": "On Ibn Fulayḥ's reading of atumiddūnani (27:36). The word fī is printed twice, across the break of the line."
+  },
+  {
+   "id": "m0312",
+   "kind": "print",
+   "book": "jami-sharjah-1428",
+   "page": "322",
+   "as_it_stands": "وتحقيق الهمز الساكن، بالإدغام وتخفيف",
+   "correction": "وتحقيق الهمز الساكن، وبالإدغام وتخفيف",
+   "state": "suspected",
+   "evidence": "Al-Dānī gives what he read with Fāris ibn Aḥmad from Abū al-Ḥasan: with the saying out and the sounded hamzah, and with the merging and the eased hamzah. In the scan we read no \"and\" before \"with merging\"; the next report on the same page has it. No other edition was compared."
+  },
+  {
+   "id": "m0313",
+   "kind": "print",
+   "book": "jami-sharjah-1428",
+   "page": "332",
+   "as_it_stands": "قال أبو عمر: فأما أصول الإدغام",
+   "correction": "قال أبو عمرو: فأما أصول الإدغام",
+   "state": "suspected",
+   "evidence": "The speaker is the author, al-Dānī, Abū ʿAmr, who says he had the principles of Abū ʿAmr's merging from Abū Muslim, a pupil of Ibn Mujāhid. In the scan we read Abū ʿUmar, without the wāw. No other edition was compared."
+  },
+  {
+   "id": "m0314",
+   "kind": "print",
+   "book": "jami-sharjah-1428",
+   "page": "430",
+   "as_it_stands": "ومصيره إلى حرف واحد",
+   "correction": "ومصيره إلى حرف مد",
+   "state": "confirmed",
+   "evidence": "The editor's note quotes al-Nashr on what prevents the great merging: a weakened word that comes to end in a long vowel. Al-Nashr (al-Ḍabbāʿ), 1/279, which the note names, has a letter of length, not one letter."
+  },
+  {
+   "id": "m0315",
+   "kind": "print",
+   "book": "jami-sharjah-1428",
+   "page": "437",
+   "as_it_stands": "وعبد الوارث وأبو يزيد عنه",
+   "correction": "وعبد الوارث وأبو زيد عنه",
+   "state": "suspected",
+   "evidence": "A list of those who pass on from Abū ʿAmr. The editor's note 5 on the same page says that Abū Yazīd in one manuscript is a mistake, that no pupil of Abū ʿAmr has that name and that Abū Zayd is meant, yet the text prints Abū Yazīd."
+  },
+  {
+   "id": "m0316",
+   "kind": "print",
+   "book": "jami-sharjah-1428",
+   "page": "438",
+   "as_it_stands": "إذا تحرك ما قبل الكاف",
+   "correction": "إذا تحرك ما قبل القاف",
+   "state": "suspected",
+   "evidence": "Inside one word only the qāf is merged, into the kāf, and the condition is a vowel before the qāf. Al-Nashr (al-Ḍabbāʿ), 1/286, has the qāf; the editor's note 2 calls the kāf of the manuscripts a mistake, and the next sentence speaks of what stands before the qāf. In the scan we read kāf in place of qāf; a stroke or dot can come from the scan file."
+  },
+  {
+   "id": "m0317",
+   "kind": "print",
+   "book": "jami-sharjah-1428",
+   "page": "444",
+   "as_it_stands": "عند الضاد والظاء والتاء",
+   "correction": "عند الضاد والطاء والتاء",
+   "state": "suspected",
+   "evidence": "The letters before which the sīn is said out. In the scan we read ẓāʾ with a dot, but the example given for it, ṭuwā, begins with ṭāʾ. No other edition was compared."
+  },
+  {
+   "id": "m0318",
+   "kind": "print",
+   "book": "jami-sharjah-1428",
+   "page": "446",
+   "as_it_stands": "و﴿بعدِ ضراء مسته﴾، و﴿بعدِ ظلمهۦ﴾",
+   "correction": "و﴿بعدَ ضراء مسته﴾، و﴿بعدَ ظلمهۦ﴾",
+   "state": "suspected",
+   "evidence": "Examples of a dāl with fatḥah after a silent letter, which Abū ʿAmr does not merge. Three of them are printed with kasrah under the dāl: \"after that\", which stands just before and is not copied here, and the two quoted here. The verse the page cites for the first one quoted, Hūd 11:10, reads it with fatḥah; for the other two the editor cites verses that do read kasrah (2:52, 5:39), where the author's example needs a place with fatḥah."
+  },
+  {
+   "id": "m0319",
+   "kind": "print",
+   "book": "jami-sharjah-1428",
+   "page": "447",
+   "as_it_stands": "حسب، و﴿بعدِ ضراء مسته﴾",
+   "correction": "حسب، و﴿بعدَ ضراء مسته﴾",
+   "state": "suspected",
+   "evidence": "Ibn Saʿdān's report names the places with a dāl with fatḥah that Abū ʿAmr merges. The second is printed with kasrah under the dāl, where Hūd 11:10 has fatḥah; the page cites Yūnus 10:21 for it. No other edition was compared."
+  },
+  {
+   "id": "m0320",
+   "kind": "print",
+   "book": "jami-sharjah-1428",
+   "page": "449",
+   "as_it_stands": "وروى اليزيدي عنه الإظهار فيهما",
+   "correction": "وروى ابن اليزيدي عنه الإظهار فيهما",
+   "state": "suspected",
+   "evidence": "The sentence reports the saying out of two places and speaks of reports from al-Yazīdī himself, so another man must pass on from him. The editor's note 3 says that the word for \"son of\" is lacking in one manuscript and quotes al-Nashr 1/288, \"the report of the sons of al-Yazīdī from him\", which stands there so."
+  },
+  {
+   "id": "m0321",
+   "kind": "print",
+   "book": "jami-sharjah-1428",
+   "page": "452",
+   "as_it_stands": "وأبي علي الحسين بن حبيش",
+   "correction": "وأبي علي الحسين بن حبش",
+   "state": "confirmed",
+   "evidence": "Abū ʿAlī al-Ḥusayn among those who do not allow imālah before a merged rāʾ. Note 1 of the same page writes Ibn Ḥabash, and so has al-Nashr (al-Ḍabbāʿ), 1/299."
+  },
+  {
+   "id": "m0322",
+   "kind": "print",
+   "book": "jami-sharjah-1428",
+   "page": "453",
+   "as_it_stands": "و﴿لن تبور لا ليوفيهم﴾",
+   "correction": "و﴿لن تبور ليوفيهم﴾",
+   "state": "confirmed",
+   "evidence": "The words of Fāṭir 35:29-30 have no \"no\" between the two words; it is a stray word in the quoted verses."
+  },
+  {
+   "id": "m0323",
+   "kind": "print",
+   "book": "jami-sharjah-1428",
+   "page": "1178-1179",
+   "as_it_stands": "وابن شجاع وأبو عمرو من رواية إسماعيل",
+   "correction": "وابن شجاع وأبو عمر من رواية إسماعيل",
+   "state": "suspected",
+   "evidence": "Those who pass on from al-Yazīdī. The one reached through Ismāʿīl ibn Yūnus is al-Dūrī, Abū ʿUmar, as note 1 of p. 1179 shows; the editor's note 7 says one manuscript has Abū ʿAmr with a wāw too many, and the text keeps it."
+  },
+  {
+   "id": "m0324",
+   "kind": "print",
+   "book": "jami-sharjah-1428",
+   "page": "1218",
+   "as_it_stands": "المسيبي وإسماعيل عن ورش عن نافع",
+   "correction": "المسيبي وإسماعيل وورش عن نافع",
+   "state": "suspected",
+   "evidence": "Al-Musayyabī and Ismāʿīl are pupils of Nāfiʿ himself and do not read from Warsh; \"from Warsh\" seems a slip for \"and Warsh\". No other edition was compared."
+  },
+  {
+   "id": "m0325",
+   "kind": "print",
+   "book": "jami-sharjah-1428",
+   "page": "1219",
+   "as_it_stands": "إنما هو الإدغام بأصل هذه الكلمة",
+   "correction": "إنما هو الإعلام بأصل هذه الكلمة",
+   "state": "suspected",
+   "evidence": "The argument on the signal in taʾmannā: the aim of it is to make known the origin of the word. \"The merging with the origin of this word\" gives no sense. No other edition was compared."
+  },
+  {
+   "id": "m0326",
+   "kind": "print",
+   "book": "jami-sharjah-1428",
+   "page": "1219",
+   "as_it_stands": "لأن الحرفين الحركة على قولهم",
+   "correction": "لأن الحركة على قولهم",
+   "state": "suspected",
+   "evidence": "Why some call it hiding and not pure merging: the vowel, on their view, is weakened in the voice and does not go altogether. The word for \"the two letters\" stands as a stray word before \"the vowel\". No other print was compared."
+  },
+  {
+   "id": "m0327",
+   "kind": "print",
+   "book": "jami-sharjah-1428",
+   "page": "1220",
+   "as_it_stands": "فأما البزي في كتابه في المثلين",
+   "correction": "فأما اليزيدي في كتابه في المثلين",
+   "state": "suspected",
+   "evidence": "The authorities just named are taken one after another, al-Yazīdī first; the words that follow are about Abū ʿAmr's merging, which al-Yazīdī wrote on. A verb for \"said\" also seems to be lacking. No other edition was compared."
+  },
+  {
+   "id": "m0328",
+   "kind": "print",
+   "book": "jami-sharjah-1428",
+   "page": "1221",
+   "as_it_stands": "إدغام الحرفين المحتدين اسمًا",
+   "correction": "إدغام الحرفين المتحدين اسمًا",
+   "state": "confirmed",
+   "evidence": "The editor's note defines the merging of two like letters, letters that are one in name, place and quality. The printed form is no word; two letters are swapped."
+  },
+  {
+   "id": "m0329",
+   "kind": "print",
+   "book": "jami-sharjah-1428",
+   "page": "1221",
+   "as_it_stands": "ويهمز المرفوع والمخفوض الأول منهما",
+   "correction": "ويشم المرفوع والمخفوض الأول منهما",
+   "state": "suspected",
+   "evidence": "On Abū ʿAmr's merging of two like letters: he gave the first of them a trace of its ḍammah or kasr. \"He gave a hamzah\" makes no sense here; Kitāb al-Sabʿah, p. 122, speaks of the ishmām of the vowel."
+  },
+  {
+   "id": "m0330",
+   "kind": "print",
+   "book": "jami-sharjah-1428",
+   "page": "1278",
+   "as_it_stands": "مدغم باءين، وكل ما",
+   "correction": "مدغم ياءين، وكل ما",
+   "state": "suspected",
+   "evidence": "The editor's note on a verse of al-Naḥl that one manuscript has: merged with two of the letter yāʾ. In the scan we read bāʾ; the text of the same page writes yāʾ. No other edition was compared."
+  },
+  {
+   "id": "m0331",
+   "kind": "print",
+   "book": "jami-sharjah-1428",
+   "page": "1278",
+   "as_it_stands": "فإن كان أبو عمرو لم يرد",
+   "correction": "فإن كان أبو عمر لم يرد",
+   "state": "suspected",
+   "evidence": "Al-Dānī weighs the words of the report of al-Dūrī, Abū ʿUmar, named just before on the page; Abū ʿAmr the reader is not meant. No other edition was compared."
+  },
+  {
+   "id": "m0332",
+   "kind": "print",
+   "book": "jami-sharjah-1428",
+   "page": "1305",
+   "as_it_stands": "وروح ابن أحمد بن موسى عنه",
+   "correction": "وروح عن أحمد بن موسى عنه",
+   "state": "confirmed",
+   "evidence": "The editor's note quotes Kitāb al-Sabʿah on 18:19: Rawḥ passed on from Aḥmad ibn Mūsā from Abū ʿAmr. Al-Sabʿah, p. 389, which the note cites, has \"from\"; the print makes Rawḥ the son of Aḥmad."
+  },
+  {
+   "id": "m0333",
+   "kind": "print",
+   "book": "jami-sharjah-1428",
+   "page": "1436",
+   "as_it_stands": "تمدوني الإدغام فاز",
+   "correction": "تمدونني الإدغام فاز",
+   "state": "confirmed",
+   "evidence": "The editor quotes al-Shāṭibiyyah on 27:36. The poem (ed. al-Zuʿbī, p. 75, verse 937) has the word with two nūns."
+  },
+  {
+   "id": "m0334",
+   "kind": "print",
+   "book": "jami-sharjah-1428",
+   "page": "1436",
+   "as_it_stands": "الإدغام فاز وثقلا",
+   "correction": "الإدغام فاز فثقلا",
+   "state": "suspected",
+   "evidence": "The same verse of al-Shāṭibiyyah (ed. al-Zuʿbī, p. 75, verse 937) has fāʾ before the last word, not wāw. In the scan we read wāw in place of fāʾ; a stroke or dot can come from the scan file."
+  },
+  {
+   "id": "m0335",
+   "kind": "print",
+   "book": "jami-sharjah-1428",
+   "page": "1436",
+   "as_it_stands": "﴿أتمدونني﴾ ونا، ولم يذكر",
+   "correction": "﴿أتمدونني﴾ ويا، ولم يذكر",
+   "state": "suspected",
+   "evidence": "How the word of 27:36 is written: with a yāʾ after it. In the scan we read nūn; the editor's note 6 says one manuscript has \"and a yāʾ\"."
+  },
+  {
+   "id": "m0336",
+   "kind": "print",
+   "book": "jami-sharjah-1428",
+   "page": "1600",
+   "as_it_stands": "إثبات التاء والواو بالتثقيل",
+   "correction": "إثبات الياء والواو بالتثقيل",
+   "state": "suspected",
+   "evidence": "Al-Khuzāʿī calls keeping two letters \"doubling\": the examples are yastahyi with two yāʾs and wūriya with two wāws. In the scan we read tāʾ for the first. No other edition was compared."
+  },
+  {
+   "id": "m0337",
+   "kind": "print",
+   "book": "jami-sharjah-1428",
+   "page": "1601",
+   "as_it_stands": "أبو عمرو عن إسماعيل عن أبي جعفر",
+   "correction": "أبو عمر عن إسماعيل عن أبي جعفر",
+   "state": "suspected",
+   "evidence": "The one who passes on from Ismāʿīl ibn Jaʿfar is al-Dūrī, Abū ʿUmar; p. 1600 of the same passage writes Abū ʿUmar from Ismāʿīl. No other edition was compared."
+  },
+  {
+   "id": "m0338",
+   "kind": "print",
+   "book": "ibraz-awad",
+   "page": "78",
+   "as_it_stands": "لزم ضم الميم وصانتها بواو",
+   "correction": "لزم ضم الميم وصلتها بواو",
+   "state": "suspected",
+   "evidence": "On the Shāṭibiyyah line with manāsikakum: read merged, the mīm must take ḍammah and be lengthened with a wāw. The printed word gives no sense here; the term is silah, as the same page writes a few lines on (bil-silah). No other edition was compared."
+  },
+  {
+   "id": "m0339",
+   "kind": "print",
+   "book": "ibraz-awad",
+   "page": "79",
+   "as_it_stands": "وعو ضعيف لأن الحرف",
+   "correction": "وهو ضعيف لأن الحرف",
+   "state": "suspected",
+   "evidence": "On a merging reported at the end of al-Aʿrāf: \"and it is weak, because the merged letter is doubled\". In the scan we read ʿayn in place of hāʾ in \"and it\"; the hāʾ elsewhere on the page has another shape. No other edition was compared."
+  },
+  {
+   "id": "m0340",
+   "kind": "print",
+   "book": "ibraz-awad",
+   "page": "80",
+   "as_it_stands": "إذا وصلا بالنسبة",
+   "correction": "إذا وصلا بالبسملة",
+   "state": "suspected",
+   "evidence": "The ends of al-Raʿd and Ibrāhīm are merged, for those who hold so, when they are joined to the basmalah, whose bāʾ follows their last bāʾ. \"Joined to the relation\" gives no sense. In the scan we read al-nisbah. No other edition was compared, so the correction is our conjecture; بالتسمية, which is closer in shape, would give the same sense."
+  },
+  {
+   "id": "m0341",
+   "kind": "print",
+   "book": "ibraz-awad",
+   "page": "85",
+   "as_it_stands": "فهو وليهم بما - وهو وليهم اليوم",
+   "correction": "وهو وليهم بما - فهو وليهم اليوم",
+   "state": "confirmed",
+   "evidence": "The three places where Abū ʿAmr reads the hāʾ of huwa or hiya without a vowel. The Quran has \"and he is their ally\" with wāw at 6:127, before \"for what\", and with fāʾ at 16:63, before \"today\"; the print has the two particles exchanged."
+  },
+  {
+   "id": "m0342",
+   "kind": "print",
+   "book": "ibraz-awad",
+   "page": "87",
+   "as_it_stands": "والتقاربان كالمثلين تقريبا",
+   "correction": "والمتقاربان كالمثلين تقريبا",
+   "state": "suspected",
+   "evidence": "Letters close to one another are nearly like two like letters, so merging suits them. The printed word lacks the mīm of \"the two close ones\". No other edition was compared."
+  },
+  {
+   "id": "m0343",
+   "kind": "print",
+   "book": "ibraz-awad",
+   "page": "94",
+   "as_it_stands": "ومع الظاء (والملائكة ظالمى)",
+   "correction": "ومع الظاء (الملائكة ظالمى)",
+   "state": "confirmed",
+   "evidence": "Examples of tāʾ merged into the letters, here into ẓāʾ. The two places the page itself names, in al-Nisāʾ (4:97) and al-Naḥl (16:28), have \"the angels\" with no \"and\" before it; the wāw is inside the quoted words."
+  },
+  {
+   "id": "m0344",
+   "kind": "print",
+   "book": "ibraz-awad",
+   "page": "94",
+   "as_it_stands": "سورة الملك، آية",
+   "correction": "سورة المائدة، آية",
+   "state": "confirmed",
+   "evidence": "Footnote on the quoted words \"and did righteous deeds, no blame\". They are from al-Māʾidah 93; al-Mulk has no such verse and only thirty verses."
+  },
+  {
+   "id": "m0345",
+   "kind": "print",
+   "book": "ibraz-awad",
+   "page": "95",
+   "as_it_stands": "بل يذكرونه قى سورته",
+   "correction": "بل يذكرونه فى سورته",
+   "state": "suspected",
+   "evidence": "Most authors name bayyata ṭāʾifah not with the great merging but in its surah. In the scan we read qāf in place of fāʾ in \"in\". No other edition was compared."
+  },
+  {
+   "id": "m0346",
+   "kind": "print",
+   "book": "ibraz-awad",
+   "page": "96",
+   "as_it_stands": "إمراً - فقد جئت شيئاً نكراً)",
+   "correction": "إمراً - لقد جئت شيئاً نكراً)",
+   "state": "suspected",
+   "evidence": "The two places in al-Kahf where the tāʾ of jiʾta has fatḥah. The second, 18:74, reads laqad, as the first one does; in the scan we read faqad. No other edition was compared."
+  },
+  {
+   "id": "m0347",
+   "kind": "print",
+   "book": "ibraz-awad",
+   "page": "97",
+   "as_it_stands": "بشرط أن يتحرك ماقبلهما",
+   "correction": "بشرط أن يتحرك ماقبلها",
+   "state": "suspected",
+   "evidence": "The nūn is merged into rāʾ and lām on condition that the letter before the nūn has a vowel, as the next words say: the nūn comes after a vowelled letter. The print has \"before the two\". No other edition was compared."
+  },
+  {
+   "id": "m0348",
+   "kind": "print",
+   "book": "ibraz-awad",
+   "page": "120",
+   "as_it_stands": "لإلتقائهما مستهرة حاله على ذلك",
+   "correction": "لإلتقائهما مستمرة حاله على ذلك",
+   "state": "suspected",
+   "evidence": "When the merging in the second word comes before the two words meet, and stays so. In the scan we read hāʾ in the word for \"lasting\", which gives no word that fits. No other edition was compared."
+  },
+  {
+   "id": "m0349",
+   "kind": "print",
+   "book": "ibraz-awad",
+   "page": "120",
+   "as_it_stands": "فإن حروف المد نحذف حينئذ",
+   "correction": "فإن حروف المد تحذف حينئذ",
+   "state": "suspected",
+   "evidence": "The long vowels are then dropped. In the scan we read nūn in place of tāʾ (\"we drop\"), which the word order does not allow. No other edition was compared."
+  },
+  {
+   "id": "m0350",
+   "kind": "print",
+   "book": "ibraz-awad",
+   "page": "374",
+   "as_it_stands": "ومن فتحها عدل عن اللغة الأصلية",
+   "correction": "ومن فتحها عدل إلى اللغة الأصلية",
+   "state": "suspected",
+   "evidence": "On niʿimmā: the page has just called the form with fatḥah of the nūn and kasrah of the ʿayn the original one, so those who open the nūn go back to the original form, not away from it. No other edition was compared."
+  },
+  {
+   "id": "m0351",
+   "kind": "print",
+   "book": "ibraz-awad",
+   "page": "374",
+   "as_it_stands": "سورة الأعراف، آية",
+   "correction": "سورة النساء، آية",
+   "state": "confirmed",
+   "evidence": "Footnote on the quoted words \"do not transgress on the sabbath\". They stand at al-Nisāʾ 154; al-Aʿrāf 163 has other words, \"when they transgressed\". The verse number after the name is wrong too: the print has 163, and it should have 154."
+  },
+  {
+   "id": "m0352",
+   "kind": "print",
+   "book": "ibraz-awad",
+   "page": "449",
+   "as_it_stands": "ولم يقرأ هنا بالإدغام والحذف",
+   "correction": "ولم يقرأ هنا إلا بالإدغام والحذف",
+   "state": "suspected",
+   "evidence": "On the two nūns of atuḥājjūnnī (al-Anʿām 80): at al-Aḥqāf the like word is read said out and merged without dropping, but here it was read only merged or with one nūn dropped. As printed the sentence denies both readings of the verse; \"only\" seems to be lacking. No other edition was compared."
+  },
+  {
+   "id": "m0353",
+   "kind": "print",
+   "book": "ibraz-awad",
+   "page": "644",
+   "as_it_stands": "إن الفراء عبروا عن التليين",
+   "correction": "إن القراء عبروا عن التليين",
+   "state": "suspected",
+   "evidence": "Abū Shāmah reports al-Sakhāwī: the readers spoke of the softening of the hamzah as leaving it without a vowel. The verb is plural; in the scan we read al-Farrāʾ, the grammarian, with one dot. No other edition was compared."
+  },
+  {
+   "id": "m0354",
+   "kind": "print",
+   "book": "ibraz-awad",
+   "page": "662",
+   "as_it_stands": "قرأ أبو عمرو وإذا أدغم وحمزة",
+   "correction": "قرأ أبو عمرو إذا أدغم وحمزة",
+   "state": "suspected",
+   "evidence": "Ibn Mujāhid as quoted: Abū ʿAmr, when he merges, and Ḥamzah in every case. Kitāb al-Sabʿah, p. 546, has no \"and\" before \"when\"."
+  },
+  {
+   "id": "m0356",
+   "kind": "print",
+   "book": "ibraz-awad",
+   "page": "663",
+   "as_it_stands": "فالمغيرات ضبحا",
+   "correction": "فالمغيرات صبحا",
+   "state": "suspected",
+   "evidence": "Al-Taysīr as quoted on Khallād. The words at al-ʿĀdiyāt 100:3 are \"the raiders at morning\", with ṣād; the form with ḍād belongs to verse 1. In the scan we read ḍād. No other edition was compared."
+  },
+  {
+   "id": "m0357",
+   "kind": "print",
+   "book": "jamal-atiyyah-1418",
+   "page": "582",
+   "as_it_stands": "والكشن، والإمتناع، والنشر",
+   "correction": "والكشف، والإقناع، والنشر",
+   "state": "suspected",
+   "evidence": "The editor's footnote lists books that treat merging: al-Sabʿah, al-Taysīr, then two titles that fit no such book. The first ends in nūn, which makes no word; al-Kashf of Makkī is meant, which note 1 of the same page names. The second means \"refusal\"; al-Iqnāʿ fī al-Qirāʾāt al-Sabʿ of Ibn al-Bādhish is most likely meant. No second witness was found. The page number printed after each title is left out here."
+  },
+  {
+   "id": "m0358",
+   "kind": "print",
+   "book": "jamal-atiyyah-1418",
+   "page": "591",
+   "as_it_stands": "والذي روى عبد الرحمن، عن أبيه",
+   "correction": "والذي روى أبو عبد الرحمن، عن أبيه",
+   "state": "suspected",
+   "evidence": "The man who passes on from his father is ʿAbd Allāh, son of al-Yazīdī, known as Abū ʿAbd al-Raḥmān. Page 596 has \"Abū ʿAbd al-Raḥmān from his father\", and its note 5 calls the form without \"Abū\" a mistake in one manuscript."
+  },
+  {
+   "id": "m0359",
+   "kind": "print",
+   "book": "jamal-atiyyah-1418",
+   "page": "596",
+   "as_it_stands": "﴿داود ذا الأيدي﴾",
+   "correction": "﴿داود ذا الأيد﴾",
+   "state": "confirmed",
+   "evidence": "The words of Ṣād 38:17, which the page itself cites, end without yāʾ; the form with yāʾ belongs to 38:45 in other words."
+  },
+  {
+   "id": "m0360",
+   "kind": "print",
+   "book": "jamal-atiyyah-1418",
+   "page": "596",
+   "as_it_stands": "﴿أنظر إليك﴾. قال: وحكىٰ",
+   "correction": "﴿أنظر إليك قال﴾. وحكىٰ",
+   "state": "suspected",
+   "evidence": "Ibn Jubayr gives an example of merging. The two words \"unẓur ilayka\" hold nothing to merge; in al-Aʿrāf 7:143 the next word is \"qāla\", whose qāf follows the kāf. The word seems to have been set outside the quoted words, as the start of the next report. No other edition was compared."
+  },
+  {
+   "id": "m0361",
+   "kind": "print",
+   "book": "jamal-atiyyah-1418",
+   "page": "651",
+   "as_it_stands": "وكذلك إن سكتت الثانية",
+   "correction": "وكذلك إن سكنت الثانية",
+   "state": "suspected",
+   "evidence": "On two letters yāʾ in one word: likewise if the second has no vowel. The print has \"if the second is silent from speech\" (two dots), for \"has sukūn\". No other edition was compared."
+  },
+  {
+   "id": "m0362",
+   "kind": "print",
+   "book": "tahbir-qudah-1421",
+   "page": "191",
+   "as_it_stands": "(إلا وهو والملائكة، وكأنه هو",
+   "correction": "(إلا هو والملائكة، وكأنه هو",
+   "state": "confirmed",
+   "evidence": "The first example of a wāw of huwa meeting a wāw is the words of Āl ʿImrān 18, which run 'there is no god but He, and the angels'. The print has a stray wāw, 'but and He'."
+  },
+  {
+   "id": "m0363",
+   "kind": "print",
+   "book": "tahbir-qudah-1421",
+   "page": "197",
+   "as_it_stands": "ويكاد زيتها بضىء)",
+   "correction": "ويكاد زيتها يضىء)",
+   "state": "suspected",
+   "evidence": "In the scan we read the last word with one dot under its first letter, bāʾ, where the words of al-Nūr 35 have yāʾ. Al-Taysīr, ed. al-Shaghdalī, p. 143, which this book follows, has the word with yāʾ in the same sentence."
+  },
+  {
+   "id": "m0364",
+   "kind": "print",
+   "book": "tahbir-qudah-1421",
+   "page": "197",
+   "as_it_stands": "من طريق الخواعي",
+   "correction": "من طريق الخزاعي",
+   "state": "suspected",
+   "evidence": "The editor's note quotes al-Nashr on the transmission of al-Sūsī. In the scan we read al-Khawāʿī, with wāw; al-Nashr (al-Ḍabbāʿ), 1/291, which the note cites, has al-Khuzāʿī, with zay."
+  },
+  {
+   "id": "m0365",
+   "kind": "print",
+   "book": "tahbir-qudah-1421",
+   "page": "197",
+   "as_it_stands": "أن الخرف في ذلك",
+   "correction": "أن الخلاف في ذلك",
+   "state": "confirmed",
+   "evidence": "The editor's note quotes al-Nashr, 'the right view is that the difference in this is', and prints a word that makes no sense there. Al-Nashr (al-Ḍabbāʿ), 1/291, has al-khilāf, 'the difference'."
+  },
+  {
+   "id": "m0366",
+   "kind": "print",
+   "book": "tahbir-qudah-1421",
+   "page": "197",
+   "as_it_stands": "هو في في الإخفاء",
+   "correction": "هو في الإخفاء",
+   "state": "confirmed",
+   "evidence": "In the same sentence of the editor's note the word 'in' is printed twice. Al-Nashr (al-Ḍabbāʿ), 1/291, which the note quotes, has it once."
+  },
+  {
+   "id": "m0367",
+   "kind": "print",
+   "book": "tahbir-qudah-1421",
+   "page": "198",
+   "as_it_stands": "بل كثر المحققين من المتأخرين",
+   "correction": "بل أكثر المحققين من المتأخرين",
+   "state": "confirmed",
+   "evidence": "The editor's note quotes al-Nashr, 'rather most of the later verifiers are for hiding'. The print lacks the first letter of 'most'. Al-Nashr (al-Ḍabbāʿ), 1/299, and the King Fahd edition, p. 752, both have it."
+  },
+  {
+   "id": "m0368",
+   "kind": "print",
+   "book": "tahbir-qudah-1421",
+   "page": "199",
+   "as_it_stands": "وفي التاء [نحو] قوله",
+   "correction": "وفي الثاء [نحو] قوله",
+   "state": "suspected",
+   "evidence": "In the list of the letters into which tāʾ is merged, and before examples where it is merged into thāʾ, we read 'and in the tāʾ' in the scan. Al-Taysīr, ed. al-Shaghdalī, p. 146, has thāʾ in the same sentence."
+  },
+  {
+   "id": "m0369",
+   "kind": "print",
+   "book": "tahbir-qudah-1421",
+   "page": "283",
+   "as_it_stands": "أبو القاسم النحاس",
+   "correction": "أبو القاسم النخاس",
+   "state": "suspected",
+   "evidence": "The editor's note names the reader who passed on from al-Tammār from Ruways. In the scan we read al-Naḥḥās, without a dot; al-Nashr, which the note cites, has al-Nakhkhās both in the al-Ḍabbāʿ edition, 1/300, and in the King Fahd edition, p. 755."
+  },
+  {
+   "id": "m0370",
+   "kind": "print",
+   "book": "tahbir-qudah-1421",
+   "page": "527",
+   "as_it_stands": "وكذلك: (والذاريات ذورا)",
+   "correction": "وكذلك: (والذاريات ذروا)",
+   "state": "confirmed",
+   "evidence": "The quoted words of al-Dhāriyāt 1 have their last word with two letters in the wrong order, wāw before rāʾ."
+  },
+  {
+   "id": "m0371",
+   "kind": "print",
+   "book": "taysir-shaghdali-1436",
+   "page": "113",
+   "as_it_stands": "وقرأ بها القرآن كله",
+   "correction": "وقرأت بها القرآن كله",
+   "state": "suspected",
+   "evidence": "Al-Dānī tells of reading the Quran to Fāris ibn Aḥmad, and the sentence goes on in the first person. The print has 'and he read' for 'and I read'. Taḥbīr al-Taysīr, ed. al-Quḍāh, p. 145, which quotes the sentence, has 'and I read'."
+  },
+  {
+   "id": "m0372",
+   "kind": "print",
+   "book": "taysir-shaghdali-1436",
+   "page": "131",
+   "as_it_stands": "وعيسى بن عمرو، ومسلمة",
+   "correction": "وعيسى بن عمر، ومسلمة",
+   "state": "confirmed",
+   "evidence": "The editor's note quotes al-Nashr's list of those from whom the great merging is reported, and prints ʿĪsā ibn ʿAmr. Al-Nashr, al-Ḍabbāʿ edition, 1/275, and the King Fahd edition, p. 693, both have ʿĪsā ibn ʿUmar."
+  },
+  {
+   "id": "m0373",
+   "kind": "print",
+   "book": "taysir-shaghdali-1436",
+   "page": "135",
+   "as_it_stands": "وقد أجمعو﴿لك كيدًا﴾",
+   "correction": "وقد أجمعوا على إدغام ﴿لك كيدًا﴾",
+   "state": "confirmed",
+   "evidence": "The words 'on merging' are lacking after 'they agreed', and the verb lacks its last letter, so the sentence does not run. Taḥbīr al-Taysīr, ed. al-Quḍāh, p. 191, has the full words."
+  },
+  {
+   "id": "m0374",
+   "kind": "print",
+   "book": "taysir-shaghdali-1436",
+   "page": "135",
+   "as_it_stands": "فيه فالاعتلال عينه إذا",
+   "correction": "فيه فلاعتلال عينه إذا",
+   "state": "suspected",
+   "evidence": "The print has an alif too many, which turns 'then it is because of the change of its middle letter' into a form that grammar does not allow. Taḥbīr al-Taysīr, ed. al-Quḍāh, p. 191, has the sentence without it. The print has إذا at the end of these words; Taḥbīr has إذ there, which its note 10 takes from an earlier print against three copies that have إذا. That is a difference between copies, not part of this misprint."
+  },
+  {
+   "id": "m0375",
+   "kind": "print",
+   "book": "taysir-shaghdali-1436",
+   "page": "139",
+   "as_it_stands": "وأظهرها في عدا هذا الموضع",
+   "correction": "وأظهرها فيما عدا هذا الموضع",
+   "state": "suspected",
+   "evidence": "'In other than this place' lacks a word as printed. Taḥbīr al-Taysīr, ed. al-Quḍāh, p. 195, which quotes the sentence, has 'fīmā ʿadā'."
+  },
+  {
+   "id": "m0376",
+   "kind": "print",
+   "book": "taysir-shaghdali-1436",
+   "page": "141",
+   "as_it_stands": "في الشين قي قوله",
+   "correction": "في الشين في قوله",
+   "state": "suspected",
+   "evidence": "In the scan we read the word for 'in' with two dots, which is no word; it should be fāʾ with one dot. Taḥbīr al-Taysīr, ed. al-Quḍāh, p. 195, has 'in'."
+  },
+  {
+   "id": "m0377",
+   "kind": "print",
+   "book": "taysir-shaghdali-1436",
+   "page": "142",
+   "as_it_stands": "و﴿فى مقعد صدق﴾ غير",
+   "correction": "و﴿فى مقعد صدق﴾ لا غير",
+   "state": "suspected",
+   "evidence": "After the two places where dāl is merged into ṣād the print has only 'other', for 'and no other', the words that close every like sentence on the page. Taḥbīr al-Taysīr, ed. al-Quḍāh, p. 196, has both words here."
+  },
+  {
+   "id": "m0378",
+   "kind": "print",
+   "book": "taysir-shaghdali-1436",
+   "page": "144-145",
+   "as_it_stands": "﴿ما كاد تزيغ﴾، توكيدها﴾ لا غير",
+   "correction": "﴿ما كاد تزيغ﴾، و﴿بعد توكيدها﴾ لا غير",
+   "state": "confirmed",
+   "evidence": "The two places where dāl with fatḥah after a vowelless letter is merged. At the turn from p. 144 to p. 145 the words 'and after' of al-Naḥl 91 are lacking, with the opening bracket. Taḥbīr al-Taysīr, ed. al-Quḍāh, p. 198, has them, and al-Nashr (al-Ḍabbāʿ), 1/291, lists the place with them."
+  },
+  {
+   "id": "m0379",
+   "kind": "print",
+   "book": "taysir-shaghdali-1436",
+   "page": "146",
+   "as_it_stands": "في (النساء) و(النحل) غير",
+   "correction": "في (النساء) و(النحل) لا غير",
+   "state": "suspected",
+   "evidence": "The print has only 'other' for 'and no other'. Taḥbīr al-Taysīr, ed. al-Quḍāh, p. 199, has both words in the same sentence."
+  },
+  {
+   "id": "m0380",
+   "kind": "print",
+   "book": "taysir-shaghdali-1436",
+   "page": "150",
+   "as_it_stands": "وشبهه. فإن سكن ما قبلها",
+   "correction": "وشبهه",
+   "state": "confirmed",
+   "evidence": "The whole sentence on rāʾ after a vowelless letter, from 'if the letter before it has no vowel' to 'and the like', is printed twice, one after the other. Taḥbīr al-Taysīr, ed. al-Quḍāh, p. 201, has it once. The whole second printing is to go, as far as its own \"and the like\"."
+  },
+  {
+   "id": "m0381",
+   "kind": "print",
+   "book": "taysir-shaghdali-1436",
+   "page": "150",
+   "as_it_stands": "﴿المصير لا يكلف يشاء﴾",
+   "correction": "﴿المصير لا يكلف﴾",
+   "state": "confirmed",
+   "evidence": "In the first of the two printings of the sentence the quoted words of al-Baqarah 285-286 have a stray word after 'lā yukallif'. The second printing on the same page, and the Quran, do not have it."
+  },
+  {
+   "id": "m0382",
+   "kind": "print",
+   "book": "taysir-shaghdali-1436",
+   "page": "154",
+   "as_it_stands": "وكذلك لا يضير إلى الحركة",
+   "correction": "وكذلك لا يشير إلى الحركة",
+   "state": "suspected",
+   "evidence": "The sentence says that Abū ʿAmr does not point to the vowel of a mīm; the print has a verb meaning 'harm'. Taḥbīr al-Taysīr, ed. al-Quḍāh, p. 205, has 'yushir', 'point', and the same page of this book uses that verb just before."
+  },
+  {
+   "id": "m0383",
+   "kind": "print",
+   "book": "taysir-shaghdali-1436",
+   "page": "172",
+   "as_it_stands": "أنا أبا عمرو كان إذا",
+   "correction": "أن أبا عمرو كان إذا",
+   "state": "suspected",
+   "evidence": "The chapter opens 'Know that Abū ʿAmr', and in the scan we read ana, 'I', where the sentence needs anna, 'that'. The same slip stands at p. 132 of the book."
+  },
+  {
+   "id": "m0384",
+   "kind": "print",
+   "book": "taysir-shaghdali-1436",
+   "page": "390",
+   "as_it_stands": "نفي الاقتصاد على مجرد",
+   "correction": "نفي الاقتصار على مجرد",
+   "state": "suspected",
+   "evidence": "The editor's note says that al-Dānī only meant to deny that one stops at shaping the lips. In the scan we read iqtiṣād, 'thrift', with dāl, where the sense asks for iqtiṣār, 'stopping at', with rāʾ. No other edition of the note was compared."
+  },
+  {
+   "id": "m0385",
+   "kind": "print",
+   "book": "taysir-shaghdali-1436",
+   "page": "490",
+   "as_it_stands": "أبا عمرو بدغمها إذا",
+   "correction": "أبا عمرو يدغمها إذا",
+   "state": "suspected",
+   "evidence": "The editor's note on the oaths of al-Ṣāffāt. In the scan we read bāʾ at the head of the verb 'he merges them', which gives no word; it should be yāʾ."
+  },
+  {
+   "id": "m0386",
+   "kind": "print",
+   "book": "taysir-shaghdali-1436",
+   "page": "555",
+   "as_it_stands": "سور الزلزلة قرأ هشام",
+   "correction": "سورة الزلزلة قرأ هشام",
+   "state": "suspected",
+   "evidence": "The heading of the surah lacks the last letter of the word 'surah'; every other heading on the page has it."
+  },
+  {
+   "id": "m0387",
+   "kind": "print",
+   "book": "nuwayri-basallum-1424",
+   "page": "1/319",
+   "as_it_stands": "ومسلمة بن الحارث السدوسى",
+   "correction": "ومسلمة بن محارب السدوسى",
+   "state": "suspected",
+   "evidence": "In the list of others who are reported to have the great merging, the print has Maslamah ibn al-Ḥārith al-Sadūsī. Al-Nashr (ed. al-Ḍabbāʿ), vol. 1, p. 275, and the King Fahd edition of al-Nashr (1435), p. 693, have ibn Muḥārib. The wrong name may be the author's own."
+  },
+  {
+   "id": "m0388",
+   "kind": "print",
+   "book": "nuwayri-basallum-1424",
+   "page": "1/320",
+   "as_it_stands": "على ابن هشام على الأنطاكى",
+   "correction": "على ابن هاشم على الأنطاكى",
+   "state": "confirmed",
+   "evidence": "In the chain that al-Hudhalī gives in al-Kāmil, the print has Ibn Hishām. Al-Nashr (ed. al-Ḍabbāʿ), vol. 1, p. 277, and the King Fahd edition of al-Nashr (1435), p. 698, quote the same sentence with Ibn Hāshim."
+  },
+  {
+   "id": "m0389",
+   "kind": "print",
+   "book": "nuwayri-basallum-1424",
+   "page": "1/320",
+   "as_it_stands": "على ابن الزعراء على الدورى",
+   "correction": "على أبى الزعراء على الدورى",
+   "state": "suspected",
+   "evidence": "In the same chain of al-Hudhalī the print has \"ibn al-Zaʿrāʾ\" for \"Abū al-Zaʿrāʾ\". Al-Nashr (ed. al-Ḍabbāʿ), vol. 1, p. 277, and the King Fahd edition of al-Nashr (1435), p. 698, have Abū. In the scan we read Ibn. The page was read in a black-and-white scan, where a dot or stroke can come from the file."
+  },
+  {
+   "id": "m0390",
+   "kind": "print",
+   "book": "nuwayri-basallum-1424",
+   "page": "1/320",
+   "as_it_stands": "وشيخه الحسين بن سليمان الأنطاكى",
+   "correction": "وشيخه الحسن بن سليمان الأنطاكى",
+   "state": "confirmed",
+   "evidence": "In the weighing of al-Hudhalī's chain the print names the teacher al-Ḥusayn ibn Sulaymān. Al-Nashr (ed. al-Ḍabbāʿ), vol. 1, p. 277, and the King Fahd edition of al-Nashr (1435), p. 699, have al-Ḥasan; two manuscripts named in the print's own footnote have al-Ḥasan too."
+  },
+  {
+   "id": "m0391",
+   "kind": "print",
+   "book": "nuwayri-basallum-1424",
+   "page": "1/320",
+   "as_it_stands": "بن غلبون وأبيه أبى الحسن",
+   "correction": "بن غلبون وابنه أبى الحسن",
+   "state": "suspected",
+   "evidence": "Among those who took from Ibn Budhun the print names Abū al-Ṭayyib ibn Ghalbūn \"and his father\" Abū al-Ḥasan; Abū al-Ḥasan is the son. Al-Nashr (ed. al-Ḍabbāʿ), vol. 1, p. 277, and the King Fahd edition of al-Nashr (1435), p. 699, have \"and his son\". In the scan we read \"his father\". The page was read in a black-and-white scan, where a dot or stroke can come from the file."
+  },
+  {
+   "id": "m0392",
+   "kind": "print",
+   "book": "nuwayri-basallum-1424",
+   "page": "1/321",
+   "as_it_stands": "لا يكون مع قصر المد المنفصل",
+   "correction": "لا يكون إلا مع قصر المد المنفصل",
+   "state": "suspected",
+   "evidence": "On the great merging with the short detached madd. The print says it is not with the short madd, where the reasoning needs \"it is only with the short madd\": a word for \"except\" is lacking. Al-Nashr (ed. al-Ḍabbāʿ), vol. 1, p. 278, says in its own words that the short madd is then required."
+  },
+  {
+   "id": "m0393",
+   "kind": "print",
+   "book": "nuwayri-basallum-1424",
+   "page": "1/327",
+   "as_it_stands": "ابن شيطا عن ابن العلاء عن أبى طاهر",
+   "correction": "ابن شيطا عن ابن العلاف عن أبى طاهر",
+   "state": "suspected",
+   "evidence": "On who merges the wāw of huwa. The print has Ibn al-ʿAlāʾ in Ibn Shayṭā's chain to Abū Ṭāhir. Al-Nashr (ed. al-Ḍabbāʿ), vol. 1, p. 282, has Ibn al-ʿAllāf. In the scan we read a hamzah for the fāʾ. The page was read in a black-and-white scan, where a dot or stroke can come from the file."
+  },
+  {
+   "id": "m0394",
+   "kind": "print",
+   "book": "nuwayri-basallum-1424",
+   "page": "1/329",
+   "as_it_stands": "فروى إدغامه مدنى عن أصحابه",
+   "correction": "فروى إدغامه مدين عن أصحابه",
+   "state": "confirmed",
+   "evidence": "On merging in جئت شيئا فريا. The print has \"a Madanī\" transmitted it from his companions. Al-Nashr (ed. al-Ḍabbāʿ), vol. 1, p. 288, and the King Fahd edition of al-Nashr (1435), p. 728, name Madyan; two manuscripts named in the print's own footnote have Madyan too."
+  },
+  {
+   "id": "m0395",
+   "kind": "print",
+   "book": "nuwayri-basallum-1424",
+   "page": "1/330",
+   "as_it_stands": "على مذهبه فى إبدال الهاء ياء ساكنة",
+   "correction": "على مذهبه فى إبدالها ياء ساكنة",
+   "state": "confirmed",
+   "evidence": "On al-Dānī's ruling for اللاى يئسن. The print says he holds to changing \"the hāʾ\" into a silent yāʾ; the letter changed is the hamzah. Al-Nashr (ed. al-Ḍabbāʿ), vol. 1, p. 284, and the King Fahd edition of al-Nashr (1435), p. 718, have \"changing it\": the pronoun was split off and read as the name of a letter."
+  },
+  {
+   "id": "m0396",
+   "kind": "print",
+   "book": "nuwayri-basallum-1424",
+   "page": "1/330",
+   "as_it_stands": "كقراءة قالون والبزى",
+   "correction": "كقراءة قالون وقنبل",
+   "state": "suspected",
+   "evidence": "The reading with a hamzah and no yāʾ is given as that of Qālūn and al-Bazzī. Al-Bazzī reads with a yāʾ; al-Nashr (ed. al-Ḍabbāʿ), vol. 1, p. 285, and the King Fahd edition of al-Nashr (1435), p. 719, name Qunbul in their wording of the same argument. The wrong name may be the author's own."
+  },
+  {
+   "id": "m0397",
+   "kind": "print",
+   "book": "nuwayri-basallum-1424",
+   "page": "1/330",
+   "as_it_stands": "باعتبار الأصل، وهو تخفيفها",
+   "correction": "باعتبار الأصل، وهو تحقيقها",
+   "state": "suspected",
+   "evidence": "On why اللاى is not merged: the yāʾ is treated by its origin, and the print calls that origin \"lightening\" the hamzah. The sense needs \"giving it in full\"; two manuscripts named in the print's own footnote have that, and al-Nashr (ed. al-Ḍabbāʿ), vol. 1, p. 285, says the same in other words."
+  },
+  {
+   "id": "m0398",
+   "kind": "print",
+   "book": "nuwayri-basallum-1424",
+   "page": "1/331-332",
+   "as_it_stands": "إلا [الميم] إذا تقدمت الياء",
+   "correction": "إلا [الميم] إذا تقدمت الباء",
+   "state": "suspected",
+   "evidence": "The mīm is hidden when it comes before a bāʾ. The print has yāʾ. The King Fahd edition of al-Nashr (1435), p. 724, has bāʾ and names this misreading in a printed text of al-Nashr. In the scan we read two dots. The page was read in a black-and-white scan, where a dot or stroke can come from the file."
+  },
+  {
+   "id": "m0399",
+   "kind": "print",
+   "book": "nuwayri-basallum-1424",
+   "page": "1/333",
+   "as_it_stands": "﴿الغرور لتبلون﴾، و﴿الأنهار لآيات﴾",
+   "correction": "﴿الغرور لتبلون﴾، و﴿النهار لآيات﴾",
+   "state": "confirmed",
+   "evidence": "Editor's footnote giving the place in Āl ʿImrān (3:190). The verse has والنهار لآيات; the footnote has \"the rivers\", which is not in the verse."
+  },
+  {
+   "id": "m0400",
+   "kind": "print",
+   "book": "nuwayri-basallum-1424",
+   "page": "1/334",
+   "as_it_stands": "فخرج عنه ﴿فيقول ربى﴾",
+   "correction": "فخرج عنه ﴿فيقول رب﴾",
+   "state": "confirmed",
+   "evidence": "The example of a lām with fatḥah after a silent letter, which is not merged, is set with the reference al-Munāfiqūn 10. That verse (63:10) has فيقول رب with fatḥah on the lām. The print has the words of al-Fajr 15 (89:15), whose lām has ḍammah and would be merged. The same words also stand higher on the page, with al-Fajr 15, among the examples that are not merged; that is most likely the same slip once more."
+  },
+  {
+   "id": "m0401",
+   "kind": "print",
+   "book": "nuwayri-basallum-1424",
+   "page": "1/335",
+   "as_it_stands": "ابن شيطا عن أبى عمرو عن ابن مجاهد",
+   "correction": "ابن شيطا عن ابن أبى عمر عن ابن مجاهد",
+   "state": "confirmed",
+   "evidence": "On who merges in شانهم. The print puts Abū ʿAmr between Ibn Shayṭā and Ibn Mujāhid. Al-Nashr (ed. al-Ḍabbāʿ), vol. 1, p. 293, and the King Fahd edition of al-Nashr (1435), p. 740, have Ibn Abī ʿUmar."
+  },
+  {
+   "id": "m0402",
+   "kind": "print",
+   "book": "nuwayri-basallum-1424",
+   "page": "1/335",
+   "as_it_stands": "﴿والأرض شيءًا﴾ وانفرد القاضى",
+   "correction": "﴿والأرض شيءًا﴾ وأما ﴿الأرض شقًا﴾ فلخفة الفتحة بعد السكون وانفرد القاضى",
+   "state": "suspected",
+   "evidence": "The print says there is no difference over showing in والأرض شيئا and then that al-Qāḍī Abū al-ʿAlāʾ alone merges it. Al-Nashr (ed. al-Ḍabbāʿ), vol. 1, p. 293, and the King Fahd edition of al-Nashr (1435), p. 740, give the lone merging for الأرض شقا (80:26), not for this one. So words about the second place seem to be lost after the first. The correction supplies them from al-Nashr, to show the sense; the lost words of al-Nuwayrī himself are not known."
+  },
+  {
+   "id": "m0403",
+   "kind": "print",
+   "book": "nuwayri-basallum-1424",
+   "page": "1/336",
+   "as_it_stands": "وأبى معشر الثغرى",
+   "correction": "وأبى الحسن الثغرى",
+   "state": "confirmed",
+   "evidence": "On who merges in العرش سبيلا. The print has Abū Maʿshar al-Thaghrī. Al-Nashr (ed. al-Ḍabbāʿ), vol. 1, p. 292, and the King Fahd edition of al-Nashr (1435), p. 739, have Abū al-Ḥasan, and so does one manuscript named in the print's own footnote."
+  },
+  {
+   "id": "m0404",
+   "kind": "print",
+   "book": "nuwayri-basallum-1424",
+   "page": "1/336",
+   "as_it_stands": "(ظ)بى (ز)د (ص)ف (ح)نا",
+   "correction": "(ظ)بى (ز)د (ص)ف (ج)نا",
+   "state": "suspected",
+   "evidence": "In the verse of al-Ṭayyibah that names the letters into which the dāl merges, the last code word is printed with ḥāʾ. The letter meant is jīm; the dāl does not merge into ḥāʾ. In the scan we read no dot. The page was read in a black-and-white scan, where a dot or stroke can come from the file."
+  },
+  {
+   "id": "m0405",
+   "kind": "print",
+   "book": "nuwayri-basallum-1424",
+   "page": "1/342",
+   "as_it_stands": "بخلاف الأولين فإداغمهما أشهر",
+   "correction": "بخلاف الأولين فإدغامهما أشهر",
+   "state": "confirmed",
+   "evidence": "The word for \"merging them\" is printed with two letters exchanged, which makes no word."
+  },
+  {
+   "id": "m0406",
+   "kind": "print",
+   "book": "nuwayri-basallum-1424",
+   "page": "1/343",
+   "as_it_stands": "لم يكن ميم ولا نون جمع",
+   "correction": "لم يكن ميم بل نون جمع",
+   "state": "suspected",
+   "evidence": "The case meant is طلقكن, which has the nūn of the plural; the print says there is \"neither mīm nor nūn of the plural\". Al-Nashr (ed. al-Ḍabbāʿ), vol. 1, p. 286, speaks of the nūn of the plural following. The word put in the correction is our conjecture."
+  },
+  {
+   "id": "m0407",
+   "kind": "print",
+   "book": "nuwayri-basallum-1424",
+   "page": "1/343",
+   "as_it_stands": "و﴿يخلقكم﴾، ﴿فيغرقكم﴾ فقط",
+   "correction": "و﴿يخلقكم﴾، ﴿فنغرقكم﴾ فقط",
+   "state": "suspected",
+   "evidence": "In the list of words with one qāf-kāf merging, the last is printed with yāʾ. Abū ʿAmr, whose merging is listed, reads it with nūn (17:69), and al-Nashr (ed. al-Ḍabbāʿ), vol. 1, p. 286, has it so. In the scan we read two dots. The page was read in a black-and-white scan, where a dot or stroke can come from the file."
+  },
+  {
+   "id": "m0408",
+   "kind": "print",
+   "book": "nuwayri-basallum-1424",
+   "page": "1/350",
+   "as_it_stands": "باختيار المدنى حرف المد",
+   "correction": "باختيار المد فى حرف المد",
+   "state": "confirmed",
+   "evidence": "On preferring the long or middle measure. The print has \"the Madanī\" where the words \"the madd in\" are meant. Al-Nashr (ed. al-Ḍabbāʿ), vol. 1, p. 298, and the King Fahd edition of al-Nashr (1435), p. 752, have them."
+  },
+  {
+   "id": "m0409",
+   "kind": "print",
+   "book": "nuwayri-basallum-1424",
+   "page": "1/351",
+   "as_it_stands": "كما تقدم، وليس مرداهم",
+   "correction": "كما تقدم، وليس مرادهم",
+   "state": "confirmed",
+   "evidence": "\"And they do not mean\": the word is printed with two letters exchanged, which makes no word."
+  },
+  {
+   "id": "m0410",
+   "kind": "print",
+   "book": "nuwayri-basallum-1424",
+   "page": "1/354",
+   "as_it_stands": "والكاف فى التاء من ﴿ربك تتمارى﴾",
+   "correction": "والتاء فى التاء من ﴿ربك تتمارى﴾",
+   "state": "confirmed",
+   "evidence": "On what Yaʿqūb merges. The example ربك تتمارى is of the tāʾ into the tāʾ, and the print says the kāf into the tāʾ. Al-Nashr (ed. al-Ḍabbāʿ), vol. 1, p. 300, and the King Fahd edition of al-Nashr (1435), p. 755, name the tāʾ."
+  },
+  {
+   "id": "m0411",
+   "kind": "print",
+   "book": "nuwayri-basallum-1424",
+   "page": "1/354",
+   "as_it_stands": "والميم فى التاء، والكاف فى الكاف",
+   "correction": "والتاء فى التاء، والكاف فى الكاف",
+   "state": "confirmed",
+   "evidence": "On what Ruways merges without difference. The print says the mīm into the tāʾ; the example is ثم تتفكروا, the tāʾ into the tāʾ. Al-Nashr (ed. al-Ḍabbāʿ), vol. 1, p. 300, and the King Fahd edition of al-Nashr (1435), p. 755, have the tāʾ."
+  },
+  {
+   "id": "m0412",
+   "kind": "print",
+   "book": "nuwayri-basallum-1424",
+   "page": "1/357",
+   "as_it_stands": "أهل الأداء أو حكاه الشاطبى",
+   "correction": "أهل الأداء وحكاه الشاطبى",
+   "state": "confirmed",
+   "evidence": "On the second saying about تأمنا. The print has \"or al-Shāṭibī reports it\" where \"and\" is meant. Al-Nashr (ed. al-Ḍabbāʿ), vol. 1, p. 304, and the King Fahd edition of al-Nashr (1435), p. 764, have \"and\"."
+  },
+  {
+   "id": "m0413",
+   "kind": "print",
+   "book": "nuwayri-basallum-1424",
+   "page": "1/404",
+   "as_it_stands": "أخذ له فيه بمرتبتيه فى اللازم",
+   "correction": "أخذ له فيه بمرتبته فى اللازم",
+   "state": "confirmed",
+   "evidence": "The print has \"his two degrees\" in the necessary madd and goes on \"and it is the lowest\", one degree only. Al-Nashr (ed. al-Ḍabbāʿ), vol. 1, p. 337, and the King Fahd edition of al-Nashr (1435), p. 831, have \"his degree\"."
+  },
+  {
+   "id": "m0414",
+   "kind": "print",
+   "book": "nuwayri-basallum-1424",
+   "page": "1/561",
+   "as_it_stands": "فى وجه الإظهار حيث يدغم الإدغام الكبير",
+   "correction": "فى وجه الإظهار حيث لم يدغم الإدغام الكبير",
+   "state": "confirmed",
+   "evidence": "The print says the reading with the nasal sound belongs to showing \"where the great merging is made\", which contradicts itself. Al-Nashr (ed. al-Ḍabbāʿ), vol. 2, p. 29, and the King Fahd edition of al-Nashr (1435), p. 1201, have \"where the great merging is not made\"."
+  },
+  {
+   "id": "m0415",
+   "kind": "print",
+   "book": "nuwayri-basallum-1424",
+   "page": "1/629",
+   "as_it_stands": "لا مع الروم - فإن الإدغام والوقف مع السكون لا مع الروم",
+   "correction": "لا مع الروم",
+   "state": "suspected",
+   "evidence": "On imālah before a merged or paused letter. The page says that merging and pausing are with the vowel left out, not with rawm, and then says the same again as its own reason: \"for merging and pausing are with the vowel left out, not with rawm\". After that the real reason follows, which begins with the same words, \"for merging and pausing\", so the line in between looks like a repetition of the printer or the copyist."
+  },
+  {
+   "id": "m0416",
+   "kind": "print",
+   "book": "nuwayri-basallum-1424",
+   "page": "1/631",
+   "as_it_stands": "بخلاف غيره، وهو فتحه قياسًا",
+   "correction": "بخلاف غيره، قلته قياسًا",
+   "state": "confirmed",
+   "evidence": "The sentence on في النار لخزنة جهنم ends \"and it is its open sound by analogy\". Al-Nashr (ed. al-Ḍabbāʿ), vol. 2, p. 73, and the King Fahd edition of al-Nashr (1435), p. 1300, have \"I say this by analogy\"."
+  },
+  {
+   "id": "m0417",
+   "kind": "print",
+   "book": "nuwayri-basallum-1424",
+   "page": "2/305",
+   "as_it_stands": "ابن عبدان عن الحلوانى، عن أصحابه",
+   "correction": "ابن عبدان عن الحلوانى والداجونى، عن أصحابه",
+   "state": "confirmed",
+   "evidence": "On Hishām reading أتحاجونى with a light nūn. The print has only al-Ḥulwānī before \"from his companions\". Al-Nashr (ed. al-Ḍabbāʿ), vol. 2, p. 259, and the King Fahd edition of al-Nashr (1435), p. 1687, have al-Ḥulwānī and al-Dājūnī: a name is lacking."
+  },
+  {
+   "id": "m0418",
+   "kind": "print",
+   "book": "nuwayri-basallum-1424",
+   "page": "2/439",
+   "as_it_stands": "قل إدغامه للعشر)",
+   "correction": "قل إدغامه للعسر)",
+   "state": "suspected",
+   "evidence": "In the verse of al-Ṭayyibah on the silent letter before a merged one, the last word is printed with shīn (\"the ten\") where sīn (\"difficulty\") is meant. In the scan we read three dots. The page was read in a black-and-white scan, where a dot or stroke can come from the file."
+  },
+  {
+   "id": "m0419",
+   "kind": "print",
+   "book": "jami-sharjah-1428",
+   "page": "1752",
+   "as_it_stands": "هو الوقف معروف، لا القطع الذي هو الإعراب",
+   "correction": "هو الوقف المعروف، لا القطع الذي هو الإعراض",
+   "state": "confirmed",
+   "evidence": "In the editor's note 5, which quotes al-Nashr 2/435. Al-Nashr has الوقف المعروف there. The word الإعراب was taken over from the al-Ḍabbāʿ print of al-Nashr, which has the same misprint; the King Fahd edition of al-Nashr, p. 2025, has الإعراض and calls the other form a corruption."
+  },
+  {
+   "id": "m0420",
+   "kind": "print",
+   "book": "jami-sharjah-1428",
+   "page": "1752",
+   "as_it_stands": "على عبد الباقي ابن الحسين في رواية قنبل",
+   "correction": "على عبد الباقي ابن الحسن في رواية قنبل",
+   "state": "suspected",
+   "evidence": "The teacher of Fāris ibn Aḥmad is ʿAbd al-Bāqī ibn al-Ḥasan: the same page names them so a few lines above, in the chain that goes back to al-Ḥasan ibn al-Ḥubāb. The line just before this one has ʿAbd Allāh ibn al-Ḥusayn, another teacher of Fāris, whose father's name may have been carried over. No other edition was compared."
+  },
+  {
+   "id": "m0421",
+   "kind": "print",
+   "book": "jami-sharjah-1428",
+   "page": "1752",
+   "as_it_stands": "على عبد الباقي بن الحسين عن أصحابه",
+   "correction": "على عبد الباقي بن الحسن عن أصحابه",
+   "state": "suspected",
+   "evidence": "The teacher of Fāris ibn Aḥmad is ʿAbd al-Bāqī ibn al-Ḥasan: the same page names them so earlier, in the chain that goes back to al-Ḥasan ibn al-Ḥubāb. The same slip stands two lines above. No other edition was compared."
+  },
+  {
+   "id": "m0422",
+   "kind": "print",
+   "book": "jamal-atiyyah-1418",
+   "page": "278",
+   "as_it_stands": "والحكم بن عيينة، وحماد",
+   "correction": "والحكم بن عتيبة، وحماد",
+   "state": "suspected",
+   "evidence": "The text lists jurists of Kufa who hold one view on the basmalah: Ibrāhīm al-Nakhaʿī, al-Ḥakam and Ḥammād. The jurist of Kufa named al-Ḥakam is al-Ḥakam ibn ʿUtaybah; ʿUyaynah is the name of the father of Sufyān ibn ʿUyaynah. In the scan we read two dots below and not above. No other edition was compared."
+  },
+  {
+   "id": "m0423",
+   "kind": "print",
+   "book": "taysir-shaghdali-1436",
+   "page": "124",
+   "as_it_stands": "فيما ذكره الدراقطني",
+   "correction": "فيما ذكره الدارقطني",
+   "state": "suspected",
+   "evidence": "In the editor's note 3. The hadith scholar is al-Dāraquṭnī, named after the quarter Dār al-Quṭn in Baghdad; the alif stands after the rāʾ instead of before it. Jamāl al-Qurrāʾ (1418), p. 278, note 1, prints the name rightly."
+  },
+  {
+   "id": "m0424",
+   "kind": "print",
+   "book": "nuwayri-basallum-1424",
+   "page": "1/139",
+   "as_it_stands": "قال ابن عينية: ابن المنكدر",
+   "correction": "قال ابن عيينة: ابن المنكدر",
+   "state": "suspected",
+   "evidence": "In the editor's note 1, on Muḥammad ibn al-Munkadir. The name of the scholar Sufyān ibn ʿUyaynah has two yāʾs before the nūn; here the nūn stands between them. No other edition was compared."
+  },
+  {
+   "id": "m0425",
+   "kind": "print",
+   "book": "nuwayri-basallum-1424",
+   "page": "1/139",
+   "as_it_stands": "وذكره ابن حيان فى الثقات",
+   "correction": "وذكره ابن حبان فى الثقات",
+   "state": "suspected",
+   "evidence": "In the editor's note 1, on Muḥammad ibn al-Munkadir. The book al-Thiqāt is by Ibn Ḥibbān, with a bāʾ. In the scan we read two dots below the letter. No other edition was compared."
+  },
+  {
+   "id": "m0426",
+   "kind": "print",
+   "book": "nuwayri-basallum-1424",
+   "page": "1/139",
+   "as_it_stands": "على ﴿قل رب﴾",
+   "correction": "على ﴿قال رب﴾",
+   "state": "suspected",
+   "evidence": "The sentence gives examples of analogy in the greater merging: two cases of قال before a rāʾ are judged by a third. In قل رب the lām has no vowel, so it is no case of the greater merging and cannot be the model. Al-Nashr 1/18 has the same sentence with قال رب, and Jāmiʿ al-Bayān (1428), p. 453, names قال رب as the reported case and قال رجلان as the analogy. The editor's verse reference, 23:93, follows the misprint."
+  },
+  {
+   "id": "m0427",
+   "kind": "print",
+   "book": "nashr-dabba",
+   "page": "2/208",
+   "as_it_stands": "فى الوقف على (السفهاء إلا) فى بابه",
+   "correction": "فى الوقف على (السفهاء ألا) فى بابه",
+   "state": "confirmed",
+   "evidence": "The words of the verse are السفهاء ألا (2:13), with the hamzah above the alif. The same slip stands two lines above, on the changing of the second hamzah. The King Fahd edition of al-Nashr (1435), p. 1592, note 1, calls إلا a mistake of the printing."
+  },
+  {
+   "id": "m0428",
+   "kind": "print",
+   "book": "nashr-dabba",
+   "page": "2/208",
+   "as_it_stands": "الأزرق فى ترقيق ياء (كثيراً) وصلا",
+   "correction": "الأزرق فى ترقيق راء (كثيراً) وصلا",
+   "state": "confirmed",
+   "evidence": "On the thin rāʾ of al-Azraq from Warsh, which the sentence says is told in the chapter of the rāʾs. The King Fahd edition of al-Nashr (1435), p. 1592, note 5, says that the printed edition has ياء and that this is a mistake."
+  },
+  {
+   "id": "m0429",
+   "kind": "print",
+   "book": "nashr-dabba",
+   "page": "2/235",
+   "as_it_stands": "(ومن تق السيآت) ونحوه. وقرأ الباقون",
+   "correction": "(ومن تق السيآت). وقرأ الباقون",
+   "state": "confirmed",
+   "evidence": "On how Yaʿqūb would stop at ومن يؤت الحكمة (2:269) if the word من were conditional. The King Fahd edition of al-Nashr (1435), p. 1643, lacks ونحوه, and its note 1 calls the word a corruption of the printed edition."
+  },
+  {
+   "id": "m0430",
+   "kind": "print",
+   "book": "sabah-dayf-1972",
+   "page": "122",
+   "as_it_stands": "واخلتفوا عنه فى ذال إذ",
+   "correction": "واختلفوا عنه فى ذال إذ",
+   "state": "confirmed",
+   "evidence": "On the reports from Ḥamzah about the dhāl of إذ. Two letters have changed places; what stands is no word."
+  },
+  {
+   "id": "m0431",
+   "kind": "print",
+   "book": "jami-sharjah-1428",
+   "page": "332",
+   "as_it_stands": "وأبي الحسين بن شغبون",
+   "correction": "وأبي الحسين بن شبغون",
+   "state": "suspected",
+   "evidence": "Two letters have changed places: page 324 has Muḥammad ibn Shabghūn for this teacher of ʿAbd al-Bāqī, with a note that a manuscript spells the name so, and the footnote on page 332 itself has Ibn Shabghūn. Ghāyat al-Nihāyah 3/1099 has Shaʿbūn. The first name differs too: on page 324 he is Abū al-Ḥasan."
+  },
+  {
+   "id": "m0432",
+   "kind": "print",
+   "book": "jami-sharjah-1428",
+   "page": "438",
+   "as_it_stands": "من الطريق الساببع والثلاثين بعد المائة",
+   "correction": "من الطريق السابع والثلاثين بعد المائة",
+   "state": "confirmed",
+   "evidence": "The editors' note 5. The word for \"seventh\" has one bāʾ too many; what stands is no word."
+  },
+  {
+   "id": "m0433",
+   "kind": "print",
+   "book": "jami-sharjah-1428",
+   "page": "449",
+   "as_it_stands": "والقاسم ابن عبد الوارث عن أبي عمرو عنه",
+   "correction": "والقاسم ابن عبد الوارث عن أبي عمر عنه",
+   "state": "suspected",
+   "evidence": "The report is from al-Yazīdī (\"from him\"), and the man between is al-Dūrī, Abū ʿUmar: al-Nashr (al-Ḍabbāʿ), 1/287, has al-Qāsim ibn ʿAbd al-Wārith from al-Dūrī. Abū ʿAmr is al-Yazīdī's teacher and cannot transmit from him."
+  },
+  {
+   "id": "m0434",
+   "kind": "print",
+   "book": "nuwayri-basallum-1424",
+   "page": "1/348",
+   "as_it_stands": "﴿ونصيب برحمتنا﴾",
+   "correction": "﴿نصيب برحمتنا﴾",
+   "state": "suspected",
+   "evidence": "An example for pointing to the vowel. The verse, Yūsuf 56, has no wāw before the word, and the wāw stands inside the Quran brackets. The author may have meant it as his own \"and\"."
+  },
+  {
+   "id": "m0435",
+   "kind": "print",
+   "book": "nashr-shinqiti-1435",
+   "page": "1644",
+   "as_it_stands": "قوله لأبي العاص",
+   "correction": "قوله لابن العاص",
+   "state": "suspected",
+   "evidence": "The editor's note 2, on the hadith with the word niʿimmā. The same note goes on to say that the words were spoken to ʿAbd Allāh ibn ʿAmr ibn al-ʿĀṣ, and Ibrāz al-Maʿānī, p. 375, names ʿAmr ibn al-ʿĀṣ; so the word for \"son of\" is expected. The words stand inside a sentence that the note quotes from al-Zajjāj, so the slip may be older than this note; the book of al-Zajjāj was not compared."
   }
  ]
 }
