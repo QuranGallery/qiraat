@@ -47,7 +47,7 @@ A link with an empty list is one that is needed and that no page read so far giv
   the Prophet ﷺ. The other pupils of an imam are added later.
 
 - `page` is the number printed on the page, with the volume where there is one: `70`, `101-102`, `1/155`.
-- `quote` is spelled as printed. The editor's footnote numbers, verse numbers in brackets and the leaf numbers of the manuscript are left out. Vowel marks may be left out. Where a dot or the join of a letter did not print
+- `quote` is spelled as printed. The editor's footnote numbers, verse numbers in brackets and the leaf numbers of the manuscript are left out. A star that the book prints between verses or beside a word is kept as `*`. Vowel marks may be left out. Where a dot or the join of a letter did not print
   and what stands there is no word or name at all, the word is typed whole; a speck beside a word is not typed. What still reads as
   another word or name, after the same letters elsewhere in that print were compared, stays as printed. Nothing else is changed.
 
